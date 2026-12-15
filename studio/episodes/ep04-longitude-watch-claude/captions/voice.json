@@ -1,0 +1,2665 @@
+{
+  "fps": 30,
+  "duration": 56.481,
+  "total_frames": 1704,
+  "total_frames_note": "T13: voice ends at 67.681 s (2031 frames); +9 frame end pad so the music cadence lands on frame 2040. shotlist_timing.py, render.py, build_scene.py and compose.py all read this value. v2: rows 04-05 and 25-27 removed (336 frames) to get under 60 s; times shifted, no re-voice.",
+  "word_count": 140,
+  "words": [
+    {
+      "word": "Isaac",
+      "start": 0.0,
+      "end": 0.36,
+      "start_frame": 0,
+      "end_frame": 11,
+      "prob": 0.636
+    },
+    {
+      "word": "Newton",
+      "start": 0.36,
+      "end": 0.72,
+      "start_frame": 11,
+      "end_frame": 22,
+      "prob": 0.979
+    },
+    {
+      "word": "said",
+      "start": 0.72,
+      "end": 1.28,
+      "start_frame": 22,
+      "end_frame": 38,
+      "prob": 0.972
+    },
+    {
+      "word": "no",
+      "start": 1.28,
+      "end": 1.68,
+      "start_frame": 38,
+      "end_frame": 50,
+      "prob": 0.908
+    },
+    {
+      "word": "watch",
+      "start": 1.68,
+      "end": 1.98,
+      "start_frame": 50,
+      "end_frame": 59,
+      "prob": 0.995
+    },
+    {
+      "word": "could",
+      "start": 1.98,
+      "end": 2.18,
+      "start_frame": 59,
+      "end_frame": 65,
+      "prob": 0.99
+    },
+    {
+      "word": "find",
+      "start": 2.18,
+      "end": 2.54,
+      "start_frame": 65,
+      "end_frame": 76,
+      "prob": 0.992
+    },
+    {
+      "word": "a",
+      "start": 2.54,
+      "end": 2.68,
+      "start_frame": 76,
+      "end_frame": 80,
+      "prob": 0.981
+    },
+    {
+      "word": "lost",
+      "start": 2.68,
+      "end": 2.92,
+      "start_frame": 80,
+      "end_frame": 88,
+      "prob": 0.997
+    },
+    {
+      "word": "ship.",
+      "start": 2.92,
+      "end": 3.32,
+      "start_frame": 88,
+      "end_frame": 100,
+      "prob": 0.997
+    },
+    {
+      "word": "A",
+      "start": 3.84,
+      "end": 3.96,
+      "start_frame": 115,
+      "end_frame": 119,
+      "prob": 0.989
+    },
+    {
+      "word": "carpenter",
+      "start": 3.96,
+      "end": 4.26,
+      "start_frame": 119,
+      "end_frame": 128,
+      "prob": 0.986
+    },
+    {
+      "word": "built",
+      "start": 4.26,
+      "end": 4.5,
+      "start_frame": 128,
+      "end_frame": 135,
+      "prob": 0.991
+    },
+    {
+      "word": "one.",
+      "start": 4.5,
+      "end": 4.84,
+      "start_frame": 135,
+      "end_frame": 145,
+      "prob": 0.993
+    },
+    {
+      "word": "In",
+      "start": 5.48,
+      "end": 5.62,
+      "start_frame": 164,
+      "end_frame": 169,
+      "prob": 0.987
+    },
+    {
+      "word": "1707,",
+      "start": 5.62,
+      "end": 6.62,
+      "start_frame": 169,
+      "end_frame": 199,
+      "prob": 0.996
+    },
+    {
+      "word": "four",
+      "start": 7.08,
+      "end": 7.34,
+      "start_frame": 212,
+      "end_frame": 220,
+      "prob": 0.923
+    },
+    {
+      "word": "warships",
+      "start": 7.34,
+      "end": 7.8,
+      "start_frame": 220,
+      "end_frame": 234,
+      "prob": 0.994
+    },
+    {
+      "word": "struck",
+      "start": 7.8,
+      "end": 8.5,
+      "start_frame": 234,
+      "end_frame": 255,
+      "prob": 0.994
+    },
+    {
+      "word": "the",
+      "start": 8.5,
+      "end": 8.74,
+      "start_frame": 255,
+      "end_frame": 262,
+      "prob": 0.993
+    },
+    {
+      "word": "rocks",
+      "start": 8.74,
+      "end": 9.0,
+      "start_frame": 262,
+      "end_frame": 270,
+      "prob": 0.995
+    },
+    {
+      "word": "off",
+      "start": 9.0,
+      "end": 9.34,
+      "start_frame": 270,
+      "end_frame": 280,
+      "prob": 0.991
+    },
+    {
+      "word": "Scilly.",
+      "start": 9.34,
+      "end": 9.64,
+      "start_frame": 280,
+      "end_frame": 289,
+      "prob": 0.896
+    },
+    {
+      "word": "Their",
+      "start": 10.24,
+      "end": 10.38,
+      "start_frame": 307,
+      "end_frame": 311,
+      "prob": 0.98
+    },
+    {
+      "word": "navigators",
+      "start": 10.38,
+      "end": 11.04,
+      "start_frame": 311,
+      "end_frame": 331,
+      "prob": 0.997
+    },
+    {
+      "word": "could",
+      "start": 11.04,
+      "end": 11.44,
+      "start_frame": 331,
+      "end_frame": 343,
+      "prob": 0.955
+    },
+    {
+      "word": "not",
+      "start": 11.44,
+      "end": 11.64,
+      "start_frame": 343,
+      "end_frame": 349,
+      "prob": 0.996
+    },
+    {
+      "word": "work",
+      "start": 11.64,
+      "end": 11.88,
+      "start_frame": 349,
+      "end_frame": 356,
+      "prob": 0.983
+    },
+    {
+      "word": "out",
+      "start": 11.88,
+      "end": 12.16,
+      "start_frame": 356,
+      "end_frame": 365,
+      "prob": 0.993
+    },
+    {
+      "word": "where",
+      "start": 12.16,
+      "end": 12.36,
+      "start_frame": 365,
+      "end_frame": 371,
+      "prob": 0.987
+    },
+    {
+      "word": "they",
+      "start": 12.36,
+      "end": 12.48,
+      "start_frame": 371,
+      "end_frame": 374,
+      "prob": 0.997
+    },
+    {
+      "word": "were.",
+      "start": 12.48,
+      "end": 12.92,
+      "start_frame": 374,
+      "end_frame": 388,
+      "prob": 0.995
+    },
+    {
+      "word": "Up",
+      "start": 13.24,
+      "end": 13.4,
+      "start_frame": 397,
+      "end_frame": 402,
+      "prob": 0.982
+    },
+    {
+      "word": "to",
+      "start": 13.4,
+      "end": 13.56,
+      "start_frame": 402,
+      "end_frame": 407,
+      "prob": 0.996
+    },
+    {
+      "word": "two",
+      "start": 13.56,
+      "end": 13.78,
+      "start_frame": 407,
+      "end_frame": 413,
+      "prob": 0.561
+    },
+    {
+      "word": "thousand",
+      "start": 13.78,
+      "end": 14.14,
+      "start_frame": 413,
+      "end_frame": 424,
+      "prob": 0.996
+    },
+    {
+      "word": "men",
+      "start": 14.14,
+      "end": 14.36,
+      "start_frame": 424,
+      "end_frame": 431,
+      "prob": 0.999
+    },
+    {
+      "word": "died.",
+      "start": 14.36,
+      "end": 14.62,
+      "start_frame": 431,
+      "end_frame": 439,
+      "prob": 0.996
+    },
+    {
+      "word": "Parliament",
+      "start": 15.54,
+      "end": 15.54,
+      "start_frame": 466,
+      "end_frame": 466,
+      "prob": 0.966
+    },
+    {
+      "word": "offered",
+      "start": 15.54,
+      "end": 16.02,
+      "start_frame": 466,
+      "end_frame": 481,
+      "prob": 0.998
+    },
+    {
+      "word": "twenty",
+      "start": 16.02,
+      "end": 16.48,
+      "start_frame": 481,
+      "end_frame": 494,
+      "prob": 0.888
+    },
+    {
+      "word": "thousand",
+      "start": 16.48,
+      "end": 16.94,
+      "start_frame": 494,
+      "end_frame": 508,
+      "prob": 0.989
+    },
+    {
+      "word": "pounds",
+      "start": 16.94,
+      "end": 17.2,
+      "start_frame": 508,
+      "end_frame": 516,
+      "prob": 0.969
+    },
+    {
+      "word": "for",
+      "start": 17.2,
+      "end": 17.52,
+      "start_frame": 516,
+      "end_frame": 526,
+      "prob": 0.997
+    },
+    {
+      "word": "a",
+      "start": 17.52,
+      "end": 17.7,
+      "start_frame": 526,
+      "end_frame": 531,
+      "prob": 0.989
+    },
+    {
+      "word": "fix.",
+      "start": 17.7,
+      "end": 17.94,
+      "start_frame": 531,
+      "end_frame": 538,
+      "prob": 0.995
+    },
+    {
+      "word": "John",
+      "start": 18.8,
+      "end": 18.92,
+      "start_frame": 564,
+      "end_frame": 568,
+      "prob": 0.821
+    },
+    {
+      "word": "Harrison,",
+      "start": 18.92,
+      "end": 19.4,
+      "start_frame": 568,
+      "end_frame": 582,
+      "prob": 0.995
+    },
+    {
+      "word": "a",
+      "start": 20.1,
+      "end": 20.2,
+      "start_frame": 603,
+      "end_frame": 606,
+      "prob": 0.997
+    },
+    {
+      "word": "carpenter,",
+      "start": 20.2,
+      "end": 20.7,
+      "start_frame": 606,
+      "end_frame": 621,
+      "prob": 0.999
+    },
+    {
+      "word": "taught",
+      "start": 21.02,
+      "end": 21.26,
+      "start_frame": 631,
+      "end_frame": 638,
+      "prob": 0.991
+    },
+    {
+      "word": "himself",
+      "start": 21.26,
+      "end": 21.8,
+      "start_frame": 638,
+      "end_frame": 654,
+      "prob": 0.994
+    },
+    {
+      "word": "clockmaking.",
+      "start": 21.8,
+      "end": 22.46,
+      "start_frame": 654,
+      "end_frame": 674,
+      "prob": 0.802
+    },
+    {
+      "word": "He",
+      "start": 23.0,
+      "end": 23.1,
+      "start_frame": 690,
+      "end_frame": 693,
+      "prob": 0.996
+    },
+    {
+      "word": "spent",
+      "start": 23.1,
+      "end": 23.28,
+      "start_frame": 693,
+      "end_frame": 698,
+      "prob": 0.996
+    },
+    {
+      "word": "nineteen",
+      "start": 23.28,
+      "end": 23.76,
+      "start_frame": 698,
+      "end_frame": 713,
+      "prob": 0.912
+    },
+    {
+      "word": "years",
+      "start": 23.76,
+      "end": 24.06,
+      "start_frame": 713,
+      "end_frame": 722,
+      "prob": 0.997
+    },
+    {
+      "word": "on",
+      "start": 24.06,
+      "end": 24.3,
+      "start_frame": 722,
+      "end_frame": 729,
+      "prob": 0.996
+    },
+    {
+      "word": "one",
+      "start": 24.3,
+      "end": 24.5,
+      "start_frame": 729,
+      "end_frame": 735,
+      "prob": 0.983
+    },
+    {
+      "word": "sea",
+      "start": 24.5,
+      "end": 24.82,
+      "start_frame": 735,
+      "end_frame": 745,
+      "prob": 0.942
+    },
+    {
+      "word": "clock.",
+      "start": 24.82,
+      "end": 25.26,
+      "start_frame": 745,
+      "end_frame": 758,
+      "prob": 0.985
+    },
+    {
+      "word": "Then",
+      "start": 25.6,
+      "end": 25.9,
+      "start_frame": 768,
+      "end_frame": 777,
+      "prob": 0.222
+    },
+    {
+      "word": "he",
+      "start": 25.9,
+      "end": 26.0,
+      "start_frame": 777,
+      "end_frame": 780,
+      "prob": 0.963
+    },
+    {
+      "word": "built",
+      "start": 26.0,
+      "end": 26.18,
+      "start_frame": 780,
+      "end_frame": 785,
+      "prob": 0.928
+    },
+    {
+      "word": "a",
+      "start": 26.18,
+      "end": 26.36,
+      "start_frame": 785,
+      "end_frame": 791,
+      "prob": 0.986
+    },
+    {
+      "word": "watch.",
+      "start": 26.36,
+      "end": 26.66,
+      "start_frame": 791,
+      "end_frame": 800,
+      "prob": 0.994
+    },
+    {
+      "word": "It",
+      "start": 27.2,
+      "end": 27.4,
+      "start_frame": 816,
+      "end_frame": 822,
+      "prob": 0.985
+    },
+    {
+      "word": "ticked",
+      "start": 27.4,
+      "end": 27.84,
+      "start_frame": 822,
+      "end_frame": 835,
+      "prob": 0.982
+    },
+    {
+      "word": "five",
+      "start": 27.84,
+      "end": 28.04,
+      "start_frame": 835,
+      "end_frame": 841,
+      "prob": 0.658
+    },
+    {
+      "word": "times",
+      "start": 28.04,
+      "end": 28.34,
+      "start_frame": 841,
+      "end_frame": 850,
+      "prob": 0.988
+    },
+    {
+      "word": "a",
+      "start": 28.34,
+      "end": 28.48,
+      "start_frame": 850,
+      "end_frame": 854,
+      "prob": 0.991
+    },
+    {
+      "word": "second.",
+      "start": 28.48,
+      "end": 28.82,
+      "start_frame": 854,
+      "end_frame": 865,
+      "prob": 0.995
+    },
+    {
+      "word": "In",
+      "start": 29.3,
+      "end": 29.44,
+      "start_frame": 879,
+      "end_frame": 883,
+      "prob": 0.98
+    },
+    {
+      "word": "1761,",
+      "start": 29.44,
+      "end": 30.62,
+      "start_frame": 883,
+      "end_frame": 919,
+      "prob": 0.995
+    },
+    {
+      "word": "his",
+      "start": 31.14,
+      "end": 31.24,
+      "start_frame": 934,
+      "end_frame": 937,
+      "prob": 0.991
+    },
+    {
+      "word": "son",
+      "start": 31.24,
+      "end": 31.54,
+      "start_frame": 937,
+      "end_frame": 946,
+      "prob": 0.77
+    },
+    {
+      "word": "sailed",
+      "start": 31.54,
+      "end": 32.02,
+      "start_frame": 946,
+      "end_frame": 961,
+      "prob": 0.977
+    },
+    {
+      "word": "it",
+      "start": 32.02,
+      "end": 32.24,
+      "start_frame": 961,
+      "end_frame": 967,
+      "prob": 0.98
+    },
+    {
+      "word": "to",
+      "start": 32.24,
+      "end": 32.38,
+      "start_frame": 967,
+      "end_frame": 971,
+      "prob": 0.991
+    },
+    {
+      "word": "Jamaica.",
+      "start": 32.38,
+      "end": 32.74,
+      "start_frame": 971,
+      "end_frame": 982,
+      "prob": 0.995
+    },
+    {
+      "word": "Eighty-one",
+      "start": 33.44,
+      "end": 33.78,
+      "start_frame": 1003,
+      "end_frame": 1013,
+      "prob": 0.629
+    },
+    {
+      "word": "days.",
+      "start": 33.78,
+      "end": 34.12,
+      "start_frame": 1013,
+      "end_frame": 1024,
+      "prob": 0.993
+    },
+    {
+      "word": "It",
+      "start": 34.82,
+      "end": 34.92,
+      "start_frame": 1045,
+      "end_frame": 1048,
+      "prob": 0.99
+    },
+    {
+      "word": "was",
+      "start": 34.92,
+      "end": 35.0,
+      "start_frame": 1048,
+      "end_frame": 1050,
+      "prob": 0.999
+    },
+    {
+      "word": "only",
+      "start": 35.0,
+      "end": 35.3,
+      "start_frame": 1050,
+      "end_frame": 1059,
+      "prob": 0.984
+    },
+    {
+      "word": "five",
+      "start": 35.3,
+      "end": 35.66,
+      "start_frame": 1059,
+      "end_frame": 1070,
+      "prob": 0.904
+    },
+    {
+      "word": "seconds",
+      "start": 35.66,
+      "end": 36.1,
+      "start_frame": 1070,
+      "end_frame": 1083,
+      "prob": 0.997
+    },
+    {
+      "word": "out.",
+      "start": 36.1,
+      "end": 36.46,
+      "start_frame": 1083,
+      "end_frame": 1094,
+      "prob": 0.994
+    },
+    {
+      "word": "About",
+      "start": 36.92,
+      "end": 37.12,
+      "start_frame": 1108,
+      "end_frame": 1114,
+      "prob": 0.994
+    },
+    {
+      "word": "a",
+      "start": 37.12,
+      "end": 37.26,
+      "start_frame": 1114,
+      "end_frame": 1118,
+      "prob": 0.995
+    },
+    {
+      "word": "mile.",
+      "start": 37.26,
+      "end": 37.5,
+      "start_frame": 1118,
+      "end_frame": 1125,
+      "prob": 0.999
+    },
+    {
+      "word": "And",
+      "start": 38.06,
+      "end": 38.18,
+      "start_frame": 1142,
+      "end_frame": 1145,
+      "prob": 0.953
+    },
+    {
+      "word": "the",
+      "start": 38.18,
+      "end": 38.28,
+      "start_frame": 1145,
+      "end_frame": 1148,
+      "prob": 0.986
+    },
+    {
+      "word": "Board",
+      "start": 38.28,
+      "end": 38.56,
+      "start_frame": 1148,
+      "end_frame": 1157,
+      "prob": 0.934
+    },
+    {
+      "word": "refused",
+      "start": 38.56,
+      "end": 38.98,
+      "start_frame": 1157,
+      "end_frame": 1169,
+      "prob": 0.999
+    },
+    {
+      "word": "to",
+      "start": 38.98,
+      "end": 39.22,
+      "start_frame": 1169,
+      "end_frame": 1177,
+      "prob": 0.994
+    },
+    {
+      "word": "pay.",
+      "start": 39.22,
+      "end": 39.46,
+      "start_frame": 1177,
+      "end_frame": 1184,
+      "prob": 1.0
+    },
+    {
+      "word": "They",
+      "start": 39.9,
+      "end": 40.1,
+      "start_frame": 1197,
+      "end_frame": 1203,
+      "prob": 0.993
+    },
+    {
+      "word": "called",
+      "start": 40.1,
+      "end": 40.28,
+      "start_frame": 1203,
+      "end_frame": 1208,
+      "prob": 0.987
+    },
+    {
+      "word": "it",
+      "start": 40.28,
+      "end": 40.4,
+      "start_frame": 1208,
+      "end_frame": 1212,
+      "prob": 0.991
+    },
+    {
+      "word": "luck.",
+      "start": 40.4,
+      "end": 40.62,
+      "start_frame": 1212,
+      "end_frame": 1219,
+      "prob": 0.99
+    },
+    {
+      "word": "They",
+      "start": 41.14,
+      "end": 41.26,
+      "start_frame": 1234,
+      "end_frame": 1238,
+      "prob": 0.991
+    },
+    {
+      "word": "demanded",
+      "start": 41.26,
+      "end": 41.58,
+      "start_frame": 1238,
+      "end_frame": 1247,
+      "prob": 0.999
+    },
+    {
+      "word": "more",
+      "start": 41.58,
+      "end": 41.92,
+      "start_frame": 1247,
+      "end_frame": 1258,
+      "prob": 0.998
+    },
+    {
+      "word": "trials.",
+      "start": 41.92,
+      "end": 42.42,
+      "start_frame": 1258,
+      "end_frame": 1273,
+      "prob": 0.997
+    },
+    {
+      "word": "Parliament",
+      "start": 43.14,
+      "end": 43.48,
+      "start_frame": 1294,
+      "end_frame": 1304,
+      "prob": 0.962
+    },
+    {
+      "word": "paid",
+      "start": 43.48,
+      "end": 43.8,
+      "start_frame": 1304,
+      "end_frame": 1314,
+      "prob": 0.993
+    },
+    {
+      "word": "him.",
+      "start": 43.8,
+      "end": 44.08,
+      "start_frame": 1314,
+      "end_frame": 1322,
+      "prob": 0.999
+    },
+    {
+      "word": "He",
+      "start": 44.48,
+      "end": 44.62,
+      "start_frame": 1334,
+      "end_frame": 1339,
+      "prob": 0.997
+    },
+    {
+      "word": "was",
+      "start": 44.62,
+      "end": 44.8,
+      "start_frame": 1339,
+      "end_frame": 1344,
+      "prob": 0.999
+    },
+    {
+      "word": "eighty.",
+      "start": 44.8,
+      "end": 45.22,
+      "start_frame": 1344,
+      "end_frame": 1357,
+      "prob": 0.796
+    },
+    {
+      "word": "He",
+      "start": 45.78,
+      "end": 45.86,
+      "start_frame": 1373,
+      "end_frame": 1376,
+      "prob": 0.991
+    },
+    {
+      "word": "never",
+      "start": 45.86,
+      "end": 46.0,
+      "start_frame": 1376,
+      "end_frame": 1380,
+      "prob": 0.999
+    },
+    {
+      "word": "got",
+      "start": 46.0,
+      "end": 46.2,
+      "start_frame": 1380,
+      "end_frame": 1386,
+      "prob": 0.999
+    },
+    {
+      "word": "the",
+      "start": 46.2,
+      "end": 46.34,
+      "start_frame": 1386,
+      "end_frame": 1390,
+      "prob": 0.996
+    },
+    {
+      "word": "prize.",
+      "start": 46.34,
+      "end": 46.68,
+      "start_frame": 1390,
+      "end_frame": 1400,
+      "prob": 0.594
+    },
+    {
+      "word": "Captain",
+      "start": 47.34,
+      "end": 47.64,
+      "start_frame": 1420,
+      "end_frame": 1429,
+      "prob": 0.446
+    },
+    {
+      "word": "Cook",
+      "start": 47.64,
+      "end": 47.94,
+      "start_frame": 1429,
+      "end_frame": 1438,
+      "prob": 0.84
+    },
+    {
+      "word": "sailed",
+      "start": 47.94,
+      "end": 48.28,
+      "start_frame": 1438,
+      "end_frame": 1448,
+      "prob": 0.957
+    },
+    {
+      "word": "the",
+      "start": 48.28,
+      "end": 48.5,
+      "start_frame": 1448,
+      "end_frame": 1455,
+      "prob": 0.994
+    },
+    {
+      "word": "world",
+      "start": 48.5,
+      "end": 48.7,
+      "start_frame": 1455,
+      "end_frame": 1461,
+      "prob": 0.992
+    },
+    {
+      "word": "with",
+      "start": 48.7,
+      "end": 48.92,
+      "start_frame": 1461,
+      "end_frame": 1468,
+      "prob": 0.995
+    },
+    {
+      "word": "a",
+      "start": 48.92,
+      "end": 49.04,
+      "start_frame": 1468,
+      "end_frame": 1471,
+      "prob": 0.993
+    },
+    {
+      "word": "copy",
+      "start": 49.04,
+      "end": 49.38,
+      "start_frame": 1471,
+      "end_frame": 1481,
+      "prob": 0.998
+    },
+    {
+      "word": "and",
+      "start": 49.72,
+      "end": 50.02,
+      "start_frame": 1492,
+      "end_frame": 1501,
+      "prob": 0.817
+    },
+    {
+      "word": "called",
+      "start": 50.02,
+      "end": 50.28,
+      "start_frame": 1501,
+      "end_frame": 1508,
+      "prob": 0.991
+    },
+    {
+      "word": "it",
+      "start": 50.28,
+      "end": 50.52,
+      "start_frame": 1508,
+      "end_frame": 1516,
+      "prob": 0.994
+    },
+    {
+      "word": "our",
+      "start": 50.52,
+      "end": 50.72,
+      "start_frame": 1516,
+      "end_frame": 1522,
+      "prob": 0.761
+    },
+    {
+      "word": "never-failing",
+      "start": 51.14,
+      "end": 51.52,
+      "start_frame": 1534,
+      "end_frame": 1546,
+      "prob": 0.614
+    },
+    {
+      "word": "guide.",
+      "start": 51.52,
+      "end": 52.0,
+      "start_frame": 1546,
+      "end_frame": 1560,
+      "prob": 0.99
+    },
+    {
+      "word": "Newton",
+      "start": 52.6,
+      "end": 52.62,
+      "start_frame": 1578,
+      "end_frame": 1579,
+      "prob": 0.973
+    },
+    {
+      "word": "said",
+      "start": 52.62,
+      "end": 52.92,
+      "start_frame": 1579,
+      "end_frame": 1588,
+      "prob": 0.994
+    },
+    {
+      "word": "no",
+      "start": 52.92,
+      "end": 53.24,
+      "start_frame": 1588,
+      "end_frame": 1597,
+      "prob": 0.89
+    },
+    {
+      "word": "watch",
+      "start": 53.24,
+      "end": 53.54,
+      "start_frame": 1597,
+      "end_frame": 1606,
+      "prob": 0.994
+    },
+    {
+      "word": "could",
+      "start": 53.54,
+      "end": 53.76,
+      "start_frame": 1606,
+      "end_frame": 1613,
+      "prob": 0.992
+    },
+    {
+      "word": "do",
+      "start": 53.76,
+      "end": 53.94,
+      "start_frame": 1613,
+      "end_frame": 1618,
+      "prob": 0.997
+    },
+    {
+      "word": "it.",
+      "start": 53.94,
+      "end": 54.24,
+      "start_frame": 1618,
+      "end_frame": 1627,
+      "prob": 0.995
+    },
+    {
+      "word": "Harrison's",
+      "start": 54.72,
+      "end": 55.2,
+      "start_frame": 1642,
+      "end_frame": 1656,
+      "prob": 0.97
+    },
+    {
+      "word": "H4",
+      "start": 55.2,
+      "end": 55.76,
+      "start_frame": 1656,
+      "end_frame": 1673,
+      "prob": 0.79
+    },
+    {
+      "word": "did.",
+      "start": 55.76,
+      "end": 56.02,
+      "start_frame": 1673,
+      "end_frame": 1681,
+      "prob": 0.939
+    }
+  ],
+  "segments": [
+    {
+      "text": "Isaac Newton said no watch could find a lost ship.",
+      "start": 0.0,
+      "end": 3.32,
+      "words": [
+        {
+          "word": "Isaac",
+          "start": 0.0,
+          "end": 0.36,
+          "start_frame": 0,
+          "end_frame": 11,
+          "prob": 0.636
+        },
+        {
+          "word": "Newton",
+          "start": 0.36,
+          "end": 0.72,
+          "start_frame": 11,
+          "end_frame": 22,
+          "prob": 0.979
+        },
+        {
+          "word": "said",
+          "start": 0.72,
+          "end": 1.28,
+          "start_frame": 22,
+          "end_frame": 38,
+          "prob": 0.972
+        },
+        {
+          "word": "no",
+          "start": 1.28,
+          "end": 1.68,
+          "start_frame": 38,
+          "end_frame": 50,
+          "prob": 0.908
+        },
+        {
+          "word": "watch",
+          "start": 1.68,
+          "end": 1.98,
+          "start_frame": 50,
+          "end_frame": 59,
+          "prob": 0.995
+        },
+        {
+          "word": "could",
+          "start": 1.98,
+          "end": 2.18,
+          "start_frame": 59,
+          "end_frame": 65,
+          "prob": 0.99
+        },
+        {
+          "word": "find",
+          "start": 2.18,
+          "end": 2.54,
+          "start_frame": 65,
+          "end_frame": 76,
+          "prob": 0.992
+        },
+        {
+          "word": "a",
+          "start": 2.54,
+          "end": 2.68,
+          "start_frame": 76,
+          "end_frame": 80,
+          "prob": 0.981
+        },
+        {
+          "word": "lost",
+          "start": 2.68,
+          "end": 2.92,
+          "start_frame": 80,
+          "end_frame": 88,
+          "prob": 0.997
+        },
+        {
+          "word": "ship.",
+          "start": 2.92,
+          "end": 3.32,
+          "start_frame": 88,
+          "end_frame": 100,
+          "prob": 0.997
+        }
+      ]
+    },
+    {
+      "text": "A carpenter built one.",
+      "start": 3.84,
+      "end": 4.84,
+      "words": [
+        {
+          "word": "A",
+          "start": 3.84,
+          "end": 3.96,
+          "start_frame": 115,
+          "end_frame": 119,
+          "prob": 0.989
+        },
+        {
+          "word": "carpenter",
+          "start": 3.96,
+          "end": 4.26,
+          "start_frame": 119,
+          "end_frame": 128,
+          "prob": 0.986
+        },
+        {
+          "word": "built",
+          "start": 4.26,
+          "end": 4.5,
+          "start_frame": 128,
+          "end_frame": 135,
+          "prob": 0.991
+        },
+        {
+          "word": "one.",
+          "start": 4.5,
+          "end": 4.84,
+          "start_frame": 135,
+          "end_frame": 145,
+          "prob": 0.993
+        }
+      ]
+    },
+    {
+      "text": "At sea, nobody could tell how far east they were.",
+      "start": 5.3,
+      "end": 8.46,
+      "words": [
+        {
+          "word": "At",
+          "start": 5.3,
+          "end": 5.46,
+          "start_frame": 159,
+          "end_frame": 164,
+          "prob": 0.989
+        },
+        {
+          "word": "sea,",
+          "start": 5.46,
+          "end": 5.76,
+          "start_frame": 164,
+          "end_frame": 173,
+          "prob": 0.996
+        },
+        {
+          "word": "nobody",
+          "start": 6.4,
+          "end": 6.5,
+          "start_frame": 192,
+          "end_frame": 196,
+          "prob": 0.952
+        },
+        {
+          "word": "could",
+          "start": 6.5,
+          "end": 6.7,
+          "start_frame": 195,
+          "end_frame": 201,
+          "prob": 0.976
+        },
+        {
+          "word": "tell",
+          "start": 6.7,
+          "end": 6.86,
+          "start_frame": 201,
+          "end_frame": 206,
+          "prob": 0.995
+        },
+        {
+          "word": "how",
+          "start": 6.86,
+          "end": 7.18,
+          "start_frame": 206,
+          "end_frame": 215,
+          "prob": 0.994
+        },
+        {
+          "word": "far",
+          "start": 7.18,
+          "end": 7.58,
+          "start_frame": 215,
+          "end_frame": 227,
+          "prob": 0.993
+        },
+        {
+          "word": "east",
+          "start": 7.58,
+          "end": 7.96,
+          "start_frame": 227,
+          "end_frame": 239,
+          "prob": 0.949
+        },
+        {
+          "word": "they",
+          "start": 7.96,
+          "end": 8.18,
+          "start_frame": 239,
+          "end_frame": 245,
+          "prob": 0.992
+        },
+        {
+          "word": "were.",
+          "start": 8.18,
+          "end": 8.46,
+          "start_frame": 245,
+          "end_frame": 254,
+          "prob": 0.995
+        }
+      ]
+    },
+    {
+      "text": "In 1707, four warships struck the rocks off silly.",
+      "start": 8.98,
+      "end": 13.14,
+      "words": [
+        {
+          "word": "In",
+          "start": 8.98,
+          "end": 9.12,
+          "start_frame": 269,
+          "end_frame": 274,
+          "prob": 0.987
+        },
+        {
+          "word": "1707,",
+          "start": 9.12,
+          "end": 10.12,
+          "start_frame": 274,
+          "end_frame": 304,
+          "prob": 0.996
+        },
+        {
+          "word": "four",
+          "start": 10.58,
+          "end": 10.84,
+          "start_frame": 317,
+          "end_frame": 325,
+          "prob": 0.923
+        },
+        {
+          "word": "warships",
+          "start": 10.84,
+          "end": 11.3,
+          "start_frame": 325,
+          "end_frame": 339,
+          "prob": 0.994
+        },
+        {
+          "word": "struck",
+          "start": 11.3,
+          "end": 12.0,
+          "start_frame": 339,
+          "end_frame": 360,
+          "prob": 0.994
+        },
+        {
+          "word": "the",
+          "start": 12.0,
+          "end": 12.24,
+          "start_frame": 360,
+          "end_frame": 367,
+          "prob": 0.993
+        },
+        {
+          "word": "rocks",
+          "start": 12.24,
+          "end": 12.5,
+          "start_frame": 367,
+          "end_frame": 375,
+          "prob": 0.995
+        },
+        {
+          "word": "off",
+          "start": 12.5,
+          "end": 12.84,
+          "start_frame": 375,
+          "end_frame": 385,
+          "prob": 0.991
+        },
+        {
+          "word": "silly.",
+          "start": 12.84,
+          "end": 13.14,
+          "start_frame": 385,
+          "end_frame": 394,
+          "prob": 0.896
+        }
+      ]
+    },
+    {
+      "text": "Their navigators could not work out where they were.",
+      "start": 13.74,
+      "end": 16.42,
+      "words": [
+        {
+          "word": "Their",
+          "start": 13.74,
+          "end": 13.88,
+          "start_frame": 412,
+          "end_frame": 416,
+          "prob": 0.98
+        },
+        {
+          "word": "navigators",
+          "start": 13.88,
+          "end": 14.54,
+          "start_frame": 416,
+          "end_frame": 436,
+          "prob": 0.997
+        },
+        {
+          "word": "could",
+          "start": 14.54,
+          "end": 14.94,
+          "start_frame": 436,
+          "end_frame": 448,
+          "prob": 0.955
+        },
+        {
+          "word": "not",
+          "start": 14.94,
+          "end": 15.14,
+          "start_frame": 448,
+          "end_frame": 454,
+          "prob": 0.996
+        },
+        {
+          "word": "work",
+          "start": 15.14,
+          "end": 15.38,
+          "start_frame": 454,
+          "end_frame": 461,
+          "prob": 0.983
+        },
+        {
+          "word": "out",
+          "start": 15.38,
+          "end": 15.66,
+          "start_frame": 461,
+          "end_frame": 470,
+          "prob": 0.993
+        },
+        {
+          "word": "where",
+          "start": 15.66,
+          "end": 15.86,
+          "start_frame": 470,
+          "end_frame": 476,
+          "prob": 0.987
+        },
+        {
+          "word": "they",
+          "start": 15.86,
+          "end": 15.98,
+          "start_frame": 476,
+          "end_frame": 480,
+          "prob": 0.997
+        },
+        {
+          "word": "were.",
+          "start": 15.98,
+          "end": 16.42,
+          "start_frame": 479,
+          "end_frame": 493,
+          "prob": 0.995
+        }
+      ]
+    },
+    {
+      "text": "Up to 2,000 men died.",
+      "start": 16.74,
+      "end": 18.12,
+      "words": [
+        {
+          "word": "Up",
+          "start": 16.74,
+          "end": 16.9,
+          "start_frame": 502,
+          "end_frame": 507,
+          "prob": 0.982
+        },
+        {
+          "word": "to",
+          "start": 16.9,
+          "end": 17.06,
+          "start_frame": 507,
+          "end_frame": 512,
+          "prob": 0.996
+        },
+        {
+          "word": "2",
+          "start": 17.06,
+          "end": 17.28,
+          "start_frame": 512,
+          "end_frame": 518,
+          "prob": 0.561
+        },
+        {
+          "word": ",000",
+          "start": 17.28,
+          "end": 17.64,
+          "start_frame": 518,
+          "end_frame": 529,
+          "prob": 0.996
+        },
+        {
+          "word": "men",
+          "start": 17.64,
+          "end": 17.86,
+          "start_frame": 529,
+          "end_frame": 536,
+          "prob": 0.999
+        },
+        {
+          "word": "died.",
+          "start": 17.86,
+          "end": 18.12,
+          "start_frame": 536,
+          "end_frame": 544,
+          "prob": 0.996
+        }
+      ]
+    },
+    {
+      "text": "Parliament offered 20,000 pounds for a fix.",
+      "start": 19.04,
+      "end": 21.44,
+      "words": [
+        {
+          "word": "Parliament",
+          "start": 19.04,
+          "end": 19.04,
+          "start_frame": 571,
+          "end_frame": 575,
+          "prob": 0.966
+        },
+        {
+          "word": "offered",
+          "start": 19.04,
+          "end": 19.52,
+          "start_frame": 571,
+          "end_frame": 586,
+          "prob": 0.998
+        },
+        {
+          "word": "20",
+          "start": 19.52,
+          "end": 19.98,
+          "start_frame": 586,
+          "end_frame": 599,
+          "prob": 0.888
+        },
+        {
+          "word": ",000",
+          "start": 19.98,
+          "end": 20.44,
+          "start_frame": 599,
+          "end_frame": 613,
+          "prob": 0.989
+        },
+        {
+          "word": "pounds",
+          "start": 20.44,
+          "end": 20.7,
+          "start_frame": 613,
+          "end_frame": 621,
+          "prob": 0.969
+        },
+        {
+          "word": "for",
+          "start": 20.7,
+          "end": 21.02,
+          "start_frame": 621,
+          "end_frame": 631,
+          "prob": 0.997
+        },
+        {
+          "word": "a",
+          "start": 21.02,
+          "end": 21.2,
+          "start_frame": 631,
+          "end_frame": 636,
+          "prob": 0.989
+        },
+        {
+          "word": "fix.",
+          "start": 21.2,
+          "end": 21.44,
+          "start_frame": 636,
+          "end_frame": 643,
+          "prob": 0.995
+        }
+      ]
+    },
+    {
+      "text": "John Harrison, a carpenter, taught himself clockmaking.",
+      "start": 22.3,
+      "end": 25.96,
+      "words": [
+        {
+          "word": "John",
+          "start": 22.3,
+          "end": 22.42,
+          "start_frame": 669,
+          "end_frame": 673,
+          "prob": 0.821
+        },
+        {
+          "word": "Harrison,",
+          "start": 22.42,
+          "end": 22.9,
+          "start_frame": 673,
+          "end_frame": 687,
+          "prob": 0.995
+        },
+        {
+          "word": "a",
+          "start": 23.6,
+          "end": 23.7,
+          "start_frame": 708,
+          "end_frame": 712,
+          "prob": 0.997
+        },
+        {
+          "word": "carpenter,",
+          "start": 23.7,
+          "end": 24.2,
+          "start_frame": 711,
+          "end_frame": 726,
+          "prob": 0.999
+        },
+        {
+          "word": "taught",
+          "start": 24.52,
+          "end": 24.76,
+          "start_frame": 736,
+          "end_frame": 743,
+          "prob": 0.991
+        },
+        {
+          "word": "himself",
+          "start": 24.76,
+          "end": 25.3,
+          "start_frame": 743,
+          "end_frame": 759,
+          "prob": 0.994
+        },
+        {
+          "word": "clockmaking.",
+          "start": 25.3,
+          "end": 25.96,
+          "start_frame": 759,
+          "end_frame": 779,
+          "prob": 0.802
+        }
+      ]
+    },
+    {
+      "text": "He spent 19 years on one sea clock.",
+      "start": 26.5,
+      "end": 28.76,
+      "words": [
+        {
+          "word": "He",
+          "start": 26.5,
+          "end": 26.6,
+          "start_frame": 795,
+          "end_frame": 799,
+          "prob": 0.996
+        },
+        {
+          "word": "spent",
+          "start": 26.6,
+          "end": 26.78,
+          "start_frame": 798,
+          "end_frame": 803,
+          "prob": 0.996
+        },
+        {
+          "word": "19",
+          "start": 26.78,
+          "end": 27.26,
+          "start_frame": 803,
+          "end_frame": 818,
+          "prob": 0.912
+        },
+        {
+          "word": "years",
+          "start": 27.26,
+          "end": 27.56,
+          "start_frame": 818,
+          "end_frame": 827,
+          "prob": 0.997
+        },
+        {
+          "word": "on",
+          "start": 27.56,
+          "end": 27.8,
+          "start_frame": 827,
+          "end_frame": 834,
+          "prob": 0.996
+        },
+        {
+          "word": "one",
+          "start": 27.8,
+          "end": 28.0,
+          "start_frame": 834,
+          "end_frame": 840,
+          "prob": 0.983
+        },
+        {
+          "word": "sea",
+          "start": 28.0,
+          "end": 28.32,
+          "start_frame": 840,
+          "end_frame": 850,
+          "prob": 0.942
+        },
+        {
+          "word": "clock.",
+          "start": 28.32,
+          "end": 28.76,
+          "start_frame": 850,
+          "end_frame": 863,
+          "prob": 0.985
+        }
+      ]
+    },
+    {
+      "text": "Then he built a watch.",
+      "start": 29.28,
+      "end": 30.16,
+      "words": [
+        {
+          "word": "Then",
+          "start": 29.1,
+          "end": 29.4,
+          "start_frame": 873,
+          "end_frame": 882,
+          "prob": 0.222
+        },
+        {
+          "word": "he",
+          "start": 29.4,
+          "end": 29.5,
+          "start_frame": 882,
+          "end_frame": 886,
+          "prob": 0.963
+        },
+        {
+          "word": "built",
+          "start": 29.5,
+          "end": 29.68,
+          "start_frame": 885,
+          "end_frame": 890,
+          "prob": 0.928
+        },
+        {
+          "word": "a",
+          "start": 29.68,
+          "end": 29.86,
+          "start_frame": 890,
+          "end_frame": 896,
+          "prob": 0.986
+        },
+        {
+          "word": "watch.",
+          "start": 29.86,
+          "end": 30.16,
+          "start_frame": 896,
+          "end_frame": 905,
+          "prob": 0.994
+        }
+      ]
+    },
+    {
+      "text": "It ticked five times a second.",
+      "start": 30.7,
+      "end": 32.32,
+      "words": [
+        {
+          "word": "It",
+          "start": 30.7,
+          "end": 30.9,
+          "start_frame": 921,
+          "end_frame": 927,
+          "prob": 0.985
+        },
+        {
+          "word": "ticked",
+          "start": 30.9,
+          "end": 31.34,
+          "start_frame": 927,
+          "end_frame": 940,
+          "prob": 0.982
+        },
+        {
+          "word": "five",
+          "start": 31.34,
+          "end": 31.54,
+          "start_frame": 940,
+          "end_frame": 946,
+          "prob": 0.658
+        },
+        {
+          "word": "times",
+          "start": 31.54,
+          "end": 31.84,
+          "start_frame": 946,
+          "end_frame": 955,
+          "prob": 0.988
+        },
+        {
+          "word": "a",
+          "start": 31.84,
+          "end": 31.98,
+          "start_frame": 955,
+          "end_frame": 959,
+          "prob": 0.991
+        },
+        {
+          "word": "second.",
+          "start": 31.98,
+          "end": 32.32,
+          "start_frame": 959,
+          "end_frame": 970,
+          "prob": 0.995
+        }
+      ]
+    },
+    {
+      "text": "In 1761, his son sailed it to Jamaica.",
+      "start": 32.8,
+      "end": 36.24,
+      "words": [
+        {
+          "word": "In",
+          "start": 32.8,
+          "end": 32.94,
+          "start_frame": 984,
+          "end_frame": 988,
+          "prob": 0.98
+        },
+        {
+          "word": "1761,",
+          "start": 32.94,
+          "end": 34.12,
+          "start_frame": 988,
+          "end_frame": 1024,
+          "prob": 0.995
+        },
+        {
+          "word": "his",
+          "start": 34.64,
+          "end": 34.74,
+          "start_frame": 1039,
+          "end_frame": 1043,
+          "prob": 0.991
+        },
+        {
+          "word": "son",
+          "start": 34.74,
+          "end": 35.04,
+          "start_frame": 1042,
+          "end_frame": 1051,
+          "prob": 0.77
+        },
+        {
+          "word": "sailed",
+          "start": 35.04,
+          "end": 35.52,
+          "start_frame": 1051,
+          "end_frame": 1066,
+          "prob": 0.977
+        },
+        {
+          "word": "it",
+          "start": 35.52,
+          "end": 35.74,
+          "start_frame": 1066,
+          "end_frame": 1072,
+          "prob": 0.98
+        },
+        {
+          "word": "to",
+          "start": 35.74,
+          "end": 35.88,
+          "start_frame": 1072,
+          "end_frame": 1076,
+          "prob": 0.991
+        },
+        {
+          "word": "Jamaica.",
+          "start": 35.88,
+          "end": 36.24,
+          "start_frame": 1076,
+          "end_frame": 1087,
+          "prob": 0.995
+        }
+      ]
+    },
+    {
+      "text": "81 days.",
+      "start": 36.94,
+      "end": 37.62,
+      "words": [
+        {
+          "word": "81",
+          "start": 36.94,
+          "end": 37.28,
+          "start_frame": 1108,
+          "end_frame": 1118,
+          "prob": 0.629
+        },
+        {
+          "word": "days.",
+          "start": 37.28,
+          "end": 37.62,
+          "start_frame": 1118,
+          "end_frame": 1129,
+          "prob": 0.993
+        }
+      ]
+    },
+    {
+      "text": "It was only five seconds out, about a mile.",
+      "start": 38.32,
+      "end": 41.0,
+      "words": [
+        {
+          "word": "It",
+          "start": 38.32,
+          "end": 38.42,
+          "start_frame": 1150,
+          "end_frame": 1154,
+          "prob": 0.99
+        },
+        {
+          "word": "was",
+          "start": 38.42,
+          "end": 38.5,
+          "start_frame": 1153,
+          "end_frame": 1157,
+          "prob": 0.999
+        },
+        {
+          "word": "only",
+          "start": 38.5,
+          "end": 38.8,
+          "start_frame": 1155,
+          "end_frame": 1164,
+          "prob": 0.984
+        },
+        {
+          "word": "five",
+          "start": 38.8,
+          "end": 39.16,
+          "start_frame": 1164,
+          "end_frame": 1175,
+          "prob": 0.904
+        },
+        {
+          "word": "seconds",
+          "start": 39.16,
+          "end": 39.6,
+          "start_frame": 1175,
+          "end_frame": 1188,
+          "prob": 0.997
+        },
+        {
+          "word": "out,",
+          "start": 39.6,
+          "end": 39.96,
+          "start_frame": 1188,
+          "end_frame": 1199,
+          "prob": 0.994
+        },
+        {
+          "word": "about",
+          "start": 40.42,
+          "end": 40.62,
+          "start_frame": 1213,
+          "end_frame": 1219,
+          "prob": 0.994
+        },
+        {
+          "word": "a",
+          "start": 40.62,
+          "end": 40.76,
+          "start_frame": 1219,
+          "end_frame": 1223,
+          "prob": 0.995
+        },
+        {
+          "word": "mile.",
+          "start": 40.76,
+          "end": 41.0,
+          "start_frame": 1223,
+          "end_frame": 1230,
+          "prob": 0.999
+        }
+      ]
+    },
+    {
+      "text": "And the board refused to pay.",
+      "start": 41.56,
+      "end": 42.96,
+      "words": [
+        {
+          "word": "And",
+          "start": 41.56,
+          "end": 41.68,
+          "start_frame": 1247,
+          "end_frame": 1251,
+          "prob": 0.953
+        },
+        {
+          "word": "the",
+          "start": 41.68,
+          "end": 41.78,
+          "start_frame": 1250,
+          "end_frame": 1254,
+          "prob": 0.986
+        },
+        {
+          "word": "board",
+          "start": 41.78,
+          "end": 42.06,
+          "start_frame": 1253,
+          "end_frame": 1262,
+          "prob": 0.934
+        },
+        {
+          "word": "refused",
+          "start": 42.06,
+          "end": 42.48,
+          "start_frame": 1262,
+          "end_frame": 1274,
+          "prob": 0.999
+        },
+        {
+          "word": "to",
+          "start": 42.48,
+          "end": 42.72,
+          "start_frame": 1274,
+          "end_frame": 1282,
+          "prob": 0.994
+        },
+        {
+          "word": "pay.",
+          "start": 42.72,
+          "end": 42.96,
+          "start_frame": 1282,
+          "end_frame": 1289,
+          "prob": 1.0
+        }
+      ]
+    },
+    {
+      "text": "They called it luck.",
+      "start": 43.4,
+      "end": 44.12,
+      "words": [
+        {
+          "word": "They",
+          "start": 43.4,
+          "end": 43.6,
+          "start_frame": 1302,
+          "end_frame": 1308,
+          "prob": 0.993
+        },
+        {
+          "word": "called",
+          "start": 43.6,
+          "end": 43.78,
+          "start_frame": 1308,
+          "end_frame": 1313,
+          "prob": 0.987
+        },
+        {
+          "word": "it",
+          "start": 43.78,
+          "end": 43.9,
+          "start_frame": 1313,
+          "end_frame": 1317,
+          "prob": 0.991
+        },
+        {
+          "word": "luck.",
+          "start": 43.9,
+          "end": 44.12,
+          "start_frame": 1317,
+          "end_frame": 1324,
+          "prob": 0.99
+        }
+      ]
+    },
+    {
+      "text": "They demanded more trials.",
+      "start": 44.64,
+      "end": 45.92,
+      "words": [
+        {
+          "word": "They",
+          "start": 44.64,
+          "end": 44.76,
+          "start_frame": 1339,
+          "end_frame": 1343,
+          "prob": 0.991
+        },
+        {
+          "word": "demanded",
+          "start": 44.76,
+          "end": 45.08,
+          "start_frame": 1343,
+          "end_frame": 1352,
+          "prob": 0.999
+        },
+        {
+          "word": "more",
+          "start": 45.08,
+          "end": 45.42,
+          "start_frame": 1352,
+          "end_frame": 1363,
+          "prob": 0.998
+        },
+        {
+          "word": "trials.",
+          "start": 45.42,
+          "end": 45.92,
+          "start_frame": 1363,
+          "end_frame": 1378,
+          "prob": 0.997
+        }
+      ]
+    },
+    {
+      "text": "In 1772, King George III tested his next watch himself.",
+      "start": 46.64,
+      "end": 51.28,
+      "words": [
+        {
+          "word": "In",
+          "start": 46.64,
+          "end": 46.74,
+          "start_frame": 1399,
+          "end_frame": 1403,
+          "prob": 0.993
+        },
+        {
+          "word": "1772,",
+          "start": 46.74,
+          "end": 47.94,
+          "start_frame": 1402,
+          "end_frame": 1438,
+          "prob": 0.999
+        },
+        {
+          "word": "King",
+          "start": 48.48,
+          "end": 48.6,
+          "start_frame": 1454,
+          "end_frame": 1458,
+          "prob": 0.973
+        },
+        {
+          "word": "George",
+          "start": 48.6,
+          "end": 49.0,
+          "start_frame": 1458,
+          "end_frame": 1470,
+          "prob": 0.999
+        },
+        {
+          "word": "III",
+          "start": 49.0,
+          "end": 49.44,
+          "start_frame": 1470,
+          "end_frame": 1483,
+          "prob": 0.803
+        },
+        {
+          "word": "tested",
+          "start": 49.44,
+          "end": 49.88,
+          "start_frame": 1483,
+          "end_frame": 1496,
+          "prob": 0.981
+        },
+        {
+          "word": "his",
+          "start": 49.88,
+          "end": 50.16,
+          "start_frame": 1496,
+          "end_frame": 1505,
+          "prob": 0.996
+        },
+        {
+          "word": "next",
+          "start": 50.16,
+          "end": 50.52,
+          "start_frame": 1505,
+          "end_frame": 1516,
+          "prob": 0.997
+        },
+        {
+          "word": "watch",
+          "start": 50.52,
+          "end": 50.78,
+          "start_frame": 1516,
+          "end_frame": 1523,
+          "prob": 0.999
+        },
+        {
+          "word": "himself.",
+          "start": 50.78,
+          "end": 51.28,
+          "start_frame": 1523,
+          "end_frame": 1538,
+          "prob": 0.993
+        }
+      ]
+    },
+    {
+      "text": "Within a third of a second a day.",
+      "start": 51.96,
+      "end": 53.94,
+      "words": [
+        {
+          "word": "Within",
+          "start": 51.96,
+          "end": 52.16,
+          "start_frame": 1559,
+          "end_frame": 1565,
+          "prob": 0.991
+        },
+        {
+          "word": "a",
+          "start": 52.16,
+          "end": 52.36,
+          "start_frame": 1565,
+          "end_frame": 1571,
+          "prob": 0.979
+        },
+        {
+          "word": "third",
+          "start": 52.36,
+          "end": 52.76,
+          "start_frame": 1571,
+          "end_frame": 1583,
+          "prob": 0.997
+        },
+        {
+          "word": "of",
+          "start": 52.76,
+          "end": 53.14,
+          "start_frame": 1583,
+          "end_frame": 1594,
+          "prob": 0.993
+        },
+        {
+          "word": "a",
+          "start": 53.14,
+          "end": 53.28,
+          "start_frame": 1594,
+          "end_frame": 1598,
+          "prob": 0.977
+        },
+        {
+          "word": "second",
+          "start": 53.28,
+          "end": 53.5,
+          "start_frame": 1598,
+          "end_frame": 1605,
+          "prob": 0.999
+        },
+        {
+          "word": "a",
+          "start": 53.5,
+          "end": 53.64,
+          "start_frame": 1605,
+          "end_frame": 1609,
+          "prob": 0.973
+        },
+        {
+          "word": "day.",
+          "start": 53.64,
+          "end": 53.94,
+          "start_frame": 1609,
+          "end_frame": 1618,
+          "prob": 1.0
+        }
+      ]
+    },
+    {
+      "text": "Parliament paid him.",
+      "start": 54.34,
+      "end": 55.28,
+      "words": [
+        {
+          "word": "Parliament",
+          "start": 54.34,
+          "end": 54.68,
+          "start_frame": 1630,
+          "end_frame": 1640,
+          "prob": 0.962
+        },
+        {
+          "word": "paid",
+          "start": 54.68,
+          "end": 55.0,
+          "start_frame": 1640,
+          "end_frame": 1650,
+          "prob": 0.993
+        },
+        {
+          "word": "him.",
+          "start": 55.0,
+          "end": 55.28,
+          "start_frame": 1650,
+          "end_frame": 1658,
+          "prob": 0.999
+        }
+      ]
+    },
+    {
+      "text": "He was 80.",
+      "start": 55.68,
+      "end": 56.42,
+      "words": [
+        {
+          "word": "He",
+          "start": 55.68,
+          "end": 55.82,
+          "start_frame": 1670,
+          "end_frame": 1675,
+          "prob": 0.997
+        },
+        {
+          "word": "was",
+          "start": 55.82,
+          "end": 56.0,
+          "start_frame": 1675,
+          "end_frame": 1680,
+          "prob": 0.999
+        },
+        {
+          "word": "80.",
+          "start": 56.0,
+          "end": 56.42,
+          "start_frame": 1680,
+          "end_frame": 1693,
+          "prob": 0.796
+        }
+      ]
+    },
+    {
+      "text": "He never got the prize.",
+      "start": 56.98,
+      "end": 57.88,
+      "words": [
+        {
+          "word": "He",
+          "start": 56.98,
+          "end": 57.06,
+          "start_frame": 1709,
+          "end_frame": 1713,
+          "prob": 0.991
+        },
+        {
+          "word": "never",
+          "start": 57.06,
+          "end": 57.2,
+          "start_frame": 1712,
+          "end_frame": 1716,
+          "prob": 0.999
+        },
+        {
+          "word": "got",
+          "start": 57.2,
+          "end": 57.4,
+          "start_frame": 1716,
+          "end_frame": 1722,
+          "prob": 0.999
+        },
+        {
+          "word": "the",
+          "start": 57.4,
+          "end": 57.54,
+          "start_frame": 1722,
+          "end_frame": 1726,
+          "prob": 0.996
+        },
+        {
+          "word": "prize.",
+          "start": 57.54,
+          "end": 57.88,
+          "start_frame": 1726,
+          "end_frame": 1736,
+          "prob": 0.594
+        }
+      ]
+    },
+    {
+      "text": "Captain Cook sailed the world with a copy",
+      "start": 58.56,
+      "end": 60.58,
+      "words": [
+        {
+          "word": "Captain",
+          "start": 58.54,
+          "end": 58.84,
+          "start_frame": 1756,
+          "end_frame": 1765,
+          "prob": 0.446
+        },
+        {
+          "word": "Cook",
+          "start": 58.84,
+          "end": 59.14,
+          "start_frame": 1765,
+          "end_frame": 1774,
+          "prob": 0.84
+        },
+        {
+          "word": "sailed",
+          "start": 59.14,
+          "end": 59.48,
+          "start_frame": 1774,
+          "end_frame": 1784,
+          "prob": 0.957
+        },
+        {
+          "word": "the",
+          "start": 59.48,
+          "end": 59.7,
+          "start_frame": 1784,
+          "end_frame": 1791,
+          "prob": 0.994
+        },
+        {
+          "word": "world",
+          "start": 59.7,
+          "end": 59.9,
+          "start_frame": 1791,
+          "end_frame": 1797,
+          "prob": 0.992
+        },
+        {
+          "word": "with",
+          "start": 59.9,
+          "end": 60.12,
+          "start_frame": 1797,
+          "end_frame": 1804,
+          "prob": 0.995
+        },
+        {
+          "word": "a",
+          "start": 60.12,
+          "end": 60.24,
+          "start_frame": 1804,
+          "end_frame": 1808,
+          "prob": 0.993
+        },
+        {
+          "word": "copy",
+          "start": 60.24,
+          "end": 60.58,
+          "start_frame": 1807,
+          "end_frame": 1817,
+          "prob": 0.998
+        }
+      ]
+    },
+    {
+      "text": "and called it our never failing guide.",
+      "start": 61.12,
+      "end": 63.2,
+      "words": [
+        {
+          "word": "and",
+          "start": 60.92,
+          "end": 61.22,
+          "start_frame": 1828,
+          "end_frame": 1837,
+          "prob": 0.817
+        },
+        {
+          "word": "called",
+          "start": 61.22,
+          "end": 61.48,
+          "start_frame": 1837,
+          "end_frame": 1844,
+          "prob": 0.991
+        },
+        {
+          "word": "it",
+          "start": 61.48,
+          "end": 61.72,
+          "start_frame": 1844,
+          "end_frame": 1852,
+          "prob": 0.994
+        },
+        {
+          "word": "our",
+          "start": 61.72,
+          "end": 61.92,
+          "start_frame": 1852,
+          "end_frame": 1858,
+          "prob": 0.761
+        },
+        {
+          "word": "never",
+          "start": 61.92,
+          "end": 62.34,
+          "start_frame": 1858,
+          "end_frame": 1870,
+          "prob": 0.545
+        },
+        {
+          "word": "failing",
+          "start": 62.34,
+          "end": 62.72,
+          "start_frame": 1870,
+          "end_frame": 1882,
+          "prob": 0.614
+        },
+        {
+          "word": "guide.",
+          "start": 62.72,
+          "end": 63.2,
+          "start_frame": 1882,
+          "end_frame": 1896,
+          "prob": 0.99
+        }
+      ]
+    },
+    {
+      "text": "Newton said no watch could do it.",
+      "start": 63.8,
+      "end": 65.44,
+      "words": [
+        {
+          "word": "Newton",
+          "start": 63.8,
+          "end": 63.82,
+          "start_frame": 1914,
+          "end_frame": 1918,
+          "prob": 0.973
+        },
+        {
+          "word": "said",
+          "start": 63.82,
+          "end": 64.12,
+          "start_frame": 1915,
+          "end_frame": 1924,
+          "prob": 0.994
+        },
+        {
+          "word": "no",
+          "start": 64.12,
+          "end": 64.44,
+          "start_frame": 1924,
+          "end_frame": 1933,
+          "prob": 0.89
+        },
+        {
+          "word": "watch",
+          "start": 64.44,
+          "end": 64.74,
+          "start_frame": 1933,
+          "end_frame": 1942,
+          "prob": 0.994
+        },
+        {
+          "word": "could",
+          "start": 64.74,
+          "end": 64.96,
+          "start_frame": 1942,
+          "end_frame": 1949,
+          "prob": 0.992
+        },
+        {
+          "word": "do",
+          "start": 64.96,
+          "end": 65.14,
+          "start_frame": 1949,
+          "end_frame": 1954,
+          "prob": 0.997
+        },
+        {
+          "word": "it.",
+          "start": 65.14,
+          "end": 65.44,
+          "start_frame": 1954,
+          "end_frame": 1963,
+          "prob": 0.995
+        }
+      ]
+    },
+    {
+      "text": "Harrison's H4 did.",
+      "start": 65.92,
+      "end": 67.22,
+      "words": [
+        {
+          "word": "Harrison's",
+          "start": 65.92,
+          "end": 66.4,
+          "start_frame": 1978,
+          "end_frame": 1992,
+          "prob": 0.97
+        },
+        {
+          "word": "H4",
+          "start": 66.4,
+          "end": 66.96,
+          "start_frame": 1992,
+          "end_frame": 2009,
+          "prob": 0.79
+        },
+        {
+          "word": "did.",
+          "start": 66.96,
+          "end": 67.22,
+          "start_frame": 2009,
+          "end_frame": 2017,
+          "prob": 0.939
+        }
+      ]
+    }
+  ]
+}

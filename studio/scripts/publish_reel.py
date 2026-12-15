@@ -1,0 +1,262 @@
+"""Publish an approved 2.5D studio Reel to @qazikstan using the existing Graph API token.
+
+Uses an ephemeral local HTTP server + Cloudflare Quick Tunnel (`cloudflared`) to serve
+the MP4 and custom cover directly to Meta's servers with exact Content-Type and
+Content-Length headers, then immediately tears the tunnel down after publishing.
+
+Strictly reuses the existing IG_ACCESS_TOKEN in .env WITHOUT refreshing it.
+"""
+from __future__ import annotations
+
+import argparse
+import functools
+import http.server
+import os
+import re
+import shutil
+import socketserver
+import subprocess
+import sys
+import threading
+import time
+from pathlib import Path
+
+ROOT = Path(__file__).resolve().parent.parent.parent
+sys.path.insert(0, str(ROOT))
+
+from studio.scripts.review_sheets import check_spec_gate  # noqa: E402
+
+
+def load_env_only() -> None:
+    env_file = ROOT / ".env"
+    if env_file.exists():
+        for line in env_file.read_text(encoding="utf-8").splitlines():
+            if "=" in line and not line.strip().startswith("#"):
+                k, v = line.split("=", 1)
+                if v.strip():
+                    os.environ.setdefault(k.strip(), v.strip().strip('"'))
+
+
+def find_cloudflared() -> str | None:
+    found = shutil.which("cloudflared")
+    if found:
+        return found
+    for cand in (
+        Path(r"C:\Program Files (x86)\cloudflared\cloudflared.exe"),
+        Path(r"C:\Program Files\cloudflared\cloudflared.exe"),
+        Path.home() / "AppData/Local/Microsoft/WinGet/Links/cloudflared.exe",
+    ):
+        if cand.exists():
+            return str(cand)
+    return None
+
+
+class _LoggingHandler(http.server.SimpleHTTPRequestHandler):
+    def log_message(self, format: str, *args) -> None:  # noqa: A002
+        print("  [HTTP]", format % args, flush=True)
+
+
+class _ThreadedHTTPServer(socketserver.ThreadingMixIn, http.server.HTTPServer):
+    daemon_threads = True
+
+
+def _start_ephemeral_tunnel(serve_dir: Path) -> tuple[str, _ThreadedHTTPServer, subprocess.Popen]:
+    import socket
+    from urllib.parse import urlparse
+
+    cf = find_cloudflared()
+    if not cf:
+        raise RuntimeError("cloudflared not found on PATH or standard Windows install paths")
+
+    handler = functools.partial(_LoggingHandler, directory=str(serve_dir))
+    httpd = _ThreadedHTTPServer(("127.0.0.1", 0), handler)
+    port = httpd.server_address[1]
+    t = threading.Thread(target=httpd.serve_forever, daemon=True)
+    t.start()
+
+    proc = subprocess.Popen(
+        [cf, "tunnel", "--url", f"http://127.0.0.1:{port}", "--no-autoupdate"],
+        stdout=subprocess.PIPE,
+        stderr=subprocess.STDOUT,
+        text=True,
+        bufsize=1,
+    )
+    url = None
+    registered = False
+    deadline = time.time() + 35.0
+    pat = re.compile(r"https://[a-z0-9-]+\.trycloudflare\.com")
+    assert proc.stdout is not None
+    while time.time() < deadline:
+        line = proc.stdout.readline()
+        if not line:
+            if proc.poll() is not None:
+                break
+            time.sleep(0.1)
+            continue
+        m = pat.search(line)
+        if m and not url:
+            url = m.group(0)
+            print(f"Cloudflare tunnel URL: {url}", flush=True)
+        if "Registered tunnel connection" in line:
+            registered = True
+        if url and registered:
+            break
+    if not url:
+        proc.terminate()
+        httpd.shutdown()
+        raise RuntimeError("Failed to obtain trycloudflare.com tunnel URL")
+
+    # Drain remaining cloudflared stdout on a daemon thread so pipe never blocks
+    def _drain(stream):
+        for _ in stream:
+            pass
+    threading.Thread(target=_drain, args=(proc.stdout,), daemon=True).start()
+
+    # Wait for DNS resolution + global propagation to Meta's resolvers
+    host = urlparse(url).hostname
+    for _ in range(20):
+        try:
+            socket.getaddrinfo(host, 443)
+            break
+        except OSError:
+            time.sleep(1.0)
+    time.sleep(12.0)
+    return url, httpd, proc
+
+
+def _record(video: Path, caption: str, link: str) -> None:
+    try:
+        from common import state_update
+        with state_update() as st:
+            st.setdefault("posted", {})[video.parent.parent.name if video.parent.name == "out" else video.stem] = {
+                "when": time.strftime("%Y-%m-%d %H:%M:%S"),
+                "when_ts": int(time.time()),
+                "link": link,
+                "caption": caption,
+            }
+    except Exception as exc:  # noqa: BLE001
+        print(f"state.json not updated: {exc}", flush=True)
+
+
+def publish_with_existing_token(
+    video: Path,
+    caption: str,
+    cover_image: Path | None = None,
+    dry_run: bool = False,
+) -> str:
+    issues = check_spec_gate(video)
+    if issues:
+        raise SystemExit("SPEC GATE FAILED:\n- " + "\n- ".join(issues))
+
+    load_env_only()
+    import requests
+
+    tok = os.environ.get("IG_ACCESS_TOKEN")
+    uid = os.environ.get("IG_USER_ID")
+    # Explicitly reuse existing token WITHOUT refreshing it
+    if not (tok and uid):
+        raise SystemExit("Missing IG_ACCESS_TOKEN or IG_USER_ID in .env")
+
+    if dry_run:
+        print(f"[DRY RUN] Video OK: {video} ({video.stat().st_size / 1e6:.2f} MB)")
+        if cover_image and cover_image.exists():
+            print(f"[DRY RUN] Cover OK: {cover_image} ({cover_image.stat().st_size / 1e3:.1f} KB)")
+        print(f"[DRY RUN] Target IG_USER_ID: {uid}")
+        print(f"[DRY RUN] Caption ({len(caption)} chars):\n{caption}")
+        return "dry-run"
+
+    host = "graph.instagram.com" if os.environ.get("IG_APP_ID") else "graph.facebook.com"
+    base = f"https://{host}/v26.0"
+    serve_dir = video.parent.resolve()
+    tunnel_url, httpd, proc = _start_ephemeral_tunnel(serve_dir)
+    try:
+        video_url = f"{tunnel_url}/{video.name}"
+        print(f"Serving video via tunnel: {video_url} ({video.stat().st_size / 1e6:.2f} MB)", flush=True)
+
+        params = {
+            "media_type": "REELS",
+            "video_url": video_url,
+            "caption": caption[:2200],
+            "share_to_feed": "true",
+            "access_token": tok,
+        }
+        if cover_image and cover_image.exists() and cover_image.parent.resolve() == serve_dir:
+            cover_url = f"{tunnel_url}/{cover_image.name}"
+            print(f"Serving cover via tunnel: {cover_url}", flush=True)
+            params["cover_url"] = cover_url
+
+        cid = None
+        for attempt in range(2):
+            r = requests.post(f"{base}/{uid}/media", data=params, timeout=60).json()
+            if "id" not in r:
+                raise RuntimeError(f"Container creation failed: {r}")
+            cid = r["id"]
+            print(f"Created IG container (attempt {attempt + 1}): {cid}", flush=True)
+
+            ok = False
+            for i in range(60):
+                st = requests.get(
+                    f"{base}/{cid}",
+                    params={"fields": "status_code,status", "access_token": tok},
+                    timeout=30,
+                ).json()
+                code = st.get("status_code")
+                print(f"  poll {i:02d}: {code}", flush=True)
+                if code == "FINISHED":
+                    ok = True
+                    break
+                if code in ("ERROR", "EXPIRED"):
+                    if attempt == 0:
+                        print(f"  IG returned {st}; waiting 12s for tunnel DNS propagation and retrying once...", flush=True)
+                        time.sleep(12)
+                        break
+                    raise RuntimeError(f"IG processing ERROR: {st}")
+                time.sleep(5)
+            else:
+                raise RuntimeError("Timed out waiting for Instagram container processing")
+            if ok:
+                break
+
+        pub = requests.post(
+            f"{base}/{uid}/media_publish",
+            data={"creation_id": cid, "access_token": tok},
+            timeout=60,
+        ).json()
+        if "id" not in pub:
+            raise RuntimeError(f"Publish failed: {pub}")
+        media_id = pub["id"]
+        link = requests.get(
+            f"{base}/{media_id}",
+            params={"fields": "permalink", "access_token": tok},
+            timeout=30,
+        ).json().get("permalink", media_id)
+        _record(video, caption, str(link))
+        return str(link)
+    finally:
+        proc.terminate()
+        httpd.shutdown()
+        print("Ephemeral tunnel shut down cleanly.", flush=True)
+
+
+def main() -> None:
+    p = argparse.ArgumentParser(description="Publish a 2.5D studio Reel to @qazikstan")
+    p.add_argument("video", type=Path, help="Path to approved 1080x1920 30fps MP4")
+    p.add_argument("--caption-file", type=Path, help="Path to caption text file")
+    p.add_argument("--caption", type=str, help="Inline caption text")
+    p.add_argument("--cover", type=Path, help="Optional custom 1080x1920 cover JPG")
+    p.add_argument("--dry-run", action="store_true", help="Validate specs & preview caption without uploading")
+    args = p.parse_args()
+
+    if args.caption_file:
+        caption = args.caption_file.read_text(encoding="utf-8").strip()
+    elif args.caption:
+        caption = args.caption.strip()
+    else:
+        raise SystemExit("Provide --caption or --caption-file")
+
+    result = publish_with_existing_token(args.video, caption, cover_image=args.cover, dry_run=args.dry_run)
+    print(f"Result: {result}", flush=True)
+
+
+if __name__ == "__main__":
+    main()

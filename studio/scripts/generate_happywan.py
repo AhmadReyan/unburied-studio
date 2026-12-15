@@ -1,0 +1,353 @@
+"""Generate Episode 5+ animated video clips via HappyWan API (fal.ai or Alibaba Cloud Model Studio / DashScope)
+from Nano Banana 9:16 keyframes, then assemble an exact 1080x1920 30 fps yuv420p limited-range `out/picture.mp4`
+ready for our existing Remotion `compose.py`, `review_sheets.py`, and `motion_check.py` gates.
+
+Usage:
+  studio/.venv/Scripts/python.exe studio/scripts/generate_happywan.py studio/episodes/<slug> [--provider auto|fal|dashscope] [--dry-run] [--clip 01] [--assemble-only]
+
+Environment keys (read from repo root `.env` or environment):
+  - fal.ai (recommended):   FAL_KEY=...   (optional FAL_HAPPYWAN_MODEL=alibaba/happy-wan/image-to-video)
+  - Alibaba Model Studio:   DASHSCOPE_API_KEY=...  and  DASHSCOPE_WORKSPACE_HOST=<WorkspaceId>.ap-southeast-1.maas.aliyuncs.com
+                            (optional DASHSCOPE_HAPPYWAN_MODEL=happywan)
+"""
+from __future__ import annotations
+
+import argparse
+import base64
+import json
+import mimetypes
+import os
+import shutil
+import subprocess
+import sys
+import time
+from pathlib import Path
+
+import requests
+
+SCRIPTS = Path(__file__).resolve().parent
+STUDIO = SCRIPTS.parent
+ROOT = STUDIO.parent
+
+
+def load_env() -> None:
+    env_file = ROOT / ".env"
+    if env_file.exists():
+        for line in env_file.read_text(encoding="utf-8").splitlines():
+            s = line.strip()
+            if "=" in s and not s.startswith("#"):
+                k, v = s.split("=", 1)
+                if v.strip():
+                    os.environ.setdefault(k.strip(), v.strip().strip('"').strip("'"))
+
+
+def find_ffmpeg() -> str:
+    cfg = ROOT / "config.json"
+    if cfg.exists():
+        d = json.loads(cfg.read_text(encoding="utf-8")).get("ffmpeg_dir")
+        if d and (Path(d) / "ffmpeg.exe").exists():
+            return str(Path(d) / "ffmpeg.exe")
+    found = shutil.which("ffmpeg")
+    if not found:
+        raise RuntimeError("ffmpeg not found in config.json or PATH")
+    return found
+
+
+def file_to_data_uri(path: Path) -> str:
+    mime = mimetypes.guess_type(str(path))[0] or "image/png"
+    b64 = base64.b64encode(path.read_bytes()).decode("ascii")
+    return f"data:{mime};base64,{b64}"
+
+
+def download_file(url: str, dest: Path) -> None:
+    dest.parent.mkdir(parents=True, exist_ok=True)
+    with requests.get(url, stream=True, timeout=180) as r:
+        r.raise_for_status()
+        with dest.open("wb") as f:
+            for chunk in r.iter_content(chunk_size=1024 * 256):
+                if chunk:
+                    f.write(chunk)
+
+
+def generate_clip_fal(
+    keyframe: Path,
+    prompt: str,
+    duration_s: int,
+    out_mp4: Path,
+    end_keyframe: Path | None = None,
+    style_refs: list[Path] | None = None,
+    resolution: str = "1080p",
+    audio: bool = False,
+) -> Path:
+    """Call fal.ai HappyWan or Wan 2.2 queue endpoint via REST (verified against live fal OpenAPI schema)."""
+    fal_key = os.environ["FAL_KEY"]
+    model = os.environ.get("FAL_HAPPYWAN_MODEL", "alibaba/happy-wan/image-to-video")
+    headers = {
+        "Authorization": f"Key {fal_key}",
+        "Content-Type": "application/json",
+    }
+
+    if "happy-wan/reference-to-video" in model:
+        refs = [file_to_data_uri(keyframe)]
+        if style_refs:
+            refs.extend(file_to_data_uri(p) for p in style_refs if p.exists() and p != keyframe)
+        payload: dict = {
+            "prompt": prompt,
+            "reference_image_urls": refs,
+            "duration": max(2, min(45, int(round(duration_s)))),
+            "aspect_ratio": "9:16",
+            "resolution": resolution,
+            "audio": audio,
+        }
+    elif "happy-wan" in model:
+        # Verified HappyWanImageToVideoInput schema: start_image_url, end_image_url, duration (2..45), 1080p, audio
+        payload = {
+            "prompt": prompt,
+            "start_image_url": file_to_data_uri(keyframe),
+            "duration": max(2, min(45, int(round(duration_s)))),
+            "aspect_ratio": "9:16",
+            "resolution": resolution,
+            "audio": audio,
+        }
+        if end_keyframe and end_keyframe.exists():
+            payload["end_image_url"] = file_to_data_uri(end_keyframe)
+    else:
+        # Wan v2.2 A14B (fal-ai/wan/v2.2-a14b/image-to-video): max 720p, image_url + optional end_image_url
+        wan_res = "720p" if resolution == "1080p" else resolution
+        payload = {
+            "prompt": prompt,
+            "image_url": file_to_data_uri(keyframe),
+            "aspect_ratio": "9:16",
+            "resolution": wan_res,
+            "frames_per_second": 16,
+            "num_frames": max(17, min(161, int(round(duration_s * 16)) + 1)),
+            "interpolator_model": "film",
+            "num_interpolated_frames": 1,
+        }
+        if end_keyframe and end_keyframe.exists():
+            payload["end_image_url"] = file_to_data_uri(end_keyframe)
+
+    submit_url = f"https://queue.fal.run/{model}"
+    dur_label = payload.get("duration", f"{duration_s}s")
+    print(f"  [fal] submitting -> {model} (dur={dur_label}, res={payload.get('resolution')}, end_frame={bool(end_keyframe)})", flush=True)
+    r = requests.post(submit_url, headers=headers, json=payload, timeout=120)
+    if r.status_code >= 400:
+        raise RuntimeError(f"fal submit failed ({r.status_code}): {r.text[:600]}")
+    sub = r.json()
+    status_url = sub.get("status_url")
+    response_url = sub.get("response_url")
+    if not status_url or not response_url:
+        # Synchronous response fallback
+        vid_url = (sub.get("video") or {}).get("url") or sub.get("url")
+        if not vid_url:
+            raise RuntimeError(f"Unexpected fal response: {sub}")
+        download_file(vid_url, out_mp4)
+        return out_mp4
+
+    for poll in range(180):
+        st = requests.get(status_url, headers=headers, timeout=30).json()
+        state = st.get("status", "UNKNOWN")
+        if poll % 4 == 0 or state not in ("IN_QUEUE", "IN_PROGRESS"):
+            print(f"  [fal] poll {poll:03d}: {state}", flush=True)
+        if state == "COMPLETED":
+            break
+        if state in ("FAILED", "CANCELLED"):
+            raise RuntimeError(f"fal job failed: {st}")
+        time.sleep(5)
+    else:
+        raise RuntimeError("fal job timed out after 15 minutes")
+
+    res = requests.get(response_url, headers=headers, timeout=60).json()
+    vid_url = (res.get("video") or {}).get("url") or (res.get("output") or {}).get("video_url") or res.get("url")
+    if not vid_url:
+        raise RuntimeError(f"No video URL in fal result: {res}")
+    download_file(vid_url, out_mp4)
+    return out_mp4
+
+
+def generate_clip_dashscope(
+    keyframe: Path,
+    prompt: str,
+    duration_s: int,
+    out_mp4: Path,
+    resolution: str = "720p",
+) -> Path:
+    """Call Alibaba Cloud Model Studio (DashScope) async HappyWan video-synthesis endpoint."""
+    api_key = os.environ["DASHSCOPE_API_KEY"]
+    host = os.environ.get("DASHSCOPE_WORKSPACE_HOST", "").strip()
+    if not host:
+        raise RuntimeError(
+            "Set DASHSCOPE_WORKSPACE_HOST=<WorkspaceId>.ap-southeast-1.maas.aliyuncs.com in .env for HappyWan DashScope"
+        )
+    model = os.environ.get("DASHSCOPE_HAPPYWAN_MODEL", "happywan")
+    headers = {
+        "Authorization": f"Bearer {api_key}",
+        "Content-Type": "application/json",
+        "X-DashScope-Async": "enable",
+    }
+    size = "1080*1920" if resolution == "1080p" else "720*1280"
+    payload = {
+        "model": model,
+        "input": {
+            "prompt": prompt,
+            "img_url": file_to_data_uri(keyframe),
+        },
+        "parameters": {
+            "size": size,
+            "duration": max(5, min(15, int(round(duration_s)))),
+            "audio": False,
+        },
+    }
+    submit_url = f"https://{host}/api/v1/services/aigc/video-generation/video-synthesis"
+    print(f"  [dashscope] submitting -> {model} ({payload['parameters']['duration']}s, {size})", flush=True)
+    r = requests.post(submit_url, headers=headers, json=payload, timeout=120)
+    if r.status_code >= 400:
+        raise RuntimeError(f"dashscope submit failed ({r.status_code}): {r.text[:600]}")
+    task_id = (r.json().get("output") or {}).get("task_id")
+    if not task_id:
+        raise RuntimeError(f"Missing task_id from DashScope: {r.text[:600]}")
+
+    poll_url = f"https://{host}/api/v1/tasks/{task_id}"
+    for poll in range(180):
+        st = requests.get(poll_url, headers={"Authorization": f"Bearer {api_key}"}, timeout=30).json()
+        out = st.get("output") or {}
+        state = out.get("task_status", "UNKNOWN")
+        if poll % 4 == 0 or state not in ("PENDING", "RUNNING"):
+            print(f"  [dashscope] poll {poll:03d}: {state}", flush=True)
+        if state == "SUCCEEDED":
+            vid_url = out.get("video_url") or (out.get("results") or [{}])[0].get("url")
+            if not vid_url:
+                raise RuntimeError(f"Missing video_url in DashScope result: {st}")
+            download_file(vid_url, out_mp4)
+            return out_mp4
+        if state in ("FAILED", "CANCELED"):
+            raise RuntimeError(f"DashScope task failed: {st}")
+        time.sleep(5)
+    raise RuntimeError("DashScope task timed out after 15 minutes")
+
+
+def assemble_picture(ep: Path, plan: dict) -> Path:
+    """Conform every HappyWan clip to exact target frame count, 1080x1920, 30/1 fps, yuv420p limited range, and concat."""
+    ffmpeg = find_ffmpeg()
+    clips_dir = ep / "clips"
+    norm_dir = ep / "out" / "_norm_clips"
+    norm_dir.mkdir(parents=True, exist_ok=True)
+    concat_list = norm_dir / "concat.txt"
+    lines = []
+
+    for c in plan["clips"]:
+        src = clips_dir / f"clip_{c['id']}.mp4"
+        if not src.exists():
+            raise SystemExit(f"Missing clip {src} — generate all HappyWan clips first.")
+        frames = int(c["duration_frames"])
+        dur_s = frames / 30.0
+        dst = norm_dir / f"norm_{c['id']}.mp4"
+        # Trim or smoothly time-stretch clip to exact target duration, scale/crop cleanly to 1080x1920 @ 30fps
+        vf = (
+            "scale=1080:1920:force_original_aspect_ratio=increase,"
+            "crop=1080:1920,fps=30,format=yuv420p,setsar=1"
+        )
+        cmd = [
+            ffmpeg, "-y", "-i", str(src),
+            "-vf", vf,
+            "-t", f"{dur_s:.6f}",
+            "-r", "30",
+            "-an",
+            "-c:v", "libx264", "-preset", "medium", "-crf", "14",
+            "-pix_fmt", "yuv420p", "-color_range", "tv",
+            "-colorspace", "bt709", "-color_primaries", "bt709", "-color_trc", "bt709",
+            str(dst),
+        ]
+        subprocess.run(cmd, check=True, stdout=subprocess.DEVNULL, stderr=subprocess.PIPE)
+        lines.append(f"file '{dst.as_posix()}'")
+
+    concat_list.write_text("\n".join(lines) + "\n", encoding="utf-8")
+    out_pic = ep / "out" / "picture.mp4"
+    out_pic.parent.mkdir(parents=True, exist_ok=True)
+    cmd_cat = [
+        ffmpeg, "-y", "-f", "concat", "-safe", "0", "-i", str(concat_list),
+        "-c:v", "libx264", "-preset", "medium", "-crf", "14",
+        "-pix_fmt", "yuv420p", "-color_range", "tv",
+        "-colorspace", "bt709", "-color_primaries", "bt709", "-color_trc", "bt709",
+        "-movflags", "+faststart",
+        str(out_pic),
+    ]
+    subprocess.run(cmd_cat, check=True, stdout=subprocess.DEVNULL, stderr=subprocess.PIPE)
+    print(f"PICTURE_OK {out_pic} ({out_pic.stat().st_size / 1e6:.1f} MB)")
+    return out_pic
+
+
+def main() -> int:
+    load_env()
+    ap = argparse.ArgumentParser(description="Generate HappyWan video clips from Nano Banana keyframes")
+    ap.add_argument("episode", type=Path)
+    ap.add_argument("--provider", choices=["auto", "fal", "dashscope"], default="auto")
+    ap.add_argument("--resolution", choices=["480p", "720p", "1080p"], default="1080p")
+    ap.add_argument("--model", help="Override FAL_HAPPYWAN_MODEL (e.g. alibaba/happy-wan/image-to-video)")
+    ap.add_argument("--clip", help="Generate only one clip id (e.g. 01)")
+    ap.add_argument("--force", action="store_true", help="Regenerate existing clips")
+    ap.add_argument("--dry-run", action="store_true")
+    ap.add_argument("--assemble-only", action="store_true")
+    args = ap.parse_args()
+
+    ep = args.episode.resolve()
+    plan_file = ep / "happywan_plan.json"
+    if not plan_file.exists():
+        raise SystemExit(f"Missing {plan_file}")
+    plan = json.loads(plan_file.read_text(encoding="utf-8"))
+
+    if args.assemble_only:
+        assemble_picture(ep, plan)
+        return 0
+
+    provider = args.provider
+    if provider == "auto":
+        if os.environ.get("FAL_KEY"):
+            provider = "fal"
+        elif os.environ.get("DASHSCOPE_API_KEY"):
+            provider = "dashscope"
+        else:
+            if args.dry_run:
+                provider = "none (add FAL_KEY or DASHSCOPE_API_KEY to .env)"
+            else:
+                raise SystemExit(
+                    "Missing API key! Add FAL_KEY (fal.ai) or DASHSCOPE_API_KEY + DASHSCOPE_WORKSPACE_HOST "
+                    "(Alibaba Model Studio) to your repo root .env and re-run."
+                )
+
+    if args.model:
+        os.environ["FAL_HAPPYWAN_MODEL"] = args.model
+
+    clips_dir = ep / "clips"
+    clips_dir.mkdir(parents=True, exist_ok=True)
+    style_refs = [ep / p for p in plan.get("style_refs", [])]
+
+    for c in plan["clips"]:
+        if args.clip and c["id"] != args.clip:
+            continue
+        kf = ep / c["keyframe"]
+        end_kf = (ep / c["end_keyframe"]) if c.get("end_keyframe") else None
+        out_mp4 = clips_dir / f"clip_{c['id']}.mp4"
+        dur_req = int(c.get("happywan_duration_s", max(2, round(c["duration_frames"] / 30.0 + 0.5))))
+        print(f"clip {c['id']} ({c['duration_frames']} fr / {c['duration_frames']/30:.2f}s -> req {dur_req}s): {kf.name}")
+        if args.dry_run:
+            print(f"  provider={provider} model={os.environ.get('FAL_HAPPYWAN_MODEL', 'alibaba/happy-wan/image-to-video')} res={args.resolution} keyframe_exists={kf.exists()} end_kf={end_kf.name if end_kf else None}")
+            continue
+        if out_mp4.exists() and not args.force:
+            print(f"  already exists: {out_mp4} (use --force to regenerate)")
+            continue
+        if not kf.exists():
+            raise SystemExit(f"Missing keyframe: {kf}")
+        if provider == "fal":
+            generate_clip_fal(kf, c["prompt"], dur_req, out_mp4, end_keyframe=end_kf, style_refs=style_refs, resolution=args.resolution)
+        else:
+            generate_clip_dashscope(kf, c["prompt"], dur_req, out_mp4, resolution=args.resolution)
+        print(f"  CLIP_OK {out_mp4} ({out_mp4.stat().st_size / 1e6:.2f} MB)")
+
+    if not args.dry_run and not args.clip:
+        assemble_picture(ep, plan)
+    return 0
+
+
+if __name__ == "__main__":
+    raise SystemExit(main())

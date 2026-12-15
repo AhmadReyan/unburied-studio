@@ -1,0 +1,2296 @@
+{
+  "fps": 30,
+  "duration": 55.728,
+  "total_frames": 1672,
+  "word_count": 138,
+  "words": [
+    {
+      "word": "Why",
+      "start": 0.0,
+      "end": 0.18,
+      "start_frame": 0,
+      "end_frame": 5,
+      "prob": 0.716
+    },
+    {
+      "word": "does",
+      "start": 0.18,
+      "end": 0.32,
+      "start_frame": 5,
+      "end_frame": 10,
+      "prob": 0.989
+    },
+    {
+      "word": "this",
+      "start": 0.32,
+      "end": 0.46,
+      "start_frame": 10,
+      "end_frame": 14,
+      "prob": 0.964
+    },
+    {
+      "word": "Roman",
+      "start": 0.46,
+      "end": 0.68,
+      "start_frame": 14,
+      "end_frame": 20,
+      "prob": 0.941
+    },
+    {
+      "word": "cup",
+      "start": 0.68,
+      "end": 1.0,
+      "start_frame": 20,
+      "end_frame": 30,
+      "prob": 0.922
+    },
+    {
+      "word": "turn",
+      "start": 1.0,
+      "end": 1.4,
+      "start_frame": 30,
+      "end_frame": 42,
+      "prob": 0.979
+    },
+    {
+      "word": "blood",
+      "start": 1.4,
+      "end": 1.8,
+      "start_frame": 42,
+      "end_frame": 54,
+      "prob": 0.98
+    },
+    {
+      "word": "red",
+      "start": 1.8,
+      "end": 2.46,
+      "start_frame": 54,
+      "end_frame": 74,
+      "prob": 0.803
+    },
+    {
+      "word": "the",
+      "start": 2.46,
+      "end": 3.0,
+      "start_frame": 74,
+      "end_frame": 90,
+      "prob": 0.798
+    },
+    {
+      "word": "second",
+      "start": 3.0,
+      "end": 3.46,
+      "start_frame": 90,
+      "end_frame": 104,
+      "prob": 0.987
+    },
+    {
+      "word": "you",
+      "start": 3.46,
+      "end": 3.84,
+      "start_frame": 104,
+      "end_frame": 115,
+      "prob": 0.872
+    },
+    {
+      "word": "shine",
+      "start": 3.84,
+      "end": 4.08,
+      "start_frame": 115,
+      "end_frame": 122,
+      "prob": 0.997
+    },
+    {
+      "word": "a",
+      "start": 4.08,
+      "end": 4.22,
+      "start_frame": 122,
+      "end_frame": 127,
+      "prob": 0.991
+    },
+    {
+      "word": "light",
+      "start": 4.22,
+      "end": 4.44,
+      "start_frame": 127,
+      "end_frame": 133,
+      "prob": 0.998
+    },
+    {
+      "word": "behind",
+      "start": 4.44,
+      "end": 4.84,
+      "start_frame": 133,
+      "end_frame": 145,
+      "prob": 0.993
+    },
+    {
+      "word": "it?",
+      "start": 4.84,
+      "end": 5.34,
+      "start_frame": 145,
+      "end_frame": 160,
+      "prob": 0.988
+    },
+    {
+      "word": "It's",
+      "start": 5.5,
+      "end": 5.64,
+      "start_frame": 165,
+      "end_frame": 169,
+      "prob": 0.924
+    },
+    {
+      "word": "1,600",
+      "start": 5.64,
+      "end": 6.04,
+      "start_frame": 169,
+      "end_frame": 181,
+      "prob": 0.715
+    },
+    {
+      "word": "years",
+      "start": 6.04,
+      "end": 6.4,
+      "start_frame": 181,
+      "end_frame": 192,
+      "prob": 0.989
+    },
+    {
+      "word": "old",
+      "start": 6.4,
+      "end": 6.8,
+      "start_frame": 192,
+      "end_frame": 204,
+      "prob": 0.994
+    },
+    {
+      "word": "Lit",
+      "start": 6.8,
+      "end": 7.22,
+      "start_frame": 204,
+      "end_frame": 217,
+      "prob": 0.467
+    },
+    {
+      "word": "from",
+      "start": 7.22,
+      "end": 7.38,
+      "start_frame": 217,
+      "end_frame": 221,
+      "prob": 0.994
+    },
+    {
+      "word": "the",
+      "start": 7.38,
+      "end": 7.5,
+      "start_frame": 221,
+      "end_frame": 225,
+      "prob": 0.745
+    },
+    {
+      "word": "front,",
+      "start": 7.5,
+      "end": 7.76,
+      "start_frame": 225,
+      "end_frame": 233,
+      "prob": 0.996
+    },
+    {
+      "word": "It's",
+      "start": 7.76,
+      "end": 8.34,
+      "start_frame": 233,
+      "end_frame": 250,
+      "prob": 0.669
+    },
+    {
+      "word": "solid",
+      "start": 8.34,
+      "end": 8.58,
+      "start_frame": 250,
+      "end_frame": 257,
+      "prob": 0.935
+    },
+    {
+      "word": "jade",
+      "start": 8.58,
+      "end": 8.92,
+      "start_frame": 257,
+      "end_frame": 268,
+      "prob": 0.691
+    },
+    {
+      "word": "green",
+      "start": 8.92,
+      "end": 9.24,
+      "start_frame": 268,
+      "end_frame": 277,
+      "prob": 0.943
+    },
+    {
+      "word": "drop",
+      "start": 9.24,
+      "end": 9.8,
+      "start_frame": 277,
+      "end_frame": 294,
+      "prob": 0.868
+    },
+    {
+      "word": "a",
+      "start": 9.8,
+      "end": 9.96,
+      "start_frame": 294,
+      "end_frame": 299,
+      "prob": 0.695
+    },
+    {
+      "word": "flame",
+      "start": 9.96,
+      "end": 10.36,
+      "start_frame": 299,
+      "end_frame": 311,
+      "prob": 0.986
+    },
+    {
+      "word": "inside",
+      "start": 10.36,
+      "end": 10.88,
+      "start_frame": 311,
+      "end_frame": 326,
+      "prob": 0.992
+    },
+    {
+      "word": "and",
+      "start": 10.88,
+      "end": 11.5,
+      "start_frame": 326,
+      "end_frame": 345,
+      "prob": 0.769
+    },
+    {
+      "word": "the",
+      "start": 11.5,
+      "end": 11.6,
+      "start_frame": 345,
+      "end_frame": 349,
+      "prob": 0.92
+    },
+    {
+      "word": "entire",
+      "start": 11.6,
+      "end": 12.06,
+      "start_frame": 348,
+      "end_frame": 362,
+      "prob": 1.0
+    },
+    {
+      "word": "glass",
+      "start": 12.06,
+      "end": 12.52,
+      "start_frame": 362,
+      "end_frame": 376,
+      "prob": 0.996
+    },
+    {
+      "word": "erupts",
+      "start": 12.52,
+      "end": 13.28,
+      "start_frame": 376,
+      "end_frame": 398,
+      "prob": 0.978
+    },
+    {
+      "word": "into",
+      "start": 13.28,
+      "end": 13.34,
+      "start_frame": 398,
+      "end_frame": 402,
+      "prob": 0.994
+    },
+    {
+      "word": "glowing",
+      "start": 13.46,
+      "end": 13.86,
+      "start_frame": 404,
+      "end_frame": 416,
+      "prob": 0.997
+    },
+    {
+      "word": "ruby",
+      "start": 13.86,
+      "end": 14.22,
+      "start_frame": 416,
+      "end_frame": 427,
+      "prob": 0.842
+    },
+    {
+      "word": "red.",
+      "start": 14.22,
+      "end": 14.7,
+      "start_frame": 427,
+      "end_frame": 441,
+      "prob": 0.948
+    },
+    {
+      "word": "No",
+      "start": 14.7,
+      "end": 15.24,
+      "start_frame": 441,
+      "end_frame": 457,
+      "prob": 0.545
+    },
+    {
+      "word": "paint",
+      "start": 15.24,
+      "end": 15.54,
+      "start_frame": 457,
+      "end_frame": 466,
+      "prob": 0.837
+    },
+    {
+      "word": "No",
+      "start": 15.54,
+      "end": 16.04,
+      "start_frame": 466,
+      "end_frame": 481,
+      "prob": 0.49
+    },
+    {
+      "word": "dye.",
+      "start": 16.06,
+      "end": 16.24,
+      "start_frame": 482,
+      "end_frame": 487,
+      "prob": 0.767
+    },
+    {
+      "word": "just",
+      "start": 16.24,
+      "end": 16.88,
+      "start_frame": 487,
+      "end_frame": 506,
+      "prob": 0.909
+    },
+    {
+      "word": "ancient",
+      "start": 16.88,
+      "end": 17.28,
+      "start_frame": 506,
+      "end_frame": 518,
+      "prob": 0.997
+    },
+    {
+      "word": "glass",
+      "start": 17.28,
+      "end": 17.84,
+      "start_frame": 518,
+      "end_frame": 535,
+      "prob": 0.987
+    },
+    {
+      "word": "for",
+      "start": 17.84,
+      "end": 18.56,
+      "start_frame": 535,
+      "end_frame": 557,
+      "prob": 0.828
+    },
+    {
+      "word": "decades",
+      "start": 18.56,
+      "end": 19.18,
+      "start_frame": 557,
+      "end_frame": 575,
+      "prob": 0.998
+    },
+    {
+      "word": "museum",
+      "start": 19.18,
+      "end": 20.0,
+      "start_frame": 575,
+      "end_frame": 600,
+      "prob": 0.655
+    },
+    {
+      "word": "curators",
+      "start": 20.0,
+      "end": 20.56,
+      "start_frame": 600,
+      "end_frame": 617,
+      "prob": 0.923
+    },
+    {
+      "word": "were",
+      "start": 20.56,
+      "end": 20.7,
+      "start_frame": 617,
+      "end_frame": 621,
+      "prob": 0.994
+    },
+    {
+      "word": "baffled",
+      "start": 20.7,
+      "end": 21.12,
+      "start_frame": 621,
+      "end_frame": 634,
+      "prob": 0.999
+    },
+    {
+      "word": "then",
+      "start": 21.12,
+      "end": 21.7,
+      "start_frame": 634,
+      "end_frame": 651,
+      "prob": 0.831
+    },
+    {
+      "word": "in",
+      "start": 21.7,
+      "end": 21.8,
+      "start_frame": 651,
+      "end_frame": 655,
+      "prob": 0.836
+    },
+    {
+      "word": "1990",
+      "start": 21.8,
+      "end": 22.5,
+      "start_frame": 654,
+      "end_frame": 675,
+      "prob": 0.959
+    },
+    {
+      "word": "Scientists",
+      "start": 22.5,
+      "end": 23.32,
+      "start_frame": 675,
+      "end_frame": 700,
+      "prob": 0.901
+    },
+    {
+      "word": "slid",
+      "start": 23.32,
+      "end": 23.74,
+      "start_frame": 700,
+      "end_frame": 712,
+      "prob": 0.987
+    },
+    {
+      "word": "a",
+      "start": 23.74,
+      "end": 23.92,
+      "start_frame": 712,
+      "end_frame": 718,
+      "prob": 1.0
+    },
+    {
+      "word": "tiny",
+      "start": 23.92,
+      "end": 24.22,
+      "start_frame": 718,
+      "end_frame": 727,
+      "prob": 0.999
+    },
+    {
+      "word": "chip",
+      "start": 24.22,
+      "end": 24.6,
+      "start_frame": 727,
+      "end_frame": 738,
+      "prob": 0.976
+    },
+    {
+      "word": "under",
+      "start": 24.6,
+      "end": 24.9,
+      "start_frame": 738,
+      "end_frame": 747,
+      "prob": 0.996
+    },
+    {
+      "word": "an",
+      "start": 24.9,
+      "end": 25.02,
+      "start_frame": 747,
+      "end_frame": 751,
+      "prob": 0.998
+    },
+    {
+      "word": "electron",
+      "start": 25.02,
+      "end": 25.38,
+      "start_frame": 751,
+      "end_frame": 761,
+      "prob": 0.992
+    },
+    {
+      "word": "microscope",
+      "start": 25.38,
+      "end": 25.98,
+      "start_frame": 761,
+      "end_frame": 779,
+      "prob": 0.994
+    },
+    {
+      "word": "and",
+      "start": 25.98,
+      "end": 26.54,
+      "start_frame": 779,
+      "end_frame": 796,
+      "prob": 0.983
+    },
+    {
+      "word": "froze",
+      "start": 26.54,
+      "end": 26.94,
+      "start_frame": 796,
+      "end_frame": 808,
+      "prob": 0.99
+    },
+    {
+      "word": "The",
+      "start": 26.94,
+      "end": 27.6,
+      "start_frame": 808,
+      "end_frame": 828,
+      "prob": 0.636
+    },
+    {
+      "word": "Romans",
+      "start": 27.6,
+      "end": 27.86,
+      "start_frame": 828,
+      "end_frame": 836,
+      "prob": 0.973
+    },
+    {
+      "word": "had",
+      "start": 27.86,
+      "end": 28.06,
+      "start_frame": 836,
+      "end_frame": 842,
+      "prob": 0.985
+    },
+    {
+      "word": "infused",
+      "start": 28.06,
+      "end": 28.5,
+      "start_frame": 842,
+      "end_frame": 855,
+      "prob": 0.991
+    },
+    {
+      "word": "the",
+      "start": 28.5,
+      "end": 28.7,
+      "start_frame": 855,
+      "end_frame": 861,
+      "prob": 0.781
+    },
+    {
+      "word": "glass",
+      "start": 28.7,
+      "end": 28.98,
+      "start_frame": 861,
+      "end_frame": 869,
+      "prob": 0.993
+    },
+    {
+      "word": "with",
+      "start": 28.98,
+      "end": 29.3,
+      "start_frame": 869,
+      "end_frame": 879,
+      "prob": 0.994
+    },
+    {
+      "word": "real",
+      "start": 29.3,
+      "end": 29.68,
+      "start_frame": 879,
+      "end_frame": 890,
+      "prob": 0.987
+    },
+    {
+      "word": "gold",
+      "start": 29.68,
+      "end": 30.0,
+      "start_frame": 890,
+      "end_frame": 900,
+      "prob": 0.985
+    },
+    {
+      "word": "and",
+      "start": 30.0,
+      "end": 30.18,
+      "start_frame": 900,
+      "end_frame": 905,
+      "prob": 0.991
+    },
+    {
+      "word": "silver",
+      "start": 30.18,
+      "end": 30.68,
+      "start_frame": 905,
+      "end_frame": 920,
+      "prob": 0.998
+    },
+    {
+      "word": "ground",
+      "start": 30.68,
+      "end": 31.36,
+      "start_frame": 920,
+      "end_frame": 941,
+      "prob": 0.417
+    },
+    {
+      "word": "down",
+      "start": 31.36,
+      "end": 31.74,
+      "start_frame": 941,
+      "end_frame": 952,
+      "prob": 0.995
+    },
+    {
+      "word": "to",
+      "start": 31.74,
+      "end": 31.98,
+      "start_frame": 952,
+      "end_frame": 959,
+      "prob": 0.995
+    },
+    {
+      "word": "50",
+      "start": 31.98,
+      "end": 32.36,
+      "start_frame": 959,
+      "end_frame": 971,
+      "prob": 0.906
+    },
+    {
+      "word": "nanometers",
+      "start": 32.36,
+      "end": 32.76,
+      "start_frame": 971,
+      "end_frame": 983,
+      "prob": 0.884
+    },
+    {
+      "word": "wide",
+      "start": 32.76,
+      "end": 33.2,
+      "start_frame": 983,
+      "end_frame": 996,
+      "prob": 0.993
+    },
+    {
+      "word": "That's",
+      "start": 33.2,
+      "end": 33.76,
+      "start_frame": 996,
+      "end_frame": 1013,
+      "prob": 0.561
+    },
+    {
+      "word": "a",
+      "start": 33.76,
+      "end": 33.82,
+      "start_frame": 1013,
+      "end_frame": 1017,
+      "prob": 0.954
+    },
+    {
+      "word": "thousand",
+      "start": 33.82,
+      "end": 34.28,
+      "start_frame": 1015,
+      "end_frame": 1028,
+      "prob": 0.996
+    },
+    {
+      "word": "times",
+      "start": 34.28,
+      "end": 34.64,
+      "start_frame": 1028,
+      "end_frame": 1039,
+      "prob": 0.999
+    },
+    {
+      "word": "thinner",
+      "start": 34.64,
+      "end": 35.0,
+      "start_frame": 1039,
+      "end_frame": 1050,
+      "prob": 0.998
+    },
+    {
+      "word": "than",
+      "start": 35.0,
+      "end": 35.26,
+      "start_frame": 1050,
+      "end_frame": 1058,
+      "prob": 0.998
+    },
+    {
+      "word": "a",
+      "start": 35.26,
+      "end": 35.38,
+      "start_frame": 1058,
+      "end_frame": 1062,
+      "prob": 0.993
+    },
+    {
+      "word": "human",
+      "start": 35.38,
+      "end": 35.56,
+      "start_frame": 1061,
+      "end_frame": 1067,
+      "prob": 1.0
+    },
+    {
+      "word": "hair",
+      "start": 35.56,
+      "end": 36.12,
+      "start_frame": 1067,
+      "end_frame": 1084,
+      "prob": 0.992
+    },
+    {
+      "word": "bounce",
+      "start": 36.12,
+      "end": 36.56,
+      "start_frame": 1084,
+      "end_frame": 1097,
+      "prob": 0.663
+    },
+    {
+      "word": "light",
+      "start": 36.56,
+      "end": 36.78,
+      "start_frame": 1097,
+      "end_frame": 1103,
+      "prob": 0.985
+    },
+    {
+      "word": "off",
+      "start": 36.78,
+      "end": 37.0,
+      "start_frame": 1103,
+      "end_frame": 1110,
+      "prob": 0.997
+    },
+    {
+      "word": "those",
+      "start": 37.0,
+      "end": 37.24,
+      "start_frame": 1110,
+      "end_frame": 1117,
+      "prob": 0.995
+    },
+    {
+      "word": "particles",
+      "start": 37.24,
+      "end": 37.62,
+      "start_frame": 1117,
+      "end_frame": 1129,
+      "prob": 0.998
+    },
+    {
+      "word": "and",
+      "start": 37.62,
+      "end": 37.98,
+      "start_frame": 1129,
+      "end_frame": 1139,
+      "prob": 0.861
+    },
+    {
+      "word": "you",
+      "start": 37.98,
+      "end": 38.08,
+      "start_frame": 1139,
+      "end_frame": 1143,
+      "prob": 0.998
+    },
+    {
+      "word": "see",
+      "start": 38.08,
+      "end": 38.4,
+      "start_frame": 1142,
+      "end_frame": 1152,
+      "prob": 0.998
+    },
+    {
+      "word": "green",
+      "start": 38.4,
+      "end": 38.9,
+      "start_frame": 1152,
+      "end_frame": 1167,
+      "prob": 0.991
+    },
+    {
+      "word": "Shine",
+      "start": 38.9,
+      "end": 39.52,
+      "start_frame": 1167,
+      "end_frame": 1186,
+      "prob": 0.233
+    },
+    {
+      "word": "light",
+      "start": 39.52,
+      "end": 39.74,
+      "start_frame": 1186,
+      "end_frame": 1192,
+      "prob": 0.514
+    },
+    {
+      "word": "straight",
+      "start": 39.74,
+      "end": 40.08,
+      "start_frame": 1192,
+      "end_frame": 1202,
+      "prob": 0.997
+    },
+    {
+      "word": "through",
+      "start": 40.08,
+      "end": 40.44,
+      "start_frame": 1202,
+      "end_frame": 1213,
+      "prob": 0.999
+    },
+    {
+      "word": "them",
+      "start": 40.44,
+      "end": 40.76,
+      "start_frame": 1213,
+      "end_frame": 1223,
+      "prob": 0.999
+    },
+    {
+      "word": "and",
+      "start": 40.76,
+      "end": 41.2,
+      "start_frame": 1223,
+      "end_frame": 1236,
+      "prob": 0.94
+    },
+    {
+      "word": "their",
+      "start": 41.2,
+      "end": 41.32,
+      "start_frame": 1236,
+      "end_frame": 1240,
+      "prob": 0.882
+    },
+    {
+      "word": "electrons",
+      "start": 41.32,
+      "end": 41.88,
+      "start_frame": 1240,
+      "end_frame": 1256,
+      "prob": 0.994
+    },
+    {
+      "word": "glow",
+      "start": 41.88,
+      "end": 42.36,
+      "start_frame": 1256,
+      "end_frame": 1271,
+      "prob": 0.966
+    },
+    {
+      "word": "blood",
+      "start": 42.36,
+      "end": 42.82,
+      "start_frame": 1271,
+      "end_frame": 1285,
+      "prob": 0.985
+    },
+    {
+      "word": "red",
+      "start": 42.82,
+      "end": 43.28,
+      "start_frame": 1285,
+      "end_frame": 1298,
+      "prob": 0.636
+    },
+    {
+      "word": "ancient",
+      "start": 43.28,
+      "end": 43.8,
+      "start_frame": 1298,
+      "end_frame": 1314,
+      "prob": 0.948
+    },
+    {
+      "word": "Romans",
+      "start": 43.8,
+      "end": 44.2,
+      "start_frame": 1314,
+      "end_frame": 1326,
+      "prob": 0.935
+    },
+    {
+      "word": "pulled",
+      "start": 44.2,
+      "end": 44.82,
+      "start_frame": 1326,
+      "end_frame": 1345,
+      "prob": 0.997
+    },
+    {
+      "word": "off",
+      "start": 44.82,
+      "end": 45.24,
+      "start_frame": 1345,
+      "end_frame": 1357,
+      "prob": 0.997
+    },
+    {
+      "word": "nanotechnology",
+      "start": 45.24,
+      "end": 46.12,
+      "start_frame": 1357,
+      "end_frame": 1384,
+      "prob": 0.958
+    },
+    {
+      "word": "1,600",
+      "start": 46.76,
+      "end": 47.16,
+      "start_frame": 1403,
+      "end_frame": 1415,
+      "prob": 0.883
+    },
+    {
+      "word": "years",
+      "start": 47.16,
+      "end": 47.74,
+      "start_frame": 1415,
+      "end_frame": 1432,
+      "prob": 0.988
+    },
+    {
+      "word": "before",
+      "start": 47.74,
+      "end": 48.42,
+      "start_frame": 1432,
+      "end_frame": 1453,
+      "prob": 0.994
+    },
+    {
+      "word": "microscopes",
+      "start": 48.42,
+      "end": 49.12,
+      "start_frame": 1453,
+      "end_frame": 1474,
+      "prob": 0.928
+    },
+    {
+      "word": "existed",
+      "start": 49.12,
+      "end": 49.58,
+      "start_frame": 1474,
+      "end_frame": 1487,
+      "prob": 0.998
+    },
+    {
+      "word": "and",
+      "start": 49.58,
+      "end": 50.16,
+      "start_frame": 1487,
+      "end_frame": 1505,
+      "prob": 0.971
+    },
+    {
+      "word": "scientists",
+      "start": 50.16,
+      "end": 50.6,
+      "start_frame": 1505,
+      "end_frame": 1518,
+      "prob": 0.465
+    },
+    {
+      "word": "still",
+      "start": 50.6,
+      "end": 51.04,
+      "start_frame": 1518,
+      "end_frame": 1531,
+      "prob": 0.994
+    },
+    {
+      "word": "argue",
+      "start": 51.04,
+      "end": 51.46,
+      "start_frame": 1531,
+      "end_frame": 1544,
+      "prob": 0.991
+    },
+    {
+      "word": "was",
+      "start": 51.46,
+      "end": 52.12,
+      "start_frame": 1544,
+      "end_frame": 1564,
+      "prob": 0.816
+    },
+    {
+      "word": "it",
+      "start": 52.12,
+      "end": 52.24,
+      "start_frame": 1564,
+      "end_frame": 1568,
+      "prob": 0.929
+    },
+    {
+      "word": "lost",
+      "start": 52.24,
+      "end": 52.5,
+      "start_frame": 1567,
+      "end_frame": 1575,
+      "prob": 0.977
+    },
+    {
+      "word": "genius",
+      "start": 52.5,
+      "end": 53.04,
+      "start_frame": 1575,
+      "end_frame": 1591,
+      "prob": 0.963
+    },
+    {
+      "word": "or",
+      "start": 53.04,
+      "end": 53.56,
+      "start_frame": 1591,
+      "end_frame": 1607,
+      "prob": 0.945
+    },
+    {
+      "word": "the",
+      "start": 53.56,
+      "end": 53.7,
+      "start_frame": 1607,
+      "end_frame": 1611,
+      "prob": 0.999
+    },
+    {
+      "word": "luckiest",
+      "start": 53.7,
+      "end": 54.24,
+      "start_frame": 1611,
+      "end_frame": 1627,
+      "prob": 0.997
+    },
+    {
+      "word": "accident",
+      "start": 54.24,
+      "end": 54.68,
+      "start_frame": 1627,
+      "end_frame": 1640,
+      "prob": 0.995
+    },
+    {
+      "word": "in",
+      "start": 54.68,
+      "end": 54.9,
+      "start_frame": 1640,
+      "end_frame": 1647,
+      "prob": 0.998
+    },
+    {
+      "word": "history?",
+      "start": 54.9,
+      "end": 55.16,
+      "start_frame": 1647,
+      "end_frame": 1655,
+      "prob": 0.998
+    }
+  ],
+  "segments": [
+    {
+      "text": "Why does this Roman cup turn blood red the second you shine a light behind it?",
+      "start": 0.0,
+      "end": 5.34,
+      "words": [
+        {
+          "word": "Why",
+          "start": 0.0,
+          "end": 0.18,
+          "start_frame": 0,
+          "end_frame": 5,
+          "prob": 0.716
+        },
+        {
+          "word": "does",
+          "start": 0.18,
+          "end": 0.32,
+          "start_frame": 5,
+          "end_frame": 10,
+          "prob": 0.989
+        },
+        {
+          "word": "this",
+          "start": 0.32,
+          "end": 0.46,
+          "start_frame": 10,
+          "end_frame": 14,
+          "prob": 0.964
+        },
+        {
+          "word": "Roman",
+          "start": 0.46,
+          "end": 0.68,
+          "start_frame": 14,
+          "end_frame": 20,
+          "prob": 0.941
+        },
+        {
+          "word": "cup",
+          "start": 0.68,
+          "end": 1.0,
+          "start_frame": 20,
+          "end_frame": 30,
+          "prob": 0.922
+        },
+        {
+          "word": "turn",
+          "start": 1.0,
+          "end": 1.4,
+          "start_frame": 30,
+          "end_frame": 42,
+          "prob": 0.979
+        },
+        {
+          "word": "blood",
+          "start": 1.4,
+          "end": 1.8,
+          "start_frame": 42,
+          "end_frame": 54,
+          "prob": 0.98
+        },
+        {
+          "word": "red",
+          "start": 1.8,
+          "end": 2.46,
+          "start_frame": 54,
+          "end_frame": 74,
+          "prob": 0.803
+        },
+        {
+          "word": "the",
+          "start": 2.46,
+          "end": 3.0,
+          "start_frame": 74,
+          "end_frame": 90,
+          "prob": 0.798
+        },
+        {
+          "word": "second",
+          "start": 3.0,
+          "end": 3.46,
+          "start_frame": 90,
+          "end_frame": 104,
+          "prob": 0.987
+        },
+        {
+          "word": "you",
+          "start": 3.46,
+          "end": 3.84,
+          "start_frame": 104,
+          "end_frame": 115,
+          "prob": 0.872
+        },
+        {
+          "word": "shine",
+          "start": 3.84,
+          "end": 4.08,
+          "start_frame": 115,
+          "end_frame": 122,
+          "prob": 0.997
+        },
+        {
+          "word": "a",
+          "start": 4.08,
+          "end": 4.22,
+          "start_frame": 122,
+          "end_frame": 127,
+          "prob": 0.991
+        },
+        {
+          "word": "light",
+          "start": 4.22,
+          "end": 4.44,
+          "start_frame": 127,
+          "end_frame": 133,
+          "prob": 0.998
+        },
+        {
+          "word": "behind",
+          "start": 4.44,
+          "end": 4.84,
+          "start_frame": 133,
+          "end_frame": 145,
+          "prob": 0.993
+        },
+        {
+          "word": "it?",
+          "start": 4.84,
+          "end": 5.34,
+          "start_frame": 145,
+          "end_frame": 160,
+          "prob": 0.988
+        }
+      ]
+    },
+    {
+      "text": "It's 1600 years old live from a front",
+      "start": 5.5,
+      "end": 7.76,
+      "words": [
+        {
+          "word": "It's",
+          "start": 5.5,
+          "end": 5.64,
+          "start_frame": 165,
+          "end_frame": 169,
+          "prob": 0.924
+        },
+        {
+          "word": "1600",
+          "start": 5.64,
+          "end": 6.04,
+          "start_frame": 169,
+          "end_frame": 181,
+          "prob": 0.715
+        },
+        {
+          "word": "years",
+          "start": 6.04,
+          "end": 6.4,
+          "start_frame": 181,
+          "end_frame": 192,
+          "prob": 0.989
+        },
+        {
+          "word": "old",
+          "start": 6.4,
+          "end": 6.8,
+          "start_frame": 192,
+          "end_frame": 204,
+          "prob": 0.994
+        },
+        {
+          "word": "live",
+          "start": 6.8,
+          "end": 7.22,
+          "start_frame": 204,
+          "end_frame": 217,
+          "prob": 0.467
+        },
+        {
+          "word": "from",
+          "start": 7.22,
+          "end": 7.38,
+          "start_frame": 217,
+          "end_frame": 221,
+          "prob": 0.994
+        },
+        {
+          "word": "a",
+          "start": 7.38,
+          "end": 7.5,
+          "start_frame": 221,
+          "end_frame": 225,
+          "prob": 0.745
+        },
+        {
+          "word": "front",
+          "start": 7.5,
+          "end": 7.76,
+          "start_frame": 225,
+          "end_frame": 233,
+          "prob": 0.996
+        }
+      ]
+    },
+    {
+      "text": "It's solid jade green drop a flame inside and the entire glass erupts in a glowing ruby red",
+      "start": 7.76,
+      "end": 14.7,
+      "words": [
+        {
+          "word": "It's",
+          "start": 7.76,
+          "end": 8.34,
+          "start_frame": 233,
+          "end_frame": 250,
+          "prob": 0.669
+        },
+        {
+          "word": "solid",
+          "start": 8.34,
+          "end": 8.58,
+          "start_frame": 250,
+          "end_frame": 257,
+          "prob": 0.935
+        },
+        {
+          "word": "jade",
+          "start": 8.58,
+          "end": 8.92,
+          "start_frame": 257,
+          "end_frame": 268,
+          "prob": 0.691
+        },
+        {
+          "word": "green",
+          "start": 8.92,
+          "end": 9.24,
+          "start_frame": 268,
+          "end_frame": 277,
+          "prob": 0.943
+        },
+        {
+          "word": "drop",
+          "start": 9.24,
+          "end": 9.8,
+          "start_frame": 277,
+          "end_frame": 294,
+          "prob": 0.868
+        },
+        {
+          "word": "a",
+          "start": 9.8,
+          "end": 9.96,
+          "start_frame": 294,
+          "end_frame": 299,
+          "prob": 0.695
+        },
+        {
+          "word": "flame",
+          "start": 9.96,
+          "end": 10.36,
+          "start_frame": 299,
+          "end_frame": 311,
+          "prob": 0.986
+        },
+        {
+          "word": "inside",
+          "start": 10.36,
+          "end": 10.88,
+          "start_frame": 311,
+          "end_frame": 326,
+          "prob": 0.992
+        },
+        {
+          "word": "and",
+          "start": 10.88,
+          "end": 11.5,
+          "start_frame": 326,
+          "end_frame": 345,
+          "prob": 0.769
+        },
+        {
+          "word": "the",
+          "start": 11.5,
+          "end": 11.6,
+          "start_frame": 345,
+          "end_frame": 349,
+          "prob": 0.92
+        },
+        {
+          "word": "entire",
+          "start": 11.6,
+          "end": 12.06,
+          "start_frame": 348,
+          "end_frame": 362,
+          "prob": 1.0
+        },
+        {
+          "word": "glass",
+          "start": 12.06,
+          "end": 12.52,
+          "start_frame": 362,
+          "end_frame": 376,
+          "prob": 0.996
+        },
+        {
+          "word": "erupts",
+          "start": 12.52,
+          "end": 13.28,
+          "start_frame": 376,
+          "end_frame": 398,
+          "prob": 0.978
+        },
+        {
+          "word": "in",
+          "start": 13.28,
+          "end": 13.34,
+          "start_frame": 398,
+          "end_frame": 402,
+          "prob": 0.994
+        },
+        {
+          "word": "a",
+          "start": 13.34,
+          "end": 13.46,
+          "start_frame": 400,
+          "end_frame": 404,
+          "prob": 0.999
+        },
+        {
+          "word": "glowing",
+          "start": 13.46,
+          "end": 13.86,
+          "start_frame": 404,
+          "end_frame": 416,
+          "prob": 0.997
+        },
+        {
+          "word": "ruby",
+          "start": 13.86,
+          "end": 14.22,
+          "start_frame": 416,
+          "end_frame": 427,
+          "prob": 0.842
+        },
+        {
+          "word": "red",
+          "start": 14.22,
+          "end": 14.7,
+          "start_frame": 427,
+          "end_frame": 441,
+          "prob": 0.948
+        }
+      ]
+    },
+    {
+      "text": "No paint no, they just ancient glass for decades museum curators were baffled",
+      "start": 14.7,
+      "end": 21.12,
+      "words": [
+        {
+          "word": "No",
+          "start": 14.7,
+          "end": 15.24,
+          "start_frame": 441,
+          "end_frame": 457,
+          "prob": 0.545
+        },
+        {
+          "word": "paint",
+          "start": 15.24,
+          "end": 15.54,
+          "start_frame": 457,
+          "end_frame": 466,
+          "prob": 0.837
+        },
+        {
+          "word": "no,",
+          "start": 15.54,
+          "end": 16.04,
+          "start_frame": 466,
+          "end_frame": 481,
+          "prob": 0.49
+        },
+        {
+          "word": "they",
+          "start": 16.06,
+          "end": 16.24,
+          "start_frame": 482,
+          "end_frame": 487,
+          "prob": 0.767
+        },
+        {
+          "word": "just",
+          "start": 16.24,
+          "end": 16.88,
+          "start_frame": 487,
+          "end_frame": 506,
+          "prob": 0.909
+        },
+        {
+          "word": "ancient",
+          "start": 16.88,
+          "end": 17.28,
+          "start_frame": 506,
+          "end_frame": 518,
+          "prob": 0.997
+        },
+        {
+          "word": "glass",
+          "start": 17.28,
+          "end": 17.84,
+          "start_frame": 518,
+          "end_frame": 535,
+          "prob": 0.987
+        },
+        {
+          "word": "for",
+          "start": 17.84,
+          "end": 18.56,
+          "start_frame": 535,
+          "end_frame": 557,
+          "prob": 0.828
+        },
+        {
+          "word": "decades",
+          "start": 18.56,
+          "end": 19.18,
+          "start_frame": 557,
+          "end_frame": 575,
+          "prob": 0.998
+        },
+        {
+          "word": "museum",
+          "start": 19.18,
+          "end": 20.0,
+          "start_frame": 575,
+          "end_frame": 600,
+          "prob": 0.655
+        },
+        {
+          "word": "curators",
+          "start": 20.0,
+          "end": 20.56,
+          "start_frame": 600,
+          "end_frame": 617,
+          "prob": 0.923
+        },
+        {
+          "word": "were",
+          "start": 20.56,
+          "end": 20.7,
+          "start_frame": 617,
+          "end_frame": 621,
+          "prob": 0.994
+        },
+        {
+          "word": "baffled",
+          "start": 20.7,
+          "end": 21.12,
+          "start_frame": 621,
+          "end_frame": 634,
+          "prob": 0.999
+        }
+      ]
+    },
+    {
+      "text": "then in 1990",
+      "start": 21.12,
+      "end": 22.5,
+      "words": [
+        {
+          "word": "then",
+          "start": 21.12,
+          "end": 21.7,
+          "start_frame": 634,
+          "end_frame": 651,
+          "prob": 0.831
+        },
+        {
+          "word": "in",
+          "start": 21.7,
+          "end": 21.8,
+          "start_frame": 651,
+          "end_frame": 655,
+          "prob": 0.836
+        },
+        {
+          "word": "1990",
+          "start": 21.8,
+          "end": 22.5,
+          "start_frame": 654,
+          "end_frame": 675,
+          "prob": 0.959
+        }
+      ]
+    },
+    {
+      "text": "Scientists slid a tiny chip under an electron microscope and froze",
+      "start": 22.5,
+      "end": 26.94,
+      "words": [
+        {
+          "word": "Scientists",
+          "start": 22.5,
+          "end": 23.32,
+          "start_frame": 675,
+          "end_frame": 700,
+          "prob": 0.901
+        },
+        {
+          "word": "slid",
+          "start": 23.32,
+          "end": 23.74,
+          "start_frame": 700,
+          "end_frame": 712,
+          "prob": 0.987
+        },
+        {
+          "word": "a",
+          "start": 23.74,
+          "end": 23.92,
+          "start_frame": 712,
+          "end_frame": 718,
+          "prob": 1.0
+        },
+        {
+          "word": "tiny",
+          "start": 23.92,
+          "end": 24.22,
+          "start_frame": 718,
+          "end_frame": 727,
+          "prob": 0.999
+        },
+        {
+          "word": "chip",
+          "start": 24.22,
+          "end": 24.6,
+          "start_frame": 727,
+          "end_frame": 738,
+          "prob": 0.976
+        },
+        {
+          "word": "under",
+          "start": 24.6,
+          "end": 24.9,
+          "start_frame": 738,
+          "end_frame": 747,
+          "prob": 0.996
+        },
+        {
+          "word": "an",
+          "start": 24.9,
+          "end": 25.02,
+          "start_frame": 747,
+          "end_frame": 751,
+          "prob": 0.998
+        },
+        {
+          "word": "electron",
+          "start": 25.02,
+          "end": 25.38,
+          "start_frame": 751,
+          "end_frame": 761,
+          "prob": 0.992
+        },
+        {
+          "word": "microscope",
+          "start": 25.38,
+          "end": 25.98,
+          "start_frame": 761,
+          "end_frame": 779,
+          "prob": 0.994
+        },
+        {
+          "word": "and",
+          "start": 25.98,
+          "end": 26.54,
+          "start_frame": 779,
+          "end_frame": 796,
+          "prob": 0.983
+        },
+        {
+          "word": "froze",
+          "start": 26.54,
+          "end": 26.94,
+          "start_frame": 796,
+          "end_frame": 808,
+          "prob": 0.99
+        }
+      ]
+    },
+    {
+      "text": "The Romans had infused the glass with real gold and silver ground down to 50 nanometers wide",
+      "start": 26.94,
+      "end": 33.2,
+      "words": [
+        {
+          "word": "The",
+          "start": 26.94,
+          "end": 27.6,
+          "start_frame": 808,
+          "end_frame": 828,
+          "prob": 0.636
+        },
+        {
+          "word": "Romans",
+          "start": 27.6,
+          "end": 27.86,
+          "start_frame": 828,
+          "end_frame": 836,
+          "prob": 0.973
+        },
+        {
+          "word": "had",
+          "start": 27.86,
+          "end": 28.06,
+          "start_frame": 836,
+          "end_frame": 842,
+          "prob": 0.985
+        },
+        {
+          "word": "infused",
+          "start": 28.06,
+          "end": 28.5,
+          "start_frame": 842,
+          "end_frame": 855,
+          "prob": 0.991
+        },
+        {
+          "word": "the",
+          "start": 28.5,
+          "end": 28.7,
+          "start_frame": 855,
+          "end_frame": 861,
+          "prob": 0.781
+        },
+        {
+          "word": "glass",
+          "start": 28.7,
+          "end": 28.98,
+          "start_frame": 861,
+          "end_frame": 869,
+          "prob": 0.993
+        },
+        {
+          "word": "with",
+          "start": 28.98,
+          "end": 29.3,
+          "start_frame": 869,
+          "end_frame": 879,
+          "prob": 0.994
+        },
+        {
+          "word": "real",
+          "start": 29.3,
+          "end": 29.68,
+          "start_frame": 879,
+          "end_frame": 890,
+          "prob": 0.987
+        },
+        {
+          "word": "gold",
+          "start": 29.68,
+          "end": 30.0,
+          "start_frame": 890,
+          "end_frame": 900,
+          "prob": 0.985
+        },
+        {
+          "word": "and",
+          "start": 30.0,
+          "end": 30.18,
+          "start_frame": 900,
+          "end_frame": 905,
+          "prob": 0.991
+        },
+        {
+          "word": "silver",
+          "start": 30.18,
+          "end": 30.68,
+          "start_frame": 905,
+          "end_frame": 920,
+          "prob": 0.998
+        },
+        {
+          "word": "ground",
+          "start": 30.68,
+          "end": 31.36,
+          "start_frame": 920,
+          "end_frame": 941,
+          "prob": 0.417
+        },
+        {
+          "word": "down",
+          "start": 31.36,
+          "end": 31.74,
+          "start_frame": 941,
+          "end_frame": 952,
+          "prob": 0.995
+        },
+        {
+          "word": "to",
+          "start": 31.74,
+          "end": 31.98,
+          "start_frame": 952,
+          "end_frame": 959,
+          "prob": 0.995
+        },
+        {
+          "word": "50",
+          "start": 31.98,
+          "end": 32.36,
+          "start_frame": 959,
+          "end_frame": 971,
+          "prob": 0.906
+        },
+        {
+          "word": "nanometers",
+          "start": 32.36,
+          "end": 32.76,
+          "start_frame": 971,
+          "end_frame": 983,
+          "prob": 0.884
+        },
+        {
+          "word": "wide",
+          "start": 32.76,
+          "end": 33.2,
+          "start_frame": 983,
+          "end_frame": 996,
+          "prob": 0.993
+        }
+      ]
+    },
+    {
+      "text": "That's a thousand times thinner than a human hair bounce light off those particles and you see green",
+      "start": 33.2,
+      "end": 38.9,
+      "words": [
+        {
+          "word": "That's",
+          "start": 33.2,
+          "end": 33.76,
+          "start_frame": 996,
+          "end_frame": 1013,
+          "prob": 0.561
+        },
+        {
+          "word": "a",
+          "start": 33.76,
+          "end": 33.82,
+          "start_frame": 1013,
+          "end_frame": 1017,
+          "prob": 0.954
+        },
+        {
+          "word": "thousand",
+          "start": 33.82,
+          "end": 34.28,
+          "start_frame": 1015,
+          "end_frame": 1028,
+          "prob": 0.996
+        },
+        {
+          "word": "times",
+          "start": 34.28,
+          "end": 34.64,
+          "start_frame": 1028,
+          "end_frame": 1039,
+          "prob": 0.999
+        },
+        {
+          "word": "thinner",
+          "start": 34.64,
+          "end": 35.0,
+          "start_frame": 1039,
+          "end_frame": 1050,
+          "prob": 0.998
+        },
+        {
+          "word": "than",
+          "start": 35.0,
+          "end": 35.26,
+          "start_frame": 1050,
+          "end_frame": 1058,
+          "prob": 0.998
+        },
+        {
+          "word": "a",
+          "start": 35.26,
+          "end": 35.38,
+          "start_frame": 1058,
+          "end_frame": 1062,
+          "prob": 0.993
+        },
+        {
+          "word": "human",
+          "start": 35.38,
+          "end": 35.56,
+          "start_frame": 1061,
+          "end_frame": 1067,
+          "prob": 1.0
+        },
+        {
+          "word": "hair",
+          "start": 35.56,
+          "end": 36.12,
+          "start_frame": 1067,
+          "end_frame": 1084,
+          "prob": 0.992
+        },
+        {
+          "word": "bounce",
+          "start": 36.12,
+          "end": 36.56,
+          "start_frame": 1084,
+          "end_frame": 1097,
+          "prob": 0.663
+        },
+        {
+          "word": "light",
+          "start": 36.56,
+          "end": 36.78,
+          "start_frame": 1097,
+          "end_frame": 1103,
+          "prob": 0.985
+        },
+        {
+          "word": "off",
+          "start": 36.78,
+          "end": 37.0,
+          "start_frame": 1103,
+          "end_frame": 1110,
+          "prob": 0.997
+        },
+        {
+          "word": "those",
+          "start": 37.0,
+          "end": 37.24,
+          "start_frame": 1110,
+          "end_frame": 1117,
+          "prob": 0.995
+        },
+        {
+          "word": "particles",
+          "start": 37.24,
+          "end": 37.62,
+          "start_frame": 1117,
+          "end_frame": 1129,
+          "prob": 0.998
+        },
+        {
+          "word": "and",
+          "start": 37.62,
+          "end": 37.98,
+          "start_frame": 1129,
+          "end_frame": 1139,
+          "prob": 0.861
+        },
+        {
+          "word": "you",
+          "start": 37.98,
+          "end": 38.08,
+          "start_frame": 1139,
+          "end_frame": 1143,
+          "prob": 0.998
+        },
+        {
+          "word": "see",
+          "start": 38.08,
+          "end": 38.4,
+          "start_frame": 1142,
+          "end_frame": 1152,
+          "prob": 0.998
+        },
+        {
+          "word": "green",
+          "start": 38.4,
+          "end": 38.9,
+          "start_frame": 1152,
+          "end_frame": 1167,
+          "prob": 0.991
+        }
+      ]
+    },
+    {
+      "text": "Shine light straight through them and their electrons glow blood red ancient Romans pulled off nanotechnology",
+      "start": 38.9,
+      "end": 46.12,
+      "words": [
+        {
+          "word": "Shine",
+          "start": 38.9,
+          "end": 39.52,
+          "start_frame": 1167,
+          "end_frame": 1186,
+          "prob": 0.233
+        },
+        {
+          "word": "light",
+          "start": 39.52,
+          "end": 39.74,
+          "start_frame": 1186,
+          "end_frame": 1192,
+          "prob": 0.514
+        },
+        {
+          "word": "straight",
+          "start": 39.74,
+          "end": 40.08,
+          "start_frame": 1192,
+          "end_frame": 1202,
+          "prob": 0.997
+        },
+        {
+          "word": "through",
+          "start": 40.08,
+          "end": 40.44,
+          "start_frame": 1202,
+          "end_frame": 1213,
+          "prob": 0.999
+        },
+        {
+          "word": "them",
+          "start": 40.44,
+          "end": 40.76,
+          "start_frame": 1213,
+          "end_frame": 1223,
+          "prob": 0.999
+        },
+        {
+          "word": "and",
+          "start": 40.76,
+          "end": 41.2,
+          "start_frame": 1223,
+          "end_frame": 1236,
+          "prob": 0.94
+        },
+        {
+          "word": "their",
+          "start": 41.2,
+          "end": 41.32,
+          "start_frame": 1236,
+          "end_frame": 1240,
+          "prob": 0.882
+        },
+        {
+          "word": "electrons",
+          "start": 41.32,
+          "end": 41.88,
+          "start_frame": 1240,
+          "end_frame": 1256,
+          "prob": 0.994
+        },
+        {
+          "word": "glow",
+          "start": 41.88,
+          "end": 42.36,
+          "start_frame": 1256,
+          "end_frame": 1271,
+          "prob": 0.966
+        },
+        {
+          "word": "blood",
+          "start": 42.36,
+          "end": 42.82,
+          "start_frame": 1271,
+          "end_frame": 1285,
+          "prob": 0.985
+        },
+        {
+          "word": "red",
+          "start": 42.82,
+          "end": 43.28,
+          "start_frame": 1285,
+          "end_frame": 1298,
+          "prob": 0.636
+        },
+        {
+          "word": "ancient",
+          "start": 43.28,
+          "end": 43.8,
+          "start_frame": 1298,
+          "end_frame": 1314,
+          "prob": 0.948
+        },
+        {
+          "word": "Romans",
+          "start": 43.8,
+          "end": 44.2,
+          "start_frame": 1314,
+          "end_frame": 1326,
+          "prob": 0.935
+        },
+        {
+          "word": "pulled",
+          "start": 44.2,
+          "end": 44.82,
+          "start_frame": 1326,
+          "end_frame": 1345,
+          "prob": 0.997
+        },
+        {
+          "word": "off",
+          "start": 44.82,
+          "end": 45.24,
+          "start_frame": 1345,
+          "end_frame": 1357,
+          "prob": 0.997
+        },
+        {
+          "word": "nanotechnology",
+          "start": 45.24,
+          "end": 46.12,
+          "start_frame": 1357,
+          "end_frame": 1384,
+          "prob": 0.958
+        }
+      ]
+    },
+    {
+      "text": "1600 years before microscopes existed and scientists still argue was it lost genius or the luckiest accident in history",
+      "start": 46.94,
+      "end": 55.16,
+      "words": [
+        {
+          "word": "1600",
+          "start": 46.76,
+          "end": 47.16,
+          "start_frame": 1403,
+          "end_frame": 1415,
+          "prob": 0.883
+        },
+        {
+          "word": "years",
+          "start": 47.16,
+          "end": 47.74,
+          "start_frame": 1415,
+          "end_frame": 1432,
+          "prob": 0.988
+        },
+        {
+          "word": "before",
+          "start": 47.74,
+          "end": 48.42,
+          "start_frame": 1432,
+          "end_frame": 1453,
+          "prob": 0.994
+        },
+        {
+          "word": "microscopes",
+          "start": 48.42,
+          "end": 49.12,
+          "start_frame": 1453,
+          "end_frame": 1474,
+          "prob": 0.928
+        },
+        {
+          "word": "existed",
+          "start": 49.12,
+          "end": 49.58,
+          "start_frame": 1474,
+          "end_frame": 1487,
+          "prob": 0.998
+        },
+        {
+          "word": "and",
+          "start": 49.58,
+          "end": 50.16,
+          "start_frame": 1487,
+          "end_frame": 1505,
+          "prob": 0.971
+        },
+        {
+          "word": "scientists",
+          "start": 50.16,
+          "end": 50.6,
+          "start_frame": 1505,
+          "end_frame": 1518,
+          "prob": 0.465
+        },
+        {
+          "word": "still",
+          "start": 50.6,
+          "end": 51.04,
+          "start_frame": 1518,
+          "end_frame": 1531,
+          "prob": 0.994
+        },
+        {
+          "word": "argue",
+          "start": 51.04,
+          "end": 51.46,
+          "start_frame": 1531,
+          "end_frame": 1544,
+          "prob": 0.991
+        },
+        {
+          "word": "was",
+          "start": 51.46,
+          "end": 52.12,
+          "start_frame": 1544,
+          "end_frame": 1564,
+          "prob": 0.816
+        },
+        {
+          "word": "it",
+          "start": 52.12,
+          "end": 52.24,
+          "start_frame": 1564,
+          "end_frame": 1568,
+          "prob": 0.929
+        },
+        {
+          "word": "lost",
+          "start": 52.24,
+          "end": 52.5,
+          "start_frame": 1567,
+          "end_frame": 1575,
+          "prob": 0.977
+        },
+        {
+          "word": "genius",
+          "start": 52.5,
+          "end": 53.04,
+          "start_frame": 1575,
+          "end_frame": 1591,
+          "prob": 0.963
+        },
+        {
+          "word": "or",
+          "start": 53.04,
+          "end": 53.56,
+          "start_frame": 1591,
+          "end_frame": 1607,
+          "prob": 0.945
+        },
+        {
+          "word": "the",
+          "start": 53.56,
+          "end": 53.7,
+          "start_frame": 1607,
+          "end_frame": 1611,
+          "prob": 0.999
+        },
+        {
+          "word": "luckiest",
+          "start": 53.7,
+          "end": 54.24,
+          "start_frame": 1611,
+          "end_frame": 1627,
+          "prob": 0.997
+        },
+        {
+          "word": "accident",
+          "start": 54.24,
+          "end": 54.68,
+          "start_frame": 1627,
+          "end_frame": 1640,
+          "prob": 0.995
+        },
+        {
+          "word": "in",
+          "start": 54.68,
+          "end": 54.9,
+          "start_frame": 1640,
+          "end_frame": 1647,
+          "prob": 0.998
+        },
+        {
+          "word": "history",
+          "start": 54.9,
+          "end": 55.16,
+          "start_frame": 1647,
+          "end_frame": 1655,
+          "prob": 0.998
+        }
+      ]
+    }
+  ]
+}

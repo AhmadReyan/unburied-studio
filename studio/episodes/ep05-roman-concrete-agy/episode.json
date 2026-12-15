@@ -1,0 +1,72 @@
+{
+  "slug": "ep05-roman-concrete-agy",
+  "title": "The 2,000-Year-Old Concrete That Heals Itself",
+  "producer": "agy",
+  "pipeline": "nano-banana + depth-anything-v2 + normal-mapped-blender-2.5d-relighting + openfilms-procedural-audio + remotion | v3: scripts/build_parallax_v3_ep05.py + prep_v3_stills.py",
+  "status": "posted",
+  "created": "2026-12-11",
+  "voice": "edge:en-US-AndrewMultilingualNeural rate+2% chunks=pause",
+  "music": "Original procedural score + physics SFX (synth_ep05_audio.py)",
+  "music_start_s": 12.0,
+  "duck_db": -7,
+  "music_drop_depth": 0,
+  "stress_words": [
+    "crumbles",
+    "2,000 years",
+    "zero",
+    "sloppy",
+    "secret",
+    "healed",
+    "two weeks",
+    "itself"
+  ],
+  "hours": {
+    "story": 0,
+    "sets": 0,
+    "characters": 0,
+    "animation": 0,
+    "voice": 0,
+    "sound": 0,
+    "review": 0
+  },
+  "posted": {
+    "date": "2026-12-13",
+    "link": "https://www.instagram.com/reel/Dg6Lz7msJZ2/",
+    "file": "out/episode_v3.mp4",
+    "host": "litterbox (24 h temp link); cloudflared quick tunnel returned 429"
+  },
+  "voice_metrics": {
+    "duration_s": 58.374,
+    "total_frames": 1751,
+    "word_count": 130
+  },
+  "version": "v3 (Claude fix pass on the AGY v2 cut: 10 one-take shots with multi-waypoint camera, water flow, visible crack healing, microscope shot, camera-fixed labels, ending returns to the opening seawall, reworked audio bed, corrected caption timing; narration unchanged)",
+  "final": {
+    "file": "out/episode.mp4",
+    "archive": "out/episode_v3.mp4",
+    "previous_archive": "out/episode_v2.mp4",
+    "duration_s": 58.37,
+    "frames": 1751,
+    "bitrate_mbps": 15.74,
+    "lufs": -14.1,
+    "luma_avg": 37.2,
+    "shadow_pct": 19.0,
+    "blown_pct": 0.6,
+    "saturation_avg": 28.9,
+    "beats": 10,
+    "keyframes": 10,
+    "mpdecimate_drops": 7,
+    "renders_dir": "renders_v3",
+    "audio_master": "audio/master_openfilms.wav",
+    "motion_gate": "MOTION_OK: 0 duplicates, 0 cut-stalls, 0 freezes, 0 flicker frames; 7 isolated near-duplicate frames (slow camera, not counted)",
+    "look_note": "luma/shadow/saturation measured before the shot 04 and 08b re-renders"
+  },
+  "v3_fixed_by": "claude",
+  "disclosure_line": "Images AI-generated, animated in 2.5D in Blender, with an AI narrator. (approved by Reyan 2026-12-12 for this depth-parallax episode)",
+  "youtube": {
+    "video_id": "Z7Pa6AeHONw",
+    "url": "https://www.youtube.com/shorts/Z7Pa6AeHONw",
+    "privacy": "private",
+    "posted_at": "2026-12-13T20:44"
+  }
+}

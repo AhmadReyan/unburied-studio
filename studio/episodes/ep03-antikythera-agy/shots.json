@@ -1,0 +1,20 @@
+{
+  "fps": 30,
+  "total_frames": 1780,
+  "shots": [
+    {"id": "01", "set": "SET1", "start_frame": 0,    "end_frame": 162,  "camera": "MS push reef wreck creep (T1 hook: fractured Antikythera relic lifted from sunlit Aegean shipwreck)", "character": "diver", "transition": {"type": "cut", "frames": 0}},
+    {"id": "02", "set": "SET2", "start_frame": 162,  "end_frame": 293,  "camera": "MS storage curators creep (T2 dissolve: two curators scoffing and tossing relic onto crate)", "character": "curator", "transition": {"type": "dissolve", "frames": 5}},
+    {"id": "03", "set": "SET2", "start_frame": 293,  "end_frame": 486,  "camera": "cont MCU push crate relic (continuous travel onto fractured gears peeking from rock)", "character": "", "transition": {"type": "cut", "frames": 0}},
+    {"id": "04", "set": "SET3", "start_frame": 486,  "end_frame": 643,  "camera": "MS push xray lab (T3 dissolve: 1971 physicist slides rock under X-ray and freezes at f614)", "character": "scientist", "transition": {"type": "dissolve", "frames": 5}},
+    {"id": "05", "set": "SET4", "start_frame": 643,  "end_frame": 835,  "camera": "MS orbit living xray (T4 hard cut: bright sapphire Living X-Ray reveals 30 hollow spoked gears)", "character": "", "transition": {"type": "cut", "frames": 0}},
+    {"id": "06", "set": "SET4", "start_frame": 835,  "end_frame": 925,  "camera": "cont MS orbit exploded view (5 mechanical layers slide apart along steel axle)", "character": "", "transition": {"type": "cut", "frames": 0}},
+    {"id": "07", "set": "SET4", "start_frame": 925,  "end_frame": 1047, "camera": "cont MCU solar dial (365-Day Solar Calendar ring highlight + LEMMiNO callout)", "character": "", "transition": {"type": "cut", "frames": 0}},
+    {"id": "08", "set": "SET4", "start_frame": 1047, "end_frame": 1133, "camera": "cont MCU eclipse train (Saros 223-month eclipse gears highlight + callout)", "character": "", "transition": {"type": "cut", "frames": 0}},
+    {"id": "09", "set": "SET4", "start_frame": 1133, "end_frame": 1239, "camera": "cont MCU olympic dial (4-Year Olympic Games spiral dial highlight + callout)", "character": "", "transition": {"type": "cut", "frames": 0}},
+    {"id": "10", "set": "SET4", "start_frame": 1239, "end_frame": 1339, "camera": "cont MCU lunar orbit (epicyclic Moon anomaly gear & silver sphere + callout)", "character": "", "transition": {"type": "cut", "frames": 0}},
+    {"id": "11", "set": "SET5", "start_frame": 1339, "end_frame": 1441, "camera": "MS push rhodes workshop (T5 dissolve: 100 BC sunlit Greek workshop, artisan turning hand-crank)", "character": "roman", "transition": {"type": "dissolve", "frames": 5}},
+    {"id": "12", "set": "SET6", "start_frame": 1441, "end_frame": 1585, "camera": "WS dolly sunlit gallery (T6 dissolve: 1,500-year sunlit museum colonnade timeline)", "character": "", "transition": {"type": "dissolve", "frames": 5}},
+    {"id": "13", "set": "SET7", "start_frame": 1585, "end_frame": 1703, "camera": "MS push athens museum (T7 dissolve: bright Athens Museum showcase with lip-sync narrator)", "character": "narrator", "transition": {"type": "dissolve", "frames": 5}},
+    {"id": "14", "set": "SET7", "start_frame": 1703, "end_frame": 1780, "camera": "cont MCU rhyme loop (continuous push past narrator onto fractured gear relic — rhymes with Frame 1)", "character": "narrator", "transition": {"type": "cut", "frames": 0}}
+  ]
+}

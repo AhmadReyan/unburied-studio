@@ -1,0 +1,58 @@
+{
+  "slug": "ep06-signalman-baboon-claude",
+  "title": "The Baboon Who Ran a Railway Signal Box",
+  "producer": "claude",
+  "status": "posted",
+  "created": "2026-12-12",
+  "voice": "edge:en-US-AndrewMultilingualNeural rate-8% chunks=pause",
+  "music": "Teller of the Tales",
+  "stress_words": [
+    "baboon",
+    "crashing",
+    "inspectors",
+    "hired",
+    "mistake",
+    "nine years"
+  ],
+  "hours": {
+    "story": 0,
+    "sets": 0,
+    "characters": 0,
+    "animation": 0,
+    "voice": 0,
+    "sound": 0,
+    "review": 0
+  },
+  "posted": {
+    "date": "2026-12-15",
+    "link": "https://www.instagram.com/reel/Dg-m6ItRkEy/",
+    "file": "out/episode_v1_ig.mp4 (v1 picture, audio trimmed to 52.21 s so it is not longer than the video)"
+  },
+  "pipeline": "cel-shorts (docs/CEL_SHORTS_FORMAT.md): AI cel stills + pose swaps + build_cel_scene.py + remotion",
+  "caption_style": "cel",
+  "voice_metrics": {
+    "duration_s": 52.271,
+    "total_frames": 1568,
+    "word_count": 150
+  },
+  "music_start_s": 151.55,
+  "duck_db": -7,
+  "final": {
+    "archive": "out/episode_v1.mp4",
+    "duration_s": 52.3,
+    "bitrate_mbps": 13.07,
+    "lufs": -14.0,
+    "peak_dbfs": -2.1,
+    "motion": "MOTION_OK",
+    "music_volume": 0.5,
+    "file": "out/episode.mp4 (same as v1)",
+    "v2_rejected": "out/episode_v2.mp4 (warps motion pass): Reyan judged it 'very bad' on 2026-12-15 and chose v1"
+  },
+  "disclosure_line": "Images AI-generated, animated in 2.5D in Blender, with an AI narrator.",
+  "youtube": {
+    "video_id": "XqNLBQhRj-o",
+    "url": "https://www.youtube.com/shorts/XqNLBQhRj-o",
+    "privacy": "private",
+    "posted_at": "2026-12-15T12:38"
+  }
+}

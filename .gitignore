@@ -1,0 +1,46 @@
+# Secrets & local machine config
+.env
+config.json
+state.json
+ig_session.json
+studio/youtube secrets/
+studio/youtube_token.json
+*.enc
+*secret*.json
+*credentials*.json
+
+# Local heavy environments & models (reused via junctions locally)
+studio/.venv/
+studio/models/
+studio/remotion/node_modules/
+studio/remotion/public/
+studio/assets/music/
+studio/assets/sfx/
+
+# Large regenerable episode media & renders
+studio/episodes/*/out/
+studio/episodes/*/renders/
+studio/episodes/*/renders_*/
+studio/episodes/*/audio/
+studio/episodes/*/review/
+studio/episodes/*/clips/
+studio/episodes/*/keyframes/
+studio/episodes/*/frames/
+studio/episodes/*/characters/
+studio/sets/*.blend
+studio/props/*.blend
+*.blend
+*.blend1
+*.mp4
+*.wav
+*.mp3
+*.ogg
+
+# Python / OS / scratch
+__pycache__/
+*.pyc
+*.pyo
+*.log
+*.tmp
+.DS_Store
+Thumbs.db

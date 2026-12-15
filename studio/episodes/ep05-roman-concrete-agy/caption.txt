@@ -1,0 +1,17 @@
+Modern concrete can crumble in decades. Roman seawalls have survived 2,000 years of ocean waves—and an MIT-led team finally showed why. 🏛️
+
+Rome's Pantheon still holds the world's largest unreinforced concrete dome (about 43 meters wide) with zero steel inside. For decades, scientists dismissed the tiny white lime clasts scattered through Roman walls as sloppy mixing. In January 2023, an MIT-led team reported in Science Advances that those lumps were actually the key: Romans hot-mixed dry quicklime with volcanic ash and water, trapping reactive calcium pockets inside the stone. When a crack opens and water enters, the lime dissolves and recrystallizes as calcium carbonate—in the team's lab tests, cracks healed completely within two weeks. And in Roman harbors, a separate 2017 study (Jackson et al.) found that seawater reacts with the volcanic ash to grow interlocking tobermorite crystals that strengthen the concrete over time.
+
+What ancient technology still beats ours today?
+
+Sources:
+- Seymour, Masic et al., "Hot mixing: Mechanistic insights into the durability of ancient Roman concrete", Science Advances (Jan 2023)
+- MIT News, "Riddle solved: Why was Roman concrete so durable?" (mit.edu)
+- Marie D. Jackson et al., "Phillipsite and Al-tobermorite mineral cements produced through low-temperature water-rock reactions in Roman marine concrete", American Mineralogist (2017), https://doi.org/10.2138/am-2017-5993CCBY
+- Vitruvius, De Architectura, Book II, Chapter 6 (Pozzolana)
+- Encyclopaedia Britannica, "Pantheon, Rome"
+
+Images AI-generated, animated in 2.5D in Blender, with an AI narrator.
+Original score & physics-synthesized SFX created in code.
+
+#history #science #engineering #romanempire #architecture #concrete #didyouknow #truestory

@@ -1,0 +1,2529 @@
+{
+ "fps": 30,
+ "duration": 52.271,
+ "total_frames": 1568,
+ "word_count": 150,
+ "words": [
+  {
+   "word": "A",
+   "start": 0.0,
+   "end": 0.2,
+   "start_frame": 0,
+   "end_frame": 6,
+   "prob": 0.584
+  },
+  {
+   "word": "baboon",
+   "start": 0.2,
+   "end": 0.76,
+   "start_frame": 6,
+   "end_frame": 23,
+   "prob": 0.876
+  },
+  {
+   "word": "is",
+   "start": 0.76,
+   "end": 1.04,
+   "start_frame": 23,
+   "end_frame": 31,
+   "prob": 0.973
+  },
+  {
+   "word": "pulling",
+   "start": 1.04,
+   "end": 1.38,
+   "start_frame": 31,
+   "end_frame": 41,
+   "prob": 0.996
+  },
+  {
+   "word": "the",
+   "start": 1.38,
+   "end": 1.62,
+   "start_frame": 41,
+   "end_frame": 49,
+   "prob": 0.99
+  },
+  {
+   "word": "levers",
+   "start": 1.62,
+   "end": 1.9,
+   "start_frame": 49,
+   "end_frame": 57,
+   "prob": 0.994
+  },
+  {
+   "word": "that",
+   "start": 1.9,
+   "end": 2.22,
+   "start_frame": 57,
+   "end_frame": 67,
+   "prob": 0.983
+  },
+  {
+   "word": "keep",
+   "start": 2.22,
+   "end": 2.48,
+   "start_frame": 67,
+   "end_frame": 74,
+   "prob": 0.966
+  },
+  {
+   "word": "trains",
+   "start": 2.48,
+   "end": 2.9,
+   "start_frame": 74,
+   "end_frame": 87,
+   "prob": 0.982
+  },
+  {
+   "word": "from",
+   "start": 2.9,
+   "end": 3.16,
+   "start_frame": 87,
+   "end_frame": 95,
+   "prob": 0.998
+  },
+  {
+   "word": "crashing,",
+   "start": 3.16,
+   "end": 3.62,
+   "start_frame": 95,
+   "end_frame": 109,
+   "prob": 0.991
+  },
+  {
+   "word": "and",
+   "start": 4.24,
+   "end": 4.3,
+   "start_frame": 127,
+   "end_frame": 131,
+   "prob": 0.979
+  },
+  {
+   "word": "a",
+   "start": 4.3,
+   "end": 4.4,
+   "start_frame": 129,
+   "end_frame": 133,
+   "prob": 0.974
+  },
+  {
+   "word": "passenger",
+   "start": 4.4,
+   "end": 4.82,
+   "start_frame": 132,
+   "end_frame": 145,
+   "prob": 0.994
+  },
+  {
+   "word": "has",
+   "start": 4.82,
+   "end": 5.08,
+   "start_frame": 145,
+   "end_frame": 152,
+   "prob": 0.985
+  },
+  {
+   "word": "just",
+   "start": 5.08,
+   "end": 5.26,
+   "start_frame": 152,
+   "end_frame": 158,
+   "prob": 0.943
+  },
+  {
+   "word": "seen",
+   "start": 5.26,
+   "end": 5.56,
+   "start_frame": 158,
+   "end_frame": 167,
+   "prob": 0.995
+  },
+  {
+   "word": "him",
+   "start": 5.56,
+   "end": 5.74,
+   "start_frame": 167,
+   "end_frame": 172,
+   "prob": 0.972
+  },
+  {
+   "word": "do",
+   "start": 5.74,
+   "end": 5.9,
+   "start_frame": 172,
+   "end_frame": 177,
+   "prob": 0.989
+  },
+  {
+   "word": "it.",
+   "start": 5.9,
+   "end": 6.14,
+   "start_frame": 177,
+   "end_frame": 184,
+   "prob": 0.995
+  },
+  {
+   "word": "South",
+   "start": 6.64,
+   "end": 6.7,
+   "start_frame": 199,
+   "end_frame": 203,
+   "prob": 0.976
+  },
+  {
+   "word": "Africa,",
+   "start": 6.7,
+   "end": 7.22,
+   "start_frame": 201,
+   "end_frame": 217,
+   "prob": 0.986
+  },
+  {
+   "word": "the",
+   "start": 7.44,
+   "end": 7.52,
+   "start_frame": 223,
+   "end_frame": 227,
+   "prob": 0.917
+  },
+  {
+   "word": "1880s,",
+   "start": 7.52,
+   "end": 8.76,
+   "start_frame": 226,
+   "end_frame": 263,
+   "prob": 0.901
+  },
+  {
+   "word": "James",
+   "start": 9.47,
+   "end": 9.73,
+   "start_frame": 284,
+   "end_frame": 292,
+   "prob": 0.99
+  },
+  {
+   "word": "Wide",
+   "start": 9.73,
+   "end": 10.0,
+   "start_frame": 292,
+   "end_frame": 300,
+   "prob": 0.144
+  },
+  {
+   "word": "lost",
+   "start": 10.0,
+   "end": 10.23,
+   "start_frame": 300,
+   "end_frame": 307,
+   "prob": 0.979
+  },
+  {
+   "word": "both",
+   "start": 10.22,
+   "end": 10.56,
+   "start_frame": 307,
+   "end_frame": 317,
+   "prob": 0.998
+  },
+  {
+   "word": "legs",
+   "start": 10.56,
+   "end": 10.92,
+   "start_frame": 317,
+   "end_frame": 328,
+   "prob": 0.997
+  },
+  {
+   "word": "under",
+   "start": 10.92,
+   "end": 11.18,
+   "start_frame": 328,
+   "end_frame": 335,
+   "prob": 0.997
+  },
+  {
+   "word": "a",
+   "start": 11.18,
+   "end": 11.34,
+   "start_frame": 335,
+   "end_frame": 340,
+   "prob": 0.992
+  },
+  {
+   "word": "train.",
+   "start": 11.34,
+   "end": 11.64,
+   "start_frame": 340,
+   "end_frame": 349,
+   "prob": 0.999
+  },
+  {
+   "word": "On",
+   "start": 12.12,
+   "end": 12.3,
+   "start_frame": 364,
+   "end_frame": 369,
+   "prob": 0.996
+  },
+  {
+   "word": "wooden",
+   "start": 12.3,
+   "end": 12.58,
+   "start_frame": 369,
+   "end_frame": 377,
+   "prob": 0.997
+  },
+  {
+   "word": "legs,",
+   "start": 12.58,
+   "end": 13.1,
+   "start_frame": 377,
+   "end_frame": 393,
+   "prob": 0.999
+  },
+  {
+   "word": "he",
+   "start": 13.42,
+   "end": 13.62,
+   "start_frame": 403,
+   "end_frame": 409,
+   "prob": 0.997
+  },
+  {
+   "word": "became",
+   "start": 13.62,
+   "end": 13.9,
+   "start_frame": 409,
+   "end_frame": 417,
+   "prob": 0.995
+  },
+  {
+   "word": "a",
+   "start": 13.9,
+   "end": 14.12,
+   "start_frame": 417,
+   "end_frame": 424,
+   "prob": 0.957
+  },
+  {
+   "word": "signalman.",
+   "start": 14.12,
+   "end": 14.6,
+   "start_frame": 424,
+   "end_frame": 438,
+   "prob": 0.935
+  },
+  {
+   "word": "So",
+   "start": 15.08,
+   "end": 15.18,
+   "start_frame": 452,
+   "end_frame": 456,
+   "prob": 0.977
+  },
+  {
+   "word": "how",
+   "start": 15.18,
+   "end": 15.28,
+   "start_frame": 455,
+   "end_frame": 459,
+   "prob": 0.792
+  },
+  {
+   "word": "does",
+   "start": 15.28,
+   "end": 15.4,
+   "start_frame": 458,
+   "end_frame": 462,
+   "prob": 0.993
+  },
+  {
+   "word": "he",
+   "start": 15.4,
+   "end": 15.52,
+   "start_frame": 462,
+   "end_frame": 466,
+   "prob": 0.998
+  },
+  {
+   "word": "end",
+   "start": 15.52,
+   "end": 15.62,
+   "start_frame": 466,
+   "end_frame": 470,
+   "prob": 0.997
+  },
+  {
+   "word": "up",
+   "start": 15.62,
+   "end": 15.78,
+   "start_frame": 469,
+   "end_frame": 473,
+   "prob": 0.997
+  },
+  {
+   "word": "with",
+   "start": 15.78,
+   "end": 15.9,
+   "start_frame": 473,
+   "end_frame": 477,
+   "prob": 0.996
+  },
+  {
+   "word": "a",
+   "start": 15.9,
+   "end": 16.02,
+   "start_frame": 477,
+   "end_frame": 481,
+   "prob": 0.989
+  },
+  {
+   "word": "baboon",
+   "start": 16.02,
+   "end": 16.46,
+   "start_frame": 481,
+   "end_frame": 494,
+   "prob": 0.989
+  },
+  {
+   "word": "for",
+   "start": 16.46,
+   "end": 16.7,
+   "start_frame": 494,
+   "end_frame": 501,
+   "prob": 0.984
+  },
+  {
+   "word": "a",
+   "start": 16.7,
+   "end": 16.84,
+   "start_frame": 501,
+   "end_frame": 505,
+   "prob": 0.994
+  },
+  {
+   "word": "partner?",
+   "start": 16.84,
+   "end": 17.08,
+   "start_frame": 505,
+   "end_frame": 512,
+   "prob": 0.996
+  },
+  {
+   "word": "At",
+   "start": 17.54,
+   "end": 17.7,
+   "start_frame": 526,
+   "end_frame": 531,
+   "prob": 0.746
+  },
+  {
+   "word": "a",
+   "start": 17.7,
+   "end": 17.8,
+   "start_frame": 531,
+   "end_frame": 535,
+   "prob": 0.992
+  },
+  {
+   "word": "market,",
+   "start": 17.8,
+   "end": 18.08,
+   "start_frame": 534,
+   "end_frame": 542,
+   "prob": 0.994
+  },
+  {
+   "word": "he",
+   "start": 18.62,
+   "end": 18.74,
+   "start_frame": 559,
+   "end_frame": 563,
+   "prob": 0.994
+  },
+  {
+   "word": "saw",
+   "start": 18.74,
+   "end": 18.98,
+   "start_frame": 562,
+   "end_frame": 569,
+   "prob": 0.999
+  },
+  {
+   "word": "a",
+   "start": 18.98,
+   "end": 19.2,
+   "start_frame": 569,
+   "end_frame": 576,
+   "prob": 0.973
+  },
+  {
+   "word": "young",
+   "start": 19.2,
+   "end": 19.36,
+   "start_frame": 576,
+   "end_frame": 581,
+   "prob": 0.999
+  },
+  {
+   "word": "baboon",
+   "start": 19.36,
+   "end": 20.1,
+   "start_frame": 581,
+   "end_frame": 603,
+   "prob": 0.998
+  },
+  {
+   "word": "driving",
+   "start": 20.1,
+   "end": 20.66,
+   "start_frame": 603,
+   "end_frame": 620,
+   "prob": 0.976
+  },
+  {
+   "word": "an",
+   "start": 20.66,
+   "end": 21.02,
+   "start_frame": 620,
+   "end_frame": 631,
+   "prob": 0.981
+  },
+  {
+   "word": "ox",
+   "start": 21.02,
+   "end": 21.18,
+   "start_frame": 631,
+   "end_frame": 635,
+   "prob": 0.932
+  },
+  {
+   "word": "wagon.",
+   "start": 21.18,
+   "end": 21.6,
+   "start_frame": 635,
+   "end_frame": 648,
+   "prob": 0.823
+  },
+  {
+   "word": "He",
+   "start": 22.14,
+   "end": 22.28,
+   "start_frame": 664,
+   "end_frame": 668,
+   "prob": 0.995
+  },
+  {
+   "word": "bought",
+   "start": 22.28,
+   "end": 22.48,
+   "start_frame": 668,
+   "end_frame": 674,
+   "prob": 0.992
+  },
+  {
+   "word": "him",
+   "start": 22.48,
+   "end": 22.74,
+   "start_frame": 674,
+   "end_frame": 682,
+   "prob": 0.995
+  },
+  {
+   "word": "and",
+   "start": 22.74,
+   "end": 23.1,
+   "start_frame": 682,
+   "end_frame": 693,
+   "prob": 0.783
+  },
+  {
+   "word": "named",
+   "start": 23.1,
+   "end": 23.28,
+   "start_frame": 693,
+   "end_frame": 698,
+   "prob": 0.997
+  },
+  {
+   "word": "him",
+   "start": 23.28,
+   "end": 23.54,
+   "start_frame": 698,
+   "end_frame": 706,
+   "prob": 0.997
+  },
+  {
+   "word": "Jack.",
+   "start": 23.54,
+   "end": 23.8,
+   "start_frame": 706,
+   "end_frame": 714,
+   "prob": 0.903
+  },
+  {
+   "word": "Jack",
+   "start": 24.42,
+   "end": 24.74,
+   "start_frame": 733,
+   "end_frame": 742,
+   "prob": 0.996
+  },
+  {
+   "word": "learned",
+   "start": 24.74,
+   "end": 25.02,
+   "start_frame": 742,
+   "end_frame": 751,
+   "prob": 0.993
+  },
+  {
+   "word": "to",
+   "start": 25.02,
+   "end": 25.26,
+   "start_frame": 751,
+   "end_frame": 758,
+   "prob": 0.999
+  },
+  {
+   "word": "push",
+   "start": 25.26,
+   "end": 25.52,
+   "start_frame": 758,
+   "end_frame": 766,
+   "prob": 0.998
+  },
+  {
+   "word": "James",
+   "start": 25.52,
+   "end": 25.88,
+   "start_frame": 766,
+   "end_frame": 776,
+   "prob": 0.999
+  },
+  {
+   "word": "to",
+   "start": 25.88,
+   "end": 26.14,
+   "start_frame": 776,
+   "end_frame": 784,
+   "prob": 0.998
+  },
+  {
+   "word": "work",
+   "start": 26.14,
+   "end": 26.44,
+   "start_frame": 784,
+   "end_frame": 793,
+   "prob": 0.998
+  },
+  {
+   "word": "on",
+   "start": 26.44,
+   "end": 26.82,
+   "start_frame": 793,
+   "end_frame": 805,
+   "prob": 0.987
+  },
+  {
+   "word": "a",
+   "start": 26.82,
+   "end": 26.94,
+   "start_frame": 805,
+   "end_frame": 809,
+   "prob": 0.996
+  },
+  {
+   "word": "little",
+   "start": 26.94,
+   "end": 27.1,
+   "start_frame": 808,
+   "end_frame": 813,
+   "prob": 0.997
+  },
+  {
+   "word": "trolley.",
+   "start": 27.1,
+   "end": 27.44,
+   "start_frame": 813,
+   "end_frame": 823,
+   "prob": 0.993
+  },
+  {
+   "word": "Then",
+   "start": 27.89,
+   "end": 28.14,
+   "start_frame": 837,
+   "end_frame": 844,
+   "prob": 0.774
+  },
+  {
+   "word": "he",
+   "start": 28.14,
+   "end": 28.26,
+   "start_frame": 844,
+   "end_frame": 848,
+   "prob": 0.978
+  },
+  {
+   "word": "learned",
+   "start": 28.26,
+   "end": 28.48,
+   "start_frame": 848,
+   "end_frame": 854,
+   "prob": 0.983
+  },
+  {
+   "word": "the",
+   "start": 28.48,
+   "end": 28.7,
+   "start_frame": 854,
+   "end_frame": 861,
+   "prob": 0.983
+  },
+  {
+   "word": "levers,",
+   "start": 28.7,
+   "end": 29.08,
+   "start_frame": 861,
+   "end_frame": 872,
+   "prob": 0.976
+  },
+  {
+   "word": "one",
+   "start": 29.84,
+   "end": 30.12,
+   "start_frame": 895,
+   "end_frame": 904,
+   "prob": 0.971
+  },
+  {
+   "word": "for",
+   "start": 30.12,
+   "end": 30.42,
+   "start_frame": 904,
+   "end_frame": 913,
+   "prob": 0.992
+  },
+  {
+   "word": "each",
+   "start": 30.42,
+   "end": 30.76,
+   "start_frame": 913,
+   "end_frame": 923,
+   "prob": 0.996
+  },
+  {
+   "word": "train",
+   "start": 30.76,
+   "end": 31.12,
+   "start_frame": 923,
+   "end_frame": 934,
+   "prob": 0.995
+  },
+  {
+   "word": "whistle.",
+   "start": 31.12,
+   "end": 31.48,
+   "start_frame": 934,
+   "end_frame": 944,
+   "prob": 0.977
+  },
+  {
+   "word": "When",
+   "start": 31.94,
+   "end": 32.04,
+   "start_frame": 958,
+   "end_frame": 962,
+   "prob": 0.983
+  },
+  {
+   "word": "the",
+   "start": 32.04,
+   "end": 32.18,
+   "start_frame": 961,
+   "end_frame": 965,
+   "prob": 0.984
+  },
+  {
+   "word": "passenger",
+   "start": 32.18,
+   "end": 32.66,
+   "start_frame": 965,
+   "end_frame": 980,
+   "prob": 0.988
+  },
+  {
+   "word": "complained,",
+   "start": 32.66,
+   "end": 33.32,
+   "start_frame": 980,
+   "end_frame": 1000,
+   "prob": 0.996
+  },
+  {
+   "word": "the",
+   "start": 34.02,
+   "end": 34.08,
+   "start_frame": 1021,
+   "end_frame": 1025,
+   "prob": 0.966
+  },
+  {
+   "word": "railway",
+   "start": 34.08,
+   "end": 34.46,
+   "start_frame": 1022,
+   "end_frame": 1034,
+   "prob": 0.562
+  },
+  {
+   "word": "sent",
+   "start": 34.46,
+   "end": 34.98,
+   "start_frame": 1034,
+   "end_frame": 1049,
+   "prob": 0.968
+  },
+  {
+   "word": "inspectors.",
+   "start": 34.98,
+   "end": 35.68,
+   "start_frame": 1049,
+   "end_frame": 1070,
+   "prob": 0.981
+  },
+  {
+   "word": "They",
+   "start": 36.42,
+   "end": 36.58,
+   "start_frame": 1093,
+   "end_frame": 1097,
+   "prob": 0.985
+  },
+  {
+   "word": "tested",
+   "start": 36.58,
+   "end": 36.94,
+   "start_frame": 1097,
+   "end_frame": 1108,
+   "prob": 0.984
+  },
+  {
+   "word": "Jack.",
+   "start": 36.94,
+   "end": 37.3,
+   "start_frame": 1108,
+   "end_frame": 1119,
+   "prob": 0.973
+  },
+  {
+   "word": "He",
+   "start": 37.88,
+   "end": 38.0,
+   "start_frame": 1136,
+   "end_frame": 1140,
+   "prob": 0.992
+  },
+  {
+   "word": "passed",
+   "start": 38.0,
+   "end": 38.28,
+   "start_frame": 1140,
+   "end_frame": 1148,
+   "prob": 0.997
+  },
+  {
+   "word": "every",
+   "start": 38.28,
+   "end": 38.62,
+   "start_frame": 1148,
+   "end_frame": 1159,
+   "prob": 0.989
+  },
+  {
+   "word": "time.",
+   "start": 38.62,
+   "end": 38.92,
+   "start_frame": 1159,
+   "end_frame": 1168,
+   "prob": 0.969
+  },
+  {
+   "word": "So",
+   "start": 39.42,
+   "end": 39.6,
+   "start_frame": 1183,
+   "end_frame": 1188,
+   "prob": 0.967
+  },
+  {
+   "word": "they",
+   "start": 39.6,
+   "end": 39.74,
+   "start_frame": 1188,
+   "end_frame": 1192,
+   "prob": 0.892
+  },
+  {
+   "word": "hired",
+   "start": 39.74,
+   "end": 40.0,
+   "start_frame": 1192,
+   "end_frame": 1200,
+   "prob": 0.998
+  },
+  {
+   "word": "him.",
+   "start": 40.0,
+   "end": 40.24,
+   "start_frame": 1200,
+   "end_frame": 1207,
+   "prob": 0.998
+  },
+  {
+   "word": "They",
+   "start": 40.72,
+   "end": 40.82,
+   "start_frame": 1222,
+   "end_frame": 1226,
+   "prob": 0.989
+  },
+  {
+   "word": "say",
+   "start": 40.82,
+   "end": 41.02,
+   "start_frame": 1225,
+   "end_frame": 1231,
+   "prob": 0.898
+  },
+  {
+   "word": "his",
+   "start": 41.02,
+   "end": 41.14,
+   "start_frame": 1231,
+   "end_frame": 1235,
+   "prob": 0.987
+  },
+  {
+   "word": "pay",
+   "start": 41.14,
+   "end": 41.32,
+   "start_frame": 1234,
+   "end_frame": 1240,
+   "prob": 0.997
+  },
+  {
+   "word": "was",
+   "start": 41.32,
+   "end": 41.5,
+   "start_frame": 1240,
+   "end_frame": 1245,
+   "prob": 0.995
+  },
+  {
+   "word": "20",
+   "start": 41.5,
+   "end": 41.84,
+   "start_frame": 1245,
+   "end_frame": 1255,
+   "prob": 0.582
+  },
+  {
+   "word": "cents",
+   "start": 41.84,
+   "end": 42.06,
+   "start_frame": 1255,
+   "end_frame": 1262,
+   "prob": 0.962
+  },
+  {
+   "word": "a",
+   "start": 42.06,
+   "end": 42.24,
+   "start_frame": 1262,
+   "end_frame": 1267,
+   "prob": 0.988
+  },
+  {
+   "word": "day",
+   "start": 42.24,
+   "end": 42.5,
+   "start_frame": 1267,
+   "end_frame": 1275,
+   "prob": 0.999
+  },
+  {
+   "word": "and",
+   "start": 42.5,
+   "end": 43.0,
+   "start_frame": 1275,
+   "end_frame": 1290,
+   "prob": 0.833
+  },
+  {
+   "word": "half",
+   "start": 43.0,
+   "end": 43.36,
+   "start_frame": 1290,
+   "end_frame": 1301,
+   "prob": 0.887
+  },
+  {
+   "word": "a",
+   "start": 43.36,
+   "end": 43.58,
+   "start_frame": 1301,
+   "end_frame": 1307,
+   "prob": 0.992
+  },
+  {
+   "word": "bottle",
+   "start": 43.58,
+   "end": 43.8,
+   "start_frame": 1307,
+   "end_frame": 1314,
+   "prob": 0.994
+  },
+  {
+   "word": "of",
+   "start": 43.8,
+   "end": 44.02,
+   "start_frame": 1314,
+   "end_frame": 1321,
+   "prob": 0.992
+  },
+  {
+   "word": "beer",
+   "start": 44.02,
+   "end": 44.2,
+   "start_frame": 1321,
+   "end_frame": 1326,
+   "prob": 0.999
+  },
+  {
+   "word": "a",
+   "start": 44.2,
+   "end": 44.36,
+   "start_frame": 1326,
+   "end_frame": 1331,
+   "prob": 0.989
+  },
+  {
+   "word": "week.",
+   "start": 44.36,
+   "end": 44.58,
+   "start_frame": 1331,
+   "end_frame": 1337,
+   "prob": 0.999
+  },
+  {
+   "word": "It",
+   "start": 45.06,
+   "end": 45.16,
+   "start_frame": 1352,
+   "end_frame": 1356,
+   "prob": 0.989
+  },
+  {
+   "word": "is",
+   "start": 45.16,
+   "end": 45.26,
+   "start_frame": 1355,
+   "end_frame": 1359,
+   "prob": 0.971
+  },
+  {
+   "word": "said",
+   "start": 45.26,
+   "end": 45.46,
+   "start_frame": 1358,
+   "end_frame": 1364,
+   "prob": 0.999
+  },
+  {
+   "word": "he",
+   "start": 45.46,
+   "end": 45.6,
+   "start_frame": 1364,
+   "end_frame": 1368,
+   "prob": 0.963
+  },
+  {
+   "word": "never",
+   "start": 45.6,
+   "end": 45.94,
+   "start_frame": 1368,
+   "end_frame": 1378,
+   "prob": 0.992
+  },
+  {
+   "word": "made",
+   "start": 45.94,
+   "end": 46.18,
+   "start_frame": 1378,
+   "end_frame": 1385,
+   "prob": 0.998
+  },
+  {
+   "word": "a",
+   "start": 46.18,
+   "end": 46.38,
+   "start_frame": 1385,
+   "end_frame": 1391,
+   "prob": 0.997
+  },
+  {
+   "word": "single",
+   "start": 46.38,
+   "end": 46.62,
+   "start_frame": 1391,
+   "end_frame": 1399,
+   "prob": 0.998
+  },
+  {
+   "word": "mistake.",
+   "start": 46.62,
+   "end": 47.06,
+   "start_frame": 1399,
+   "end_frame": 1412,
+   "prob": 0.999
+  },
+  {
+   "word": "Nobody",
+   "start": 47.68,
+   "end": 47.86,
+   "start_frame": 1430,
+   "end_frame": 1436,
+   "prob": 0.985
+  },
+  {
+   "word": "believed",
+   "start": 47.86,
+   "end": 48.32,
+   "start_frame": 1436,
+   "end_frame": 1450,
+   "prob": 0.991
+  },
+  {
+   "word": "a",
+   "start": 48.32,
+   "end": 48.54,
+   "start_frame": 1450,
+   "end_frame": 1456,
+   "prob": 0.897
+  },
+  {
+   "word": "baboon",
+   "start": 48.54,
+   "end": 48.96,
+   "start_frame": 1456,
+   "end_frame": 1469,
+   "prob": 0.929
+  },
+  {
+   "word": "could",
+   "start": 48.96,
+   "end": 49.2,
+   "start_frame": 1469,
+   "end_frame": 1476,
+   "prob": 0.993
+  },
+  {
+   "word": "do",
+   "start": 49.2,
+   "end": 49.36,
+   "start_frame": 1476,
+   "end_frame": 1481,
+   "prob": 0.997
+  },
+  {
+   "word": "the",
+   "start": 49.36,
+   "end": 49.48,
+   "start_frame": 1481,
+   "end_frame": 1485,
+   "prob": 0.994
+  },
+  {
+   "word": "job.",
+   "start": 49.48,
+   "end": 49.8,
+   "start_frame": 1484,
+   "end_frame": 1494,
+   "prob": 0.999
+  },
+  {
+   "word": "Jack",
+   "start": 50.53,
+   "end": 50.7,
+   "start_frame": 1516,
+   "end_frame": 1521,
+   "prob": 0.996
+  },
+  {
+   "word": "did",
+   "start": 50.7,
+   "end": 50.8,
+   "start_frame": 1521,
+   "end_frame": 1524,
+   "prob": 0.995
+  },
+  {
+   "word": "it",
+   "start": 50.8,
+   "end": 50.9,
+   "start_frame": 1524,
+   "end_frame": 1527,
+   "prob": 0.994
+  },
+  {
+   "word": "for",
+   "start": 50.86,
+   "end": 51.04,
+   "start_frame": 1526,
+   "end_frame": 1531,
+   "prob": 0.997
+  },
+  {
+   "word": "nine",
+   "start": 51.03,
+   "end": 51.33,
+   "start_frame": 1531,
+   "end_frame": 1540,
+   "prob": 0.387
+  },
+  {
+   "word": "years.",
+   "start": 51.34,
+   "end": 51.64,
+   "start_frame": 1540,
+   "end_frame": 1549,
+   "prob": 0.997
+  }
+ ],
+ "segments": [
+  {
+   "text": "A baboon is pulling the levers that keep trains from crashing, and a passenger has just seen",
+   "start": 0.0,
+   "end": 5.56,
+   "words": [
+    {
+     "word": "A",
+     "start": 0.0,
+     "end": 0.2,
+     "start_frame": 0,
+     "end_frame": 6,
+     "prob": 0.584
+    },
+    {
+     "word": "baboon",
+     "start": 0.2,
+     "end": 0.76,
+     "start_frame": 6,
+     "end_frame": 23,
+     "prob": 0.876
+    },
+    {
+     "word": "is",
+     "start": 0.76,
+     "end": 1.04,
+     "start_frame": 23,
+     "end_frame": 31,
+     "prob": 0.973
+    },
+    {
+     "word": "pulling",
+     "start": 1.04,
+     "end": 1.38,
+     "start_frame": 31,
+     "end_frame": 41,
+     "prob": 0.996
+    },
+    {
+     "word": "the",
+     "start": 1.38,
+     "end": 1.62,
+     "start_frame": 41,
+     "end_frame": 49,
+     "prob": 0.99
+    },
+    {
+     "word": "levers",
+     "start": 1.62,
+     "end": 1.9,
+     "start_frame": 49,
+     "end_frame": 57,
+     "prob": 0.994
+    },
+    {
+     "word": "that",
+     "start": 1.9,
+     "end": 2.22,
+     "start_frame": 57,
+     "end_frame": 67,
+     "prob": 0.983
+    },
+    {
+     "word": "keep",
+     "start": 2.22,
+     "end": 2.48,
+     "start_frame": 67,
+     "end_frame": 74,
+     "prob": 0.966
+    },
+    {
+     "word": "trains",
+     "start": 2.48,
+     "end": 2.9,
+     "start_frame": 74,
+     "end_frame": 87,
+     "prob": 0.982
+    },
+    {
+     "word": "from",
+     "start": 2.9,
+     "end": 3.16,
+     "start_frame": 87,
+     "end_frame": 95,
+     "prob": 0.998
+    },
+    {
+     "word": "crashing,",
+     "start": 3.16,
+     "end": 3.62,
+     "start_frame": 95,
+     "end_frame": 109,
+     "prob": 0.991
+    },
+    {
+     "word": "and",
+     "start": 4.24,
+     "end": 4.3,
+     "start_frame": 127,
+     "end_frame": 131,
+     "prob": 0.979
+    },
+    {
+     "word": "a",
+     "start": 4.3,
+     "end": 4.4,
+     "start_frame": 129,
+     "end_frame": 133,
+     "prob": 0.974
+    },
+    {
+     "word": "passenger",
+     "start": 4.4,
+     "end": 4.82,
+     "start_frame": 132,
+     "end_frame": 145,
+     "prob": 0.994
+    },
+    {
+     "word": "has",
+     "start": 4.82,
+     "end": 5.08,
+     "start_frame": 145,
+     "end_frame": 152,
+     "prob": 0.985
+    },
+    {
+     "word": "just",
+     "start": 5.08,
+     "end": 5.26,
+     "start_frame": 152,
+     "end_frame": 158,
+     "prob": 0.943
+    },
+    {
+     "word": "seen",
+     "start": 5.26,
+     "end": 5.56,
+     "start_frame": 158,
+     "end_frame": 167,
+     "prob": 0.995
+    }
+   ]
+  },
+  {
+   "text": "him do it.",
+   "start": 5.56,
+   "end": 6.14,
+   "words": [
+    {
+     "word": "him",
+     "start": 5.56,
+     "end": 5.74,
+     "start_frame": 167,
+     "end_frame": 172,
+     "prob": 0.972
+    },
+    {
+     "word": "do",
+     "start": 5.74,
+     "end": 5.9,
+     "start_frame": 172,
+     "end_frame": 177,
+     "prob": 0.989
+    },
+    {
+     "word": "it.",
+     "start": 5.9,
+     "end": 6.14,
+     "start_frame": 177,
+     "end_frame": 184,
+     "prob": 0.995
+    }
+   ]
+  },
+  {
+   "text": "South Africa, the 1880s, James Wide lost both legs under a train.",
+   "start": 6.64,
+   "end": 11.64,
+   "words": [
+    {
+     "word": "South",
+     "start": 6.64,
+     "end": 6.7,
+     "start_frame": 199,
+     "end_frame": 203,
+     "prob": 0.976
+    },
+    {
+     "word": "Africa,",
+     "start": 6.7,
+     "end": 7.22,
+     "start_frame": 201,
+     "end_frame": 217,
+     "prob": 0.986
+    },
+    {
+     "word": "the",
+     "start": 7.44,
+     "end": 7.52,
+     "start_frame": 223,
+     "end_frame": 227,
+     "prob": 0.917
+    },
+    {
+     "word": "1880s,",
+     "start": 7.52,
+     "end": 8.76,
+     "start_frame": 226,
+     "end_frame": 263,
+     "prob": 0.901
+    },
+    {
+     "word": "James",
+     "start": 9.46,
+     "end": 9.46,
+     "start_frame": 284,
+     "end_frame": 288,
+     "prob": 0.99
+    },
+    {
+     "word": "Wide",
+     "start": 9.46,
+     "end": 9.72,
+     "start_frame": 284,
+     "end_frame": 292,
+     "prob": 0.144
+    },
+    {
+     "word": "lost",
+     "start": 9.72,
+     "end": 10.22,
+     "start_frame": 292,
+     "end_frame": 307,
+     "prob": 0.979
+    },
+    {
+     "word": "both",
+     "start": 10.22,
+     "end": 10.56,
+     "start_frame": 307,
+     "end_frame": 317,
+     "prob": 0.998
+    },
+    {
+     "word": "legs",
+     "start": 10.56,
+     "end": 10.92,
+     "start_frame": 317,
+     "end_frame": 328,
+     "prob": 0.997
+    },
+    {
+     "word": "under",
+     "start": 10.92,
+     "end": 11.18,
+     "start_frame": 328,
+     "end_frame": 335,
+     "prob": 0.997
+    },
+    {
+     "word": "a",
+     "start": 11.18,
+     "end": 11.34,
+     "start_frame": 335,
+     "end_frame": 340,
+     "prob": 0.992
+    },
+    {
+     "word": "train.",
+     "start": 11.34,
+     "end": 11.64,
+     "start_frame": 340,
+     "end_frame": 349,
+     "prob": 0.999
+    }
+   ]
+  },
+  {
+   "text": "On wooden legs, he became a signalman.",
+   "start": 12.12,
+   "end": 14.6,
+   "words": [
+    {
+     "word": "On",
+     "start": 12.12,
+     "end": 12.3,
+     "start_frame": 364,
+     "end_frame": 369,
+     "prob": 0.996
+    },
+    {
+     "word": "wooden",
+     "start": 12.3,
+     "end": 12.58,
+     "start_frame": 369,
+     "end_frame": 377,
+     "prob": 0.997
+    },
+    {
+     "word": "legs,",
+     "start": 12.58,
+     "end": 13.1,
+     "start_frame": 377,
+     "end_frame": 393,
+     "prob": 0.999
+    },
+    {
+     "word": "he",
+     "start": 13.42,
+     "end": 13.62,
+     "start_frame": 403,
+     "end_frame": 409,
+     "prob": 0.997
+    },
+    {
+     "word": "became",
+     "start": 13.62,
+     "end": 13.9,
+     "start_frame": 409,
+     "end_frame": 417,
+     "prob": 0.995
+    },
+    {
+     "word": "a",
+     "start": 13.9,
+     "end": 14.12,
+     "start_frame": 417,
+     "end_frame": 424,
+     "prob": 0.957
+    },
+    {
+     "word": "signalman.",
+     "start": 14.12,
+     "end": 14.6,
+     "start_frame": 424,
+     "end_frame": 438,
+     "prob": 0.935
+    }
+   ]
+  },
+  {
+   "text": "So how does he end up with a baboon for a partner?",
+   "start": 15.08,
+   "end": 17.08,
+   "words": [
+    {
+     "word": "So",
+     "start": 15.08,
+     "end": 15.18,
+     "start_frame": 452,
+     "end_frame": 456,
+     "prob": 0.977
+    },
+    {
+     "word": "how",
+     "start": 15.18,
+     "end": 15.28,
+     "start_frame": 455,
+     "end_frame": 459,
+     "prob": 0.792
+    },
+    {
+     "word": "does",
+     "start": 15.28,
+     "end": 15.4,
+     "start_frame": 458,
+     "end_frame": 462,
+     "prob": 0.993
+    },
+    {
+     "word": "he",
+     "start": 15.4,
+     "end": 15.52,
+     "start_frame": 462,
+     "end_frame": 466,
+     "prob": 0.998
+    },
+    {
+     "word": "end",
+     "start": 15.52,
+     "end": 15.62,
+     "start_frame": 466,
+     "end_frame": 470,
+     "prob": 0.997
+    },
+    {
+     "word": "up",
+     "start": 15.62,
+     "end": 15.78,
+     "start_frame": 469,
+     "end_frame": 473,
+     "prob": 0.997
+    },
+    {
+     "word": "with",
+     "start": 15.78,
+     "end": 15.9,
+     "start_frame": 473,
+     "end_frame": 477,
+     "prob": 0.996
+    },
+    {
+     "word": "a",
+     "start": 15.9,
+     "end": 16.02,
+     "start_frame": 477,
+     "end_frame": 481,
+     "prob": 0.989
+    },
+    {
+     "word": "baboon",
+     "start": 16.02,
+     "end": 16.46,
+     "start_frame": 481,
+     "end_frame": 494,
+     "prob": 0.989
+    },
+    {
+     "word": "for",
+     "start": 16.46,
+     "end": 16.7,
+     "start_frame": 494,
+     "end_frame": 501,
+     "prob": 0.984
+    },
+    {
+     "word": "a",
+     "start": 16.7,
+     "end": 16.84,
+     "start_frame": 501,
+     "end_frame": 505,
+     "prob": 0.994
+    },
+    {
+     "word": "partner?",
+     "start": 16.84,
+     "end": 17.08,
+     "start_frame": 505,
+     "end_frame": 512,
+     "prob": 0.996
+    }
+   ]
+  },
+  {
+   "text": "At a market, he saw a young baboon driving an ox wagon.",
+   "start": 17.54,
+   "end": 21.6,
+   "words": [
+    {
+     "word": "At",
+     "start": 17.54,
+     "end": 17.7,
+     "start_frame": 526,
+     "end_frame": 531,
+     "prob": 0.746
+    },
+    {
+     "word": "a",
+     "start": 17.7,
+     "end": 17.8,
+     "start_frame": 531,
+     "end_frame": 535,
+     "prob": 0.992
+    },
+    {
+     "word": "market,",
+     "start": 17.8,
+     "end": 18.08,
+     "start_frame": 534,
+     "end_frame": 542,
+     "prob": 0.994
+    },
+    {
+     "word": "he",
+     "start": 18.62,
+     "end": 18.74,
+     "start_frame": 559,
+     "end_frame": 563,
+     "prob": 0.994
+    },
+    {
+     "word": "saw",
+     "start": 18.74,
+     "end": 18.98,
+     "start_frame": 562,
+     "end_frame": 569,
+     "prob": 0.999
+    },
+    {
+     "word": "a",
+     "start": 18.98,
+     "end": 19.2,
+     "start_frame": 569,
+     "end_frame": 576,
+     "prob": 0.973
+    },
+    {
+     "word": "young",
+     "start": 19.2,
+     "end": 19.36,
+     "start_frame": 576,
+     "end_frame": 581,
+     "prob": 0.999
+    },
+    {
+     "word": "baboon",
+     "start": 19.36,
+     "end": 20.1,
+     "start_frame": 581,
+     "end_frame": 603,
+     "prob": 0.998
+    },
+    {
+     "word": "driving",
+     "start": 20.1,
+     "end": 20.66,
+     "start_frame": 603,
+     "end_frame": 620,
+     "prob": 0.976
+    },
+    {
+     "word": "an",
+     "start": 20.66,
+     "end": 21.02,
+     "start_frame": 620,
+     "end_frame": 631,
+     "prob": 0.981
+    },
+    {
+     "word": "ox",
+     "start": 21.02,
+     "end": 21.18,
+     "start_frame": 631,
+     "end_frame": 635,
+     "prob": 0.932
+    },
+    {
+     "word": "wagon.",
+     "start": 21.18,
+     "end": 21.6,
+     "start_frame": 635,
+     "end_frame": 648,
+     "prob": 0.823
+    }
+   ]
+  },
+  {
+   "text": "He bought him and named him Jack.",
+   "start": 22.14,
+   "end": 23.8,
+   "words": [
+    {
+     "word": "He",
+     "start": 22.14,
+     "end": 22.28,
+     "start_frame": 664,
+     "end_frame": 668,
+     "prob": 0.995
+    },
+    {
+     "word": "bought",
+     "start": 22.28,
+     "end": 22.48,
+     "start_frame": 668,
+     "end_frame": 674,
+     "prob": 0.992
+    },
+    {
+     "word": "him",
+     "start": 22.48,
+     "end": 22.74,
+     "start_frame": 674,
+     "end_frame": 682,
+     "prob": 0.995
+    },
+    {
+     "word": "and",
+     "start": 22.74,
+     "end": 23.1,
+     "start_frame": 682,
+     "end_frame": 693,
+     "prob": 0.783
+    },
+    {
+     "word": "named",
+     "start": 23.1,
+     "end": 23.28,
+     "start_frame": 693,
+     "end_frame": 698,
+     "prob": 0.997
+    },
+    {
+     "word": "him",
+     "start": 23.28,
+     "end": 23.54,
+     "start_frame": 698,
+     "end_frame": 706,
+     "prob": 0.997
+    },
+    {
+     "word": "Jack.",
+     "start": 23.54,
+     "end": 23.8,
+     "start_frame": 706,
+     "end_frame": 714,
+     "prob": 0.903
+    }
+   ]
+  },
+  {
+   "text": "Jack learned to push James to work on a little trolley.",
+   "start": 24.42,
+   "end": 27.44,
+   "words": [
+    {
+     "word": "Jack",
+     "start": 24.42,
+     "end": 24.74,
+     "start_frame": 733,
+     "end_frame": 742,
+     "prob": 0.996
+    },
+    {
+     "word": "learned",
+     "start": 24.74,
+     "end": 25.02,
+     "start_frame": 742,
+     "end_frame": 751,
+     "prob": 0.993
+    },
+    {
+     "word": "to",
+     "start": 25.02,
+     "end": 25.26,
+     "start_frame": 751,
+     "end_frame": 758,
+     "prob": 0.999
+    },
+    {
+     "word": "push",
+     "start": 25.26,
+     "end": 25.52,
+     "start_frame": 758,
+     "end_frame": 766,
+     "prob": 0.998
+    },
+    {
+     "word": "James",
+     "start": 25.52,
+     "end": 25.88,
+     "start_frame": 766,
+     "end_frame": 776,
+     "prob": 0.999
+    },
+    {
+     "word": "to",
+     "start": 25.88,
+     "end": 26.14,
+     "start_frame": 776,
+     "end_frame": 784,
+     "prob": 0.998
+    },
+    {
+     "word": "work",
+     "start": 26.14,
+     "end": 26.44,
+     "start_frame": 784,
+     "end_frame": 793,
+     "prob": 0.998
+    },
+    {
+     "word": "on",
+     "start": 26.44,
+     "end": 26.82,
+     "start_frame": 793,
+     "end_frame": 805,
+     "prob": 0.987
+    },
+    {
+     "word": "a",
+     "start": 26.82,
+     "end": 26.94,
+     "start_frame": 805,
+     "end_frame": 809,
+     "prob": 0.996
+    },
+    {
+     "word": "little",
+     "start": 26.94,
+     "end": 27.1,
+     "start_frame": 808,
+     "end_frame": 813,
+     "prob": 0.997
+    },
+    {
+     "word": "trolley.",
+     "start": 27.1,
+     "end": 27.44,
+     "start_frame": 813,
+     "end_frame": 823,
+     "prob": 0.993
+    }
+   ]
+  },
+  {
+   "text": "Then he learned the levers, one for each train whistle.",
+   "start": 28.08,
+   "end": 31.48,
+   "words": [
+    {
+     "word": "Then",
+     "start": 27.89,
+     "end": 28.14,
+     "start_frame": 837,
+     "end_frame": 844,
+     "prob": 0.774
+    },
+    {
+     "word": "he",
+     "start": 28.14,
+     "end": 28.26,
+     "start_frame": 844,
+     "end_frame": 848,
+     "prob": 0.978
+    },
+    {
+     "word": "learned",
+     "start": 28.26,
+     "end": 28.48,
+     "start_frame": 848,
+     "end_frame": 854,
+     "prob": 0.983
+    },
+    {
+     "word": "the",
+     "start": 28.48,
+     "end": 28.7,
+     "start_frame": 854,
+     "end_frame": 861,
+     "prob": 0.983
+    },
+    {
+     "word": "levers,",
+     "start": 28.7,
+     "end": 29.08,
+     "start_frame": 861,
+     "end_frame": 872,
+     "prob": 0.976
+    },
+    {
+     "word": "one",
+     "start": 29.84,
+     "end": 30.12,
+     "start_frame": 895,
+     "end_frame": 904,
+     "prob": 0.971
+    },
+    {
+     "word": "for",
+     "start": 30.12,
+     "end": 30.42,
+     "start_frame": 904,
+     "end_frame": 913,
+     "prob": 0.992
+    },
+    {
+     "word": "each",
+     "start": 30.42,
+     "end": 30.76,
+     "start_frame": 913,
+     "end_frame": 923,
+     "prob": 0.996
+    },
+    {
+     "word": "train",
+     "start": 30.76,
+     "end": 31.12,
+     "start_frame": 923,
+     "end_frame": 934,
+     "prob": 0.995
+    },
+    {
+     "word": "whistle.",
+     "start": 31.12,
+     "end": 31.48,
+     "start_frame": 934,
+     "end_frame": 944,
+     "prob": 0.977
+    }
+   ]
+  },
+  {
+   "text": "When the passenger complained, the railway sent inspectors.",
+   "start": 31.94,
+   "end": 35.68,
+   "words": [
+    {
+     "word": "When",
+     "start": 31.94,
+     "end": 32.04,
+     "start_frame": 958,
+     "end_frame": 962,
+     "prob": 0.983
+    },
+    {
+     "word": "the",
+     "start": 32.04,
+     "end": 32.18,
+     "start_frame": 961,
+     "end_frame": 965,
+     "prob": 0.984
+    },
+    {
+     "word": "passenger",
+     "start": 32.18,
+     "end": 32.66,
+     "start_frame": 965,
+     "end_frame": 980,
+     "prob": 0.988
+    },
+    {
+     "word": "complained,",
+     "start": 32.66,
+     "end": 33.32,
+     "start_frame": 980,
+     "end_frame": 1000,
+     "prob": 0.996
+    },
+    {
+     "word": "the",
+     "start": 34.02,
+     "end": 34.08,
+     "start_frame": 1021,
+     "end_frame": 1025,
+     "prob": 0.966
+    },
+    {
+     "word": "railway",
+     "start": 34.08,
+     "end": 34.46,
+     "start_frame": 1022,
+     "end_frame": 1034,
+     "prob": 0.562
+    },
+    {
+     "word": "sent",
+     "start": 34.46,
+     "end": 34.98,
+     "start_frame": 1034,
+     "end_frame": 1049,
+     "prob": 0.968
+    },
+    {
+     "word": "inspectors.",
+     "start": 34.98,
+     "end": 35.68,
+     "start_frame": 1049,
+     "end_frame": 1070,
+     "prob": 0.981
+    }
+   ]
+  },
+  {
+   "text": "They tested Jack.",
+   "start": 36.42,
+   "end": 37.3,
+   "words": [
+    {
+     "word": "They",
+     "start": 36.42,
+     "end": 36.58,
+     "start_frame": 1093,
+     "end_frame": 1097,
+     "prob": 0.985
+    },
+    {
+     "word": "tested",
+     "start": 36.58,
+     "end": 36.94,
+     "start_frame": 1097,
+     "end_frame": 1108,
+     "prob": 0.984
+    },
+    {
+     "word": "Jack.",
+     "start": 36.94,
+     "end": 37.3,
+     "start_frame": 1108,
+     "end_frame": 1119,
+     "prob": 0.973
+    }
+   ]
+  },
+  {
+   "text": "He passed every time.",
+   "start": 37.88,
+   "end": 38.92,
+   "words": [
+    {
+     "word": "He",
+     "start": 37.88,
+     "end": 38.0,
+     "start_frame": 1136,
+     "end_frame": 1140,
+     "prob": 0.992
+    },
+    {
+     "word": "passed",
+     "start": 38.0,
+     "end": 38.28,
+     "start_frame": 1140,
+     "end_frame": 1148,
+     "prob": 0.997
+    },
+    {
+     "word": "every",
+     "start": 38.28,
+     "end": 38.62,
+     "start_frame": 1148,
+     "end_frame": 1159,
+     "prob": 0.989
+    },
+    {
+     "word": "time.",
+     "start": 38.62,
+     "end": 38.92,
+     "start_frame": 1159,
+     "end_frame": 1168,
+     "prob": 0.969
+    }
+   ]
+  },
+  {
+   "text": "So they hired him.",
+   "start": 39.42,
+   "end": 40.24,
+   "words": [
+    {
+     "word": "So",
+     "start": 39.42,
+     "end": 39.6,
+     "start_frame": 1183,
+     "end_frame": 1188,
+     "prob": 0.967
+    },
+    {
+     "word": "they",
+     "start": 39.6,
+     "end": 39.74,
+     "start_frame": 1188,
+     "end_frame": 1192,
+     "prob": 0.892
+    },
+    {
+     "word": "hired",
+     "start": 39.74,
+     "end": 40.0,
+     "start_frame": 1192,
+     "end_frame": 1200,
+     "prob": 0.998
+    },
+    {
+     "word": "him.",
+     "start": 40.0,
+     "end": 40.24,
+     "start_frame": 1200,
+     "end_frame": 1207,
+     "prob": 0.998
+    }
+   ]
+  },
+  {
+   "text": "They say his pay was 20 cents a day and half a bottle of beer a week.",
+   "start": 40.72,
+   "end": 44.58,
+   "words": [
+    {
+     "word": "They",
+     "start": 40.72,
+     "end": 40.82,
+     "start_frame": 1222,
+     "end_frame": 1226,
+     "prob": 0.989
+    },
+    {
+     "word": "say",
+     "start": 40.82,
+     "end": 41.02,
+     "start_frame": 1225,
+     "end_frame": 1231,
+     "prob": 0.898
+    },
+    {
+     "word": "his",
+     "start": 41.02,
+     "end": 41.14,
+     "start_frame": 1231,
+     "end_frame": 1235,
+     "prob": 0.987
+    },
+    {
+     "word": "pay",
+     "start": 41.14,
+     "end": 41.32,
+     "start_frame": 1234,
+     "end_frame": 1240,
+     "prob": 0.997
+    },
+    {
+     "word": "was",
+     "start": 41.32,
+     "end": 41.5,
+     "start_frame": 1240,
+     "end_frame": 1245,
+     "prob": 0.995
+    },
+    {
+     "word": "20",
+     "start": 41.5,
+     "end": 41.84,
+     "start_frame": 1245,
+     "end_frame": 1255,
+     "prob": 0.582
+    },
+    {
+     "word": "cents",
+     "start": 41.84,
+     "end": 42.06,
+     "start_frame": 1255,
+     "end_frame": 1262,
+     "prob": 0.962
+    },
+    {
+     "word": "a",
+     "start": 42.06,
+     "end": 42.24,
+     "start_frame": 1262,
+     "end_frame": 1267,
+     "prob": 0.988
+    },
+    {
+     "word": "day",
+     "start": 42.24,
+     "end": 42.5,
+     "start_frame": 1267,
+     "end_frame": 1275,
+     "prob": 0.999
+    },
+    {
+     "word": "and",
+     "start": 42.5,
+     "end": 43.0,
+     "start_frame": 1275,
+     "end_frame": 1290,
+     "prob": 0.833
+    },
+    {
+     "word": "half",
+     "start": 43.0,
+     "end": 43.36,
+     "start_frame": 1290,
+     "end_frame": 1301,
+     "prob": 0.887
+    },
+    {
+     "word": "a",
+     "start": 43.36,
+     "end": 43.58,
+     "start_frame": 1301,
+     "end_frame": 1307,
+     "prob": 0.992
+    },
+    {
+     "word": "bottle",
+     "start": 43.58,
+     "end": 43.8,
+     "start_frame": 1307,
+     "end_frame": 1314,
+     "prob": 0.994
+    },
+    {
+     "word": "of",
+     "start": 43.8,
+     "end": 44.02,
+     "start_frame": 1314,
+     "end_frame": 1321,
+     "prob": 0.992
+    },
+    {
+     "word": "beer",
+     "start": 44.02,
+     "end": 44.2,
+     "start_frame": 1321,
+     "end_frame": 1326,
+     "prob": 0.999
+    },
+    {
+     "word": "a",
+     "start": 44.2,
+     "end": 44.36,
+     "start_frame": 1326,
+     "end_frame": 1331,
+     "prob": 0.989
+    },
+    {
+     "word": "week.",
+     "start": 44.36,
+     "end": 44.58,
+     "start_frame": 1331,
+     "end_frame": 1337,
+     "prob": 0.999
+    }
+   ]
+  },
+  {
+   "text": "It is said he never made a single mistake.",
+   "start": 45.06,
+   "end": 47.06,
+   "words": [
+    {
+     "word": "It",
+     "start": 45.06,
+     "end": 45.16,
+     "start_frame": 1352,
+     "end_frame": 1356,
+     "prob": 0.989
+    },
+    {
+     "word": "is",
+     "start": 45.16,
+     "end": 45.26,
+     "start_frame": 1355,
+     "end_frame": 1359,
+     "prob": 0.971
+    },
+    {
+     "word": "said",
+     "start": 45.26,
+     "end": 45.46,
+     "start_frame": 1358,
+     "end_frame": 1364,
+     "prob": 0.999
+    },
+    {
+     "word": "he",
+     "start": 45.46,
+     "end": 45.6,
+     "start_frame": 1364,
+     "end_frame": 1368,
+     "prob": 0.963
+    },
+    {
+     "word": "never",
+     "start": 45.6,
+     "end": 45.94,
+     "start_frame": 1368,
+     "end_frame": 1378,
+     "prob": 0.992
+    },
+    {
+     "word": "made",
+     "start": 45.94,
+     "end": 46.18,
+     "start_frame": 1378,
+     "end_frame": 1385,
+     "prob": 0.998
+    },
+    {
+     "word": "a",
+     "start": 46.18,
+     "end": 46.38,
+     "start_frame": 1385,
+     "end_frame": 1391,
+     "prob": 0.997
+    },
+    {
+     "word": "single",
+     "start": 46.38,
+     "end": 46.62,
+     "start_frame": 1391,
+     "end_frame": 1399,
+     "prob": 0.998
+    },
+    {
+     "word": "mistake.",
+     "start": 46.62,
+     "end": 47.06,
+     "start_frame": 1399,
+     "end_frame": 1412,
+     "prob": 0.999
+    }
+   ]
+  },
+  {
+   "text": "Nobody believed a baboon could do the job.",
+   "start": 47.68,
+   "end": 49.8,
+   "words": [
+    {
+     "word": "Nobody",
+     "start": 47.68,
+     "end": 47.86,
+     "start_frame": 1430,
+     "end_frame": 1436,
+     "prob": 0.985
+    },
+    {
+     "word": "believed",
+     "start": 47.86,
+     "end": 48.32,
+     "start_frame": 1436,
+     "end_frame": 1450,
+     "prob": 0.991
+    },
+    {
+     "word": "a",
+     "start": 48.32,
+     "end": 48.54,
+     "start_frame": 1450,
+     "end_frame": 1456,
+     "prob": 0.897
+    },
+    {
+     "word": "baboon",
+     "start": 48.54,
+     "end": 48.96,
+     "start_frame": 1456,
+     "end_frame": 1469,
+     "prob": 0.929
+    },
+    {
+     "word": "could",
+     "start": 48.96,
+     "end": 49.2,
+     "start_frame": 1469,
+     "end_frame": 1476,
+     "prob": 0.993
+    },
+    {
+     "word": "do",
+     "start": 49.2,
+     "end": 49.36,
+     "start_frame": 1476,
+     "end_frame": 1481,
+     "prob": 0.997
+    },
+    {
+     "word": "the",
+     "start": 49.36,
+     "end": 49.48,
+     "start_frame": 1481,
+     "end_frame": 1485,
+     "prob": 0.994
+    },
+    {
+     "word": "job.",
+     "start": 49.48,
+     "end": 49.8,
+     "start_frame": 1484,
+     "end_frame": 1494,
+     "prob": 0.999
+    }
+   ]
+  },
+  {
+   "text": "Jack did it for 9 years.",
+   "start": 50.52,
+   "end": 51.64,
+   "words": [
+    {
+     "word": "Jack",
+     "start": 50.52,
+     "end": 50.54,
+     "start_frame": 1516,
+     "end_frame": 1520,
+     "prob": 0.996
+    },
+    {
+     "word": "did",
+     "start": 50.54,
+     "end": 50.74,
+     "start_frame": 1516,
+     "end_frame": 1522,
+     "prob": 0.995
+    },
+    {
+     "word": "it",
+     "start": 50.74,
+     "end": 50.86,
+     "start_frame": 1522,
+     "end_frame": 1526,
+     "prob": 0.994
+    },
+    {
+     "word": "for",
+     "start": 50.86,
+     "end": 51.04,
+     "start_frame": 1526,
+     "end_frame": 1531,
+     "prob": 0.997
+    },
+    {
+     "word": "9",
+     "start": 51.04,
+     "end": 51.34,
+     "start_frame": 1531,
+     "end_frame": 1540,
+     "prob": 0.387
+    },
+    {
+     "word": "years.",
+     "start": 51.34,
+     "end": 51.64,
+     "start_frame": 1540,
+     "end_frame": 1549,
+     "prob": 0.997
+    }
+   ]
+  }
+ ]
+}

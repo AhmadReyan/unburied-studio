@@ -1,0 +1,93 @@
+{
+  "episode": "ep05-roman-concrete-agy",
+  "title": "The 2,000-Year-Old Concrete That Heals Itself",
+  "fps": 30,
+  "total_frames": 1751,
+  "duration_s": 58.374,
+  "style_refs": [
+    "keyframes/kf01_seawall_hook.png",
+    "keyframes/kf05_roman_hotmix.png"
+  ],
+  "clips": [
+    {
+      "id": "01",
+      "start_frame": 0,
+      "end_frame": 204,
+      "duration_frames": 204,
+      "happywan_duration_s": 7,
+      "narration": "Modern concrete crumbles in decades. Roman seawalls have survived 2,000 years of ocean waves.",
+      "keyframe": "keyframes/kf01_seawall_hook.png",
+      "prompt": "Prestige stylized 3D animated documentary film shot, 9:16 vertical. Smooth cinematic camera pan starting slightly zoomed out on the crumbling rusted-rebar modern pier on the left and sweeping across deep Prussian-blue crashing Mediterranean swells onto the towering golden-lit 2,000-year-old Roman arched harbor seawall standing solid on the right. Sea spray bursts realistically against the stone while golden sunset clouds drift gently overhead. Crisp defined textures, dramatic chiaroscuro lighting, no text."
+    },
+    {
+      "id": "02",
+      "start_frame": 204,
+      "end_frame": 454,
+      "duration_frames": 250,
+      "happywan_duration_s": 9,
+      "narration": "Rome's Pantheon still holds the world's largest unreinforced concrete dome, 43 meters wide, with zero steel inside.",
+      "keyframe": "keyframes/kf02_pantheon_dome.png",
+      "prompt": "Prestige stylized 3D animated documentary film shot, 9:16 vertical. Slow majestic zoomed-out camera tilt-up and gentle curved pan across the grand interior of the Roman Pantheon. Luminous dust motes drift through the golden volumetric sunbeam streaming diagonally down from the circular oculus across concentric sculpted concrete coffers and warm travertine columns. Deep atmospheric shadows, crisp architectural stone detail, no text."
+    },
+    {
+      "id": "03",
+      "start_frame": 454,
+      "end_frame": 632,
+      "duration_frames": 178,
+      "happywan_duration_s": 6,
+      "narration": "For decades, scientists saw tiny white lumps in Roman walls and called them sloppy mixing.",
+      "keyframe": "keyframes/kf03_lime_clasts.png",
+      "prompt": "Prestige stylized 3D animated documentary film shot, 9:16 vertical. Slow purposeful dolly-in and gentle pan rightward across the dark walnut archaeology workbench past gleaming brass calipers and magnifying glass toward the freshly cut Roman volcanic concrete block, bringing crisp focus onto the bright chalk-white millimeter-scale lime clasts speckled throughout the stone. Warm golden desk-lamp chiaroscuro lighting, deep navy studio backdrop, no text."
+    },
+    {
+      "id": "04",
+      "start_frame": 632,
+      "end_frame": 759,
+      "duration_frames": 127,
+      "happywan_duration_s": 5,
+      "narration": "In 2023, MIT proved those lumps were the secret.",
+      "keyframe": "keyframes/kf04_mit_discovery.png",
+      "prompt": "Prestige stylized 3D animated documentary film shot, 9:16 vertical. Smooth cinematic pan from the glowing cyan crystal-lattice visualization monitor on the left onto the stylized animated MIT materials researcher in a white lab coat and round glasses, who leans forward thoughtfully and turns the brass focus knob on the microscope examining the glowing Roman concrete sample. Deep navy lab chiaroscuro, warm tungsten rim light, no text."
+    },
+    {
+      "id": "05",
+      "start_frame": 759,
+      "end_frame": 1062,
+      "duration_frames": 303,
+      "happywan_duration_s": 11,
+      "narration": "Instead of wet lime paste, Romans hot-mixed dry quicklime with volcanic ash and water, trapping reactive lime pockets inside the stone.",
+      "keyframe": "keyframes/kf05_roman_hotmix.png",
+      "prompt": "Prestige stylized 3D animated documentary film shot, 9:16 vertical. Zoomed-out sweeping pan across the golden-hour ancient Roman harbor construction site toward the two stylized Roman builders in terracotta tunics actively shoveling chalky white quicklime chunks and dark volcanic ash into the carved stone trough. Thick glowing plumes of white hot-mixing steam billow upward through warm amber sunset rays while distant Mount Vesuvius breathes a gentle wisp of smoke. Rich painterly textures, no text."
+    },
+    {
+      "id": "06",
+      "start_frame": 1062,
+      "end_frame": 1283,
+      "duration_frames": 221,
+      "happywan_duration_s": 8,
+      "narration": "When cracks open and rainwater pours in, the lime dissolves and grows new crystals, sealing the wall shut.",
+      "keyframe": "keyframes/kf06_crack_healing.png",
+      "prompt": "Prestige stylized 3D animated scientific macro cutaway, 9:16 vertical. Smooth slow camera push-in and subtle downward pan following glistening turquoise rainwater streaming down a jagged fracture straight into the bright white spherical lime clast pocket. The lime dissolves into shimmering pale-gold liquid as intricate crystalline white-and-gold needle-like calcium carbonate crystals visibly branch, expand, and knit tightly across the gap to seal the crack shut. Dramatic macro depth of field, no text."
+    },
+    {
+      "id": "07",
+      "start_frame": 1283,
+      "end_frame": 1396,
+      "duration_frames": 113,
+      "happywan_duration_s": 5,
+      "narration": "In lab tests, cracks healed completely in two weeks.",
+      "keyframe": "keyframes/kf07_lab_two_weeks.png",
+      "prompt": "Prestige stylized 3D animated documentary macro shot, 9:16 vertical. Smooth purposeful horizontal pan across the dark slate MIT test bench starting on the leaking fractured modern grey concrete cylinder on the left and landing cleanly on the healed warm Roman concrete cylinder on the right. A gleaming pure-white crystalline calcite seam fuses the crack shut while tiny clear water droplets bead and slide gently down the sealed stone surface. Moody chiaroscuro lighting, no text."
+    },
+    {
+      "id": "08",
+      "start_frame": 1396,
+      "end_frame": 1751,
+      "duration_frames": 355,
+      "happywan_duration_s": 12,
+      "narration": "In Roman harbors, seawater even grows interlocking crystals that make the concrete stronger over time. We thought Rome made a mistake. They built concrete that heals itself.",
+      "keyframe": "keyframes/kf08_harbor_crystals_payoff.png",
+      "prompt": "Prestige stylized 3D animated documentary hero shot, 9:16 vertical. Slow majestic zoomed-out camera pan and gentle pull-back along the golden-hour 2,000-year-old Roman volcanic concrete harbor seawall as deep Prussian-blue Mediterranean swells wash foamingly against the ancient arched masonry. Along the wet lower stone blocks, shimmering microscopic white-gold interlocking tobermorite mineral crystal needles glow and knit tighter within the stone. Warm sunset clouds drift gently, resolving in a calm iconic frame matching the opening seawall, no text."
+    }
+  ]
+}

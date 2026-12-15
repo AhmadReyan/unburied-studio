@@ -1,0 +1,2498 @@
+{
+  "fps": 30,
+  "duration": 59.309,
+  "total_frames": 1779,
+  "word_count": 147,
+  "words": [
+    {
+      "word": "In",
+      "start": 0.0,
+      "end": 0.18,
+      "start_frame": 0,
+      "end_frame": 5,
+      "prob": 0.677
+    },
+    {
+      "word": "1901,",
+      "start": 0.18,
+      "end": 0.86,
+      "start_frame": 5,
+      "end_frame": 26,
+      "prob": 0.847
+    },
+    {
+      "word": "sponge",
+      "start": 1.5,
+      "end": 1.6,
+      "start_frame": 45,
+      "end_frame": 49,
+      "prob": 0.886
+    },
+    {
+      "word": "divers",
+      "start": 1.6,
+      "end": 1.98,
+      "start_frame": 48,
+      "end_frame": 59,
+      "prob": 0.797
+    },
+    {
+      "word": "pulled",
+      "start": 1.98,
+      "end": 2.28,
+      "start_frame": 59,
+      "end_frame": 68,
+      "prob": 0.994
+    },
+    {
+      "word": "a",
+      "start": 2.28,
+      "end": 2.46,
+      "start_frame": 68,
+      "end_frame": 74,
+      "prob": 0.993
+    },
+    {
+      "word": "rusted",
+      "start": 2.46,
+      "end": 2.84,
+      "start_frame": 74,
+      "end_frame": 85,
+      "prob": 0.98
+    },
+    {
+      "word": "green",
+      "start": 2.84,
+      "end": 3.26,
+      "start_frame": 85,
+      "end_frame": 98,
+      "prob": 0.856
+    },
+    {
+      "word": "lump",
+      "start": 3.26,
+      "end": 3.6,
+      "start_frame": 98,
+      "end_frame": 108,
+      "prob": 0.96
+    },
+    {
+      "word": "off",
+      "start": 3.6,
+      "end": 4.0,
+      "start_frame": 108,
+      "end_frame": 120,
+      "prob": 0.989
+    },
+    {
+      "word": "the",
+      "start": 4.0,
+      "end": 4.18,
+      "start_frame": 120,
+      "end_frame": 125,
+      "prob": 0.989
+    },
+    {
+      "word": "ocean",
+      "start": 4.18,
+      "end": 4.46,
+      "start_frame": 125,
+      "end_frame": 134,
+      "prob": 0.996
+    },
+    {
+      "word": "floor,",
+      "start": 4.46,
+      "end": 4.84,
+      "start_frame": 134,
+      "end_frame": 145,
+      "prob": 0.999
+    },
+    {
+      "word": "and",
+      "start": 5.4,
+      "end": 5.48,
+      "start_frame": 162,
+      "end_frame": 166,
+      "prob": 0.975
+    },
+    {
+      "word": "museum",
+      "start": 5.48,
+      "end": 5.88,
+      "start_frame": 164,
+      "end_frame": 176,
+      "prob": 0.909
+    },
+    {
+      "word": "curators",
+      "start": 5.88,
+      "end": 6.44,
+      "start_frame": 176,
+      "end_frame": 193,
+      "prob": 0.993
+    },
+    {
+      "word": "tossed",
+      "start": 6.44,
+      "end": 6.76,
+      "start_frame": 193,
+      "end_frame": 203,
+      "prob": 0.997
+    },
+    {
+      "word": "it",
+      "start": 6.76,
+      "end": 6.96,
+      "start_frame": 203,
+      "end_frame": 209,
+      "prob": 0.987
+    },
+    {
+      "word": "in",
+      "start": 6.96,
+      "end": 7.1,
+      "start_frame": 209,
+      "end_frame": 213,
+      "prob": 0.982
+    },
+    {
+      "word": "storage",
+      "start": 7.1,
+      "end": 7.42,
+      "start_frame": 213,
+      "end_frame": 223,
+      "prob": 0.996
+    },
+    {
+      "word": "as",
+      "start": 7.42,
+      "end": 7.94,
+      "start_frame": 223,
+      "end_frame": 238,
+      "prob": 0.982
+    },
+    {
+      "word": "junk.",
+      "start": 7.94,
+      "end": 8.28,
+      "start_frame": 238,
+      "end_frame": 248,
+      "prob": 0.998
+    },
+    {
+      "word": "For",
+      "start": 8.8,
+      "end": 8.96,
+      "start_frame": 264,
+      "end_frame": 269,
+      "prob": 0.99
+    },
+    {
+      "word": "70",
+      "start": 8.96,
+      "end": 9.26,
+      "start_frame": 269,
+      "end_frame": 278,
+      "prob": 0.797
+    },
+    {
+      "word": "years,",
+      "start": 9.26,
+      "end": 9.74,
+      "start_frame": 278,
+      "end_frame": 292,
+      "prob": 0.997
+    },
+    {
+      "word": "nobody",
+      "start": 10.38,
+      "end": 10.56,
+      "start_frame": 311,
+      "end_frame": 317,
+      "prob": 0.986
+    },
+    {
+      "word": "gave it",
+      "start": 10.56,
+      "end": 10.88,
+      "start_frame": 317,
+      "end_frame": 326,
+      "prob": 0.998
+    },
+    {
+      "word": "a",
+      "start": 10.88,
+      "end": 11.06,
+      "start_frame": 326,
+      "end_frame": 332,
+      "prob": 0.981
+    },
+    {
+      "word": "second",
+      "start": 11.06,
+      "end": 11.26,
+      "start_frame": 332,
+      "end_frame": 338,
+      "prob": 0.999
+    },
+    {
+      "word": "glance,",
+      "start": 11.26,
+      "end": 11.62,
+      "start_frame": 338,
+      "end_frame": 349,
+      "prob": 0.998
+    },
+    {
+      "word": "just",
+      "start": 12.12,
+      "end": 12.44,
+      "start_frame": 364,
+      "end_frame": 373,
+      "prob": 0.991
+    },
+    {
+      "word": "a",
+      "start": 12.44,
+      "end": 12.58,
+      "start_frame": 373,
+      "end_frame": 377,
+      "prob": 0.993
+    },
+    {
+      "word": "corroded",
+      "start": 12.58,
+      "end": 13.1,
+      "start_frame": 377,
+      "end_frame": 393,
+      "prob": 0.995
+    },
+    {
+      "word": "bronze",
+      "start": 13.1,
+      "end": 13.48,
+      "start_frame": 393,
+      "end_frame": 404,
+      "prob": 0.989
+    },
+    {
+      "word": "rock",
+      "start": 13.48,
+      "end": 13.88,
+      "start_frame": 404,
+      "end_frame": 416,
+      "prob": 0.996
+    },
+    {
+      "word": "from",
+      "start": 13.88,
+      "end": 14.08,
+      "start_frame": 416,
+      "end_frame": 422,
+      "prob": 0.997
+    },
+    {
+      "word": "a",
+      "start": 14.08,
+      "end": 14.3,
+      "start_frame": 422,
+      "end_frame": 429,
+      "prob": 0.996
+    },
+    {
+      "word": "sunken",
+      "start": 14.3,
+      "end": 14.66,
+      "start_frame": 429,
+      "end_frame": 440,
+      "prob": 0.993
+    },
+    {
+      "word": "Roman",
+      "start": 14.66,
+      "end": 15.0,
+      "start_frame": 440,
+      "end_frame": 450,
+      "prob": 0.905
+    },
+    {
+      "word": "shipwreck.",
+      "start": 15.0,
+      "end": 15.7,
+      "start_frame": 450,
+      "end_frame": 471,
+      "prob": 0.984
+    },
+    {
+      "word": "Then",
+      "start": 16.2,
+      "end": 16.34,
+      "start_frame": 486,
+      "end_frame": 490,
+      "prob": 0.99
+    },
+    {
+      "word": "in",
+      "start": 16.34,
+      "end": 16.44,
+      "start_frame": 490,
+      "end_frame": 494,
+      "prob": 0.824
+    },
+    {
+      "word": "1971,",
+      "start": 16.44,
+      "end": 17.14,
+      "start_frame": 493,
+      "end_frame": 514,
+      "prob": 0.996
+    },
+    {
+      "word": "a",
+      "start": 17.8,
+      "end": 17.92,
+      "start_frame": 534,
+      "end_frame": 538,
+      "prob": 0.994
+    },
+    {
+      "word": "physicist",
+      "start": 17.92,
+      "end": 18.22,
+      "start_frame": 538,
+      "end_frame": 547,
+      "prob": 0.988
+    },
+    {
+      "word": "slipped",
+      "start": 18.22,
+      "end": 18.7,
+      "start_frame": 547,
+      "end_frame": 561,
+      "prob": 0.987
+    },
+    {
+      "word": "it",
+      "start": 18.7,
+      "end": 18.96,
+      "start_frame": 561,
+      "end_frame": 569,
+      "prob": 0.993
+    },
+    {
+      "word": "under",
+      "start": 18.96,
+      "end": 19.2,
+      "start_frame": 569,
+      "end_frame": 576,
+      "prob": 0.996
+    },
+    {
+      "word": "an",
+      "start": 19.2,
+      "end": 19.38,
+      "start_frame": 576,
+      "end_frame": 581,
+      "prob": 0.997
+    },
+    {
+      "word": "X-ray",
+      "start": 19.38,
+      "end": 19.9,
+      "start_frame": 581,
+      "end_frame": 597,
+      "prob": 0.718
+    },
+    {
+      "word": "and",
+      "start": 19.9,
+      "end": 20.5,
+      "start_frame": 597,
+      "end_frame": 615,
+      "prob": 0.818
+    },
+    {
+      "word": "froze.",
+      "start": 20.5,
+      "end": 20.86,
+      "start_frame": 615,
+      "end_frame": 626,
+      "prob": 0.998
+    },
+    {
+      "word": "Inside",
+      "start": 21.44,
+      "end": 21.7,
+      "start_frame": 643,
+      "end_frame": 651,
+      "prob": 0.995
+    },
+    {
+      "word": "the",
+      "start": 21.7,
+      "end": 21.9,
+      "start_frame": 651,
+      "end_frame": 657,
+      "prob": 0.768
+    },
+    {
+      "word": "rock",
+      "start": 21.9,
+      "end": 22.14,
+      "start_frame": 657,
+      "end_frame": 664,
+      "prob": 0.996
+    },
+    {
+      "word": "weren't",
+      "start": 22.14,
+      "end": 22.42,
+      "start_frame": 664,
+      "end_frame": 673,
+      "prob": 0.963
+    },
+    {
+      "word": "statue",
+      "start": 22.42,
+      "end": 22.86,
+      "start_frame": 673,
+      "end_frame": 686,
+      "prob": 0.969
+    },
+    {
+      "word": "fragments.",
+      "start": 22.86,
+      "end": 23.26,
+      "start_frame": 686,
+      "end_frame": 698,
+      "prob": 0.997
+    },
+    {
+      "word": "There",
+      "start": 23.82,
+      "end": 24.02,
+      "start_frame": 715,
+      "end_frame": 721,
+      "prob": 0.981
+    },
+    {
+      "word": "were",
+      "start": 24.02,
+      "end": 24.16,
+      "start_frame": 721,
+      "end_frame": 725,
+      "prob": 0.996
+    },
+    {
+      "word": "30",
+      "start": 24.16,
+      "end": 24.42,
+      "start_frame": 725,
+      "end_frame": 733,
+      "prob": 0.908
+    },
+    {
+      "word": "hand-cut",
+      "start": 24.42,
+      "end": 24.92,
+      "start_frame": 733,
+      "end_frame": 748,
+      "prob": 0.984
+    },
+    {
+      "word": "bronze",
+      "start": 24.92,
+      "end": 25.28,
+      "start_frame": 748,
+      "end_frame": 758,
+      "prob": 0.998
+    },
+    {
+      "word": "gears,",
+      "start": 25.28,
+      "end": 25.7,
+      "start_frame": 758,
+      "end_frame": 771,
+      "prob": 0.997
+    },
+    {
+      "word": "meshed",
+      "start": 26.14,
+      "end": 26.6,
+      "start_frame": 784,
+      "end_frame": 798,
+      "prob": 0.991
+    },
+    {
+      "word": "with",
+      "start": 26.6,
+      "end": 26.74,
+      "start_frame": 798,
+      "end_frame": 802,
+      "prob": 0.997
+    },
+    {
+      "word": "millimeter",
+      "start": 26.74,
+      "end": 27.2,
+      "start_frame": 802,
+      "end_frame": 816,
+      "prob": 0.989
+    },
+    {
+      "word": "precision.",
+      "start": 27.2,
+      "end": 27.7,
+      "start_frame": 816,
+      "end_frame": 831,
+      "prob": 0.996
+    },
+    {
+      "word": "Pull",
+      "start": 27.7,
+      "end": 28.44,
+      "start_frame": 831,
+      "end_frame": 853,
+      "prob": 0.311
+    },
+    {
+      "word": "the",
+      "start": 28.44,
+      "end": 28.5,
+      "start_frame": 853,
+      "end_frame": 857,
+      "prob": 0.742
+    },
+    {
+      "word": "machine",
+      "start": 28.5,
+      "end": 28.7,
+      "start_frame": 855,
+      "end_frame": 861,
+      "prob": 0.974
+    },
+    {
+      "word": "apart,",
+      "start": 28.7,
+      "end": 29.06,
+      "start_frame": 861,
+      "end_frame": 872,
+      "prob": 0.988
+    },
+    {
+      "word": "and",
+      "start": 29.48,
+      "end": 29.52,
+      "start_frame": 884,
+      "end_frame": 888,
+      "prob": 0.947
+    },
+    {
+      "word": "it",
+      "start": 29.52,
+      "end": 29.6,
+      "start_frame": 886,
+      "end_frame": 890,
+      "prob": 0.977
+    },
+    {
+      "word": "gets",
+      "start": 29.6,
+      "end": 29.72,
+      "start_frame": 888,
+      "end_frame": 892,
+      "prob": 0.985
+    },
+    {
+      "word": "crazier.",
+      "start": 29.72,
+      "end": 30.5,
+      "start_frame": 892,
+      "end_frame": 915,
+      "prob": 0.995
+    },
+    {
+      "word": "One",
+      "start": 30.78,
+      "end": 31.04,
+      "start_frame": 923,
+      "end_frame": 931,
+      "prob": 0.985
+    },
+    {
+      "word": "dial",
+      "start": 31.04,
+      "end": 31.28,
+      "start_frame": 931,
+      "end_frame": 938,
+      "prob": 0.995
+    },
+    {
+      "word": "tracked",
+      "start": 31.28,
+      "end": 31.6,
+      "start_frame": 938,
+      "end_frame": 948,
+      "prob": 0.981
+    },
+    {
+      "word": "the",
+      "start": 31.6,
+      "end": 31.84,
+      "start_frame": 948,
+      "end_frame": 955,
+      "prob": 0.988
+    },
+    {
+      "word": "365-day",
+      "start": 31.84,
+      "end": 33.32,
+      "start_frame": 955,
+      "end_frame": 1000,
+      "prob": 0.977
+    },
+    {
+      "word": "solar",
+      "start": 33.32,
+      "end": 33.9,
+      "start_frame": 1000,
+      "end_frame": 1017,
+      "prob": 0.95
+    },
+    {
+      "word": "calendar.",
+      "start": 33.9,
+      "end": 34.38,
+      "start_frame": 1017,
+      "end_frame": 1031,
+      "prob": 0.974
+    },
+    {
+      "word": "Another",
+      "start": 34.9,
+      "end": 35.14,
+      "start_frame": 1047,
+      "end_frame": 1054,
+      "prob": 0.985
+    },
+    {
+      "word": "predicted",
+      "start": 35.14,
+      "end": 35.54,
+      "start_frame": 1054,
+      "end_frame": 1066,
+      "prob": 0.997
+    },
+    {
+      "word": "eclipses",
+      "start": 35.54,
+      "end": 36.18,
+      "start_frame": 1066,
+      "end_frame": 1085,
+      "prob": 0.942
+    },
+    {
+      "word": "to",
+      "start": 36.18,
+      "end": 36.48,
+      "start_frame": 1085,
+      "end_frame": 1094,
+      "prob": 0.977
+    },
+    {
+      "word": "the",
+      "start": 36.48,
+      "end": 36.6,
+      "start_frame": 1094,
+      "end_frame": 1098,
+      "prob": 0.992
+    },
+    {
+      "word": "exact",
+      "start": 36.6,
+      "end": 36.96,
+      "start_frame": 1098,
+      "end_frame": 1109,
+      "prob": 0.998
+    },
+    {
+      "word": "hour.",
+      "start": 36.96,
+      "end": 37.34,
+      "start_frame": 1109,
+      "end_frame": 1120,
+      "prob": 0.996
+    },
+    {
+      "word": "A",
+      "start": 37.78,
+      "end": 37.92,
+      "start_frame": 1133,
+      "end_frame": 1138,
+      "prob": 0.98
+    },
+    {
+      "word": "third",
+      "start": 37.92,
+      "end": 38.16,
+      "start_frame": 1138,
+      "end_frame": 1145,
+      "prob": 0.989
+    },
+    {
+      "word": "counted",
+      "start": 38.16,
+      "end": 38.54,
+      "start_frame": 1145,
+      "end_frame": 1156,
+      "prob": 0.975
+    },
+    {
+      "word": "down",
+      "start": 38.54,
+      "end": 38.96,
+      "start_frame": 1156,
+      "end_frame": 1169,
+      "prob": 0.993
+    },
+    {
+      "word": "to",
+      "start": 38.96,
+      "end": 39.2,
+      "start_frame": 1169,
+      "end_frame": 1176,
+      "prob": 0.989
+    },
+    {
+      "word": "the",
+      "start": 39.2,
+      "end": 39.34,
+      "start_frame": 1176,
+      "end_frame": 1180,
+      "prob": 0.992
+    },
+    {
+      "word": "ancient",
+      "start": 39.34,
+      "end": 39.72,
+      "start_frame": 1180,
+      "end_frame": 1192,
+      "prob": 0.85
+    },
+    {
+      "word": "Olympic",
+      "start": 39.72,
+      "end": 40.18,
+      "start_frame": 1192,
+      "end_frame": 1205,
+      "prob": 0.871
+    },
+    {
+      "word": "Games,",
+      "start": 40.18,
+      "end": 40.62,
+      "start_frame": 1205,
+      "end_frame": 1219,
+      "prob": 0.76
+    },
+    {
+      "word": "and",
+      "start": 41.12,
+      "end": 41.24,
+      "start_frame": 1234,
+      "end_frame": 1238,
+      "prob": 0.975
+    },
+    {
+      "word": "even",
+      "start": 41.24,
+      "end": 41.44,
+      "start_frame": 1237,
+      "end_frame": 1243,
+      "prob": 0.993
+    },
+    {
+      "word": "compensated",
+      "start": 41.44,
+      "end": 42.02,
+      "start_frame": 1243,
+      "end_frame": 1261,
+      "prob": 0.996
+    },
+    {
+      "word": "for",
+      "start": 42.02,
+      "end": 42.32,
+      "start_frame": 1261,
+      "end_frame": 1270,
+      "prob": 0.995
+    },
+    {
+      "word": "the",
+      "start": 42.32,
+      "end": 42.4,
+      "start_frame": 1270,
+      "end_frame": 1274,
+      "prob": 0.993
+    },
+    {
+      "word": "Moon's",
+      "start": 42.4,
+      "end": 42.78,
+      "start_frame": 1272,
+      "end_frame": 1283,
+      "prob": 0.854
+    },
+    {
+      "word": "wobbly",
+      "start": 42.78,
+      "end": 43.32,
+      "start_frame": 1283,
+      "end_frame": 1300,
+      "prob": 0.994
+    },
+    {
+      "word": "elliptical",
+      "start": 43.32,
+      "end": 43.98,
+      "start_frame": 1300,
+      "end_frame": 1319,
+      "prob": 0.944
+    },
+    {
+      "word": "orbit.",
+      "start": 43.98,
+      "end": 44.3,
+      "start_frame": 1319,
+      "end_frame": 1329,
+      "prob": 0.998
+    },
+    {
+      "word": "It",
+      "start": 44.62,
+      "end": 44.76,
+      "start_frame": 1339,
+      "end_frame": 1343,
+      "prob": 0.988
+    },
+    {
+      "word": "was",
+      "start": 44.76,
+      "end": 44.82,
+      "start_frame": 1343,
+      "end_frame": 1347,
+      "prob": 0.999
+    },
+    {
+      "word": "a",
+      "start": 44.82,
+      "end": 44.94,
+      "start_frame": 1345,
+      "end_frame": 1349,
+      "prob": 0.992
+    },
+    {
+      "word": "working",
+      "start": 44.94,
+      "end": 45.26,
+      "start_frame": 1348,
+      "end_frame": 1358,
+      "prob": 0.997
+    },
+    {
+      "word": "analog",
+      "start": 45.26,
+      "end": 45.6,
+      "start_frame": 1358,
+      "end_frame": 1368,
+      "prob": 0.905
+    },
+    {
+      "word": "computer",
+      "start": 45.6,
+      "end": 46.16,
+      "start_frame": 1368,
+      "end_frame": 1385,
+      "prob": 0.996
+    },
+    {
+      "word": "built",
+      "start": 46.16,
+      "end": 46.64,
+      "start_frame": 1385,
+      "end_frame": 1399,
+      "prob": 0.676
+    },
+    {
+      "word": "in",
+      "start": 46.64,
+      "end": 46.82,
+      "start_frame": 1399,
+      "end_frame": 1405,
+      "prob": 0.984
+    },
+    {
+      "word": "100",
+      "start": 46.82,
+      "end": 47.14,
+      "start_frame": 1405,
+      "end_frame": 1414,
+      "prob": 0.995
+    },
+    {
+      "word": "BC.",
+      "start": 47.14,
+      "end": 47.46,
+      "start_frame": 1414,
+      "end_frame": 1424,
+      "prob": 0.632
+    },
+    {
+      "word": "Nothing",
+      "start": 48.04,
+      "end": 48.34,
+      "start_frame": 1441,
+      "end_frame": 1450,
+      "prob": 0.992
+    },
+    {
+      "word": "this",
+      "start": 48.34,
+      "end": 48.58,
+      "start_frame": 1450,
+      "end_frame": 1457,
+      "prob": 0.986
+    },
+    {
+      "word": "mechanically",
+      "start": 48.58,
+      "end": 49.06,
+      "start_frame": 1457,
+      "end_frame": 1472,
+      "prob": 0.997
+    },
+    {
+      "word": "complex",
+      "start": 49.06,
+      "end": 49.66,
+      "start_frame": 1472,
+      "end_frame": 1490,
+      "prob": 0.977
+    },
+    {
+      "word": "would",
+      "start": 49.66,
+      "end": 50.14,
+      "start_frame": 1490,
+      "end_frame": 1504,
+      "prob": 0.986
+    },
+    {
+      "word": "be",
+      "start": 50.14,
+      "end": 50.28,
+      "start_frame": 1504,
+      "end_frame": 1508,
+      "prob": 0.991
+    },
+    {
+      "word": "built",
+      "start": 50.28,
+      "end": 50.5,
+      "start_frame": 1508,
+      "end_frame": 1515,
+      "prob": 0.988
+    },
+    {
+      "word": "again",
+      "start": 50.5,
+      "end": 50.86,
+      "start_frame": 1515,
+      "end_frame": 1526,
+      "prob": 0.98
+    },
+    {
+      "word": "for",
+      "start": 50.86,
+      "end": 51.24,
+      "start_frame": 1526,
+      "end_frame": 1537,
+      "prob": 0.967
+    },
+    {
+      "word": "1,500",
+      "start": 51.24,
+      "end": 51.72,
+      "start_frame": 1537,
+      "end_frame": 1552,
+      "prob": 0.585
+    },
+    {
+      "word": "years.",
+      "start": 51.72,
+      "end": 52.26,
+      "start_frame": 1552,
+      "end_frame": 1568,
+      "prob": 0.998
+    },
+    {
+      "word": "So",
+      "start": 52.82,
+      "end": 53.1,
+      "start_frame": 1585,
+      "end_frame": 1593,
+      "prob": 0.986
+    },
+    {
+      "word": "how",
+      "start": 53.1,
+      "end": 53.26,
+      "start_frame": 1593,
+      "end_frame": 1598,
+      "prob": 0.809
+    },
+    {
+      "word": "did",
+      "start": 53.26,
+      "end": 53.44,
+      "start_frame": 1598,
+      "end_frame": 1603,
+      "prob": 0.994
+    },
+    {
+      "word": "ancient",
+      "start": 53.44,
+      "end": 53.9,
+      "start_frame": 1603,
+      "end_frame": 1617,
+      "prob": 0.749
+    },
+    {
+      "word": "Greeks",
+      "start": 53.9,
+      "end": 54.26,
+      "start_frame": 1617,
+      "end_frame": 1628,
+      "prob": 0.894
+    },
+    {
+      "word": "engineer",
+      "start": 54.26,
+      "end": 54.8,
+      "start_frame": 1628,
+      "end_frame": 1644,
+      "prob": 0.996
+    },
+    {
+      "word": "a",
+      "start": 54.8,
+      "end": 55.16,
+      "start_frame": 1644,
+      "end_frame": 1655,
+      "prob": 0.996
+    },
+    {
+      "word": "pocket",
+      "start": 55.16,
+      "end": 55.46,
+      "start_frame": 1655,
+      "end_frame": 1664,
+      "prob": 0.969
+    },
+    {
+      "word": "supercomputer?",
+      "start": 55.46,
+      "end": 56.22,
+      "start_frame": 1664,
+      "end_frame": 1687,
+      "prob": 0.971
+    },
+    {
+      "word": "And",
+      "start": 56.22,
+      "end": 56.86,
+      "start_frame": 1687,
+      "end_frame": 1706,
+      "prob": 0.641
+    },
+    {
+      "word": "how",
+      "start": 56.86,
+      "end": 57.02,
+      "start_frame": 1706,
+      "end_frame": 1711,
+      "prob": 0.953
+    },
+    {
+      "word": "did",
+      "start": 57.02,
+      "end": 57.08,
+      "start_frame": 1711,
+      "end_frame": 1715,
+      "prob": 0.943
+    },
+    {
+      "word": "the",
+      "start": 57.08,
+      "end": 57.22,
+      "start_frame": 1712,
+      "end_frame": 1717,
+      "prob": 0.993
+    },
+    {
+      "word": "entire",
+      "start": 57.22,
+      "end": 57.6,
+      "start_frame": 1717,
+      "end_frame": 1728,
+      "prob": 0.967
+    },
+    {
+      "word": "world",
+      "start": 57.6,
+      "end": 58.02,
+      "start_frame": 1728,
+      "end_frame": 1741,
+      "prob": 0.997
+    },
+    {
+      "word": "forget",
+      "start": 58.02,
+      "end": 58.32,
+      "start_frame": 1741,
+      "end_frame": 1750,
+      "prob": 0.965
+    },
+    {
+      "word": "it",
+      "start": 58.32,
+      "end": 58.42,
+      "start_frame": 1750,
+      "end_frame": 1754,
+      "prob": 0.937
+    },
+    {
+      "word": "existed?",
+      "start": 58.42,
+      "end": 58.72,
+      "start_frame": 1753,
+      "end_frame": 1762,
+      "prob": 0.993
+    }
+  ],
+  "segments": [
+    {
+      "text": "In 1901, sponge divers pulled a rusted green lump off the ocean floor, and museum curators",
+      "start": 0.0,
+      "end": 6.44,
+      "words": [
+        {
+          "word": "In",
+          "start": 0.0,
+          "end": 0.18,
+          "start_frame": 0,
+          "end_frame": 5,
+          "prob": 0.677
+        },
+        {
+          "word": "1901,",
+          "start": 0.18,
+          "end": 0.86,
+          "start_frame": 5,
+          "end_frame": 26,
+          "prob": 0.847
+        },
+        {
+          "word": "sponge",
+          "start": 1.5,
+          "end": 1.6,
+          "start_frame": 45,
+          "end_frame": 49,
+          "prob": 0.886
+        },
+        {
+          "word": "divers",
+          "start": 1.6,
+          "end": 1.98,
+          "start_frame": 48,
+          "end_frame": 59,
+          "prob": 0.797
+        },
+        {
+          "word": "pulled",
+          "start": 1.98,
+          "end": 2.28,
+          "start_frame": 59,
+          "end_frame": 68,
+          "prob": 0.994
+        },
+        {
+          "word": "a",
+          "start": 2.28,
+          "end": 2.46,
+          "start_frame": 68,
+          "end_frame": 74,
+          "prob": 0.993
+        },
+        {
+          "word": "rusted",
+          "start": 2.46,
+          "end": 2.84,
+          "start_frame": 74,
+          "end_frame": 85,
+          "prob": 0.98
+        },
+        {
+          "word": "green",
+          "start": 2.84,
+          "end": 3.26,
+          "start_frame": 85,
+          "end_frame": 98,
+          "prob": 0.856
+        },
+        {
+          "word": "lump",
+          "start": 3.26,
+          "end": 3.6,
+          "start_frame": 98,
+          "end_frame": 108,
+          "prob": 0.96
+        },
+        {
+          "word": "off",
+          "start": 3.6,
+          "end": 4.0,
+          "start_frame": 108,
+          "end_frame": 120,
+          "prob": 0.989
+        },
+        {
+          "word": "the",
+          "start": 4.0,
+          "end": 4.18,
+          "start_frame": 120,
+          "end_frame": 125,
+          "prob": 0.989
+        },
+        {
+          "word": "ocean",
+          "start": 4.18,
+          "end": 4.46,
+          "start_frame": 125,
+          "end_frame": 134,
+          "prob": 0.996
+        },
+        {
+          "word": "floor,",
+          "start": 4.46,
+          "end": 4.84,
+          "start_frame": 134,
+          "end_frame": 145,
+          "prob": 0.999
+        },
+        {
+          "word": "and",
+          "start": 5.4,
+          "end": 5.48,
+          "start_frame": 162,
+          "end_frame": 166,
+          "prob": 0.975
+        },
+        {
+          "word": "museum",
+          "start": 5.48,
+          "end": 5.88,
+          "start_frame": 164,
+          "end_frame": 176,
+          "prob": 0.909
+        },
+        {
+          "word": "curators",
+          "start": 5.88,
+          "end": 6.44,
+          "start_frame": 176,
+          "end_frame": 193,
+          "prob": 0.993
+        }
+      ]
+    },
+    {
+      "text": "tossed it in storage as junk.",
+      "start": 6.44,
+      "end": 8.28,
+      "words": [
+        {
+          "word": "tossed",
+          "start": 6.44,
+          "end": 6.76,
+          "start_frame": 193,
+          "end_frame": 203,
+          "prob": 0.997
+        },
+        {
+          "word": "it",
+          "start": 6.76,
+          "end": 6.96,
+          "start_frame": 203,
+          "end_frame": 209,
+          "prob": 0.987
+        },
+        {
+          "word": "in",
+          "start": 6.96,
+          "end": 7.1,
+          "start_frame": 209,
+          "end_frame": 213,
+          "prob": 0.982
+        },
+        {
+          "word": "storage",
+          "start": 7.1,
+          "end": 7.42,
+          "start_frame": 213,
+          "end_frame": 223,
+          "prob": 0.996
+        },
+        {
+          "word": "as",
+          "start": 7.42,
+          "end": 7.94,
+          "start_frame": 223,
+          "end_frame": 238,
+          "prob": 0.982
+        },
+        {
+          "word": "junk.",
+          "start": 7.94,
+          "end": 8.28,
+          "start_frame": 238,
+          "end_frame": 248,
+          "prob": 0.998
+        }
+      ]
+    },
+    {
+      "text": "For 70 years, nobody gave a second glance, just a corroded bronze rock from a sunken",
+      "start": 8.8,
+      "end": 14.66,
+      "words": [
+        {
+          "word": "For",
+          "start": 8.8,
+          "end": 8.96,
+          "start_frame": 264,
+          "end_frame": 269,
+          "prob": 0.99
+        },
+        {
+          "word": "70",
+          "start": 8.96,
+          "end": 9.26,
+          "start_frame": 269,
+          "end_frame": 278,
+          "prob": 0.797
+        },
+        {
+          "word": "years,",
+          "start": 9.26,
+          "end": 9.74,
+          "start_frame": 278,
+          "end_frame": 292,
+          "prob": 0.997
+        },
+        {
+          "word": "nobody",
+          "start": 10.38,
+          "end": 10.56,
+          "start_frame": 311,
+          "end_frame": 317,
+          "prob": 0.986
+        },
+        {
+          "word": "gave",
+          "start": 10.56,
+          "end": 10.88,
+          "start_frame": 317,
+          "end_frame": 326,
+          "prob": 0.998
+        },
+        {
+          "word": "a",
+          "start": 10.88,
+          "end": 11.06,
+          "start_frame": 326,
+          "end_frame": 332,
+          "prob": 0.981
+        },
+        {
+          "word": "second",
+          "start": 11.06,
+          "end": 11.26,
+          "start_frame": 332,
+          "end_frame": 338,
+          "prob": 0.999
+        },
+        {
+          "word": "glance,",
+          "start": 11.26,
+          "end": 11.62,
+          "start_frame": 338,
+          "end_frame": 349,
+          "prob": 0.998
+        },
+        {
+          "word": "just",
+          "start": 12.12,
+          "end": 12.44,
+          "start_frame": 364,
+          "end_frame": 373,
+          "prob": 0.991
+        },
+        {
+          "word": "a",
+          "start": 12.44,
+          "end": 12.58,
+          "start_frame": 373,
+          "end_frame": 377,
+          "prob": 0.993
+        },
+        {
+          "word": "corroded",
+          "start": 12.58,
+          "end": 13.1,
+          "start_frame": 377,
+          "end_frame": 393,
+          "prob": 0.995
+        },
+        {
+          "word": "bronze",
+          "start": 13.1,
+          "end": 13.48,
+          "start_frame": 393,
+          "end_frame": 404,
+          "prob": 0.989
+        },
+        {
+          "word": "rock",
+          "start": 13.48,
+          "end": 13.88,
+          "start_frame": 404,
+          "end_frame": 416,
+          "prob": 0.996
+        },
+        {
+          "word": "from",
+          "start": 13.88,
+          "end": 14.08,
+          "start_frame": 416,
+          "end_frame": 422,
+          "prob": 0.997
+        },
+        {
+          "word": "a",
+          "start": 14.08,
+          "end": 14.3,
+          "start_frame": 422,
+          "end_frame": 429,
+          "prob": 0.996
+        },
+        {
+          "word": "sunken",
+          "start": 14.3,
+          "end": 14.66,
+          "start_frame": 429,
+          "end_frame": 440,
+          "prob": 0.993
+        }
+      ]
+    },
+    {
+      "text": "Roman shipwreck.",
+      "start": 14.66,
+      "end": 15.7,
+      "words": [
+        {
+          "word": "Roman",
+          "start": 14.66,
+          "end": 15.0,
+          "start_frame": 440,
+          "end_frame": 450,
+          "prob": 0.905
+        },
+        {
+          "word": "shipwreck.",
+          "start": 15.0,
+          "end": 15.7,
+          "start_frame": 450,
+          "end_frame": 471,
+          "prob": 0.984
+        }
+      ]
+    },
+    {
+      "text": "Then in 1971, a physicist slipped it under an x-ray and froze.",
+      "start": 16.2,
+      "end": 20.86,
+      "words": [
+        {
+          "word": "Then",
+          "start": 16.2,
+          "end": 16.34,
+          "start_frame": 486,
+          "end_frame": 490,
+          "prob": 0.99
+        },
+        {
+          "word": "in",
+          "start": 16.34,
+          "end": 16.44,
+          "start_frame": 490,
+          "end_frame": 494,
+          "prob": 0.824
+        },
+        {
+          "word": "1971,",
+          "start": 16.44,
+          "end": 17.14,
+          "start_frame": 493,
+          "end_frame": 514,
+          "prob": 0.996
+        },
+        {
+          "word": "a",
+          "start": 17.8,
+          "end": 17.92,
+          "start_frame": 534,
+          "end_frame": 538,
+          "prob": 0.994
+        },
+        {
+          "word": "physicist",
+          "start": 17.92,
+          "end": 18.22,
+          "start_frame": 538,
+          "end_frame": 547,
+          "prob": 0.988
+        },
+        {
+          "word": "slipped",
+          "start": 18.22,
+          "end": 18.7,
+          "start_frame": 547,
+          "end_frame": 561,
+          "prob": 0.987
+        },
+        {
+          "word": "it",
+          "start": 18.7,
+          "end": 18.96,
+          "start_frame": 561,
+          "end_frame": 569,
+          "prob": 0.993
+        },
+        {
+          "word": "under",
+          "start": 18.96,
+          "end": 19.2,
+          "start_frame": 569,
+          "end_frame": 576,
+          "prob": 0.996
+        },
+        {
+          "word": "an",
+          "start": 19.2,
+          "end": 19.38,
+          "start_frame": 576,
+          "end_frame": 581,
+          "prob": 0.997
+        },
+        {
+          "word": "x",
+          "start": 19.38,
+          "end": 19.6,
+          "start_frame": 581,
+          "end_frame": 588,
+          "prob": 0.718
+        },
+        {
+          "word": "-ray",
+          "start": 19.6,
+          "end": 19.9,
+          "start_frame": 588,
+          "end_frame": 597,
+          "prob": 0.991
+        },
+        {
+          "word": "and",
+          "start": 19.9,
+          "end": 20.5,
+          "start_frame": 597,
+          "end_frame": 615,
+          "prob": 0.818
+        },
+        {
+          "word": "froze.",
+          "start": 20.5,
+          "end": 20.86,
+          "start_frame": 615,
+          "end_frame": 626,
+          "prob": 0.998
+        }
+      ]
+    },
+    {
+      "text": "Inside the rock weren't statue fragments.",
+      "start": 21.44,
+      "end": 23.26,
+      "words": [
+        {
+          "word": "Inside",
+          "start": 21.44,
+          "end": 21.7,
+          "start_frame": 643,
+          "end_frame": 651,
+          "prob": 0.995
+        },
+        {
+          "word": "the",
+          "start": 21.7,
+          "end": 21.9,
+          "start_frame": 651,
+          "end_frame": 657,
+          "prob": 0.768
+        },
+        {
+          "word": "rock",
+          "start": 21.9,
+          "end": 22.14,
+          "start_frame": 657,
+          "end_frame": 664,
+          "prob": 0.996
+        },
+        {
+          "word": "weren't",
+          "start": 22.14,
+          "end": 22.42,
+          "start_frame": 664,
+          "end_frame": 673,
+          "prob": 0.963
+        },
+        {
+          "word": "statue",
+          "start": 22.42,
+          "end": 22.86,
+          "start_frame": 673,
+          "end_frame": 686,
+          "prob": 0.969
+        },
+        {
+          "word": "fragments.",
+          "start": 22.86,
+          "end": 23.26,
+          "start_frame": 686,
+          "end_frame": 698,
+          "prob": 0.997
+        }
+      ]
+    },
+    {
+      "text": "There were 30 hand-cut bronze gears, meshed with millimeter precision.",
+      "start": 23.82,
+      "end": 27.7,
+      "words": [
+        {
+          "word": "There",
+          "start": 23.82,
+          "end": 24.02,
+          "start_frame": 715,
+          "end_frame": 721,
+          "prob": 0.981
+        },
+        {
+          "word": "were",
+          "start": 24.02,
+          "end": 24.16,
+          "start_frame": 721,
+          "end_frame": 725,
+          "prob": 0.996
+        },
+        {
+          "word": "30",
+          "start": 24.16,
+          "end": 24.42,
+          "start_frame": 725,
+          "end_frame": 733,
+          "prob": 0.908
+        },
+        {
+          "word": "hand",
+          "start": 24.42,
+          "end": 24.74,
+          "start_frame": 733,
+          "end_frame": 742,
+          "prob": 0.984
+        },
+        {
+          "word": "-cut",
+          "start": 24.74,
+          "end": 24.92,
+          "start_frame": 742,
+          "end_frame": 748,
+          "prob": 0.89
+        },
+        {
+          "word": "bronze",
+          "start": 24.92,
+          "end": 25.28,
+          "start_frame": 748,
+          "end_frame": 758,
+          "prob": 0.998
+        },
+        {
+          "word": "gears,",
+          "start": 25.28,
+          "end": 25.7,
+          "start_frame": 758,
+          "end_frame": 771,
+          "prob": 0.997
+        },
+        {
+          "word": "meshed",
+          "start": 26.14,
+          "end": 26.6,
+          "start_frame": 784,
+          "end_frame": 798,
+          "prob": 0.991
+        },
+        {
+          "word": "with",
+          "start": 26.6,
+          "end": 26.74,
+          "start_frame": 798,
+          "end_frame": 802,
+          "prob": 0.997
+        },
+        {
+          "word": "millimeter",
+          "start": 26.74,
+          "end": 27.2,
+          "start_frame": 802,
+          "end_frame": 816,
+          "prob": 0.989
+        },
+        {
+          "word": "precision.",
+          "start": 27.2,
+          "end": 27.7,
+          "start_frame": 816,
+          "end_frame": 831,
+          "prob": 0.996
+        }
+      ]
+    },
+    {
+      "text": "Pulled the machine apart, and it gets crazier.",
+      "start": 27.7,
+      "end": 30.5,
+      "words": [
+        {
+          "word": "Pulled",
+          "start": 27.7,
+          "end": 28.44,
+          "start_frame": 831,
+          "end_frame": 853,
+          "prob": 0.311
+        },
+        {
+          "word": "the",
+          "start": 28.44,
+          "end": 28.5,
+          "start_frame": 853,
+          "end_frame": 857,
+          "prob": 0.742
+        },
+        {
+          "word": "machine",
+          "start": 28.5,
+          "end": 28.7,
+          "start_frame": 855,
+          "end_frame": 861,
+          "prob": 0.974
+        },
+        {
+          "word": "apart,",
+          "start": 28.7,
+          "end": 29.06,
+          "start_frame": 861,
+          "end_frame": 872,
+          "prob": 0.988
+        },
+        {
+          "word": "and",
+          "start": 29.48,
+          "end": 29.52,
+          "start_frame": 884,
+          "end_frame": 888,
+          "prob": 0.947
+        },
+        {
+          "word": "it",
+          "start": 29.52,
+          "end": 29.6,
+          "start_frame": 886,
+          "end_frame": 890,
+          "prob": 0.977
+        },
+        {
+          "word": "gets",
+          "start": 29.6,
+          "end": 29.72,
+          "start_frame": 888,
+          "end_frame": 892,
+          "prob": 0.985
+        },
+        {
+          "word": "crazier.",
+          "start": 29.72,
+          "end": 30.5,
+          "start_frame": 892,
+          "end_frame": 915,
+          "prob": 0.995
+        }
+      ]
+    },
+    {
+      "text": "One dial tracked the 365-day solar calendar.",
+      "start": 30.78,
+      "end": 34.38,
+      "words": [
+        {
+          "word": "One",
+          "start": 30.78,
+          "end": 31.04,
+          "start_frame": 923,
+          "end_frame": 931,
+          "prob": 0.985
+        },
+        {
+          "word": "dial",
+          "start": 31.04,
+          "end": 31.28,
+          "start_frame": 931,
+          "end_frame": 938,
+          "prob": 0.995
+        },
+        {
+          "word": "tracked",
+          "start": 31.28,
+          "end": 31.6,
+          "start_frame": 938,
+          "end_frame": 948,
+          "prob": 0.981
+        },
+        {
+          "word": "the",
+          "start": 31.6,
+          "end": 31.84,
+          "start_frame": 948,
+          "end_frame": 955,
+          "prob": 0.988
+        },
+        {
+          "word": "365",
+          "start": 31.84,
+          "end": 32.54,
+          "start_frame": 955,
+          "end_frame": 976,
+          "prob": 0.977
+        },
+        {
+          "word": "-day",
+          "start": 32.54,
+          "end": 33.32,
+          "start_frame": 976,
+          "end_frame": 1000,
+          "prob": 0.738
+        },
+        {
+          "word": "solar",
+          "start": 33.32,
+          "end": 33.9,
+          "start_frame": 1000,
+          "end_frame": 1017,
+          "prob": 0.95
+        },
+        {
+          "word": "calendar.",
+          "start": 33.9,
+          "end": 34.38,
+          "start_frame": 1017,
+          "end_frame": 1031,
+          "prob": 0.974
+        }
+      ]
+    },
+    {
+      "text": "Another predicted eclipses to the exact hour.",
+      "start": 34.9,
+      "end": 37.34,
+      "words": [
+        {
+          "word": "Another",
+          "start": 34.9,
+          "end": 35.14,
+          "start_frame": 1047,
+          "end_frame": 1054,
+          "prob": 0.985
+        },
+        {
+          "word": "predicted",
+          "start": 35.14,
+          "end": 35.54,
+          "start_frame": 1054,
+          "end_frame": 1066,
+          "prob": 0.997
+        },
+        {
+          "word": "eclipses",
+          "start": 35.54,
+          "end": 36.18,
+          "start_frame": 1066,
+          "end_frame": 1085,
+          "prob": 0.942
+        },
+        {
+          "word": "to",
+          "start": 36.18,
+          "end": 36.48,
+          "start_frame": 1085,
+          "end_frame": 1094,
+          "prob": 0.977
+        },
+        {
+          "word": "the",
+          "start": 36.48,
+          "end": 36.6,
+          "start_frame": 1094,
+          "end_frame": 1098,
+          "prob": 0.992
+        },
+        {
+          "word": "exact",
+          "start": 36.6,
+          "end": 36.96,
+          "start_frame": 1098,
+          "end_frame": 1109,
+          "prob": 0.998
+        },
+        {
+          "word": "hour.",
+          "start": 36.96,
+          "end": 37.34,
+          "start_frame": 1109,
+          "end_frame": 1120,
+          "prob": 0.996
+        }
+      ]
+    },
+    {
+      "text": "A third counted down to the ancient Olympic Games, and even compensated for the moon's",
+      "start": 37.78,
+      "end": 42.78,
+      "words": [
+        {
+          "word": "A",
+          "start": 37.78,
+          "end": 37.92,
+          "start_frame": 1133,
+          "end_frame": 1138,
+          "prob": 0.98
+        },
+        {
+          "word": "third",
+          "start": 37.92,
+          "end": 38.16,
+          "start_frame": 1138,
+          "end_frame": 1145,
+          "prob": 0.989
+        },
+        {
+          "word": "counted",
+          "start": 38.16,
+          "end": 38.54,
+          "start_frame": 1145,
+          "end_frame": 1156,
+          "prob": 0.975
+        },
+        {
+          "word": "down",
+          "start": 38.54,
+          "end": 38.96,
+          "start_frame": 1156,
+          "end_frame": 1169,
+          "prob": 0.993
+        },
+        {
+          "word": "to",
+          "start": 38.96,
+          "end": 39.2,
+          "start_frame": 1169,
+          "end_frame": 1176,
+          "prob": 0.989
+        },
+        {
+          "word": "the",
+          "start": 39.2,
+          "end": 39.34,
+          "start_frame": 1176,
+          "end_frame": 1180,
+          "prob": 0.992
+        },
+        {
+          "word": "ancient",
+          "start": 39.34,
+          "end": 39.72,
+          "start_frame": 1180,
+          "end_frame": 1192,
+          "prob": 0.85
+        },
+        {
+          "word": "Olympic",
+          "start": 39.72,
+          "end": 40.18,
+          "start_frame": 1192,
+          "end_frame": 1205,
+          "prob": 0.871
+        },
+        {
+          "word": "Games,",
+          "start": 40.18,
+          "end": 40.62,
+          "start_frame": 1205,
+          "end_frame": 1219,
+          "prob": 0.76
+        },
+        {
+          "word": "and",
+          "start": 41.12,
+          "end": 41.24,
+          "start_frame": 1234,
+          "end_frame": 1238,
+          "prob": 0.975
+        },
+        {
+          "word": "even",
+          "start": 41.24,
+          "end": 41.44,
+          "start_frame": 1237,
+          "end_frame": 1243,
+          "prob": 0.993
+        },
+        {
+          "word": "compensated",
+          "start": 41.44,
+          "end": 42.02,
+          "start_frame": 1243,
+          "end_frame": 1261,
+          "prob": 0.996
+        },
+        {
+          "word": "for",
+          "start": 42.02,
+          "end": 42.32,
+          "start_frame": 1261,
+          "end_frame": 1270,
+          "prob": 0.995
+        },
+        {
+          "word": "the",
+          "start": 42.32,
+          "end": 42.4,
+          "start_frame": 1270,
+          "end_frame": 1274,
+          "prob": 0.993
+        },
+        {
+          "word": "moon's",
+          "start": 42.4,
+          "end": 42.78,
+          "start_frame": 1272,
+          "end_frame": 1283,
+          "prob": 0.854
+        }
+      ]
+    },
+    {
+      "text": "wobbly elliptical orbit.",
+      "start": 42.78,
+      "end": 44.3,
+      "words": [
+        {
+          "word": "wobbly",
+          "start": 42.78,
+          "end": 43.32,
+          "start_frame": 1283,
+          "end_frame": 1300,
+          "prob": 0.994
+        },
+        {
+          "word": "elliptical",
+          "start": 43.32,
+          "end": 43.98,
+          "start_frame": 1300,
+          "end_frame": 1319,
+          "prob": 0.944
+        },
+        {
+          "word": "orbit.",
+          "start": 43.98,
+          "end": 44.3,
+          "start_frame": 1319,
+          "end_frame": 1329,
+          "prob": 0.998
+        }
+      ]
+    },
+    {
+      "text": "It was a working analog computer built in 100 BC.",
+      "start": 44.62,
+      "end": 47.46,
+      "words": [
+        {
+          "word": "It",
+          "start": 44.62,
+          "end": 44.76,
+          "start_frame": 1339,
+          "end_frame": 1343,
+          "prob": 0.988
+        },
+        {
+          "word": "was",
+          "start": 44.76,
+          "end": 44.82,
+          "start_frame": 1343,
+          "end_frame": 1347,
+          "prob": 0.999
+        },
+        {
+          "word": "a",
+          "start": 44.82,
+          "end": 44.94,
+          "start_frame": 1345,
+          "end_frame": 1349,
+          "prob": 0.992
+        },
+        {
+          "word": "working",
+          "start": 44.94,
+          "end": 45.26,
+          "start_frame": 1348,
+          "end_frame": 1358,
+          "prob": 0.997
+        },
+        {
+          "word": "analog",
+          "start": 45.26,
+          "end": 45.6,
+          "start_frame": 1358,
+          "end_frame": 1368,
+          "prob": 0.905
+        },
+        {
+          "word": "computer",
+          "start": 45.6,
+          "end": 46.16,
+          "start_frame": 1368,
+          "end_frame": 1385,
+          "prob": 0.996
+        },
+        {
+          "word": "built",
+          "start": 46.16,
+          "end": 46.64,
+          "start_frame": 1385,
+          "end_frame": 1399,
+          "prob": 0.676
+        },
+        {
+          "word": "in",
+          "start": 46.64,
+          "end": 46.82,
+          "start_frame": 1399,
+          "end_frame": 1405,
+          "prob": 0.984
+        },
+        {
+          "word": "100",
+          "start": 46.82,
+          "end": 47.14,
+          "start_frame": 1405,
+          "end_frame": 1414,
+          "prob": 0.995
+        },
+        {
+          "word": "BC.",
+          "start": 47.14,
+          "end": 47.46,
+          "start_frame": 1414,
+          "end_frame": 1424,
+          "prob": 0.632
+        }
+      ]
+    },
+    {
+      "text": "Nothing this mechanically complex would be built again for 1500 years.",
+      "start": 48.04,
+      "end": 52.26,
+      "words": [
+        {
+          "word": "Nothing",
+          "start": 48.04,
+          "end": 48.34,
+          "start_frame": 1441,
+          "end_frame": 1450,
+          "prob": 0.992
+        },
+        {
+          "word": "this",
+          "start": 48.34,
+          "end": 48.58,
+          "start_frame": 1450,
+          "end_frame": 1457,
+          "prob": 0.986
+        },
+        {
+          "word": "mechanically",
+          "start": 48.58,
+          "end": 49.06,
+          "start_frame": 1457,
+          "end_frame": 1472,
+          "prob": 0.997
+        },
+        {
+          "word": "complex",
+          "start": 49.06,
+          "end": 49.66,
+          "start_frame": 1472,
+          "end_frame": 1490,
+          "prob": 0.977
+        },
+        {
+          "word": "would",
+          "start": 49.66,
+          "end": 50.14,
+          "start_frame": 1490,
+          "end_frame": 1504,
+          "prob": 0.986
+        },
+        {
+          "word": "be",
+          "start": 50.14,
+          "end": 50.28,
+          "start_frame": 1504,
+          "end_frame": 1508,
+          "prob": 0.991
+        },
+        {
+          "word": "built",
+          "start": 50.28,
+          "end": 50.5,
+          "start_frame": 1508,
+          "end_frame": 1515,
+          "prob": 0.988
+        },
+        {
+          "word": "again",
+          "start": 50.5,
+          "end": 50.86,
+          "start_frame": 1515,
+          "end_frame": 1526,
+          "prob": 0.98
+        },
+        {
+          "word": "for",
+          "start": 50.86,
+          "end": 51.24,
+          "start_frame": 1526,
+          "end_frame": 1537,
+          "prob": 0.967
+        },
+        {
+          "word": "1500",
+          "start": 51.24,
+          "end": 51.72,
+          "start_frame": 1537,
+          "end_frame": 1552,
+          "prob": 0.585
+        },
+        {
+          "word": "years.",
+          "start": 51.72,
+          "end": 52.26,
+          "start_frame": 1552,
+          "end_frame": 1568,
+          "prob": 0.998
+        }
+      ]
+    },
+    {
+      "text": "So how did ancient Greeks engineer a pocket supercomputer?",
+      "start": 52.82,
+      "end": 56.22,
+      "words": [
+        {
+          "word": "So",
+          "start": 52.82,
+          "end": 53.1,
+          "start_frame": 1585,
+          "end_frame": 1593,
+          "prob": 0.986
+        },
+        {
+          "word": "how",
+          "start": 53.1,
+          "end": 53.26,
+          "start_frame": 1593,
+          "end_frame": 1598,
+          "prob": 0.809
+        },
+        {
+          "word": "did",
+          "start": 53.26,
+          "end": 53.44,
+          "start_frame": 1598,
+          "end_frame": 1603,
+          "prob": 0.994
+        },
+        {
+          "word": "ancient",
+          "start": 53.44,
+          "end": 53.9,
+          "start_frame": 1603,
+          "end_frame": 1617,
+          "prob": 0.749
+        },
+        {
+          "word": "Greeks",
+          "start": 53.9,
+          "end": 54.26,
+          "start_frame": 1617,
+          "end_frame": 1628,
+          "prob": 0.894
+        },
+        {
+          "word": "engineer",
+          "start": 54.26,
+          "end": 54.8,
+          "start_frame": 1628,
+          "end_frame": 1644,
+          "prob": 0.996
+        },
+        {
+          "word": "a",
+          "start": 54.8,
+          "end": 55.16,
+          "start_frame": 1644,
+          "end_frame": 1655,
+          "prob": 0.996
+        },
+        {
+          "word": "pocket",
+          "start": 55.16,
+          "end": 55.46,
+          "start_frame": 1655,
+          "end_frame": 1664,
+          "prob": 0.969
+        },
+        {
+          "word": "supercomputer?",
+          "start": 55.46,
+          "end": 56.22,
+          "start_frame": 1664,
+          "end_frame": 1687,
+          "prob": 0.971
+        }
+      ]
+    },
+    {
+      "text": "And how did the entire world forget it existed?",
+      "start": 56.22,
+      "end": 58.72,
+      "words": [
+        {
+          "word": "And",
+          "start": 56.22,
+          "end": 56.86,
+          "start_frame": 1687,
+          "end_frame": 1706,
+          "prob": 0.641
+        },
+        {
+          "word": "how",
+          "start": 56.86,
+          "end": 57.02,
+          "start_frame": 1706,
+          "end_frame": 1711,
+          "prob": 0.953
+        },
+        {
+          "word": "did",
+          "start": 57.02,
+          "end": 57.08,
+          "start_frame": 1711,
+          "end_frame": 1715,
+          "prob": 0.943
+        },
+        {
+          "word": "the",
+          "start": 57.08,
+          "end": 57.22,
+          "start_frame": 1712,
+          "end_frame": 1717,
+          "prob": 0.993
+        },
+        {
+          "word": "entire",
+          "start": 57.22,
+          "end": 57.6,
+          "start_frame": 1717,
+          "end_frame": 1728,
+          "prob": 0.967
+        },
+        {
+          "word": "world",
+          "start": 57.6,
+          "end": 58.02,
+          "start_frame": 1728,
+          "end_frame": 1741,
+          "prob": 0.997
+        },
+        {
+          "word": "forget",
+          "start": 58.02,
+          "end": 58.32,
+          "start_frame": 1741,
+          "end_frame": 1750,
+          "prob": 0.965
+        },
+        {
+          "word": "it",
+          "start": 58.32,
+          "end": 58.42,
+          "start_frame": 1750,
+          "end_frame": 1754,
+          "prob": 0.937
+        },
+        {
+          "word": "existed?",
+          "start": 58.42,
+          "end": 58.72,
+          "start_frame": 1753,
+          "end_frame": 1762,
+          "prob": 0.993
+        }
+      ]
+    }
+  ]
+}

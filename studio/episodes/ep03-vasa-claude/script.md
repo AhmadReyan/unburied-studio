@@ -1,0 +1,20 @@
+# The Warship That Sank 20 Minutes Into Its First Voyage
+
+In 1628, Sweden launched the most powerful warship in the world. [pause=0.3]
+It sank twenty minutes later. [pause=0.4]
+The Vasa had two gun decks, sixty-four bronze cannons, and seven hundred carved statues. [pause=0.3]
+The king himself had ordered it. [pause=0.3]
+Before the launch, the admiral ran a test. [pause=0.2]
+Thirty sailors sprinted from one side of the deck to the other. [pause=0.3]
+On the third run, the ship nearly tipped over, at the dock. [pause=0.4]
+They stopped the test. [pause=0.2]
+And they launched anyway. [pause=0.4]
+A crowd of thousands cheered as the Vasa sailed out of Stockholm. [pause=0.3]
+Then a gust of wind hit the sails. [pause=0.3]
+The ship leaned. [pause=0.2]
+Water poured in through the open gun ports. [pause=0.3]
+And the pride of Sweden went down, less than a mile from where it started. [pause=0.4]
+It lay in the cold, dark mud for three hundred and thirty-three years. [pause=0.4]
+In 1961, they lifted it out, almost whole. [pause=0.3]
+Today you can walk right up to it. [pause=0.3]
+Ninety-eight percent of that ship is still the original wood.

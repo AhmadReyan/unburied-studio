@@ -1,0 +1,67 @@
+{
+  "slug": "ep03-vasa-claude",
+  "title": "The Warship That Sank 20 Minutes Into Its First Voyage",
+  "status": "posted",
+  "created": "2026-12-07",
+  "voice": "historian_uk",
+  "music": "Lost Frontier",
+  "stress_words": [
+    "1628",
+    "powerful",
+    "sank",
+    "twenty",
+    "cannons",
+    "statues",
+    "king",
+    "test",
+    "thirty",
+    "tipped",
+    "stopped",
+    "anyway",
+    "cheered",
+    "gust",
+    "leaned",
+    "poured",
+    "down",
+    "mile",
+    "333",
+    "1961",
+    "whole",
+    "walk",
+    "98",
+    "original"
+  ],
+  "hours": {
+    "story": 0,
+    "sets": 0,
+    "characters": 0,
+    "animation": 0,
+    "voice": 0,
+    "sound": 0,
+    "review": 0,
+    "render_and_fixes": "render 10:38-12:07 (shared CPU with Antigravity); fix pass + scoped re-render 15:50-16:15",
+    "v3_rebuild": "2026-12-08: flicker fix + hull remodel + re-framing; full render 2h39m + 4 scoped fix passes; published 20:52"
+  },
+  "posted": null,
+  "permalink": "https://www.instagram.com/reel/DgtcN2wB0xE/",
+  "posted_at": "2026-12-08T20:52+05:30",
+  "youtube": {
+    "video_id": "myIawxmNVZU",
+    "url": "https://www.youtube.com/shorts/myIawxmNVZU",
+    "privacy": "public",
+    "posted_at": "2026-12-08T20:53"
+  },
+  "producer": "claude",
+  "version": 3,
+  "superseded": [
+    {
+      "version": 2,
+      "instagram": "https://www.instagram.com/reel/DgqXriihRgA/",
+      "youtube": "https://www.youtube.com/shorts/bGIQJLHg7wo",
+      "youtube_deleted": "2026-12-08",
+      "instagram_deleted": "2026-12-08 (by Reyan in the app)"
+    }
+  ],
+  "baseline": "quality floor for later episodes; method in studio/docs/PRODUCTION_PLAYBOOK.md",
+  "cleanup": "renders (v1) and renders_v2 deleted 2026-12-08; renders_v3 kept as the source of episode_v3.mp4"
+}
