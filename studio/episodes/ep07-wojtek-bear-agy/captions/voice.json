@@ -1,0 +1,2402 @@
+{
+  "fps": 30,
+  "duration": 58.506,
+  "total_frames": 1755,
+  "word_count": 143,
+  "words": [
+    {
+      "word": "A",
+      "start": 0.0,
+      "end": 0.24,
+      "start_frame": 0,
+      "end_frame": 7,
+      "prob": 0.664
+    },
+    {
+      "word": "giant",
+      "start": 0.24,
+      "end": 0.52,
+      "start_frame": 7,
+      "end_frame": 16,
+      "prob": 0.903
+    },
+    {
+      "word": "brown",
+      "start": 0.52,
+      "end": 0.82,
+      "start_frame": 16,
+      "end_frame": 25,
+      "prob": 0.971
+    },
+    {
+      "word": "bear",
+      "start": 0.82,
+      "end": 1.2,
+      "start_frame": 25,
+      "end_frame": 36,
+      "prob": 0.99
+    },
+    {
+      "word": "is",
+      "start": 1.2,
+      "end": 1.62,
+      "start_frame": 36,
+      "end_frame": 49,
+      "prob": 0.974
+    },
+    {
+      "word": "marching",
+      "start": 1.62,
+      "end": 2.0,
+      "start_frame": 49,
+      "end_frame": 60,
+      "prob": 0.992
+    },
+    {
+      "word": "up",
+      "start": 2.0,
+      "end": 2.24,
+      "start_frame": 60,
+      "end_frame": 67,
+      "prob": 0.993
+    },
+    {
+      "word": "a",
+      "start": 2.24,
+      "end": 2.48,
+      "start_frame": 67,
+      "end_frame": 74,
+      "prob": 0.988
+    },
+    {
+      "word": "mountain",
+      "start": 2.48,
+      "end": 2.74,
+      "start_frame": 74,
+      "end_frame": 82,
+      "prob": 0.997
+    },
+    {
+      "word": "under",
+      "start": 2.74,
+      "end": 3.08,
+      "start_frame": 82,
+      "end_frame": 92,
+      "prob": 0.993
+    },
+    {
+      "word": "fire,",
+      "start": 3.08,
+      "end": 3.56,
+      "start_frame": 92,
+      "end_frame": 107,
+      "prob": 0.991
+    },
+    {
+      "word": "carrying",
+      "start": 3.92,
+      "end": 4.28,
+      "start_frame": 118,
+      "end_frame": 128,
+      "prob": 0.997
+    },
+    {
+      "word": "a",
+      "start": 4.28,
+      "end": 4.58,
+      "start_frame": 128,
+      "end_frame": 137,
+      "prob": 0.996
+    },
+    {
+      "word": "crate",
+      "start": 4.58,
+      "end": 4.84,
+      "start_frame": 137,
+      "end_frame": 145,
+      "prob": 0.996
+    },
+    {
+      "word": "of",
+      "start": 4.84,
+      "end": 5.1,
+      "start_frame": 145,
+      "end_frame": 153,
+      "prob": 0.997
+    },
+    {
+      "word": "live",
+      "start": 5.1,
+      "end": 5.36,
+      "start_frame": 153,
+      "end_frame": 161,
+      "prob": 0.986
+    },
+    {
+      "word": "shells.",
+      "start": 5.36,
+      "end": 5.76,
+      "start_frame": 161,
+      "end_frame": 173,
+      "prob": 0.997
+    },
+    {
+      "word": "The",
+      "start": 6.48,
+      "end": 6.6,
+      "start_frame": 194,
+      "end_frame": 198,
+      "prob": 0.974
+    },
+    {
+      "word": "officers",
+      "start": 6.6,
+      "end": 6.96,
+      "start_frame": 198,
+      "end_frame": 209,
+      "prob": 0.992
+    },
+    {
+      "word": "watching",
+      "start": 6.96,
+      "end": 7.44,
+      "start_frame": 209,
+      "end_frame": 223,
+      "prob": 0.993
+    },
+    {
+      "word": "him",
+      "start": 7.44,
+      "end": 7.76,
+      "start_frame": 223,
+      "end_frame": 233,
+      "prob": 0.996
+    },
+    {
+      "word": "cannot",
+      "start": 7.76,
+      "end": 8.16,
+      "start_frame": 233,
+      "end_frame": 245,
+      "prob": 0.945
+    },
+    {
+      "word": "believe",
+      "start": 8.16,
+      "end": 8.54,
+      "start_frame": 245,
+      "end_frame": 256,
+      "prob": 0.987
+    },
+    {
+      "word": "their",
+      "start": 8.54,
+      "end": 8.78,
+      "start_frame": 256,
+      "end_frame": 263,
+      "prob": 0.991
+    },
+    {
+      "word": "eyes.",
+      "start": 8.78,
+      "end": 9.12,
+      "start_frame": 263,
+      "end_frame": 274,
+      "prob": 0.999
+    },
+    {
+      "word": "Iran,",
+      "start": 9.94,
+      "end": 10.12,
+      "start_frame": 298,
+      "end_frame": 304,
+      "prob": 0.952
+    },
+    {
+      "word": "1942.",
+      "start": 10.48,
+      "end": 11.16,
+      "start_frame": 314,
+      "end_frame": 335,
+      "prob": 0.996
+    },
+    {
+      "word": "Polish",
+      "start": 12.0,
+      "end": 12.16,
+      "start_frame": 360,
+      "end_frame": 365,
+      "prob": 0.985
+    },
+    {
+      "word": "soldiers",
+      "start": 12.16,
+      "end": 12.56,
+      "start_frame": 365,
+      "end_frame": 377,
+      "prob": 0.99
+    },
+    {
+      "word": "marching",
+      "start": 12.56,
+      "end": 13.04,
+      "start_frame": 377,
+      "end_frame": 391,
+      "prob": 0.981
+    },
+    {
+      "word": "out",
+      "start": 13.04,
+      "end": 13.24,
+      "start_frame": 391,
+      "end_frame": 397,
+      "prob": 0.997
+    },
+    {
+      "word": "of",
+      "start": 13.24,
+      "end": 13.36,
+      "start_frame": 397,
+      "end_frame": 401,
+      "prob": 0.998
+    },
+    {
+      "word": "exile",
+      "start": 13.36,
+      "end": 13.78,
+      "start_frame": 401,
+      "end_frame": 413,
+      "prob": 0.997
+    },
+    {
+      "word": "bought",
+      "start": 13.78,
+      "end": 14.32,
+      "start_frame": 413,
+      "end_frame": 430,
+      "prob": 0.569
+    },
+    {
+      "word": "a",
+      "start": 14.32,
+      "end": 14.56,
+      "start_frame": 430,
+      "end_frame": 437,
+      "prob": 0.996
+    },
+    {
+      "word": "tiny",
+      "start": 14.56,
+      "end": 14.96,
+      "start_frame": 437,
+      "end_frame": 449,
+      "prob": 0.997
+    },
+    {
+      "word": "orphaned",
+      "start": 14.96,
+      "end": 15.32,
+      "start_frame": 449,
+      "end_frame": 460,
+      "prob": 0.98
+    },
+    {
+      "word": "bear",
+      "start": 15.32,
+      "end": 15.6,
+      "start_frame": 460,
+      "end_frame": 468,
+      "prob": 0.984
+    },
+    {
+      "word": "cub",
+      "start": 15.6,
+      "end": 15.92,
+      "start_frame": 468,
+      "end_frame": 478,
+      "prob": 0.989
+    },
+    {
+      "word": "from",
+      "start": 15.92,
+      "end": 16.3,
+      "start_frame": 478,
+      "end_frame": 489,
+      "prob": 0.985
+    },
+    {
+      "word": "a",
+      "start": 16.3,
+      "end": 16.4,
+      "start_frame": 489,
+      "end_frame": 493,
+      "prob": 0.996
+    },
+    {
+      "word": "local",
+      "start": 16.4,
+      "end": 16.62,
+      "start_frame": 492,
+      "end_frame": 499,
+      "prob": 0.998
+    },
+    {
+      "word": "boy.",
+      "start": 16.62,
+      "end": 17.0,
+      "start_frame": 499,
+      "end_frame": 510,
+      "prob": 0.995
+    },
+    {
+      "word": "So",
+      "start": 17.54,
+      "end": 17.62,
+      "start_frame": 526,
+      "end_frame": 530,
+      "prob": 0.974
+    },
+    {
+      "word": "how",
+      "start": 17.62,
+      "end": 17.76,
+      "start_frame": 529,
+      "end_frame": 533,
+      "prob": 0.873
+    },
+    {
+      "word": "did",
+      "start": 17.76,
+      "end": 17.84,
+      "start_frame": 533,
+      "end_frame": 537,
+      "prob": 0.979
+    },
+    {
+      "word": "a",
+      "start": 17.84,
+      "end": 17.94,
+      "start_frame": 535,
+      "end_frame": 539,
+      "prob": 0.934
+    },
+    {
+      "word": "cub",
+      "start": 17.94,
+      "end": 18.1,
+      "start_frame": 538,
+      "end_frame": 543,
+      "prob": 0.998
+    },
+    {
+      "word": "become",
+      "start": 18.1,
+      "end": 18.44,
+      "start_frame": 543,
+      "end_frame": 553,
+      "prob": 0.992
+    },
+    {
+      "word": "an",
+      "start": 18.44,
+      "end": 18.58,
+      "start_frame": 553,
+      "end_frame": 557,
+      "prob": 0.996
+    },
+    {
+      "word": "official",
+      "start": 18.58,
+      "end": 18.96,
+      "start_frame": 557,
+      "end_frame": 569,
+      "prob": 0.989
+    },
+    {
+      "word": "soldier?",
+      "start": 18.96,
+      "end": 19.4,
+      "start_frame": 569,
+      "end_frame": 582,
+      "prob": 0.99
+    },
+    {
+      "word": "They",
+      "start": 19.84,
+      "end": 20.02,
+      "start_frame": 595,
+      "end_frame": 601,
+      "prob": 0.977
+    },
+    {
+      "word": "named",
+      "start": 20.02,
+      "end": 20.24,
+      "start_frame": 601,
+      "end_frame": 607,
+      "prob": 0.998
+    },
+    {
+      "word": "him",
+      "start": 20.24,
+      "end": 20.44,
+      "start_frame": 607,
+      "end_frame": 613,
+      "prob": 0.998
+    },
+    {
+      "word": "Wojtek.",
+      "start": 20.44,
+      "end": 20.84,
+      "start_frame": 613,
+      "end_frame": 625,
+      "prob": 0.857
+    },
+    {
+      "word": "He",
+      "start": 21.3,
+      "end": 21.44,
+      "start_frame": 639,
+      "end_frame": 643,
+      "prob": 0.994
+    },
+    {
+      "word": "learned",
+      "start": 21.44,
+      "end": 21.62,
+      "start_frame": 643,
+      "end_frame": 649,
+      "prob": 0.988
+    },
+    {
+      "word": "to",
+      "start": 21.62,
+      "end": 21.84,
+      "start_frame": 649,
+      "end_frame": 655,
+      "prob": 0.998
+    },
+    {
+      "word": "march",
+      "start": 21.84,
+      "end": 22.1,
+      "start_frame": 655,
+      "end_frame": 663,
+      "prob": 0.99
+    },
+    {
+      "word": "upright,",
+      "start": 22.1,
+      "end": 22.62,
+      "start_frame": 663,
+      "end_frame": 679,
+      "prob": 0.99
+    },
+    {
+      "word": "wrestle",
+      "start": 23.3,
+      "end": 23.48,
+      "start_frame": 699,
+      "end_frame": 704,
+      "prob": 0.988
+    },
+    {
+      "word": "soldiers,",
+      "start": 23.48,
+      "end": 24.08,
+      "start_frame": 704,
+      "end_frame": 722,
+      "prob": 0.995
+    },
+    {
+      "word": "and",
+      "start": 24.58,
+      "end": 24.64,
+      "start_frame": 737,
+      "end_frame": 741,
+      "prob": 0.997
+    },
+    {
+      "word": "salute",
+      "start": 24.64,
+      "end": 25.02,
+      "start_frame": 739,
+      "end_frame": 751,
+      "prob": 0.983
+    },
+    {
+      "word": "officers.",
+      "start": 25.02,
+      "end": 25.58,
+      "start_frame": 751,
+      "end_frame": 767,
+      "prob": 0.996
+    },
+    {
+      "word": "Egypt,",
+      "start": 25.58,
+      "end": 26.56,
+      "start_frame": 767,
+      "end_frame": 797,
+      "prob": 0.885
+    },
+    {
+      "word": "1944.",
+      "start": 26.94,
+      "end": 27.82,
+      "start_frame": 808,
+      "end_frame": 835,
+      "prob": 0.995
+    },
+    {
+      "word": "British",
+      "start": 28.64,
+      "end": 28.74,
+      "start_frame": 859,
+      "end_frame": 863,
+      "prob": 0.981
+    },
+    {
+      "word": "ships",
+      "start": 28.74,
+      "end": 29.22,
+      "start_frame": 862,
+      "end_frame": 877,
+      "prob": 0.996
+    },
+    {
+      "word": "sailing",
+      "start": 29.22,
+      "end": 29.82,
+      "start_frame": 877,
+      "end_frame": 895,
+      "prob": 0.933
+    },
+    {
+      "word": "to",
+      "start": 29.82,
+      "end": 30.2,
+      "start_frame": 895,
+      "end_frame": 906,
+      "prob": 0.992
+    },
+    {
+      "word": "Italy",
+      "start": 30.2,
+      "end": 30.54,
+      "start_frame": 906,
+      "end_frame": 916,
+      "prob": 0.998
+    },
+    {
+      "word": "banned",
+      "start": 30.54,
+      "end": 31.06,
+      "start_frame": 916,
+      "end_frame": 932,
+      "prob": 0.994
+    },
+    {
+      "word": "all",
+      "start": 31.06,
+      "end": 31.64,
+      "start_frame": 932,
+      "end_frame": 949,
+      "prob": 0.986
+    },
+    {
+      "word": "animals.",
+      "start": 31.64,
+      "end": 32.0,
+      "start_frame": 949,
+      "end_frame": 960,
+      "prob": 0.995
+    },
+    {
+      "word": "So",
+      "start": 32.72,
+      "end": 32.82,
+      "start_frame": 982,
+      "end_frame": 986,
+      "prob": 0.942
+    },
+    {
+      "word": "the",
+      "start": 32.82,
+      "end": 32.94,
+      "start_frame": 985,
+      "end_frame": 989,
+      "prob": 0.849
+    },
+    {
+      "word": "Polish",
+      "start": 32.94,
+      "end": 33.22,
+      "start_frame": 988,
+      "end_frame": 997,
+      "prob": 0.994
+    },
+    {
+      "word": "Army",
+      "start": 33.22,
+      "end": 33.52,
+      "start_frame": 997,
+      "end_frame": 1006,
+      "prob": 0.815
+    },
+    {
+      "word": "officially",
+      "start": 33.52,
+      "end": 34.0,
+      "start_frame": 1006,
+      "end_frame": 1020,
+      "prob": 0.996
+    },
+    {
+      "word": "enlisted",
+      "start": 34.0,
+      "end": 34.64,
+      "start_frame": 1020,
+      "end_frame": 1039,
+      "prob": 0.998
+    },
+    {
+      "word": "him",
+      "start": 34.64,
+      "end": 34.92,
+      "start_frame": 1039,
+      "end_frame": 1048,
+      "prob": 0.995
+    },
+    {
+      "word": "as",
+      "start": 34.92,
+      "end": 35.24,
+      "start_frame": 1048,
+      "end_frame": 1057,
+      "prob": 0.991
+    },
+    {
+      "word": "a",
+      "start": 35.24,
+      "end": 35.36,
+      "start_frame": 1057,
+      "end_frame": 1061,
+      "prob": 0.991
+    },
+    {
+      "word": "private,",
+      "start": 35.36,
+      "end": 35.72,
+      "start_frame": 1061,
+      "end_frame": 1072,
+      "prob": 0.822
+    },
+    {
+      "word": "with",
+      "start": 36.06,
+      "end": 36.32,
+      "start_frame": 1082,
+      "end_frame": 1090,
+      "prob": 0.997
+    },
+    {
+      "word": "his",
+      "start": 36.32,
+      "end": 36.44,
+      "start_frame": 1090,
+      "end_frame": 1094,
+      "prob": 0.997
+    },
+    {
+      "word": "own",
+      "start": 36.44,
+      "end": 36.72,
+      "start_frame": 1093,
+      "end_frame": 1102,
+      "prob": 0.997
+    },
+    {
+      "word": "paybook,",
+      "start": 36.72,
+      "end": 37.26,
+      "start_frame": 1102,
+      "end_frame": 1118,
+      "prob": 0.839
+    },
+    {
+      "word": "serial",
+      "start": 37.72,
+      "end": 37.94,
+      "start_frame": 1132,
+      "end_frame": 1138,
+      "prob": 0.987
+    },
+    {
+      "word": "number,",
+      "start": 37.94,
+      "end": 38.28,
+      "start_frame": 1138,
+      "end_frame": 1148,
+      "prob": 0.996
+    },
+    {
+      "word": "and",
+      "start": 38.64,
+      "end": 38.78,
+      "start_frame": 1159,
+      "end_frame": 1163,
+      "prob": 0.998
+    },
+    {
+      "word": "rations.",
+      "start": 38.78,
+      "end": 39.2,
+      "start_frame": 1163,
+      "end_frame": 1176,
+      "prob": 0.987
+    },
+    {
+      "word": "At",
+      "start": 39.88,
+      "end": 40.04,
+      "start_frame": 1196,
+      "end_frame": 1201,
+      "prob": 0.994
+    },
+    {
+      "word": "Monte",
+      "start": 40.04,
+      "end": 40.28,
+      "start_frame": 1201,
+      "end_frame": 1208,
+      "prob": 0.418
+    },
+    {
+      "word": "Cassino,",
+      "start": 40.28,
+      "end": 40.94,
+      "start_frame": 1208,
+      "end_frame": 1228,
+      "prob": 0.709
+    },
+    {
+      "word": "Wojtek",
+      "start": 41.54,
+      "end": 41.82,
+      "start_frame": 1246,
+      "end_frame": 1255,
+      "prob": 0.881
+    },
+    {
+      "word": "saw",
+      "start": 41.82,
+      "end": 42.12,
+      "start_frame": 1255,
+      "end_frame": 1264,
+      "prob": 0.985
+    },
+    {
+      "word": "his",
+      "start": 42.12,
+      "end": 42.28,
+      "start_frame": 1264,
+      "end_frame": 1268,
+      "prob": 0.997
+    },
+    {
+      "word": "friends",
+      "start": 42.28,
+      "end": 42.66,
+      "start_frame": 1268,
+      "end_frame": 1280,
+      "prob": 0.968
+    },
+    {
+      "word": "struggling",
+      "start": 42.66,
+      "end": 43.24,
+      "start_frame": 1280,
+      "end_frame": 1297,
+      "prob": 0.979
+    },
+    {
+      "word": "with",
+      "start": 43.24,
+      "end": 43.58,
+      "start_frame": 1297,
+      "end_frame": 1307,
+      "prob": 0.998
+    },
+    {
+      "word": "100-pound",
+      "start": 43.58,
+      "end": 44.06,
+      "start_frame": 1307,
+      "end_frame": 1322,
+      "prob": 0.44
+    },
+    {
+      "word": "crates.",
+      "start": 44.06,
+      "end": 44.42,
+      "start_frame": 1322,
+      "end_frame": 1333,
+      "prob": 0.987
+    },
+    {
+      "word": "He",
+      "start": 45.06,
+      "end": 45.22,
+      "start_frame": 1352,
+      "end_frame": 1357,
+      "prob": 0.994
+    },
+    {
+      "word": "lifted",
+      "start": 45.22,
+      "end": 45.42,
+      "start_frame": 1357,
+      "end_frame": 1363,
+      "prob": 0.997
+    },
+    {
+      "word": "one",
+      "start": 45.42,
+      "end": 45.68,
+      "start_frame": 1363,
+      "end_frame": 1370,
+      "prob": 0.998
+    },
+    {
+      "word": "alone",
+      "start": 45.68,
+      "end": 46.04,
+      "start_frame": 1370,
+      "end_frame": 1381,
+      "prob": 0.993
+    },
+    {
+      "word": "and",
+      "start": 46.04,
+      "end": 46.48,
+      "start_frame": 1381,
+      "end_frame": 1394,
+      "prob": 0.869
+    },
+    {
+      "word": "hauled",
+      "start": 46.48,
+      "end": 46.78,
+      "start_frame": 1394,
+      "end_frame": 1403,
+      "prob": 0.989
+    },
+    {
+      "word": "shells",
+      "start": 46.78,
+      "end": 47.22,
+      "start_frame": 1403,
+      "end_frame": 1417,
+      "prob": 0.994
+    },
+    {
+      "word": "through",
+      "start": 47.22,
+      "end": 47.52,
+      "start_frame": 1417,
+      "end_frame": 1426,
+      "prob": 0.993
+    },
+    {
+      "word": "the",
+      "start": 47.52,
+      "end": 47.68,
+      "start_frame": 1426,
+      "end_frame": 1430,
+      "prob": 0.993
+    },
+    {
+      "word": "smoke,",
+      "start": 47.68,
+      "end": 48.02,
+      "start_frame": 1430,
+      "end_frame": 1441,
+      "prob": 0.992
+    },
+    {
+      "word": "never",
+      "start": 48.48,
+      "end": 48.64,
+      "start_frame": 1454,
+      "end_frame": 1459,
+      "prob": 0.999
+    },
+    {
+      "word": "dropping",
+      "start": 48.64,
+      "end": 49.02,
+      "start_frame": 1459,
+      "end_frame": 1471,
+      "prob": 0.999
+    },
+    {
+      "word": "a",
+      "start": 49.02,
+      "end": 49.2,
+      "start_frame": 1471,
+      "end_frame": 1476,
+      "prob": 0.995
+    },
+    {
+      "word": "crate.",
+      "start": 49.2,
+      "end": 49.46,
+      "start_frame": 1476,
+      "end_frame": 1484,
+      "prob": 0.999
+    },
+    {
+      "word": "They",
+      "start": 49.86,
+      "end": 50.08,
+      "start_frame": 1496,
+      "end_frame": 1502,
+      "prob": 0.996
+    },
+    {
+      "word": "promoted",
+      "start": 50.08,
+      "end": 50.46,
+      "start_frame": 1502,
+      "end_frame": 1514,
+      "prob": 0.998
+    },
+    {
+      "word": "him",
+      "start": 50.46,
+      "end": 50.72,
+      "start_frame": 1514,
+      "end_frame": 1522,
+      "prob": 0.994
+    },
+    {
+      "word": "to",
+      "start": 50.72,
+      "end": 50.98,
+      "start_frame": 1522,
+      "end_frame": 1529,
+      "prob": 0.998
+    },
+    {
+      "word": "Corporal",
+      "start": 50.98,
+      "end": 51.44,
+      "start_frame": 1529,
+      "end_frame": 1543,
+      "prob": 0.84
+    },
+    {
+      "word": "and",
+      "start": 51.44,
+      "end": 52.02,
+      "start_frame": 1543,
+      "end_frame": 1561,
+      "prob": 0.818
+    },
+    {
+      "word": "made",
+      "start": 52.02,
+      "end": 52.22,
+      "start_frame": 1561,
+      "end_frame": 1567,
+      "prob": 0.997
+    },
+    {
+      "word": "him",
+      "start": 52.22,
+      "end": 52.4,
+      "start_frame": 1567,
+      "end_frame": 1572,
+      "prob": 0.989
+    },
+    {
+      "word": "their",
+      "start": 52.4,
+      "end": 52.52,
+      "start_frame": 1572,
+      "end_frame": 1576,
+      "prob": 0.997
+    },
+    {
+      "word": "unit",
+      "start": 52.52,
+      "end": 52.78,
+      "start_frame": 1576,
+      "end_frame": 1583,
+      "prob": 0.946
+    },
+    {
+      "word": "emblem.",
+      "start": 52.78,
+      "end": 53.02,
+      "start_frame": 1583,
+      "end_frame": 1591,
+      "prob": 0.999
+    },
+    {
+      "word": "Most",
+      "start": 53.02,
+      "end": 53.7,
+      "start_frame": 1591,
+      "end_frame": 1611,
+      "prob": 0.586
+    },
+    {
+      "word": "soldiers",
+      "start": 53.7,
+      "end": 54.08,
+      "start_frame": 1611,
+      "end_frame": 1622,
+      "prob": 0.972
+    },
+    {
+      "word": "fight",
+      "start": 54.08,
+      "end": 54.5,
+      "start_frame": 1622,
+      "end_frame": 1635,
+      "prob": 0.971
+    },
+    {
+      "word": "for",
+      "start": 54.5,
+      "end": 54.78,
+      "start_frame": 1635,
+      "end_frame": 1643,
+      "prob": 0.998
+    },
+    {
+      "word": "a",
+      "start": 54.78,
+      "end": 54.92,
+      "start_frame": 1643,
+      "end_frame": 1648,
+      "prob": 0.993
+    },
+    {
+      "word": "flag.",
+      "start": 54.92,
+      "end": 55.22,
+      "start_frame": 1648,
+      "end_frame": 1657,
+      "prob": 0.977
+    },
+    {
+      "word": "Corporal",
+      "start": 55.86,
+      "end": 56.06,
+      "start_frame": 1676,
+      "end_frame": 1682,
+      "prob": 0.942
+    },
+    {
+      "word": "Wojtek",
+      "start": 56.06,
+      "end": 56.5,
+      "start_frame": 1682,
+      "end_frame": 1695,
+      "prob": 0.784
+    },
+    {
+      "word": "fought",
+      "start": 56.5,
+      "end": 57.02,
+      "start_frame": 1695,
+      "end_frame": 1711,
+      "prob": 0.996
+    },
+    {
+      "word": "for",
+      "start": 57.02,
+      "end": 57.48,
+      "start_frame": 1711,
+      "end_frame": 1724,
+      "prob": 0.992
+    },
+    {
+      "word": "his",
+      "start": 57.48,
+      "end": 57.6,
+      "start_frame": 1724,
+      "end_frame": 1728,
+      "prob": 0.997
+    },
+    {
+      "word": "friends.",
+      "start": 57.6,
+      "end": 57.88,
+      "start_frame": 1728,
+      "end_frame": 1736,
+      "prob": 0.99
+    }
+  ],
+  "segments": [
+    {
+      "text": "A giant brown bear is marching up a mountain under fire, carrying a crate of live shells.",
+      "start": 0.0,
+      "end": 5.76,
+      "words": [
+        {
+          "word": "A",
+          "start": 0.0,
+          "end": 0.24,
+          "start_frame": 0,
+          "end_frame": 7,
+          "prob": 0.664
+        },
+        {
+          "word": "giant",
+          "start": 0.24,
+          "end": 0.52,
+          "start_frame": 7,
+          "end_frame": 16,
+          "prob": 0.903
+        },
+        {
+          "word": "brown",
+          "start": 0.52,
+          "end": 0.82,
+          "start_frame": 16,
+          "end_frame": 25,
+          "prob": 0.971
+        },
+        {
+          "word": "bear",
+          "start": 0.82,
+          "end": 1.2,
+          "start_frame": 25,
+          "end_frame": 36,
+          "prob": 0.99
+        },
+        {
+          "word": "is",
+          "start": 1.2,
+          "end": 1.62,
+          "start_frame": 36,
+          "end_frame": 49,
+          "prob": 0.974
+        },
+        {
+          "word": "marching",
+          "start": 1.62,
+          "end": 2.0,
+          "start_frame": 49,
+          "end_frame": 60,
+          "prob": 0.992
+        },
+        {
+          "word": "up",
+          "start": 2.0,
+          "end": 2.24,
+          "start_frame": 60,
+          "end_frame": 67,
+          "prob": 0.993
+        },
+        {
+          "word": "a",
+          "start": 2.24,
+          "end": 2.48,
+          "start_frame": 67,
+          "end_frame": 74,
+          "prob": 0.988
+        },
+        {
+          "word": "mountain",
+          "start": 2.48,
+          "end": 2.74,
+          "start_frame": 74,
+          "end_frame": 82,
+          "prob": 0.997
+        },
+        {
+          "word": "under",
+          "start": 2.74,
+          "end": 3.08,
+          "start_frame": 82,
+          "end_frame": 92,
+          "prob": 0.993
+        },
+        {
+          "word": "fire,",
+          "start": 3.08,
+          "end": 3.56,
+          "start_frame": 92,
+          "end_frame": 107,
+          "prob": 0.991
+        },
+        {
+          "word": "carrying",
+          "start": 3.92,
+          "end": 4.28,
+          "start_frame": 118,
+          "end_frame": 128,
+          "prob": 0.997
+        },
+        {
+          "word": "a",
+          "start": 4.28,
+          "end": 4.58,
+          "start_frame": 128,
+          "end_frame": 137,
+          "prob": 0.996
+        },
+        {
+          "word": "crate",
+          "start": 4.58,
+          "end": 4.84,
+          "start_frame": 137,
+          "end_frame": 145,
+          "prob": 0.996
+        },
+        {
+          "word": "of",
+          "start": 4.84,
+          "end": 5.1,
+          "start_frame": 145,
+          "end_frame": 153,
+          "prob": 0.997
+        },
+        {
+          "word": "live",
+          "start": 5.1,
+          "end": 5.36,
+          "start_frame": 153,
+          "end_frame": 161,
+          "prob": 0.986
+        },
+        {
+          "word": "shells.",
+          "start": 5.36,
+          "end": 5.76,
+          "start_frame": 161,
+          "end_frame": 173,
+          "prob": 0.997
+        }
+      ]
+    },
+    {
+      "text": "The officers watching him cannot believe their eyes.",
+      "start": 6.48,
+      "end": 9.12,
+      "words": [
+        {
+          "word": "The",
+          "start": 6.48,
+          "end": 6.6,
+          "start_frame": 194,
+          "end_frame": 198,
+          "prob": 0.974
+        },
+        {
+          "word": "officers",
+          "start": 6.6,
+          "end": 6.96,
+          "start_frame": 198,
+          "end_frame": 209,
+          "prob": 0.992
+        },
+        {
+          "word": "watching",
+          "start": 6.96,
+          "end": 7.44,
+          "start_frame": 209,
+          "end_frame": 223,
+          "prob": 0.993
+        },
+        {
+          "word": "him",
+          "start": 7.44,
+          "end": 7.76,
+          "start_frame": 223,
+          "end_frame": 233,
+          "prob": 0.996
+        },
+        {
+          "word": "cannot",
+          "start": 7.76,
+          "end": 8.16,
+          "start_frame": 233,
+          "end_frame": 245,
+          "prob": 0.945
+        },
+        {
+          "word": "believe",
+          "start": 8.16,
+          "end": 8.54,
+          "start_frame": 245,
+          "end_frame": 256,
+          "prob": 0.987
+        },
+        {
+          "word": "their",
+          "start": 8.54,
+          "end": 8.78,
+          "start_frame": 256,
+          "end_frame": 263,
+          "prob": 0.991
+        },
+        {
+          "word": "eyes.",
+          "start": 8.78,
+          "end": 9.12,
+          "start_frame": 263,
+          "end_frame": 274,
+          "prob": 0.999
+        }
+      ]
+    },
+    {
+      "text": "Iran, 1942.",
+      "start": 9.94,
+      "end": 11.16,
+      "words": [
+        {
+          "word": "Iran,",
+          "start": 9.94,
+          "end": 10.12,
+          "start_frame": 298,
+          "end_frame": 304,
+          "prob": 0.952
+        },
+        {
+          "word": "1942.",
+          "start": 10.48,
+          "end": 11.16,
+          "start_frame": 314,
+          "end_frame": 335,
+          "prob": 0.996
+        }
+      ]
+    },
+    {
+      "text": "Polish soldiers marching out of exile bought a tiny orphan bear cub from a local boy.",
+      "start": 12.0,
+      "end": 17.0,
+      "words": [
+        {
+          "word": "Polish",
+          "start": 12.0,
+          "end": 12.16,
+          "start_frame": 360,
+          "end_frame": 365,
+          "prob": 0.985
+        },
+        {
+          "word": "soldiers",
+          "start": 12.16,
+          "end": 12.56,
+          "start_frame": 365,
+          "end_frame": 377,
+          "prob": 0.99
+        },
+        {
+          "word": "marching",
+          "start": 12.56,
+          "end": 13.04,
+          "start_frame": 377,
+          "end_frame": 391,
+          "prob": 0.981
+        },
+        {
+          "word": "out",
+          "start": 13.04,
+          "end": 13.24,
+          "start_frame": 391,
+          "end_frame": 397,
+          "prob": 0.997
+        },
+        {
+          "word": "of",
+          "start": 13.24,
+          "end": 13.36,
+          "start_frame": 397,
+          "end_frame": 401,
+          "prob": 0.998
+        },
+        {
+          "word": "exile",
+          "start": 13.36,
+          "end": 13.78,
+          "start_frame": 401,
+          "end_frame": 413,
+          "prob": 0.997
+        },
+        {
+          "word": "bought",
+          "start": 13.78,
+          "end": 14.32,
+          "start_frame": 413,
+          "end_frame": 430,
+          "prob": 0.569
+        },
+        {
+          "word": "a",
+          "start": 14.32,
+          "end": 14.56,
+          "start_frame": 430,
+          "end_frame": 437,
+          "prob": 0.996
+        },
+        {
+          "word": "tiny",
+          "start": 14.56,
+          "end": 14.96,
+          "start_frame": 437,
+          "end_frame": 449,
+          "prob": 0.997
+        },
+        {
+          "word": "orphan",
+          "start": 14.96,
+          "end": 15.32,
+          "start_frame": 449,
+          "end_frame": 460,
+          "prob": 0.98
+        },
+        {
+          "word": "bear",
+          "start": 15.32,
+          "end": 15.6,
+          "start_frame": 460,
+          "end_frame": 468,
+          "prob": 0.984
+        },
+        {
+          "word": "cub",
+          "start": 15.6,
+          "end": 15.92,
+          "start_frame": 468,
+          "end_frame": 478,
+          "prob": 0.989
+        },
+        {
+          "word": "from",
+          "start": 15.92,
+          "end": 16.3,
+          "start_frame": 478,
+          "end_frame": 489,
+          "prob": 0.985
+        },
+        {
+          "word": "a",
+          "start": 16.3,
+          "end": 16.4,
+          "start_frame": 489,
+          "end_frame": 493,
+          "prob": 0.996
+        },
+        {
+          "word": "local",
+          "start": 16.4,
+          "end": 16.62,
+          "start_frame": 492,
+          "end_frame": 499,
+          "prob": 0.998
+        },
+        {
+          "word": "boy.",
+          "start": 16.62,
+          "end": 17.0,
+          "start_frame": 499,
+          "end_frame": 510,
+          "prob": 0.995
+        }
+      ]
+    },
+    {
+      "text": "So how did a cub become an official soldier?",
+      "start": 17.54,
+      "end": 19.4,
+      "words": [
+        {
+          "word": "So",
+          "start": 17.54,
+          "end": 17.62,
+          "start_frame": 526,
+          "end_frame": 530,
+          "prob": 0.974
+        },
+        {
+          "word": "how",
+          "start": 17.62,
+          "end": 17.76,
+          "start_frame": 529,
+          "end_frame": 533,
+          "prob": 0.873
+        },
+        {
+          "word": "did",
+          "start": 17.76,
+          "end": 17.84,
+          "start_frame": 533,
+          "end_frame": 537,
+          "prob": 0.979
+        },
+        {
+          "word": "a",
+          "start": 17.84,
+          "end": 17.94,
+          "start_frame": 535,
+          "end_frame": 539,
+          "prob": 0.934
+        },
+        {
+          "word": "cub",
+          "start": 17.94,
+          "end": 18.1,
+          "start_frame": 538,
+          "end_frame": 543,
+          "prob": 0.998
+        },
+        {
+          "word": "become",
+          "start": 18.1,
+          "end": 18.44,
+          "start_frame": 543,
+          "end_frame": 553,
+          "prob": 0.992
+        },
+        {
+          "word": "an",
+          "start": 18.44,
+          "end": 18.58,
+          "start_frame": 553,
+          "end_frame": 557,
+          "prob": 0.996
+        },
+        {
+          "word": "official",
+          "start": 18.58,
+          "end": 18.96,
+          "start_frame": 557,
+          "end_frame": 569,
+          "prob": 0.989
+        },
+        {
+          "word": "soldier?",
+          "start": 18.96,
+          "end": 19.4,
+          "start_frame": 569,
+          "end_frame": 582,
+          "prob": 0.99
+        }
+      ]
+    },
+    {
+      "text": "They named him Wojciech.",
+      "start": 19.84,
+      "end": 20.84,
+      "words": [
+        {
+          "word": "They",
+          "start": 19.84,
+          "end": 20.02,
+          "start_frame": 595,
+          "end_frame": 601,
+          "prob": 0.977
+        },
+        {
+          "word": "named",
+          "start": 20.02,
+          "end": 20.24,
+          "start_frame": 601,
+          "end_frame": 607,
+          "prob": 0.998
+        },
+        {
+          "word": "him",
+          "start": 20.24,
+          "end": 20.44,
+          "start_frame": 607,
+          "end_frame": 613,
+          "prob": 0.998
+        },
+        {
+          "word": "Wojciech.",
+          "start": 20.44,
+          "end": 20.84,
+          "start_frame": 613,
+          "end_frame": 625,
+          "prob": 0.857
+        }
+      ]
+    },
+    {
+      "text": "He learned to march upright, wrestle soldiers, and salute officers.",
+      "start": 21.3,
+      "end": 25.58,
+      "words": [
+        {
+          "word": "He",
+          "start": 21.3,
+          "end": 21.44,
+          "start_frame": 639,
+          "end_frame": 643,
+          "prob": 0.994
+        },
+        {
+          "word": "learned",
+          "start": 21.44,
+          "end": 21.62,
+          "start_frame": 643,
+          "end_frame": 649,
+          "prob": 0.988
+        },
+        {
+          "word": "to",
+          "start": 21.62,
+          "end": 21.84,
+          "start_frame": 649,
+          "end_frame": 655,
+          "prob": 0.998
+        },
+        {
+          "word": "march",
+          "start": 21.84,
+          "end": 22.1,
+          "start_frame": 655,
+          "end_frame": 663,
+          "prob": 0.99
+        },
+        {
+          "word": "upright,",
+          "start": 22.1,
+          "end": 22.62,
+          "start_frame": 663,
+          "end_frame": 679,
+          "prob": 0.99
+        },
+        {
+          "word": "wrestle",
+          "start": 23.3,
+          "end": 23.48,
+          "start_frame": 699,
+          "end_frame": 704,
+          "prob": 0.988
+        },
+        {
+          "word": "soldiers,",
+          "start": 23.48,
+          "end": 24.08,
+          "start_frame": 704,
+          "end_frame": 722,
+          "prob": 0.995
+        },
+        {
+          "word": "and",
+          "start": 24.58,
+          "end": 24.64,
+          "start_frame": 737,
+          "end_frame": 741,
+          "prob": 0.997
+        },
+        {
+          "word": "salute",
+          "start": 24.64,
+          "end": 25.02,
+          "start_frame": 739,
+          "end_frame": 751,
+          "prob": 0.983
+        },
+        {
+          "word": "officers.",
+          "start": 25.02,
+          "end": 25.58,
+          "start_frame": 751,
+          "end_frame": 767,
+          "prob": 0.996
+        }
+      ]
+    },
+    {
+      "text": "Egypt, 1944.",
+      "start": 25.58,
+      "end": 27.82,
+      "words": [
+        {
+          "word": "Egypt,",
+          "start": 25.58,
+          "end": 26.56,
+          "start_frame": 767,
+          "end_frame": 797,
+          "prob": 0.885
+        },
+        {
+          "word": "1944.",
+          "start": 26.94,
+          "end": 27.82,
+          "start_frame": 808,
+          "end_frame": 835,
+          "prob": 0.995
+        }
+      ]
+    },
+    {
+      "text": "British ships sailing to Italy banned all animals.",
+      "start": 28.64,
+      "end": 32.0,
+      "words": [
+        {
+          "word": "British",
+          "start": 28.64,
+          "end": 28.74,
+          "start_frame": 859,
+          "end_frame": 863,
+          "prob": 0.981
+        },
+        {
+          "word": "ships",
+          "start": 28.74,
+          "end": 29.22,
+          "start_frame": 862,
+          "end_frame": 877,
+          "prob": 0.996
+        },
+        {
+          "word": "sailing",
+          "start": 29.22,
+          "end": 29.82,
+          "start_frame": 877,
+          "end_frame": 895,
+          "prob": 0.933
+        },
+        {
+          "word": "to",
+          "start": 29.82,
+          "end": 30.2,
+          "start_frame": 895,
+          "end_frame": 906,
+          "prob": 0.992
+        },
+        {
+          "word": "Italy",
+          "start": 30.2,
+          "end": 30.54,
+          "start_frame": 906,
+          "end_frame": 916,
+          "prob": 0.998
+        },
+        {
+          "word": "banned",
+          "start": 30.54,
+          "end": 31.06,
+          "start_frame": 916,
+          "end_frame": 932,
+          "prob": 0.994
+        },
+        {
+          "word": "all",
+          "start": 31.06,
+          "end": 31.64,
+          "start_frame": 932,
+          "end_frame": 949,
+          "prob": 0.986
+        },
+        {
+          "word": "animals.",
+          "start": 31.64,
+          "end": 32.0,
+          "start_frame": 949,
+          "end_frame": 960,
+          "prob": 0.995
+        }
+      ]
+    },
+    {
+      "text": "So the Polish army officially enlisted him as a private, with his own paybook, serial number,",
+      "start": 32.72,
+      "end": 38.28,
+      "words": [
+        {
+          "word": "So",
+          "start": 32.72,
+          "end": 32.82,
+          "start_frame": 982,
+          "end_frame": 986,
+          "prob": 0.942
+        },
+        {
+          "word": "the",
+          "start": 32.82,
+          "end": 32.94,
+          "start_frame": 985,
+          "end_frame": 989,
+          "prob": 0.849
+        },
+        {
+          "word": "Polish",
+          "start": 32.94,
+          "end": 33.22,
+          "start_frame": 988,
+          "end_frame": 997,
+          "prob": 0.994
+        },
+        {
+          "word": "army",
+          "start": 33.22,
+          "end": 33.52,
+          "start_frame": 997,
+          "end_frame": 1006,
+          "prob": 0.815
+        },
+        {
+          "word": "officially",
+          "start": 33.52,
+          "end": 34.0,
+          "start_frame": 1006,
+          "end_frame": 1020,
+          "prob": 0.996
+        },
+        {
+          "word": "enlisted",
+          "start": 34.0,
+          "end": 34.64,
+          "start_frame": 1020,
+          "end_frame": 1039,
+          "prob": 0.998
+        },
+        {
+          "word": "him",
+          "start": 34.64,
+          "end": 34.92,
+          "start_frame": 1039,
+          "end_frame": 1048,
+          "prob": 0.995
+        },
+        {
+          "word": "as",
+          "start": 34.92,
+          "end": 35.24,
+          "start_frame": 1048,
+          "end_frame": 1057,
+          "prob": 0.991
+        },
+        {
+          "word": "a",
+          "start": 35.24,
+          "end": 35.36,
+          "start_frame": 1057,
+          "end_frame": 1061,
+          "prob": 0.991
+        },
+        {
+          "word": "private,",
+          "start": 35.36,
+          "end": 35.72,
+          "start_frame": 1061,
+          "end_frame": 1072,
+          "prob": 0.822
+        },
+        {
+          "word": "with",
+          "start": 36.06,
+          "end": 36.32,
+          "start_frame": 1082,
+          "end_frame": 1090,
+          "prob": 0.997
+        },
+        {
+          "word": "his",
+          "start": 36.32,
+          "end": 36.44,
+          "start_frame": 1090,
+          "end_frame": 1094,
+          "prob": 0.997
+        },
+        {
+          "word": "own",
+          "start": 36.44,
+          "end": 36.72,
+          "start_frame": 1093,
+          "end_frame": 1102,
+          "prob": 0.997
+        },
+        {
+          "word": "paybook,",
+          "start": 36.72,
+          "end": 37.26,
+          "start_frame": 1102,
+          "end_frame": 1118,
+          "prob": 0.839
+        },
+        {
+          "word": "serial",
+          "start": 37.72,
+          "end": 37.94,
+          "start_frame": 1132,
+          "end_frame": 1138,
+          "prob": 0.987
+        },
+        {
+          "word": "number,",
+          "start": 37.94,
+          "end": 38.28,
+          "start_frame": 1138,
+          "end_frame": 1148,
+          "prob": 0.996
+        }
+      ]
+    },
+    {
+      "text": "and rations.",
+      "start": 38.64,
+      "end": 39.2,
+      "words": [
+        {
+          "word": "and",
+          "start": 38.64,
+          "end": 38.78,
+          "start_frame": 1159,
+          "end_frame": 1163,
+          "prob": 0.998
+        },
+        {
+          "word": "rations.",
+          "start": 38.78,
+          "end": 39.2,
+          "start_frame": 1163,
+          "end_frame": 1176,
+          "prob": 0.987
+        }
+      ]
+    },
+    {
+      "text": "At Monte Cassino, Wojciech saw his friends struggling with 100-pound crates.",
+      "start": 39.88,
+      "end": 44.42,
+      "words": [
+        {
+          "word": "At",
+          "start": 39.88,
+          "end": 40.04,
+          "start_frame": 1196,
+          "end_frame": 1201,
+          "prob": 0.994
+        },
+        {
+          "word": "Monte",
+          "start": 40.04,
+          "end": 40.28,
+          "start_frame": 1201,
+          "end_frame": 1208,
+          "prob": 0.418
+        },
+        {
+          "word": "Cassino,",
+          "start": 40.28,
+          "end": 40.94,
+          "start_frame": 1208,
+          "end_frame": 1228,
+          "prob": 0.709
+        },
+        {
+          "word": "Wojciech",
+          "start": 41.54,
+          "end": 41.82,
+          "start_frame": 1246,
+          "end_frame": 1255,
+          "prob": 0.881
+        },
+        {
+          "word": "saw",
+          "start": 41.82,
+          "end": 42.12,
+          "start_frame": 1255,
+          "end_frame": 1264,
+          "prob": 0.985
+        },
+        {
+          "word": "his",
+          "start": 42.12,
+          "end": 42.28,
+          "start_frame": 1264,
+          "end_frame": 1268,
+          "prob": 0.997
+        },
+        {
+          "word": "friends",
+          "start": 42.28,
+          "end": 42.66,
+          "start_frame": 1268,
+          "end_frame": 1280,
+          "prob": 0.968
+        },
+        {
+          "word": "struggling",
+          "start": 42.66,
+          "end": 43.24,
+          "start_frame": 1280,
+          "end_frame": 1297,
+          "prob": 0.979
+        },
+        {
+          "word": "with",
+          "start": 43.24,
+          "end": 43.58,
+          "start_frame": 1297,
+          "end_frame": 1307,
+          "prob": 0.998
+        },
+        {
+          "word": "100",
+          "start": 43.58,
+          "end": 43.84,
+          "start_frame": 1307,
+          "end_frame": 1315,
+          "prob": 0.44
+        },
+        {
+          "word": "-pound",
+          "start": 43.84,
+          "end": 44.06,
+          "start_frame": 1315,
+          "end_frame": 1322,
+          "prob": 0.762
+        },
+        {
+          "word": "crates.",
+          "start": 44.06,
+          "end": 44.42,
+          "start_frame": 1322,
+          "end_frame": 1333,
+          "prob": 0.987
+        }
+      ]
+    },
+    {
+      "text": "He lifted one alone and hauled shells through the smoke, never dropping a crate.",
+      "start": 45.06,
+      "end": 49.46,
+      "words": [
+        {
+          "word": "He",
+          "start": 45.06,
+          "end": 45.22,
+          "start_frame": 1352,
+          "end_frame": 1357,
+          "prob": 0.994
+        },
+        {
+          "word": "lifted",
+          "start": 45.22,
+          "end": 45.42,
+          "start_frame": 1357,
+          "end_frame": 1363,
+          "prob": 0.997
+        },
+        {
+          "word": "one",
+          "start": 45.42,
+          "end": 45.68,
+          "start_frame": 1363,
+          "end_frame": 1370,
+          "prob": 0.998
+        },
+        {
+          "word": "alone",
+          "start": 45.68,
+          "end": 46.04,
+          "start_frame": 1370,
+          "end_frame": 1381,
+          "prob": 0.993
+        },
+        {
+          "word": "and",
+          "start": 46.04,
+          "end": 46.48,
+          "start_frame": 1381,
+          "end_frame": 1394,
+          "prob": 0.869
+        },
+        {
+          "word": "hauled",
+          "start": 46.48,
+          "end": 46.78,
+          "start_frame": 1394,
+          "end_frame": 1403,
+          "prob": 0.989
+        },
+        {
+          "word": "shells",
+          "start": 46.78,
+          "end": 47.22,
+          "start_frame": 1403,
+          "end_frame": 1417,
+          "prob": 0.994
+        },
+        {
+          "word": "through",
+          "start": 47.22,
+          "end": 47.52,
+          "start_frame": 1417,
+          "end_frame": 1426,
+          "prob": 0.993
+        },
+        {
+          "word": "the",
+          "start": 47.52,
+          "end": 47.68,
+          "start_frame": 1426,
+          "end_frame": 1430,
+          "prob": 0.993
+        },
+        {
+          "word": "smoke,",
+          "start": 47.68,
+          "end": 48.02,
+          "start_frame": 1430,
+          "end_frame": 1441,
+          "prob": 0.992
+        },
+        {
+          "word": "never",
+          "start": 48.48,
+          "end": 48.64,
+          "start_frame": 1454,
+          "end_frame": 1459,
+          "prob": 0.999
+        },
+        {
+          "word": "dropping",
+          "start": 48.64,
+          "end": 49.02,
+          "start_frame": 1459,
+          "end_frame": 1471,
+          "prob": 0.999
+        },
+        {
+          "word": "a",
+          "start": 49.02,
+          "end": 49.2,
+          "start_frame": 1471,
+          "end_frame": 1476,
+          "prob": 0.995
+        },
+        {
+          "word": "crate.",
+          "start": 49.2,
+          "end": 49.46,
+          "start_frame": 1476,
+          "end_frame": 1484,
+          "prob": 0.999
+        }
+      ]
+    },
+    {
+      "text": "They promoted him to corporal and made him their unit emblem.",
+      "start": 49.86,
+      "end": 53.02,
+      "words": [
+        {
+          "word": "They",
+          "start": 49.86,
+          "end": 50.08,
+          "start_frame": 1496,
+          "end_frame": 1502,
+          "prob": 0.996
+        },
+        {
+          "word": "promoted",
+          "start": 50.08,
+          "end": 50.46,
+          "start_frame": 1502,
+          "end_frame": 1514,
+          "prob": 0.998
+        },
+        {
+          "word": "him",
+          "start": 50.46,
+          "end": 50.72,
+          "start_frame": 1514,
+          "end_frame": 1522,
+          "prob": 0.994
+        },
+        {
+          "word": "to",
+          "start": 50.72,
+          "end": 50.98,
+          "start_frame": 1522,
+          "end_frame": 1529,
+          "prob": 0.998
+        },
+        {
+          "word": "corporal",
+          "start": 50.98,
+          "end": 51.44,
+          "start_frame": 1529,
+          "end_frame": 1543,
+          "prob": 0.84
+        },
+        {
+          "word": "and",
+          "start": 51.44,
+          "end": 52.02,
+          "start_frame": 1543,
+          "end_frame": 1561,
+          "prob": 0.818
+        },
+        {
+          "word": "made",
+          "start": 52.02,
+          "end": 52.22,
+          "start_frame": 1561,
+          "end_frame": 1567,
+          "prob": 0.997
+        },
+        {
+          "word": "him",
+          "start": 52.22,
+          "end": 52.4,
+          "start_frame": 1567,
+          "end_frame": 1572,
+          "prob": 0.989
+        },
+        {
+          "word": "their",
+          "start": 52.4,
+          "end": 52.52,
+          "start_frame": 1572,
+          "end_frame": 1576,
+          "prob": 0.997
+        },
+        {
+          "word": "unit",
+          "start": 52.52,
+          "end": 52.78,
+          "start_frame": 1576,
+          "end_frame": 1583,
+          "prob": 0.946
+        },
+        {
+          "word": "emblem.",
+          "start": 52.78,
+          "end": 53.02,
+          "start_frame": 1583,
+          "end_frame": 1591,
+          "prob": 0.999
+        }
+      ]
+    },
+    {
+      "text": "Most soldiers fight for a flag.",
+      "start": 53.02,
+      "end": 55.22,
+      "words": [
+        {
+          "word": "Most",
+          "start": 53.02,
+          "end": 53.7,
+          "start_frame": 1591,
+          "end_frame": 1611,
+          "prob": 0.586
+        },
+        {
+          "word": "soldiers",
+          "start": 53.7,
+          "end": 54.08,
+          "start_frame": 1611,
+          "end_frame": 1622,
+          "prob": 0.972
+        },
+        {
+          "word": "fight",
+          "start": 54.08,
+          "end": 54.5,
+          "start_frame": 1622,
+          "end_frame": 1635,
+          "prob": 0.971
+        },
+        {
+          "word": "for",
+          "start": 54.5,
+          "end": 54.78,
+          "start_frame": 1635,
+          "end_frame": 1643,
+          "prob": 0.998
+        },
+        {
+          "word": "a",
+          "start": 54.78,
+          "end": 54.92,
+          "start_frame": 1643,
+          "end_frame": 1648,
+          "prob": 0.993
+        },
+        {
+          "word": "flag.",
+          "start": 54.92,
+          "end": 55.22,
+          "start_frame": 1648,
+          "end_frame": 1657,
+          "prob": 0.977
+        }
+      ]
+    },
+    {
+      "text": "Corporal Wojciech fought for his friends.",
+      "start": 55.86,
+      "end": 57.88,
+      "words": [
+        {
+          "word": "Corporal",
+          "start": 55.86,
+          "end": 56.06,
+          "start_frame": 1676,
+          "end_frame": 1682,
+          "prob": 0.942
+        },
+        {
+          "word": "Wojciech",
+          "start": 56.06,
+          "end": 56.5,
+          "start_frame": 1682,
+          "end_frame": 1695,
+          "prob": 0.784
+        },
+        {
+          "word": "fought",
+          "start": 56.5,
+          "end": 57.02,
+          "start_frame": 1695,
+          "end_frame": 1711,
+          "prob": 0.996
+        },
+        {
+          "word": "for",
+          "start": 57.02,
+          "end": 57.48,
+          "start_frame": 1711,
+          "end_frame": 1724,
+          "prob": 0.992
+        },
+        {
+          "word": "his",
+          "start": 57.48,
+          "end": 57.6,
+          "start_frame": 1724,
+          "end_frame": 1728,
+          "prob": 0.997
+        },
+        {
+          "word": "friends.",
+          "start": 57.6,
+          "end": 57.88,
+          "start_frame": 1728,
+          "end_frame": 1736,
+          "prob": 0.99
+        }
+      ]
+    }
+  ]
+}

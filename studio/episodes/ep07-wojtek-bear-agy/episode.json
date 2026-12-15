@@ -1,0 +1,50 @@
+{
+  "slug": "ep07-wojtek-bear-agy",
+  "title": "The Bear Who Officially Enlisted as a Soldier",
+  "producer": "agy",
+  "pipeline": "cel-shorts-v1 + happywan-1080p (docs/CEL_SHORTS_FORMAT.md + generate_happywan.py)",
+  "caption_style": "cel",
+  "status": "draft",
+  "created": "2026-12-15",
+  "voice": "edge:en-US-AndrewMultilingualNeural rate+0% chunks=pause",
+  "music": "Teller of the Tales",
+  "music_start_s": 151.55,
+  "duck_db": -7,
+  "stress_words": [
+    "bear",
+    "fire",
+    "shells",
+    "iran",
+    "cub",
+    "soldier",
+    "wojtek",
+    "salute",
+    "banned",
+    "enlisted",
+    "private",
+    "paybook",
+    "cassino",
+    "hundred-pound",
+    "alone",
+    "never",
+    "corporal",
+    "emblem",
+    "friends"
+  ],
+  "hours": {
+    "story": 0,
+    "sets": 0,
+    "characters": 0,
+    "animation": 0,
+    "voice": 0,
+    "sound": 0,
+    "review": 0
+  },
+  "posted": null,
+  "disclosure_line": "Images AI-generated, animated with HappyWan & 2.5D Blender, with an AI narrator.",
+  "voice_metrics": {
+    "duration_s": 58.506,
+    "total_frames": 1755,
+    "word_count": 142
+  }
+}

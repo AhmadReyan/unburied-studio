@@ -1,0 +1,261 @@
+{
+  "defaults": {
+    "relief": 0.55,
+    "flat": true,
+    "strength": 1.0
+  },
+  "shots": [
+    {
+      "id": "01",
+      "start_frame": 0,
+      "end_frame": 60,
+      "words": "A giant brown bear is marching",
+      "image": "frames/s01.png",
+      "move": "push",
+      "focus": [0.5, 0.40],
+      "poses": [
+        {"image": "frames/s01b.png", "at": 30}
+      ]
+    },
+    {
+      "id": "02",
+      "start_frame": 60,
+      "end_frame": 118,
+      "words": "up a mountain under fire,",
+      "image": "frames/s02.png",
+      "move": "tilt_up",
+      "focus": [0.5, 0.42]
+    },
+    {
+      "id": "03",
+      "start_frame": 118,
+      "end_frame": 194,
+      "words": "carrying a crate of live shells.",
+      "image": "frames/s03.png",
+      "move": "pan_r",
+      "focus": [0.5, 0.42]
+    },
+    {
+      "id": "04",
+      "start_frame": 194,
+      "end_frame": 298,
+      "words": "The officers watching him cannot believe their eyes.",
+      "image": "frames/s04.png",
+      "move": "push",
+      "focus": [0.5, 0.38],
+      "poses": [
+        {"image": "frames/s04b.png", "at": 233}
+      ]
+    },
+    {
+      "id": "05",
+      "start_frame": 298,
+      "end_frame": 360,
+      "words": "Iran, 1942.",
+      "image": "frames/s05.png",
+      "move": "pan_l",
+      "focus": [0.5, 0.44],
+      "callouts": [
+        {"text": "IRAN, 1942", "uv": [0.5, 0.17], "start": 302, "end": 356}
+      ]
+    },
+    {
+      "id": "06",
+      "start_frame": 360,
+      "end_frame": 430,
+      "words": "Polish soldiers marching out of exile bought",
+      "image": "frames/s06.png",
+      "move": "pull",
+      "focus": [0.5, 0.42]
+    },
+    {
+      "id": "07",
+      "start_frame": 430,
+      "end_frame": 526,
+      "words": "a tiny orphaned bear cub from a local boy.",
+      "image": "frames/s07.png",
+      "move": "push",
+      "focus": [0.5, 0.42],
+      "poses": [
+        {"image": "frames/s07b.png", "at": 478}
+      ]
+    },
+    {
+      "id": "08",
+      "start_frame": 526,
+      "end_frame": 595,
+      "words": "So how did a cub become an official soldier?",
+      "image": "frames/s08.png",
+      "move": "orbit_r",
+      "focus": [0.5, 0.42]
+    },
+    {
+      "id": "09",
+      "start_frame": 595,
+      "end_frame": 639,
+      "words": "They named him Wojtek.",
+      "image": "frames/s09.png",
+      "move": "push",
+      "focus": [0.5, 0.40]
+    },
+    {
+      "id": "10",
+      "start_frame": 639,
+      "end_frame": 699,
+      "words": "He learned to march upright,",
+      "image": "frames/s10.png",
+      "move": "pan_r",
+      "focus": [0.5, 0.42]
+    },
+    {
+      "id": "11",
+      "start_frame": 699,
+      "end_frame": 737,
+      "words": "wrestle soldiers,",
+      "image": "frames/s11.png",
+      "move": "pull",
+      "focus": [0.5, 0.44]
+    },
+    {
+      "id": "12",
+      "start_frame": 737,
+      "end_frame": 767,
+      "words": "and salute officers.",
+      "image": "frames/s12.png",
+      "move": "tilt_up",
+      "focus": [0.5, 0.38]
+    },
+    {
+      "id": "13",
+      "start_frame": 767,
+      "end_frame": 859,
+      "words": "Egypt, 1944.",
+      "image": "frames/s13.png",
+      "move": "pan_l",
+      "focus": [0.5, 0.42],
+      "callouts": [
+        {"text": "EGYPT, 1944", "uv": [0.5, 0.17], "start": 772, "end": 852}
+      ]
+    },
+    {
+      "id": "14",
+      "start_frame": 859,
+      "end_frame": 916,
+      "words": "British ships sailing to Italy",
+      "image": "frames/s14.png",
+      "move": "push",
+      "focus": [0.5, 0.42]
+    },
+    {
+      "id": "15",
+      "start_frame": 916,
+      "end_frame": 982,
+      "words": "banned all animals.",
+      "image": "frames/s15.png",
+      "move": "orbit_l",
+      "focus": [0.5, 0.40]
+    },
+    {
+      "id": "16",
+      "start_frame": 982,
+      "end_frame": 1082,
+      "words": "So the Polish Army officially enlisted him as a private,",
+      "image": "frames/s16.png",
+      "move": "push",
+      "focus": [0.5, 0.42],
+      "poses": [
+        {"image": "frames/s16b.png", "at": 1039}
+      ]
+    },
+    {
+      "id": "17",
+      "start_frame": 1082,
+      "end_frame": 1132,
+      "words": "with his own paybook,",
+      "image": "frames/s17.png",
+      "move": "tilt_down",
+      "focus": [0.5, 0.42]
+    },
+    {
+      "id": "18",
+      "start_frame": 1132,
+      "end_frame": 1196,
+      "words": "serial number, and rations.",
+      "image": "frames/s18.png",
+      "move": "pan_r",
+      "focus": [0.5, 0.42]
+    },
+    {
+      "id": "19",
+      "start_frame": 1196,
+      "end_frame": 1247,
+      "words": "At Monte Cassino,",
+      "image": "frames/s19.png",
+      "move": "pull",
+      "focus": [0.5, 0.40],
+      "callouts": [
+        {"text": "MONTE CASSINO, 1944", "uv": [0.5, 0.17], "start": 1200, "end": 1244}
+      ]
+    },
+    {
+      "id": "20",
+      "start_frame": 1247,
+      "end_frame": 1352,
+      "words": "Wojtek saw his friends struggling with 100-pound crates.",
+      "image": "frames/s20.png",
+      "move": "pan_l",
+      "focus": [0.5, 0.44]
+    },
+    {
+      "id": "21",
+      "start_frame": 1352,
+      "end_frame": 1454,
+      "words": "He lifted one alone and hauled shells through the smoke,",
+      "image": "frames/s21.png",
+      "move": "push",
+      "focus": [0.5, 0.40],
+      "poses": [
+        {"image": "frames/s21b.png", "at": 1394}
+      ]
+    },
+    {
+      "id": "22",
+      "start_frame": 1454,
+      "end_frame": 1496,
+      "words": "never dropping a crate.",
+      "image": "frames/s22.png",
+      "move": "orbit_r",
+      "focus": [0.5, 0.42]
+    },
+    {
+      "id": "23",
+      "start_frame": 1496,
+      "end_frame": 1591,
+      "words": "They promoted him to Corporal and made him their unit emblem.",
+      "image": "frames/s23.png",
+      "move": "push",
+      "focus": [0.5, 0.40],
+      "poses": [
+        {"image": "frames/s23b.png", "at": 1561}
+      ]
+    },
+    {
+      "id": "24",
+      "start_frame": 1591,
+      "end_frame": 1676,
+      "words": "Most soldiers fight for a flag.",
+      "image": "frames/s24.png",
+      "move": "pan_r",
+      "focus": [0.5, 0.40]
+    },
+    {
+      "id": "25",
+      "start_frame": 1676,
+      "end_frame": 1755,
+      "words": "Corporal Wojtek fought for his friends.",
+      "image": "frames/s25.png",
+      "move": "pull",
+      "focus": [0.5, 0.40]
+    }
+  ]
+}
