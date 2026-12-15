@@ -1,0 +1,188 @@
+{
+  "fps": 30,
+  "total_frames": 1755,
+  "shots": [
+    {
+      "id": "01",
+      "start_frame": 0,
+      "end_frame": 60,
+      "camera": "MS push (HappyWan 1080p)",
+      "character": "wojtek"
+    },
+    {
+      "id": "02",
+      "start_frame": 60,
+      "end_frame": 118,
+      "camera": "MS push (HappyWan 1080p)",
+      "character": "wojtek"
+    },
+    {
+      "id": "03",
+      "start_frame": 118,
+      "end_frame": 194,
+      "camera": "MS push (HappyWan 1080p)",
+      "character": "wojtek"
+    },
+    {
+      "id": "04",
+      "start_frame": 194,
+      "end_frame": 298,
+      "camera": "MS push (HappyWan 1080p)",
+      "character": "wojtek"
+    },
+    {
+      "id": "05",
+      "start_frame": 298,
+      "end_frame": 360,
+      "camera": "MS push (HappyWan 1080p)",
+      "character": "wojtek"
+    },
+    {
+      "id": "06",
+      "start_frame": 360,
+      "end_frame": 430,
+      "camera": "MS push (HappyWan 1080p)",
+      "character": "wojtek"
+    },
+    {
+      "id": "07",
+      "start_frame": 430,
+      "end_frame": 526,
+      "camera": "MS push (HappyWan 1080p)",
+      "character": "wojtek"
+    },
+    {
+      "id": "08",
+      "start_frame": 526,
+      "end_frame": 595,
+      "camera": "MS push (HappyWan 1080p)",
+      "character": "wojtek"
+    },
+    {
+      "id": "09",
+      "start_frame": 595,
+      "end_frame": 639,
+      "camera": "MS push (HappyWan 1080p)",
+      "character": "wojtek"
+    },
+    {
+      "id": "10",
+      "start_frame": 639,
+      "end_frame": 699,
+      "camera": "MS push (HappyWan 1080p)",
+      "character": "wojtek"
+    },
+    {
+      "id": "11",
+      "start_frame": 699,
+      "end_frame": 737,
+      "camera": "MS push (HappyWan 1080p)",
+      "character": "wojtek"
+    },
+    {
+      "id": "12",
+      "start_frame": 737,
+      "end_frame": 767,
+      "camera": "MS push (HappyWan 1080p)",
+      "character": "wojtek"
+    },
+    {
+      "id": "13",
+      "start_frame": 767,
+      "end_frame": 859,
+      "camera": "MS push (HappyWan 1080p)",
+      "character": "wojtek"
+    },
+    {
+      "id": "14",
+      "start_frame": 859,
+      "end_frame": 916,
+      "camera": "MS push (HappyWan 1080p)",
+      "character": "wojtek"
+    },
+    {
+      "id": "15",
+      "start_frame": 916,
+      "end_frame": 982,
+      "camera": "MS push (HappyWan 1080p)",
+      "character": "wojtek"
+    },
+    {
+      "id": "16",
+      "start_frame": 982,
+      "end_frame": 1082,
+      "camera": "MS push (HappyWan 1080p)",
+      "character": "wojtek"
+    },
+    {
+      "id": "17",
+      "start_frame": 1082,
+      "end_frame": 1132,
+      "camera": "MS push (HappyWan 1080p)",
+      "character": "wojtek"
+    },
+    {
+      "id": "18",
+      "start_frame": 1132,
+      "end_frame": 1196,
+      "camera": "MS push (HappyWan 1080p)",
+      "character": "wojtek"
+    },
+    {
+      "id": "19",
+      "start_frame": 1196,
+      "end_frame": 1247,
+      "camera": "MS push (HappyWan 1080p)",
+      "character": "wojtek"
+    },
+    {
+      "id": "20",
+      "start_frame": 1247,
+      "end_frame": 1352,
+      "camera": "MS push (HappyWan 1080p)",
+      "character": "wojtek"
+    },
+    {
+      "id": "21",
+      "start_frame": 1352,
+      "end_frame": 1454,
+      "camera": "MS push (HappyWan 1080p)",
+      "character": "wojtek"
+    },
+    {
+      "id": "22",
+      "start_frame": 1454,
+      "end_frame": 1496,
+      "camera": "MS push (HappyWan 1080p)",
+      "character": "wojtek"
+    },
+    {
+      "id": "23a",
+      "start_frame": 1496,
+      "end_frame": 1561,
+      "camera": "MS push (HappyWan 1080p)",
+      "character": "wojtek"
+    },
+    {
+      "id": "23b",
+      "start_frame": 1561,
+      "end_frame": 1591,
+      "camera": "MS push (HappyWan 1080p)",
+      "character": "wojtek"
+    },
+    {
+      "id": "24",
+      "start_frame": 1591,
+      "end_frame": 1676,
+      "camera": "MS push (HappyWan 1080p)",
+      "character": "wojtek"
+    },
+    {
+      "id": "25",
+      "start_frame": 1676,
+      "end_frame": 1755,
+      "camera": "MS push (HappyWan 1080p)",
+      "character": "wojtek"
+    }
+  ]
+}

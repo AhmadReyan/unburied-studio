@@ -1,0 +1,198 @@
+[
+  {
+    "name": "s01",
+    "wave": "A",
+    "out": "frames/s01.png",
+    "refs": ["characters/wojtek_sheet.png", "characters/peter_sheet.png"],
+    "prompt": "Cold open on a rugged rocky Italian mountainside at golden dusk with pale swirling artillery smoke: full-grown 400-pound Syrian brown bear WOJTEK (matching wojtek_sheet.png: warm cinnamon-brown shaggy fur, lighter tan muzzle, determined amber-brown eyes) marches upright mid-stride uphill gripping a heavy plain wooden ammunition crate (STRICTLY NO text, NO stenciled letters or numbers on crate) firmly against his broad chest; rocky hillside path below, uncluttered deep-teal shadowed rocky foreground in the lower third. STYLE: hand-painted cel animation frame, clean dark-brown ink outlines of even weight, flat colour fills with one soft shadow tone, warm amber and ochre sunlight against deep teal shadows, painted gouache backgrounds with simple shapes, friendly rounded character design, expressive eyes and eyebrows, vertical 9:16 composition, main subject in the upper two thirds, lower third kept simple and uncluttered. No text, no letters, no numbers, no captions, no signs with writing, no watermark, no border."
+  },
+  {
+    "name": "s03",
+    "wave": "B",
+    "out": "frames/s03.png",
+    "refs": ["characters/wojtek_sheet.png", "frames/s01.png"],
+    "prompt": "Heroic medium close-up framed cleanly in the UPPER HALF of the picture (matching s01 lighting and wojtek_sheet.png): WOJTEK's face (determined warm amber-brown eyes, furrowed brow, tan muzzle) looking forward above an open-top plain wooden ammunition crate packed with gleaming brass artillery shells (STRICTLY NO writing, NO numbers, NO stencils) gripped tightly by his massive shaggy paws. Keep the horizontal band from 58% to 67% of the frame height plain dark-shaded crate wood and fur with nothing important there, and lower third simple deep-teal shadowed wood and smoke. STYLE: hand-painted cel animation frame, clean dark-brown ink outlines of even weight, flat colour fills with one soft shadow tone, warm amber and ochre sunlight against deep teal shadows, painted gouache backgrounds with simple shapes, friendly rounded character design, expressive eyes and eyebrows, vertical 9:16 composition, main subject in the upper two thirds, lower third kept simple and uncluttered. No text, no letters, no numbers, no captions, no signs with writing, no watermark, no border."
+  },
+  {
+    "name": "s04",
+    "wave": "A",
+    "out": "frames/s04.png",
+    "refs": ["characters/peter_sheet.png", "frames/s02.png"],
+    "prompt": "Behind a low weathered stone wall overlooking a dusty Italian hillside, two 1944 British officers in olive-khaki peaked caps and collared tunics (one older with a clipped moustache, one younger clean-shaven; NO text or readable patches) peer uphill to the right through heavy brass binoculars held up to their eyes, brows knitted in deep confusion. Warm amber dusk light and deep teal stone shadows, simple uncluttered shadowed stone wall filling the lower third. STYLE: hand-painted cel animation frame, clean dark-brown ink outlines of even weight, flat colour fills with one soft shadow tone, warm amber and ochre sunlight against deep teal shadows, painted gouache backgrounds with simple shapes, friendly rounded character design, expressive eyes and eyebrows, vertical 9:16 composition, main subject in the upper two thirds, lower third kept simple and uncluttered. No text, no letters, no numbers, no captions, no signs with writing, no watermark, no border."
+  },
+  {
+    "name": "s06",
+    "wave": "A",
+    "out": "frames/s06.png",
+    "refs": ["characters/peter_sheet.png", "frames/s05.png"],
+    "prompt": "Beside a sunlit dusty Iranian mountain roadside boulder (matching the ochre canyon world of s05.png), PETER (matching peter_sheet.png exactly: tousled dark-brown hair, warm tired eyes, khaki side forage cap, rolled olive-khaki sleeves, webbing belt, boots) kneels warmly offering two plain small silver ration tins (no labels or writing) to a young local Persian boy in a traditional earth-toned tunic and skullcap, who holds a small bulging tied tan canvas sack resting on the ground between them. Warm ochre cliffs and sky behind, simple shadowed roadside dust in the lower third. STYLE: hand-painted cel animation frame, clean dark-brown ink outlines of even weight, flat colour fills with one soft shadow tone, warm amber and ochre sunlight against deep teal shadows, painted gouache backgrounds with simple shapes, friendly rounded character design, expressive eyes and eyebrows, vertical 9:16 composition, main subject in the upper two thirds, lower third kept simple and uncluttered. No text, no letters, no numbers, no captions, no signs with writing, no watermark, no border."
+  },
+  {
+    "name": "s08",
+    "wave": "A",
+    "out": "frames/s08.png",
+    "refs": ["characters/wojtek_sheet.png", "characters/peter_sheet.png"],
+    "prompt": "Seen from behind at glowing golden-amber desert sunset: PETER (matching peter_sheet.png: olive-khaki uniform, side cap resting on the wooden crate beside him) sits quietly on a wooden crate at the edge of a desert canvas tent camp with tiny fluffy bear cub WOJTEK curled snugly against his side on a folded wool blanket, both looking out at the glowing orange sun sinking behind distant blue-teal desert hills; rich deep-teal silhouettes rimmed with warm gold sunlight, simple dark-teal shadowed ground filling the lower third. STYLE: hand-painted cel animation frame, clean dark-brown ink outlines of even weight, flat colour fills with one soft shadow tone, warm amber and ochre sunlight against deep teal shadows, painted gouache backgrounds with simple shapes, friendly rounded character design, expressive eyes and eyebrows, vertical 9:16 composition, main subject in the upper two thirds, lower third kept simple and uncluttered. No text, no letters, no numbers, no captions, no signs with writing, no watermark, no border."
+  },
+  {
+    "name": "s09",
+    "wave": "A",
+    "out": "frames/s09.png",
+    "refs": ["characters/wojtek_sheet.png", "characters/peter_sheet.png"],
+    "prompt": "Warm cozy dusk around a glowing campfire in the desert army camp: PETER (matching peter_sheet.png, grinning warmly) and four friendly smiling Polish soldiers in olive-khaki uniforms sit in a warm ring around the fire welcoming adorable bear cub WOJTEK (matching the small cub in wojtek_sheet.png), who sits proudly in the center wearing an oversized khaki side forage cap tilted playfully over one fuzzy ear. Glowing amber firelight against deep teal twilight tents, uncluttered dark-teal earth in the lower third. STYLE: hand-painted cel animation frame, clean dark-brown ink outlines of even weight, flat colour fills with one soft shadow tone, warm amber and ochre sunlight against deep teal shadows, painted gouache backgrounds with simple shapes, friendly rounded character design, expressive eyes and eyebrows, vertical 9:16 composition, main subject in the upper two thirds, lower third kept simple and uncluttered. No text, no letters, no numbers, no captions, no signs with writing, no watermark, no border."
+  },
+  {
+    "name": "s10",
+    "wave": "A",
+    "out": "frames/s10.png",
+    "refs": ["characters/wojtek_sheet.png", "characters/peter_sheet.png"],
+    "prompt": "Sunlit desert army camp: half-grown adolescent brown bear WOJTEK (matching wojtek_sheet.png, cinnamon-brown shaggy fur) marching comically upright on two hind legs with puffed chest and serious focus right in step beside PETER (matching peter_sheet.png) and a neat line of smiling Polish soldiers on parade, kicking up golden dust across the ochre sand. Simple shadowed parade ground in the lower third. STYLE: hand-painted cel animation frame, clean dark-brown ink outlines of even weight, flat colour fills with one soft shadow tone, warm amber and ochre sunlight against deep teal shadows, painted gouache backgrounds with simple shapes, friendly rounded character design, expressive eyes and eyebrows, vertical 9:16 composition, main subject in the upper two thirds, lower third kept simple and uncluttered. No text, no letters, no numbers, no captions, no signs with writing, no watermark, no border."
+  },
+  {
+    "name": "s11",
+    "wave": "A",
+    "out": "frames/s11.png",
+    "refs": ["characters/wojtek_sheet.png", "characters/peter_sheet.png"],
+    "prompt": "Lively sunlit desert army camp clearing: big playful adolescent brown bear WOJTEK (matching wojtek_sheet.png, joyful open-mouthed grin) happily play-wrestling in a friendly bear hug on the sandy ground with heartily laughing PETER (matching peter_sheet.png), while a semicircle of grinning Polish comrades in khaki uniforms clap and cheer around them. Simple sandy earth and shadows in the lower third. STYLE: hand-painted cel animation frame, clean dark-brown ink outlines of even weight, flat colour fills with one soft shadow tone, warm amber and ochre sunlight against deep teal shadows, painted gouache backgrounds with simple shapes, friendly rounded character design, expressive eyes and eyebrows, vertical 9:16 composition, main subject in the upper two thirds, lower third kept simple and uncluttered. No text, no letters, no numbers, no captions, no signs with writing, no watermark, no border."
+  },
+  {
+    "name": "s12",
+    "wave": "A",
+    "out": "frames/s12.png",
+    "refs": ["characters/wojtek_sheet.png", "characters/peter_sheet.png"],
+    "prompt": "Warm sunlit army camp inspection: full-grown brown bear WOJTEK (matching wojtek_sheet.png) standing tall and proud at military attention, raising his right massive furry paw to his brow in a crisp serious salute (matching the saluting portrait in wojtek_sheet.png) toward a stunned, warmly amused Polish officer in an olive peaked cap standing opposite him; khaki tents in the background, uncluttered shadowed sandy ground in the lower third. STYLE: hand-painted cel animation frame, clean dark-brown ink outlines of even weight, flat colour fills with one soft shadow tone, warm amber and ochre sunlight against deep teal shadows, painted gouache backgrounds with simple shapes, friendly rounded character design, expressive eyes and eyebrows, vertical 9:16 composition, main subject in the upper two thirds, lower third kept simple and uncluttered. No text, no letters, no numbers, no captions, no signs with writing, no watermark, no border."
+  },
+  {
+    "name": "s13",
+    "wave": "A",
+    "out": "frames/s13.png",
+    "refs": ["characters/peter_sheet.png", "frames/s05.png"],
+    "prompt": "Wide sunlit 1944 harbor establishing view of Alexandria port in Egypt: a huge dark-grey British WWII troop transport ship moored beside a warm ochre stone pier, harbor cranes, white seagulls circling against a huge amber sky, and a long line of olive-khaki Polish soldiers marching toward the ship's wooden gangplank. STRICTLY NO text, NO numbers, NO letters painted on the ship hull or cranes. Simple sunlit pier stones and deep teal water reflection in lower third. STYLE: hand-painted cel animation frame, clean dark-brown ink outlines of even weight, flat colour fills with one soft shadow tone, warm amber and ochre sunlight against deep teal shadows, painted gouache backgrounds with simple shapes, friendly rounded character design, expressive eyes and eyebrows, vertical 9:16 composition, main subject in the upper two thirds, lower third kept simple and uncluttered. No text, no letters, no numbers, no captions, no signs with writing, no watermark, no border."
+  },
+  {
+    "name": "s14",
+    "wave": "B",
+    "out": "frames/s14.png",
+    "refs": ["characters/wojtek_sheet.png", "characters/peter_sheet.png", "frames/s13.png"],
+    "prompt": "On the sunlit stone pier at Alexandria port (matching s13.png) at the foot of the wooden ship gangplank leading up to the massive grey troop ship: PETER (matching peter_sheet.png, warm hopeful smile) stands with his hand resting affectionately beside full-grown brown bear WOJTEK (matching wojtek_sheet.png, sitting attentively upright like a polite soldier), waiting their turn to board. Clean sunlit stone pier in lower third. STYLE: hand-painted cel animation frame, clean dark-brown ink outlines of even weight, flat colour fills with one soft shadow tone, warm amber and ochre sunlight against deep teal shadows, painted gouache backgrounds with simple shapes, friendly rounded character design, expressive eyes and eyebrows, vertical 9:16 composition, main subject in the upper two thirds, lower third kept simple and uncluttered. No text, no letters, no numbers, no captions, no signs with writing, no watermark, no border."
+  },
+  {
+    "name": "s15",
+    "wave": "C",
+    "out": "frames/s15.png",
+    "refs": ["characters/wojtek_sheet.png", "characters/peter_sheet.png", "frames/s14.png"],
+    "prompt": "At the foot of the same ship gangplank on Alexandria pier (matching s14.png): a stern, stiff mustachioed British port officer in khaki peaked cap and crisp uniform blocks the gangplank holding up a firm outstretched palm and frowning strictly; opposite him, PETER looks worried while giant brown bear WOJTEK droops his ears and tilts his head sadly. Clean sunlit pier stones in lower third. STYLE: hand-painted cel animation frame, clean dark-brown ink outlines of even weight, flat colour fills with one soft shadow tone, warm amber and ochre sunlight against deep teal shadows, painted gouache backgrounds with simple shapes, friendly rounded character design, expressive eyes and eyebrows, vertical 9:16 composition, main subject in the upper two thirds, lower third kept simple and uncluttered. No text, no letters, no numbers, no captions, no signs with writing, no watermark, no border."
+  },
+  {
+    "name": "s16",
+    "wave": "A",
+    "out": "frames/s16.png",
+    "refs": ["characters/wojtek_sheet.png", "characters/peter_sheet.png"],
+    "prompt": "At a wooden folding camp desk on the sunlit harbor dock (troop ship and amber sky softly behind): a smiling senior Polish commander in an olive peaked cap holds a wooden rubber stamp ready over a plain paper enlistment sheet (blank drawn lines only, STRICTLY NO readable letters or text) while full-grown brown bear WOJTEK (matching wojtek_sheet.png) sits politely upright pressing his inked big front paw neatly onto the paper; PETER (matching peter_sheet.png) beams joyfully beside him. Uncluttered dark-teal shadowed wooden desk front in the lower third. STYLE: hand-painted cel animation frame, clean dark-brown ink outlines of even weight, flat colour fills with one soft shadow tone, warm amber and ochre sunlight against deep teal shadows, painted gouache backgrounds with simple shapes, friendly rounded character design, expressive eyes and eyebrows, vertical 9:16 composition, main subject in the upper two thirds, lower third kept simple and uncluttered. No text, no letters, no numbers, no captions, no signs with writing, no watermark, no border."
+  },
+  {
+    "name": "s17",
+    "wave": "A",
+    "out": "frames/s17.png",
+    "refs": ["characters/wojtek_sheet.png", "characters/peter_sheet.png"],
+    "prompt": "Warm golden close-up framed cleanly in the UPPER HALF of the frame (above 55% vertical height): PETER's hands hold up a small plain dark-reddish cloth-bound military paybook and a gleaming blank oval metal soldier identity tag on a cord (STRICTLY NO text, NO numbers, NO letters on either object) right beside WOJTEK's proud, gently smiling shaggy face (matching wojtek_sheet.png). Keep the horizontal band from 58% to 67% plain shadowed brown fur and olive sleeve with nothing important there, and lower third simple deep-teal shadowed dock background. STYLE: hand-painted cel animation frame, clean dark-brown ink outlines of even weight, flat colour fills with one soft shadow tone, warm amber and ochre sunlight against deep teal shadows, painted gouache backgrounds with simple shapes, friendly rounded character design, expressive eyes and eyebrows, vertical 9:16 composition, main subject in the upper two thirds, lower third kept simple and uncluttered. No text, no letters, no numbers, no captions, no signs with writing, no watermark, no border."
+  },
+  {
+    "name": "s18",
+    "wave": "D",
+    "out": "frames/s18.png",
+    "refs": ["characters/wojtek_sheet.png", "frames/s15.png"],
+    "prompt": "At the same wooden troop-ship gangplank on Alexandria pier (matching s15.png): full-grown brown bear WOJTEK (matching wojtek_sheet.png, proud grin) marches triumphantly upright UP the wooden gangplank toward the ship deck with a tan canvas military ration sack slung over one shaggy shoulder, walking right past the exact same mustachioed British port officer from s15.png whose jaw has dropped open in stunned disbelief. Clean sunlit pier foreground in lower third. STYLE: hand-painted cel animation frame, clean dark-brown ink outlines of even weight, flat colour fills with one soft shadow tone, warm amber and ochre sunlight against deep teal shadows, painted gouache backgrounds with simple shapes, friendly rounded character design, expressive eyes and eyebrows, vertical 9:16 composition, main subject in the upper two thirds, lower third kept simple and uncluttered. No text, no letters, no numbers, no captions, no signs with writing, no watermark, no border."
+  },
+  {
+    "name": "s19",
+    "wave": "A",
+    "out": "frames/s19.png",
+    "refs": ["frames/s02.png"],
+    "prompt": "Dramatic wide establishing landscape shot of the jagged battle-scarred Italian mountain peaks of Monte Cassino at fiery twilight (matching the ruined hilltop abbey and palette of s02.png): steep dark teal rocky ridges, rising smoke columns, warm orange-amber artillery glow lighting the underside of heavy painted clouds, uncluttered dark shadowed mountain valley in the lower third. STYLE: hand-painted cel animation frame, clean dark-brown ink outlines of even weight, flat colour fills with one soft shadow tone, warm amber and ochre sunlight against deep teal shadows, painted gouache backgrounds with simple shapes, friendly rounded character design, expressive eyes and eyebrows, vertical 9:16 composition, main subject in the upper two thirds, lower third kept simple and uncluttered. No text, no letters, no numbers, no captions, no signs with writing, no watermark, no border."
+  },
+  {
+    "name": "s20",
+    "wave": "A",
+    "out": "frames/s20.png",
+    "refs": ["characters/wojtek_sheet.png", "characters/peter_sheet.png", "frames/s02.png"],
+    "prompt": "Beside a camouflaged olive-green WWII military supply truck parked on a smoky rocky Monte Cassino mountain trail: PETER (matching peter_sheet.png) and another exhausted Polish soldier strain heavily with gritted teeth and bent backs trying together to lift a massive plain wooden artillery shell crate (NO text or stenciling on crate or truck); just beside the truck tailgate, giant brown bear WOJTEK (matching wojtek_sheet.png) watches his struggling friends with deeply furrowed, concerned eyes. Simple deep-teal shadowed gravel road in the lower third. STYLE: hand-painted cel animation frame, clean dark-brown ink outlines of even weight, flat colour fills with one soft shadow tone, warm amber and ochre sunlight against deep teal shadows, painted gouache backgrounds with simple shapes, friendly rounded character design, expressive eyes and eyebrows, vertical 9:16 composition, main subject in the upper two thirds, lower third kept simple and uncluttered. No text, no letters, no numbers, no captions, no signs with writing, no watermark, no border."
+  },
+  {
+    "name": "s21",
+    "wave": "B",
+    "out": "frames/s21.png",
+    "refs": ["characters/wojtek_sheet.png", "characters/peter_sheet.png", "frames/s20.png"],
+    "prompt": "Heroic action shot right beside the same camouflaged supply truck on the smoky mountain trail from s20.png: giant brown bear WOJTEK (matching wojtek_sheet.png) steps firmly forward, wraps both massive shaggy arms around the heavy plain wooden shell crate (no text), and effortlessly lifts it clean off the ground all by himself; PETER (matching peter_sheet.png) steps back beside him with eyes wide in utter amazement, warm amber artillery glow cutting through curling smoke. Simple shadowed trail in lower third. STYLE: hand-painted cel animation frame, clean dark-brown ink outlines of even weight, flat colour fills with one soft shadow tone, warm amber and ochre sunlight against deep teal shadows, painted gouache backgrounds with simple shapes, friendly rounded character design, expressive eyes and eyebrows, vertical 9:16 composition, main subject in the upper two thirds, lower third kept simple and uncluttered. No text, no letters, no numbers, no captions, no signs with writing, no watermark, no border."
+  },
+  {
+    "name": "s22",
+    "wave": "C",
+    "out": "frames/s22.png",
+    "refs": ["characters/wojtek_sheet.png", "frames/s03.png"],
+    "prompt": "Inside a sandbagged Polish artillery gun pit on the smoky rocky ridge: full-grown brown bear WOJTEK (matching wojtek_sheet.png) carefully and gently sets the intact heavy plain wooden crate of gleaming brass artillery shells down onto the sandbags beside two awestruck, grateful Polish artillery soldiers (no text on crate or gun); warm golden rim light slicing through pale drifting smoke, uncluttered shadowed sandbags and earth in the lower third. STYLE: hand-painted cel animation frame, clean dark-brown ink outlines of even weight, flat colour fills with one soft shadow tone, warm amber and ochre sunlight against deep teal shadows, painted gouache backgrounds with simple shapes, friendly rounded character design, expressive eyes and eyebrows, vertical 9:16 composition, main subject in the upper two thirds, lower third kept simple and uncluttered. No text, no letters, no numbers, no captions, no signs with writing, no watermark, no border."
+  },
+  {
+    "name": "s23",
+    "wave": "A",
+    "out": "frames/s23.png",
+    "refs": ["characters/wojtek_sheet.png", "characters/peter_sheet.png"],
+    "prompt": "Warm sunlit Italian hillside clearing after the battle: a smiling Polish commander proudly pins a gleaming brass double-chevron corporal rank badge onto a simple brown leather shoulder strap worn across giant brown bear WOJTEK's chest (matching wojtek_sheet.png, beaming with quiet pride), while PETER (matching peter_sheet.png) and a joyful group of Polish soldiers clap and raise their khaki caps in celebration behind them. Uncluttered golden grass and shadows in the lower third. STYLE: hand-painted cel animation frame, clean dark-brown ink outlines of even weight, flat colour fills with one soft shadow tone, warm amber and ochre sunlight against deep teal shadows, painted gouache backgrounds with simple shapes, friendly rounded character design, expressive eyes and eyebrows, vertical 9:16 composition, main subject in the upper two thirds, lower third kept simple and uncluttered. No text, no letters, no numbers, no captions, no signs with writing, no watermark, no border."
+  },
+  {
+    "name": "s23b",
+    "wave": "A",
+    "out": "frames/s23b.png",
+    "refs": ["characters/wojtek_sheet.png"],
+    "prompt": "Heroic close-up framed cleanly in the UPPER HALF of the picture: a freshly hand-painted circular cream-and-ochre military unit emblem stenciled on the weathered olive-green metal door of a WWII supply truck, depicting the iconic bold dark-brown silhouette of a standing bear carrying a large artillery shell in its arms (STRICTLY NO text, NO numbers, NO letters anywhere on the emblem or door). Warm golden sunlight glinting off the olive painted metal, uncluttered deep-teal shadowed lower door panel filling 58%-100% height. STYLE: hand-painted cel animation frame, clean dark-brown ink outlines of even weight, flat colour fills with one soft shadow tone, warm amber and ochre sunlight against deep teal shadows, painted gouache backgrounds with simple shapes, friendly rounded character design, expressive eyes and eyebrows, vertical 9:16 composition, main subject in the upper two thirds, lower third kept simple and uncluttered. No text, no letters, no numbers, no captions, no signs with writing, no watermark, no border."
+  },
+  {
+    "name": "s24",
+    "wave": "B",
+    "out": "frames/s24.png",
+    "refs": ["frames/s08.png"],
+    "prompt": "Poetic silhouette wide shot against a rich glowing amber-and-deep-teal sunset sky (matching s08.png's golden sunset warmth): a quiet line of WWII soldiers silhouetted along a grassy mountain ridge marching past a tall wooden flagpole with a plain fluttering red-and-white banner flag (NO text or symbols) rippling in the evening breeze; huge luminous painted sunset clouds above, uncluttered dark-teal shadowed hillside filling the lower third. STYLE: hand-painted cel animation frame, clean dark-brown ink outlines of even weight, flat colour fills with one soft shadow tone, warm amber and ochre sunlight against deep teal shadows, painted gouache backgrounds with simple shapes, friendly rounded character design, expressive eyes and eyebrows, vertical 9:16 composition, main subject in the upper two thirds, lower third kept simple and uncluttered. No text, no letters, no numbers, no captions, no signs with writing, no watermark, no border."
+  },
+  {
+    "name": "s25",
+    "wave": "B",
+    "out": "frames/s25.png",
+    "refs": ["frames/s01.png", "characters/wojtek_sheet.png", "characters/peter_sheet.png"],
+    "prompt": "EXACT VISUAL RHYME to s01.png on the SAME rocky Italian mountainside view, now transformed into a peaceful golden-amber sunset with all battle smoke completely gone and clear warm sky above: full-grown Corporal WOJTEK (matching wojtek_sheet.png, wearing a simple brown leather chest strap with a small brass double-chevron badge) stands tall beside PETER (matching peter_sheet.png) with one massive shaggy arm draped warmly and affectionately across PETER's shoulders; both friends smile gently looking out together over the sunlit valley below, uncluttered deep-teal shadowed rocky trail in the lower third. STYLE: hand-painted cel animation frame, clean dark-brown ink outlines of even weight, flat colour fills with one soft shadow tone, warm amber and ochre sunlight against deep teal shadows, painted gouache backgrounds with simple shapes, friendly rounded character design, expressive eyes and eyebrows, vertical 9:16 composition, main subject in the upper two thirds, lower third kept simple and uncluttered. No text, no letters, no numbers, no captions, no signs with writing, no watermark, no border."
+  },
+  {
+    "name": "s01b",
+    "wave": "B",
+    "out": "frames/s01b.png",
+    "refs": ["frames/s01.png", "characters/wojtek_sheet.png"],
+    "prompt": "Seamless animation pose-swap EDIT of s01.png: keep the EXACT same rocky Italian mountainside background, golden dusk sky, camera framing, lighting, wooden crate, and colours as s01.png. ONLY advance WOJTEK's stride forward one powerful step up the rocky path, leaning slightly further forward into the climb with the wooden crate hefted a touch higher against his chest and a fresh wisp of pale smoke drifting past. Keep everything else 100% identical to s01.png. STYLE: hand-painted cel animation frame, clean dark-brown ink outlines of even weight, flat colour fills with one soft shadow tone, warm amber and ochre sunlight against deep teal shadows, painted gouache backgrounds with simple shapes, friendly rounded character design, expressive eyes and eyebrows, vertical 9:16 composition, main subject in the upper two thirds, lower third kept simple and uncluttered. No text, no letters, no numbers, no captions, no signs with writing, no watermark, no border."
+  },
+  {
+    "name": "s04b",
+    "wave": "B",
+    "out": "frames/s04b.png",
+    "refs": ["frames/s04.png"],
+    "prompt": "Seamless animation pose-swap EDIT of s04.png: keep the EXACT same stone wall, dusty Italian hillside background, dusk lighting, camera framing, uniforms, and colours as s04.png. ONLY change the two British officers' poses and expressions: BOTH officers have now lowered their brass binoculars away from their faces in utter comic shock, eyes wide as saucers and jaws dropped wide open staring uphill, and the left officer's peaked cap is tilting comically back off his head. Keep everything else 100% identical to s04.png. STYLE: hand-painted cel animation frame, clean dark-brown ink outlines of even weight, flat colour fills with one soft shadow tone, warm amber and ochre sunlight against deep teal shadows, painted gouache backgrounds with simple shapes, friendly rounded character design, expressive eyes and eyebrows, vertical 9:16 composition, main subject in the upper two thirds, lower third kept simple and uncluttered. No text, no letters, no numbers, no captions, no signs with writing, no watermark, no border."
+  },
+  {
+    "name": "s07b",
+    "wave": "B",
+    "out": "frames/s07b.png",
+    "refs": ["frames/s07.png", "characters/wojtek_sheet.png"],
+    "prompt": "Seamless animation pose-swap EDIT of s07.png: keep the EXACT same sunlit desert rock, open tan canvas sack, Peter's arm and milk tin position, camera framing, warm lighting, and colours as s07.png. ONLY change tiny cub WOJTEK's pose inside the sack: cub WOJTEK has now popped joyfully higher up out of the sack with a huge delighted open-mouthed smile, reaching both little fuzzy paws eagerly forward toward Peter's hand and the milk tin. Keep everything else 100% identical to s07.png. STYLE: hand-painted cel animation frame, clean dark-brown ink outlines of even weight, flat colour fills with one soft shadow tone, warm amber and ochre sunlight against deep teal shadows, painted gouache backgrounds with simple shapes, friendly rounded character design, expressive eyes and eyebrows, vertical 9:16 composition, main subject in the upper two thirds, lower third kept simple and uncluttered. No text, no letters, no numbers, no captions, no signs with writing, no watermark, no border."
+  },
+  {
+    "name": "s16b",
+    "wave": "B",
+    "out": "frames/s16b.png",
+    "refs": ["frames/s16.png", "characters/wojtek_sheet.png", "characters/peter_sheet.png"],
+    "prompt": "Seamless animation pose-swap EDIT of s16.png: keep the EXACT same wooden folding dock desk, sunlit Alexandria harbor background, ship, camera framing, lighting, and colours as s16.png. ONLY change the characters' hand/pose action: the smiling Polish commander now solemnly hands a small plain dark-red cloth soldier's paybook across the desk to WOJTEK, who sits proudly upright accepting it gently in his front paws with a happy smile while PETER beams warmly beside him. Keep everything else 100% identical to s16.png. STYLE: hand-painted cel animation frame, clean dark-brown ink outlines of even weight, flat colour fills with one soft shadow tone, warm amber and ochre sunlight against deep teal shadows, painted gouache backgrounds with simple shapes, friendly rounded character design, expressive eyes and eyebrows, vertical 9:16 composition, main subject in the upper two thirds, lower third kept simple and uncluttered. No text, no letters, no numbers, no captions, no signs with writing, no watermark, no border."
+  },
+  {
+    "name": "s21b",
+    "wave": "C",
+    "out": "frames/s21b.png",
+    "refs": ["frames/s21.png", "characters/wojtek_sheet.png", "characters/peter_sheet.png"],
+    "prompt": "Seamless animation pose-swap EDIT of s21.png: keep the EXACT same camouflaged supply truck, smoky rocky Monte Cassino trail, lighting, camera framing, and colours as s21.png. ONLY advance WOJTEK's movement: giant brown bear WOJTEK is now striding powerfully forward up the rocky slope holding the heavy plain wooden shell crate steadily high against his broad chest as smoke swirls past him, while PETER watches proudly in awe from behind. Keep everything else 100% identical to s21.png. STYLE: hand-painted cel animation frame, clean dark-brown ink outlines of even weight, flat colour fills with one soft shadow tone, warm amber and ochre sunlight against deep teal shadows, painted gouache backgrounds with simple shapes, friendly rounded character design, expressive eyes and eyebrows, vertical 9:16 composition, main subject in the upper two thirds, lower third kept simple and uncluttered. No text, no letters, no numbers, no captions, no signs with writing, no watermark, no border."
+  }
+]

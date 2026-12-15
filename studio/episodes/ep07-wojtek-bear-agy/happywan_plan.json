@@ -15,16 +15,15 @@
       "id": "01",
       "hero": true,
       "duration_frames": 60,
-      "happywan_duration_s": 2,
+      "happywan_duration_s": 3,
       "keyframe": "frames/s01.png",
-      "end_keyframe": "frames/s01b.png",
-      "prompt": "Hand-painted 2D cel animation, preserving exact dark-brown ink outlines and warm amber/teal gouache palette. Giant brown bear Wojtek takes a heavy steady stride uphill clutching the heavy wooden ammunition crate to his chest as pale battle smoke drifts gently behind him. Subtle steady push-in camera."
+      "prompt": "Hand-painted 2D cel animation, preserving exact dark-brown ink outlines and warm amber/teal gouache palette. Giant brown bear Wojtek marches steadily upright step by step uphill along the rocky trail, clutching the heavy plain wooden ammunition crate firmly against his chest as pale battle smoke curls gently behind him. Subtle steady push-in camera."
     },
     {
       "id": "02",
       "hero": true,
       "duration_frames": 58,
-      "happywan_duration_s": 2,
+      "happywan_duration_s": 3,
       "keyframe": "frames/s02.png",
       "prompt": "Hand-painted 2D cel animation. Steep Italian mountainside under distant flickering amber artillery bursts and rolling smoke clouds; tiny soldiers duck behind rocks while giant Wojtek marches steadily uphill carrying his crate. Slow upward camera tilt."
     },
@@ -32,7 +31,7 @@
       "id": "03",
       "hero": false,
       "duration_frames": 76,
-      "happywan_duration_s": 3,
+      "happywan_duration_s": 4,
       "keyframe": "frames/s03.png",
       "prompt": "Hand-painted 2D cel animation. Close-up of Wojtek's shaggy paws gripping the heavy wooden crate of gleaming brass shells, eyes blinking steadily as warm smoke drifts across the amber sky. Smooth slow horizontal camera pan."
     },
@@ -40,18 +39,18 @@
       "id": "04",
       "hero": true,
       "duration_frames": 104,
-      "happywan_duration_s": 4,
+      "happywan_duration_s": 5,
       "keyframe": "frames/s04.png",
-      "end_keyframe": "frames/s04b.png",
       "prompt": "Hand-painted 2D cel animation, keeping background locked. Two British officers lower their brass binoculars in comic shock, eyes going wide and jaws dropping open as one officer's cap tilts back on his head."
     },
     {
       "id": "05",
       "hero": false,
       "duration_frames": 62,
-      "happywan_duration_s": 2,
+      "happywan_duration_s": 3,
       "keyframe": "frames/s05.png",
-      "prompt": "Hand-painted 2D cel animation. Wide dusty Iranian mountain pass in 1942, tiny column of Polish soldiers trudging slowly along the sunlit road as golden dust drifts gently across the valley. Slow scenic pan left."
+      "prompt": "Hand-painted 2D cel animation. Wide dusty Iranian mountain pass in 1942, tiny column of Polish soldiers trudging slowly along the sunlit road as golden dust drifts gently across the valley. Slow scenic pan left.",
+      "callout": "IRAN, 1942"
     },
     {
       "id": "06",
@@ -65,9 +64,8 @@
       "id": "07",
       "hero": true,
       "duration_frames": 96,
-      "happywan_duration_s": 3,
+      "happywan_duration_s": 4,
       "keyframe": "frames/s07.png",
-      "end_keyframe": "frames/s07b.png",
       "prompt": "Hand-painted 2D cel animation, keeping background locked. Tiny adorable orphaned brown bear cub peeks shyly from the canvas sack, then pops happily upward reaching both little fuzzy paws eagerly toward Peter's hand."
     },
     {
@@ -90,7 +88,7 @@
       "id": "10",
       "hero": true,
       "duration_frames": 60,
-      "happywan_duration_s": 2,
+      "happywan_duration_s": 3,
       "keyframe": "frames/s10.png",
       "prompt": "Hand-painted 2D cel animation. Adolescent brown bear Wojtek marches comically upright on hind legs in perfect rhythm beside a neat line of smiling Polish soldiers kicking up warm desert dust."
     },
@@ -114,15 +112,16 @@
       "id": "13",
       "hero": false,
       "duration_frames": 92,
-      "happywan_duration_s": 3,
+      "happywan_duration_s": 4,
       "keyframe": "frames/s13.png",
-      "prompt": "Hand-painted 2D cel animation. Sunlit 1944 port of Alexandria with gentle rippling harbor water, seagulls gliding overhead, and soldiers walking toward the giant troop ship."
+      "prompt": "Hand-painted 2D cel animation. Sunlit 1944 port of Alexandria with gentle rippling harbor water, seagulls gliding overhead, and soldiers walking toward the giant troop ship.",
+      "callout": "EGYPT, 1944"
     },
     {
       "id": "14",
       "hero": false,
       "duration_frames": 57,
-      "happywan_duration_s": 2,
+      "happywan_duration_s": 3,
       "keyframe": "frames/s14.png",
       "prompt": "Hand-painted 2D cel animation. At the ship gangplank, Peter pats giant Wojtek's shoulder gently as sea breeze ruffles their clothes and fur."
     },
@@ -130,7 +129,7 @@
       "id": "15",
       "hero": false,
       "duration_frames": 66,
-      "happywan_duration_s": 2,
+      "happywan_duration_s": 3,
       "keyframe": "frames/s15.png",
       "prompt": "Hand-painted 2D cel animation. Stern British port officer firmly shakes his head holding up his hand at the gangplank while Wojtek droops his ears sadly."
     },
@@ -138,16 +137,15 @@
       "id": "16",
       "hero": true,
       "duration_frames": 100,
-      "happywan_duration_s": 4,
+      "happywan_duration_s": 5,
       "keyframe": "frames/s16.png",
-      "end_keyframe": "frames/s16b.png",
       "prompt": "Hand-painted 2D cel animation, keeping dock desk locked. Polish commander stamps the enlistment sheet after Wojtek's paw print, then solemnly hands the small red-brown paybook to a proud smiling Wojtek while Peter beams."
     },
     {
       "id": "17",
       "hero": false,
       "duration_frames": 50,
-      "happywan_duration_s": 2,
+      "happywan_duration_s": 3,
       "keyframe": "frames/s17.png",
       "prompt": "Hand-painted 2D cel animation. Sunlight glints gently off the blank metal dog-tag swaying slightly beside the small cloth paybook and Wojtek's proud furry face."
     },
@@ -155,23 +153,24 @@
       "id": "18",
       "hero": true,
       "duration_frames": 64,
-      "happywan_duration_s": 2,
+      "happywan_duration_s": 3,
       "keyframe": "frames/s18.png",
       "prompt": "Hand-painted 2D cel animation. Giant Wojtek marches triumphantly upright up the wooden ship gangplank carrying his ration sack over his shoulder as the stunned British officer stares."
     },
     {
       "id": "19",
       "hero": false,
-      "duration_frames": 50,
-      "happywan_duration_s": 2,
+      "duration_frames": 51,
+      "happywan_duration_s": 3,
       "keyframe": "frames/s19.png",
-      "prompt": "Hand-painted 2D cel animation. Dramatic dusk view of Monte Cassino mountain ridges with slow billowing battle smoke and distant orange artillery flashes."
+      "prompt": "Hand-painted 2D cel animation. Dramatic dusk view of Monte Cassino mountain ridges with slow billowing battle smoke and distant orange artillery flashes.",
+      "callout": "MONTE CASSINO, 1944"
     },
     {
       "id": "20",
       "hero": false,
-      "duration_frames": 106,
-      "happywan_duration_s": 4,
+      "duration_frames": 105,
+      "happywan_duration_s": 5,
       "keyframe": "frames/s20.png",
       "prompt": "Hand-painted 2D cel animation. Beside the camouflaged supply truck, Peter and a comrade strain heavily trying to lift a 100-pound wooden crate while giant Wojtek leans forward watchfully."
     },
@@ -179,9 +178,8 @@
       "id": "21",
       "hero": true,
       "duration_frames": 102,
-      "happywan_duration_s": 4,
+      "happywan_duration_s": 5,
       "keyframe": "frames/s21.png",
-      "end_keyframe": "frames/s21b.png",
       "prompt": "Hand-painted 2D cel animation, keeping mountain slope locked. Giant brown bear Wojtek effortlessly hoists the heavy wooden shell crate off the ground and strides powerfully forward into the swirling battle smoke while Peter watches in awe."
     },
     {
@@ -193,18 +191,26 @@
       "prompt": "Hand-painted 2D cel animation. Wojtek gently sets the intact wooden shell crate onto the sandbags beside grateful artillery soldiers in warm golden smoke."
     },
     {
-      "id": "23",
-      "hero": false,
-      "duration_frames": 95,
+      "id": "23a",
+      "hero": true,
+      "duration_frames": 65,
       "happywan_duration_s": 3,
       "keyframe": "frames/s23.png",
-      "prompt": "Hand-painted 2D cel animation. Polish officer pins the brass corporal chevron onto Wojtek's shoulder strap while cheering soldiers raise their caps in warm sunlight."
+      "prompt": "Hand-painted 2D cel animation. Polish officer proudly pins the brass corporal chevron onto Wojtek's shoulder strap while cheering soldiers raise their caps and applaud in warm golden sunlight."
+    },
+    {
+      "id": "23b",
+      "hero": true,
+      "duration_frames": 30,
+      "happywan_duration_s": 2,
+      "keyframe": "frames/s23b.png",
+      "prompt": "Hand-painted 2D cel animation. Slow cinematic push-in on the freshly painted circular military truck emblem of a bear carrying an artillery shell as warm golden sunlight glints across the olive painted metal."
     },
     {
       "id": "24",
       "hero": false,
       "duration_frames": 85,
-      "happywan_duration_s": 3,
+      "happywan_duration_s": 4,
       "keyframe": "frames/s24.png",
       "prompt": "Hand-painted 2D cel animation. Poetic sunset silhouette of soldiers marching along a mountain ridge as a tall flag ripples gently against glowing amber and teal clouds."
     },
@@ -212,7 +218,7 @@
       "id": "25",
       "hero": true,
       "duration_frames": 79,
-      "happywan_duration_s": 3,
+      "happywan_duration_s": 4,
       "keyframe": "frames/s25.png",
       "prompt": "Hand-painted 2D cel animation. Peaceful golden-amber sunset on the Italian mountainside: Corporal Wojtek gently rests his massive furry arm across Peter's shoulder as warm evening breeze rustles their fur and grass; slow graceful camera pull-back."
     }

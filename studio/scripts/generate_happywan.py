@@ -226,31 +226,93 @@ def generate_clip_dashscope(
     raise RuntimeError("DashScope task timed out after 15 minutes")
 
 
+def find_ffprobe() -> str:
+    ff = Path(find_ffmpeg())
+    fp = ff.with_name("ffprobe.exe" if ff.suffix.lower() == ".exe" else "ffprobe")
+    if fp.exists():
+        return str(fp)
+    found = shutil.which("ffprobe")
+    if not found:
+        raise RuntimeError("ffprobe not found")
+    return found
+
+
+def probe_video_info(path: Path) -> tuple[float, int, float]:
+    out = subprocess.check_output(
+        [find_ffprobe(), "-v", "error", "-select_streams", "v:0",
+         "-show_entries", "stream=r_frame_rate,nb_frames,duration",
+         "-of", "json", str(path)],
+        text=True,
+    )
+    s = json.loads(out)["streams"][0]
+    num, den = s.get("r_frame_rate", "24/1").split("/")
+    fps = float(num) / max(float(den), 1.0)
+    dur = float(s.get("duration") or 0.0)
+    nb = int(s.get("nb_frames") or round(dur * fps))
+    return dur, nb, fps
+
+
 def assemble_picture(ep: Path, plan: dict) -> Path:
-    """Conform every HappyWan clip to exact target frame count, 1080x1920, 30/1 fps, yuv420p limited range, and concat."""
+    """Conform every HappyWan clip to exact target frame count, 1080x1920, 30/1 fps, yuv420p limited range, and concat.
+    Uses 1:1 unique-frame 24->30fps retiming (setpts=0.8*PTS) when nb_frames >= target frames so zero frames are duplicated!
+    """
     ffmpeg = find_ffmpeg()
     clips_dir = ep / "clips"
     norm_dir = ep / "out" / "_norm_clips"
     norm_dir.mkdir(parents=True, exist_ok=True)
     concat_list = norm_dir / "concat.txt"
     lines = []
+    total_frames = 0
 
     for c in plan["clips"]:
         src = clips_dir / f"clip_{c['id']}.mp4"
         if not src.exists():
             raise SystemExit(f"Missing clip {src} — generate all HappyWan clips first.")
         frames = int(c["duration_frames"])
-        dur_s = frames / 30.0
+        total_frames += frames
+        target_s = frames / 30.0
+        src_s, nb_frames, src_fps = probe_video_info(src)
         dst = norm_dir / f"norm_{c['id']}.mp4"
-        # Trim or smoothly time-stretch clip to exact target duration, scale/crop cleanly to 1080x1920 @ 30fps
-        vf = (
-            "scale=1080:1920:force_original_aspect_ratio=increase,"
-            "crop=1080:1920,fps=30,format=yuv420p,setsar=1"
-        )
+
+        # 1:1 unique-frame playback at 30fps whenever we have enough unique source frames!
+        if nb_frames >= frames and src_fps > 1.0:
+            ratio = src_fps / 30.0  # e.g. 24/30 = 0.8 (1.25x snappy cartoon speed, 0 duplicates!)
+        else:
+            ratio = target_s / max(src_s, 0.1)
+
+        filters = [
+            f"setpts=({ratio:.6f})*PTS",
+            "scale=1080:1920:force_original_aspect_ratio=increase",
+            "crop=1080:1920",
+            "fps=30",
+        ]
+        # Subtle true sub-pixel 1.00->1.045 push-in on calm shots (zoompan d=1 interpolates every frame smoothly with 0 pixel-snap steps!)
+        creep = float(c.get("creep", 0.045 if c["id"] in {"04", "07", "08", "15", "19"} else 0.0))
+        if creep > 0.0:
+            step = creep / max(frames - 1, 1)
+            filters.append(
+                f"zoompan=z='min(1+{step:.6f}*in,1.08)':d=1:x='iw/2-(iw/zoom/2)':y='ih/2-(ih/zoom/2)':s=1080x1920:fps=30"
+            )
+        callout = c.get("callout")
+        if callout:
+            safe_txt = str(callout).replace(":", r"\:").replace("'", r"\'")
+            font = "C\\:/Windows/Fonts/arialbd.ttf"
+            # Crisp matte dark-teal pill + warm gold border + cream text cleanly inside top safe zone (Y=255..325)
+            w_box = max(320, len(callout) * 28 + 80)
+            x_box = (1080 - w_box) // 2
+            filters.append(f"drawbox=x={x_box}:y=252:w={w_box}:h=76:color=0x111E26@0.88:t=fill")
+            filters.append(f"drawbox=x={x_box}:y=252:w={w_box}:h=76:color=0xF5D26B@0.95:t=3")
+            filters.append(
+                f"drawtext=fontfile='{font}':text='{safe_txt}':fontsize=40:fontcolor=0xFFF6DC:"
+                f"x=(w-text_w)/2:y=272:shadowcolor=0x000000@0.6:shadowx=2:shadowy=2"
+            )
+        filters.extend(["format=yuv420p", "setsar=1"])
+        vf = ",".join(filters)
+
         cmd = [
             ffmpeg, "-y", "-i", str(src),
             "-vf", vf,
-            "-t", f"{dur_s:.6f}",
+            "-frames:v", str(frames),
             "-r", "30",
             "-an",
             "-c:v", "libx264", "-preset", "medium", "-crf", "14",
@@ -273,7 +335,7 @@ def assemble_picture(ep: Path, plan: dict) -> Path:
         str(out_pic),
     ]
     subprocess.run(cmd_cat, check=True, stdout=subprocess.DEVNULL, stderr=subprocess.PIPE)
-    print(f"PICTURE_OK {out_pic} ({out_pic.stat().st_size / 1e6:.1f} MB)")
+    print(f"PICTURE_OK {out_pic} ({out_pic.stat().st_size / 1e6:.1f} MB, {total_frames} frames)")
     return out_pic
 
 
@@ -285,6 +347,7 @@ def main() -> int:
     ap.add_argument("--resolution", choices=["480p", "720p", "1080p"], default="1080p")
     ap.add_argument("--model", help="Override FAL_HAPPYWAN_MODEL (e.g. alibaba/happy-wan/image-to-video)")
     ap.add_argument("--clip", help="Generate only one clip id (e.g. 01)")
+    ap.add_argument("--workers", type=int, default=4, help="Parallel fal.ai jobs")
     ap.add_argument("--force", action="store_true", help="Regenerate existing clips")
     ap.add_argument("--dry-run", action="store_true")
     ap.add_argument("--assemble-only", action="store_true")
@@ -322,29 +385,52 @@ def main() -> int:
     clips_dir.mkdir(parents=True, exist_ok=True)
     style_refs = [ep / p for p in plan.get("style_refs", [])]
 
-    for c in plan["clips"]:
-        if args.clip and c["id"] != args.clip:
-            continue
+    todo = [c for c in plan["clips"] if not args.clip or c["id"] == args.clip]
+    if args.dry_run:
+        tot_s = 0
+        for c in todo:
+            kf = ep / c["keyframe"]
+            end_kf = (ep / c["end_keyframe"]) if c.get("end_keyframe") else None
+            dur_req = int(c.get("happywan_duration_s", max(2, round(c["duration_frames"] / 30.0 + 0.5))))
+            tot_s += dur_req
+            print(f"clip {c['id']} ({c['duration_frames']} fr / {c['duration_frames']/30:.2f}s -> req {dur_req}s): {kf.name}")
+            print(f"  provider={provider} model={os.environ.get('FAL_HAPPYWAN_MODEL', 'alibaba/happy-wan/image-to-video')} res={args.resolution} keyframe_exists={kf.exists()} end_kf={end_kf.name if end_kf else None}")
+        print(f"TOTAL_REQ_SECONDS={tot_s}s | est_cost=${tot_s * 0.025:.2f}")
+        return 0
+
+    def _run_one(c: dict) -> tuple[str, str]:
         kf = ep / c["keyframe"]
         end_kf = (ep / c["end_keyframe"]) if c.get("end_keyframe") else None
         out_mp4 = clips_dir / f"clip_{c['id']}.mp4"
         dur_req = int(c.get("happywan_duration_s", max(2, round(c["duration_frames"] / 30.0 + 0.5))))
-        print(f"clip {c['id']} ({c['duration_frames']} fr / {c['duration_frames']/30:.2f}s -> req {dur_req}s): {kf.name}")
-        if args.dry_run:
-            print(f"  provider={provider} model={os.environ.get('FAL_HAPPYWAN_MODEL', 'alibaba/happy-wan/image-to-video')} res={args.resolution} keyframe_exists={kf.exists()} end_kf={end_kf.name if end_kf else None}")
-            continue
         if out_mp4.exists() and not args.force:
-            print(f"  already exists: {out_mp4} (use --force to regenerate)")
-            continue
+            return c["id"], f"SKIP (exists): {out_mp4.name}"
         if not kf.exists():
-            raise SystemExit(f"Missing keyframe: {kf}")
+            raise RuntimeError(f"Missing keyframe: {kf}")
         if provider == "fal":
             generate_clip_fal(kf, c["prompt"], dur_req, out_mp4, end_keyframe=end_kf, style_refs=style_refs, resolution=args.resolution)
         else:
             generate_clip_dashscope(kf, c["prompt"], dur_req, out_mp4, resolution=args.resolution)
-        print(f"  CLIP_OK {out_mp4} ({out_mp4.stat().st_size / 1e6:.2f} MB)")
+        return c["id"], f"CLIP_OK {out_mp4.name} ({out_mp4.stat().st_size / 1e6:.2f} MB)"
 
-    if not args.dry_run and not args.clip:
+    from concurrent.futures import ThreadPoolExecutor, as_completed
+    failed = []
+    with ThreadPoolExecutor(max_workers=max(1, args.workers)) as pool:
+        futs = {pool.submit(_run_one, c): c["id"] for c in todo}
+        for fut in as_completed(futs):
+            cid = futs[fut]
+            try:
+                _, msg = fut.result()
+                print(f"  [{cid}] {msg}", flush=True)
+            except Exception as exc:
+                print(f"  [{cid}] FAIL: {exc}", flush=True)
+                failed.append((cid, str(exc)))
+
+    if failed:
+        print(f"FAILED {len(failed)} clips:", [f[0] for f in failed])
+        return 1
+
+    if not args.clip:
         assemble_picture(ep, plan)
     return 0
 

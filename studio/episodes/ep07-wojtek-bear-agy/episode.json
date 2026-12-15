@@ -4,11 +4,11 @@
   "producer": "agy",
   "pipeline": "cel-shorts-v1 + happywan-1080p (docs/CEL_SHORTS_FORMAT.md + generate_happywan.py)",
   "caption_style": "cel",
-  "status": "draft",
+  "status": "reviewed",
   "created": "2026-12-15",
   "voice": "edge:en-US-AndrewMultilingualNeural rate+0% chunks=pause",
   "music": "Teller of the Tales",
-  "music_start_s": 151.55,
+  "music_start_s": 145.31,
   "duck_db": -7,
   "stress_words": [
     "bear",
@@ -46,5 +46,22 @@
     "duration_s": 58.506,
     "total_frames": 1755,
     "word_count": 142
+  },
+  "version": "v1 (Ep 6 v1 cel-shorts grammar + fal-ai/nano-banana-2/edit 33 cel assets + 26 native 1080p HappyWan I2V clips + 1:1 24->30fps retiming + sub-pixel calm-shot creep + Remotion cel captions & 9 SFX cues)",
+  "final": {
+    "file": "out/episode.mp4",
+    "archive": "out/episode_v1.mp4",
+    "duration_s": 58.5,
+    "frames": 1755,
+    "clips": 26,
+    "bitrate_mbps": 17.96,
+    "lufs": -14.0,
+    "luma_avg": 43.3,
+    "shadow_pct": 13.0,
+    "blown_pct": 0.2,
+    "saturation_avg": 51.7,
+    "sfx_cues": 9,
+    "motion_gate": "MOTION_OK: 0 cut-stalls, 0 unintended duplicates, 0 freezes, 0 flicker frames",
+    "spec_issues": []
   }
 }
