@@ -395,7 +395,8 @@ def main() -> int:
             tot_s += dur_req
             print(f"clip {c['id']} ({c['duration_frames']} fr / {c['duration_frames']/30:.2f}s -> req {dur_req}s): {kf.name}")
             print(f"  provider={provider} model={os.environ.get('FAL_HAPPYWAN_MODEL', 'alibaba/happy-wan/image-to-video')} res={args.resolution} keyframe_exists={kf.exists()} end_kf={end_kf.name if end_kf else None}")
-        print(f"TOTAL_REQ_SECONDS={tot_s}s | est_cost=${tot_s * 0.025:.2f}")
+        rate = {"480p": 0.025, "720p": 0.05, "1080p": 0.10}.get(args.resolution, 0.10)
+        print(f"TOTAL_REQ_SECONDS={tot_s}s | res={args.resolution} (no-audio rate ~${rate:.3f}/s) | est_cost=${tot_s * rate:.2f}")
         return 0
 
     def _run_one(c: dict) -> tuple[str, str]:

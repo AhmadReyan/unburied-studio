@@ -4,7 +4,7 @@
   "producer": "agy",
   "pipeline": "cel-shorts-v1 + happywan-1080p (docs/CEL_SHORTS_FORMAT.md + generate_happywan.py)",
   "caption_style": "cel",
-  "status": "reviewed",
+  "status": "posted",
   "created": "2026-12-15",
   "voice": "edge:en-US-AndrewMultilingualNeural rate+0% chunks=pause",
   "music": "Teller of the Tales",
@@ -40,7 +40,12 @@
     "sound": 0,
     "review": 0
   },
-  "posted": null,
+  "posted": {
+    "date": "2026-12-17",
+    "instagram_main": "https://www.instagram.com/reel/DhEkEdVBL5n/",
+    "instagram_unburiedshow": "https://www.instagram.com/unburiedshow/reel/Dg_XTNegn_s/",
+    "cover": "out/cover.jpg (s01.png)"
+  },
   "disclosure_line": "Images AI-generated, animated with HappyWan & 2.5D Blender, with an AI narrator.",
   "voice_metrics": {
     "duration_s": 58.506,
@@ -63,5 +68,11 @@
     "sfx_cues": 9,
     "motion_gate": "MOTION_OK: 0 cut-stalls, 0 unintended duplicates, 0 freezes, 0 flicker frames",
     "spec_issues": []
+  },
+  "youtube": {
+    "video_id": "yjzpcl2z3sU",
+    "url": "https://www.youtube.com/shorts/yjzpcl2z3sU",
+    "privacy": "private",
+    "posted_at": "2026-12-17T20:20-05:00"
   }
 }
