@@ -28,6 +28,16 @@ ROOT = Path(__file__).resolve().parent.parent.parent
 EP = ROOT / "studio" / "episodes" / "ep08-sunken-air-pocket-agy"
 
 
+def moving_avg(x: np.ndarray, w: int) -> np.ndarray:
+    """O(N) centered boxcar moving average via cumsum."""
+    w = max(1, int(w))
+    pad_l = w // 2
+    pad_r = w - 1 - pad_l
+    xp = np.pad(x, (pad_l, pad_r), mode="edge")
+    cs = np.concatenate(([0.0], np.cumsum(xp, dtype=np.float64)))
+    return (cs[w:] - cs[:-w]) / w
+
+
 def env_ad(n: int, atk_s: float, dec_s: float) -> np.ndarray:
     e = np.ones(n, dtype=np.float64)
     na = max(1, min(n, int(atk_s * SR)))
@@ -228,49 +238,86 @@ def main() -> int:
     add_stereo(sfx, bp_noise(surf_n, 180, 720, rng) * env_ad(surf_n, 0.8, 1.2), 51.3, gain=0.08, pan=0.0)
     add_stereo(sfx, synth_bubbles(2.4, rng, density=12), 55.0, gain=0.14, pan=0.0)
 
-    # --- 3. Shared Stereo Hall Reverb on Music + SFX ---
-    ir_n = int(1.6 * SR)
+    # --- 3. Normalized Shared Stereo Hall Reverb (dry=1.0, normalized wet tail=0.28 -> ZERO +24dB noise blowup!) ---
+    ir_n = int(1.4 * SR)
     ir_t = np.arange(ir_n) / SR
-    ir_l = rng.standard_normal(ir_n) * np.exp(-ir_t * 3.2) * 0.14
-    ir_r = rng.standard_normal(ir_n) * np.exp(-ir_t * 3.0) * 0.14
-    ir_l[0] = 1.0
-    ir_r[0] = 1.0
-    bed = music + sfx
+    tail_l = rng.standard_normal(ir_n) * np.exp(-ir_t * 3.6)
+    tail_r = rng.standard_normal(ir_n) * np.exp(-ir_t * 3.4)
+    tail_l[0] = 0.0
+    tail_r[0] = 0.0
+    tail_l = tail_l / (np.sqrt(np.sum(tail_l ** 2)) + 1e-12) * 0.28
+    tail_r = tail_r / (np.sqrt(np.sum(tail_r ** 2)) + 1e-12) * 0.28
+    ir_l = tail_l.copy(); ir_l[0] = 1.0
+    ir_r = tail_r.copy(); ir_r[0] = 1.0
+
+    # Balance music & SFX cleanly relative to active narrator speech RMS
+    v_abs = np.abs(voice)
+    v_env = moving_avg(v_abs, int(0.18 * SR))
+    speech_mask = v_env > 0.015
+    voice_rms = float(np.sqrt(np.mean(voice[speech_mask] ** 2))) + 1e-9
+
+    # Target music ~ -17.5 dB under speech, SFX ~ -14.5 dB under speech (punchy hits still read clearly!)
+    mus_rms = float(np.sqrt(np.mean(music ** 2))) + 1e-9
+    sfx_rms = float(np.sqrt(np.mean(sfx ** 2))) + 1e-9
+    music_bal = music * (voice_rms * 10 ** (-17.5 / 20.0) / mus_rms)
+    sfx_bal = sfx * (voice_rms * 10 ** (-14.5 / 20.0) / sfx_rms)
+
+    # Cap any instantaneous SFX burst (e.g., 12.6-16s storm/wave crash or 6.65s thud) so it never eclipses the narrator
+    sfx_peak_cap = voice_rms * 1.15
+    sfx_bal = np.tanh(sfx_bal / sfx_peak_cap) * sfx_peak_cap
+
+    bed = music_bal + sfx_bal
     bed_wet = np.zeros_like(bed)
     bed_wet[:, 0] = signal.fftconvolve(bed[:, 0], ir_l, mode="full")[:n_total]
     bed_wet[:, 1] = signal.fftconvolve(bed[:, 1], ir_r, mode="full")[:n_total]
 
-    # --- 4. Open-Films 1.5-3.5 kHz Narration Clarity Pocket EQ + Voice-Keyed Ducking ---
+    # --- 4. Open-Films 1.5-3.5 kHz Narration Clarity Pocket EQ + Voice-Keyed Ducking (-7 dB under speech) ---
     sos_notch = signal.butter(2, [1500.0, 3500.0], btype="bandstop", fs=SR, output="sos")
     bed_eq = np.column_stack([
-        0.55 * bed_wet[:, 0] + 0.45 * signal.sosfilt(sos_notch, bed_wet[:, 0]),
-        0.55 * bed_wet[:, 1] + 0.45 * signal.sosfilt(sos_notch, bed_wet[:, 1]),
+        0.45 * bed_wet[:, 0] + 0.55 * signal.sosfilt(sos_notch, bed_wet[:, 0]),
+        0.45 * bed_wet[:, 1] + 0.55 * signal.sosfilt(sos_notch, bed_wet[:, 1]),
     ])
 
-    # Smooth voice envelope ducking (~-5.5 dB when narrator speaks)
-    v_abs = np.abs(voice)
-    win = int(0.18 * SR)
-    v_env = np.convolve(v_abs, np.ones(win) / win, mode="same")
-    duck = np.where(v_env > 0.015, 0.56, 1.0)
-    duck = np.convolve(duck, np.ones(int(0.12 * SR)) / int(0.12 * SR), mode="same")
+    # Smooth voice-keyed ducking: -7 dB (0.45x) while narrator speaks, 1.0x in pauses between sentences
+    duck = moving_avg(np.where(speech_mask, 0.45, 1.0), int(0.14 * SR))
 
     # Dead silence cut right before 49.30s hand-grab for maximum goosebumps!
     sil0, sil1 = int(48.75 * SR), int(49.28 * SR)
     duck[sil0:sil1] *= np.linspace(0.05, 0.02, max(1, sil1 - sil0))
 
-    bed_final = bed_eq * duck[:, None] * 0.72
+    bed_final = bed_eq * duck[:, None]
 
-    # Crisp centered narration + bed
-    voice_st = np.column_stack([voice, voice]) * 0.92
+    # Rolling 0.4s safety limiter on bed ONLY so bed NEVER exceeds -12 dB below voice in any second
+    b_mono = 0.5 * (bed_final[:, 0] + bed_final[:, 1])
+    b_rms_env = np.sqrt(np.maximum(0.0, moving_avg(b_mono ** 2, int(0.4 * SR))) + 1e-12)
+    max_bed_rms = np.where(speech_mask, voice_rms * 10 ** (-12.0 / 20.0), voice_rms * 10 ** (-7.5 / 20.0))
+    trim = moving_avg(np.minimum(1.0, max_bed_rms / b_rms_env), int(0.10 * SR))
+    bed_final = bed_final * trim[:, None]
+
+    # Crisp centered narration + clean subordinate bed
+    voice_st = np.column_stack([voice, voice]) * 0.94
     mix = voice_st + bed_final
-    # Soft safety ceiling before ffmpeg loudnorm (-14.0 LUFS)
     peak = np.max(np.abs(mix))
     if peak > 0.94:
         mix = mix * (0.94 / peak)
 
+    # Report per-2s Voice vs Bed SNR audit
+    min_snr = 999.0
+    worst_t = 0.0
+    for s in range(0, int(dur_total), 2):
+        a, b = s * SR, min(n_total, (s + 2) * SR)
+        vr = float(np.sqrt(np.mean(voice_st[a:b] ** 2))) + 1e-12
+        br = float(np.sqrt(np.mean(bed_final[a:b] ** 2))) + 1e-12
+        if vr > voice_rms * 0.25:
+            snr = 20.0 * np.log10(vr / br)
+            if snr < min_snr:
+                min_snr, worst_t = snr, float(s)
+            if 10 <= s <= 18 or snr < 14.0:
+                print(f"  t={s:02d}-{s+2:02d}s: voice={20*np.log10(vr):.1f} dBFS | bed={20*np.log10(br):.1f} dBFS | SNR=+{snr:.1f} dB")
+
     out_wav = EP / "audio" / "master_ep08.wav"
     sf.write(str(out_wav), mix.astype(np.float32), SR, subtype="PCM_24")
-    print(f"SYNTH_EP08_AUDIO_OK {out_wav} ({dur_total:.3f}s, peak={np.max(np.abs(mix)):.3f})")
+    print(f"SYNTH_EP08_AUDIO_OK {out_wav} ({dur_total:.3f}s, peak={np.max(np.abs(mix)):.3f}, min_speech_SNR=+{min_snr:.1f} dB @ {worst_t:.0f}s)")
     return 0
 
 

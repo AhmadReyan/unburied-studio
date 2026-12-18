@@ -66,9 +66,10 @@
     "video_bitrate_mbps": 11.10,
     "total_bitrate_mbps": 11.30,
     "color": "yuv420p tv bt709",
-    "loudness_lufs": -14.3,
-    "true_peak_dbfs": -1.4,
-    "lra_lu": 4.4,
+    "loudness_lufs": -13.9,
+    "true_peak_dbfs": -1.6,
+    "lra_lu": 2.1,
+    "min_speech_snr_db": 10.3,
     "look_1fps": {
       "luma": 47.8,
       "shadow_pct": 34.8,
