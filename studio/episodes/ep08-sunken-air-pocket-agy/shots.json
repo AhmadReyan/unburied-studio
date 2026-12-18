@@ -1,0 +1,153 @@
+{
+  "fps": 30,
+  "total_frames": 1723,
+  "shots": [
+    {
+      "id": "01",
+      "start_frame": 0,
+      "end_frame": 61,
+      "camera": "MS push",
+      "character": "harrison"
+    },
+    {
+      "id": "02",
+      "start_frame": 61,
+      "end_frame": 150,
+      "camera": "MS pan_r",
+      "character": "harrison"
+    },
+    {
+      "id": "03",
+      "start_frame": 150,
+      "end_frame": 250,
+      "camera": "MS push",
+      "character": "harrison"
+    },
+    {
+      "id": "04",
+      "start_frame": 250,
+      "end_frame": 328,
+      "camera": "MS pan_l",
+      "character": "harrison"
+    },
+    {
+      "id": "05",
+      "start_frame": 328,
+      "end_frame": 398,
+      "camera": "MS tilt_up",
+      "character": "harrison"
+    },
+    {
+      "id": "06",
+      "start_frame": 398,
+      "end_frame": 482,
+      "camera": "MS tilt_down",
+      "character": "harrison"
+    },
+    {
+      "id": "07",
+      "start_frame": 482,
+      "end_frame": 555,
+      "camera": "MS pull",
+      "character": "harrison"
+    },
+    {
+      "id": "08",
+      "start_frame": 555,
+      "end_frame": 671,
+      "camera": "MS push",
+      "character": "harrison"
+    },
+    {
+      "id": "09",
+      "start_frame": 671,
+      "end_frame": 770,
+      "camera": "MS orbit_r",
+      "character": "harrison"
+    },
+    {
+      "id": "10",
+      "start_frame": 770,
+      "end_frame": 874,
+      "camera": "MS pull",
+      "character": "harrison"
+    },
+    {
+      "id": "11",
+      "start_frame": 874,
+      "end_frame": 924,
+      "camera": "MS push",
+      "character": "harrison"
+    },
+    {
+      "id": "12",
+      "start_frame": 924,
+      "end_frame": 1005,
+      "camera": "MS tilt_up",
+      "character": "harrison"
+    },
+    {
+      "id": "13",
+      "start_frame": 1005,
+      "end_frame": 1097,
+      "camera": "MS pan_r",
+      "character": "harrison"
+    },
+    {
+      "id": "14",
+      "start_frame": 1097,
+      "end_frame": 1202,
+      "camera": "MS push",
+      "character": "harrison"
+    },
+    {
+      "id": "15",
+      "start_frame": 1202,
+      "end_frame": 1298,
+      "camera": "MS orbit_l",
+      "character": "harrison"
+    },
+    {
+      "id": "16",
+      "start_frame": 1298,
+      "end_frame": 1396,
+      "camera": "MS pan_l",
+      "character": "harrison"
+    },
+    {
+      "id": "17",
+      "start_frame": 1396,
+      "end_frame": 1480,
+      "camera": "MS push",
+      "character": "harrison"
+    },
+    {
+      "id": "18",
+      "start_frame": 1480,
+      "end_frame": 1535,
+      "camera": "MS pull",
+      "character": "harrison"
+    },
+    {
+      "id": "19",
+      "start_frame": 1535,
+      "end_frame": 1592,
+      "camera": "MS pan_r",
+      "character": "harrison"
+    },
+    {
+      "id": "20",
+      "start_frame": 1592,
+      "end_frame": 1655,
+      "camera": "MS push",
+      "character": "harrison"
+    },
+    {
+      "id": "21",
+      "start_frame": 1655,
+      "end_frame": 1723,
+      "camera": "MS pull",
+      "character": "harrison"
+    }
+  ]
+}

@@ -1,0 +1,231 @@
+{
+  "defaults": {
+    "relief": 0.55,
+    "flat": false,
+    "strength": 1.0
+  },
+  "shots": [
+    {
+      "id": "01",
+      "start_frame": 0,
+      "end_frame": 61,
+      "words": "100 feet under the Atlantic,",
+      "image": "frames/s01.png",
+      "move": "push",
+      "focus": [0.5, 0.44],
+      "light": {"kind": "flashlight_sweep", "color": [0.85, 0.96, 1.0], "energy": 360, "from": [-0.9, 0.55], "to": [0.4, 0.35]}
+    },
+    {
+      "id": "02",
+      "start_frame": 61,
+      "end_frame": 150,
+      "words": "a salvage diver reaches for a pale hand",
+      "image": "frames/s02.png",
+      "move": "pan_r",
+      "focus": [0.5, 0.42],
+      "light": {"kind": "flashlight_sweep", "color": [0.95, 0.98, 1.0], "energy": 420, "from": [-0.7, 0.45], "to": [0.55, 0.42]}
+    },
+    {
+      "id": "03",
+      "start_frame": 150,
+      "end_frame": 250,
+      "words": "inside a sunken ship, and the hand grabs him back.",
+      "image": "frames/s03.png",
+      "move": "push",
+      "focus": [0.5, 0.42],
+      "poses": [
+        {"image": "frames/s03b.png", "at": 200}
+      ],
+      "light": {"kind": "shock_pulse", "color": [1.0, 0.96, 0.88], "energy": 460, "pulse_at": 200}
+    },
+    {
+      "id": "04",
+      "start_frame": 250,
+      "end_frame": 328,
+      "words": "May 2013, off Nigeria.",
+      "image": "frames/s04.png",
+      "move": "pan_l",
+      "focus": [0.5, 0.44],
+      "callouts": [
+        {"text": "NIGERIA, MAY 2013", "uv": [0.5, 0.17], "start": 254, "end": 324}
+      ],
+      "light": {"kind": "ambient_glow", "color": [0.75, 0.85, 1.0], "energy": 180}
+    },
+    {
+      "id": "05",
+      "start_frame": 328,
+      "end_frame": 398,
+      "words": "Before dawn, a freak swell flipped",
+      "image": "frames/s05.png",
+      "move": "tilt_up",
+      "focus": [0.5, 0.42],
+      "light": {"kind": "storm_flicker", "color": [0.85, 0.92, 1.0], "energy": 280}
+    },
+    {
+      "id": "06",
+      "start_frame": 398,
+      "end_frame": 482,
+      "words": "the tugboat Jascon-4 upside down.",
+      "image": "frames/s06.png",
+      "move": "tilt_down",
+      "focus": [0.5, 0.44],
+      "light": {"kind": "ambient_glow", "color": [0.55, 0.85, 0.95], "energy": 200}
+    },
+    {
+      "id": "07",
+      "start_frame": 482,
+      "end_frame": 555,
+      "words": "11 crew vanished into the dark.",
+      "image": "frames/s07.png",
+      "move": "pull",
+      "focus": [0.5, 0.42],
+      "light": {"kind": "ambient_glow", "color": [0.50, 0.78, 0.92], "energy": 160}
+    },
+    {
+      "id": "08",
+      "start_frame": 555,
+      "end_frame": 671,
+      "words": "So how was one man still breathing 60 hours later?",
+      "image": "frames/s08.png",
+      "move": "push",
+      "focus": [0.5, 0.40],
+      "poses": [
+        {"image": "frames/s08b.png", "at": 620}
+      ],
+      "light": {"kind": "water_shimmer", "color": [0.65, 0.90, 1.0], "energy": 240}
+    },
+    {
+      "id": "09",
+      "start_frame": 671,
+      "end_frame": 770,
+      "words": "The ship's cook, Harrison Okene, had been pushed",
+      "image": "frames/s09.png",
+      "move": "orbit_r",
+      "focus": [0.5, 0.40],
+      "light": {"kind": "warm_flicker", "color": [1.0, 0.82, 0.55], "energy": 260}
+    },
+    {
+      "id": "10",
+      "start_frame": 770,
+      "end_frame": 874,
+      "words": "into a flooded cabin where a tiny pocket of air stayed trapped.",
+      "image": "frames/s10.png",
+      "move": "pull",
+      "focus": [0.5, 0.40],
+      "light": {"kind": "water_shimmer", "color": [0.55, 0.88, 0.96], "energy": 240}
+    },
+    {
+      "id": "11",
+      "start_frame": 874,
+      "end_frame": 924,
+      "words": "In pitch darkness,",
+      "image": "frames/s11.png",
+      "move": "push",
+      "focus": [0.5, 0.38],
+      "light": {"kind": "water_shimmer", "color": [0.45, 0.82, 0.95], "energy": 210}
+    },
+    {
+      "id": "12",
+      "start_frame": 924,
+      "end_frame": 1005,
+      "words": "freezing water rose toward his chin.",
+      "image": "frames/s12.png",
+      "move": "tilt_up",
+      "focus": [0.5, 0.40],
+      "light": {"kind": "water_shimmer", "color": [0.50, 0.86, 0.98], "energy": 230}
+    },
+    {
+      "id": "13",
+      "start_frame": 1005,
+      "end_frame": 1097,
+      "words": "He stacked a floating mattress above the cold,",
+      "image": "frames/s13.png",
+      "move": "pan_r",
+      "focus": [0.5, 0.42],
+      "light": {"kind": "water_shimmer", "color": [0.58, 0.85, 0.94], "energy": 220}
+    },
+    {
+      "id": "14",
+      "start_frame": 1097,
+      "end_frame": 1202,
+      "words": "rationing one bottle of soda as the oxygen ran out.",
+      "image": "frames/s14.png",
+      "move": "push",
+      "focus": [0.5, 0.40],
+      "light": {"kind": "water_shimmer", "color": [0.62, 0.86, 0.92], "energy": 200}
+    },
+    {
+      "id": "15",
+      "start_frame": 1202,
+      "end_frame": 1298,
+      "words": "On day three, he heard knocking on the steel hull.",
+      "image": "frames/s15.png",
+      "move": "orbit_l",
+      "focus": [0.5, 0.40],
+      "poses": [
+        {"image": "frames/s15b.png", "at": 1246}
+      ],
+      "light": {"kind": "shock_pulse", "color": [0.80, 0.95, 1.0], "energy": 320, "pulse_at": 1246}
+    },
+    {
+      "id": "16",
+      "start_frame": 1298,
+      "end_frame": 1396,
+      "words": "Divers had arrived only to recover bodies.",
+      "image": "frames/s16.png",
+      "move": "pan_l",
+      "focus": [0.5, 0.42],
+      "light": {"kind": "flashlight_sweep", "color": [0.95, 0.98, 1.0], "energy": 440, "from": [0.85, 0.55], "to": [-0.55, 0.35]}
+    },
+    {
+      "id": "17",
+      "start_frame": 1396,
+      "end_frame": 1480,
+      "words": "Harrison reached toward a faint flashlight beam",
+      "image": "frames/s17.png",
+      "move": "push",
+      "focus": [0.5, 0.40],
+      "light": {"kind": "flashlight_sweep", "color": [1.0, 0.95, 0.80], "energy": 520, "from": [-0.9, 0.30], "to": [0.35, 0.45]}
+    },
+    {
+      "id": "18",
+      "start_frame": 1480,
+      "end_frame": 1535,
+      "words": "and grabbed the diver's hand.",
+      "image": "frames/s18.png",
+      "move": "pull",
+      "focus": [0.5, 0.40],
+      "light": {"kind": "shock_pulse", "color": [1.0, 0.95, 0.82], "energy": 480, "pulse_at": 1484}
+    },
+    {
+      "id": "19",
+      "start_frame": 1535,
+      "end_frame": 1592,
+      "words": "Most people would never look at the ocean again.",
+      "image": "frames/s19.png",
+      "move": "pan_r",
+      "focus": [0.5, 0.44],
+      "light": {"kind": "ambient_glow", "color": [1.0, 0.86, 0.62], "energy": 220}
+    },
+    {
+      "id": "20",
+      "start_frame": 1592,
+      "end_frame": 1655,
+      "words": "Harrison survived,",
+      "image": "frames/s20.png",
+      "move": "push",
+      "focus": [0.5, 0.40],
+      "light": {"kind": "ambient_glow", "color": [1.0, 0.90, 0.68], "energy": 260}
+    },
+    {
+      "id": "21",
+      "start_frame": 1655,
+      "end_frame": 1723,
+      "words": "and became a deep-sea diver.",
+      "image": "frames/s21.png",
+      "move": "pull",
+      "focus": [0.5, 0.40],
+      "light": {"kind": "flashlight_sweep", "color": [0.90, 0.98, 1.0], "energy": 400, "from": [-0.45, 0.45], "to": [0.55, 0.35]}
+    }
+  ]
+}
