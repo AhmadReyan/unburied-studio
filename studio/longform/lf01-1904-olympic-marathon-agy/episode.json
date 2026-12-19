@@ -1,0 +1,51 @@
+{
+  "slug": "lf01-1904-olympic-marathon-agy",
+  "format": "youtube_longform_16x9",
+  "title": "Why the 1904 Olympic Marathon Almost Killed the Sport Forever",
+  "thumbnail_text": "WORST RACE EVER",
+  "producer": "agy",
+  "style": "Peasant Tales / Gribnax expressive 2D cartoon documentary (1920x1080, 30fps, $0 local)",
+  "status": "reviewed",
+  "api_cost_usd": 0.0,
+  "created": "2026-12-18",
+  "voice": "edge:en-US-BrianMultilingualNeural rate=+1% chunks=chapter",
+  "tags": [
+    "1904 olympic marathon",
+    "worst olympic marathon",
+    "history documentary",
+    "animated history",
+    "weird history",
+    "st louis 1904",
+    "thomas hicks",
+    "felix carvajal",
+    "fred lorz",
+    "olympic history",
+    "history explained",
+    "unburied"
+  ],
+  "disclosure_line": "Illustrations AI-generated in 2D comic style, assembled with documentary camera motion, original procedural score & SFX, and AI narration.",
+  "final": {
+    "file": "out/episode.mp4",
+    "thumbnail": "thumbnail.png",
+    "description": "description.txt",
+    "resolution": "1920x1080",
+    "fps": 30,
+    "duration_s": 852.33,
+    "audio_duration_s": 852.32,
+    "runtime": "14:12",
+    "word_count": 2306,
+    "chapters": 7,
+    "scenes": 34,
+    "size_mb": 802.2,
+    "bitrate_mbps": 7.53,
+    "color": "yuv420p tv bt709",
+    "loudness_lufs": -14.0,
+    "true_peak_dbfs": -1.5,
+    "lra_lu": 2.0,
+    "min_speech_snr_db": 10.8,
+    "review_sheets": [
+      "review/contact_16x9.png",
+      "review/rendered_sample_16x9.png"
+    ]
+  }
+}

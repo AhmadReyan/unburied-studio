@@ -1,0 +1,462 @@
+{
+  "voice": "edge:en-US-BrianMultilingualNeural rate=+1%",
+  "sample_rate": 48000,
+  "duration_s": 852.302,
+  "total_frames_30fps": 25569,
+  "total_words": 2306,
+  "chapters": [
+    {
+      "id": 1,
+      "title": "The Race From Hell",
+      "subtitle": "August 30, 1904 \u00b7 St. Louis, Missouri",
+      "timestamp": "0:00",
+      "start_s": 0.0,
+      "end_s": 89.783,
+      "words": 245
+    },
+    {
+      "id": 2,
+      "title": "The World's Fair Sideshow",
+      "subtitle": "How St. Louis Hijacked the Olympics",
+      "timestamp": "1:30",
+      "start_s": 89.783,
+      "end_s": 192.163,
+      "words": 280
+    },
+    {
+      "id": 3,
+      "title": "The Dehydration Experiment",
+      "subtitle": "No Water, 90\u00b0F Heat, and Choking Dust",
+      "timestamp": "3:12",
+      "start_s": 192.163,
+      "end_s": 314.843,
+      "words": 322
+    },
+    {
+      "id": 4,
+      "title": "The Cuban Postman in Dress Pants",
+      "subtitle": "F\u00e9lix \"Andar\u00edn\" Carvajal's Unbelievable Run",
+      "timestamp": "5:15",
+      "start_s": 314.843,
+      "end_s": 446.197,
+      "words": 349
+    },
+    {
+      "id": 5,
+      "title": "Barefoot Runners and Wild Dogs",
+      "subtitle": "History Made on the Missouri Dirt Roads",
+      "timestamp": "7:26",
+      "start_s": 446.197,
+      "end_s": 542.731,
+      "words": 272
+    },
+    {
+      "id": 6,
+      "title": "The Fake Winner in a Motorcar",
+      "subtitle": "Fred Lorz's Infamous 11-Mile Ride",
+      "timestamp": "9:03",
+      "start_s": 542.731,
+      "end_s": 666.512,
+      "words": 350
+    },
+    {
+      "id": 7,
+      "title": "Rat Poison, Brandy, and the Legacy",
+      "subtitle": "How Disaster Saved the Modern Marathon",
+      "timestamp": "11:07",
+      "start_s": 666.512,
+      "end_s": 852.302,
+      "words": 488
+    }
+  ],
+  "items": [
+    {
+      "kind": "scene",
+      "chapter_id": 1,
+      "id": "s01",
+      "image": "frames/s01.png",
+      "move": "zoom_in",
+      "callout": "AUGUST 30, 1904 \u00b7 3:03 PM",
+      "start_s": 0.0,
+      "end_s": 22.446
+    },
+    {
+      "kind": "scene",
+      "chapter_id": 1,
+      "id": "s02",
+      "image": "frames/s02.png",
+      "move": "pan_right",
+      "callout": "90\u00b0F \u00b7 24.85 MILES \u00b7 1 WATER WELL",
+      "start_s": 22.446,
+      "end_s": 44.891
+    },
+    {
+      "kind": "scene",
+      "chapter_id": 1,
+      "id": "s03",
+      "image": "frames/s03.png",
+      "move": "zoom_out",
+      "callout": null,
+      "start_s": 44.891,
+      "end_s": 67.337
+    },
+    {
+      "kind": "scene",
+      "chapter_id": 1,
+      "id": "s04",
+      "image": "frames/s04.png",
+      "move": "zoom_in",
+      "callout": "32 STARTED \u00b7 14 FINISHED",
+      "start_s": 67.337,
+      "end_s": 89.783
+    },
+    {
+      "kind": "chapter_card",
+      "chapter_id": 2,
+      "title": "The World's Fair Sideshow",
+      "subtitle": "How St. Louis Hijacked the Olympics",
+      "start_s": 89.783,
+      "end_s": 92.983
+    },
+    {
+      "kind": "scene",
+      "chapter_id": 2,
+      "id": "s05",
+      "image": "frames/s05.png",
+      "move": "pan_left",
+      "callout": "CHICAGO vs. ST. LOUIS",
+      "start_s": 92.983,
+      "end_s": 112.819
+    },
+    {
+      "kind": "scene",
+      "chapter_id": 2,
+      "id": "s06",
+      "image": "frames/s06.png",
+      "move": "zoom_out",
+      "callout": "JULY \u2013 NOVEMBER 1904",
+      "start_s": 112.819,
+      "end_s": 132.655
+    },
+    {
+      "kind": "scene",
+      "chapter_id": 2,
+      "id": "s07",
+      "image": "frames/s07.png",
+      "move": "pan_right",
+      "callout": "500+ AMERICANS \u00b7 FEW EUROPEANS",
+      "start_s": 132.655,
+      "end_s": 152.491
+    },
+    {
+      "kind": "scene",
+      "chapter_id": 2,
+      "id": "s08",
+      "image": "frames/s08.png",
+      "move": "pan_left",
+      "callout": null,
+      "start_s": 152.491,
+      "end_s": 172.327
+    },
+    {
+      "kind": "scene",
+      "chapter_id": 2,
+      "id": "s09",
+      "image": "frames/s09.png",
+      "move": "zoom_in",
+      "callout": "JAMES E. SULLIVAN",
+      "start_s": 172.327,
+      "end_s": 192.163
+    },
+    {
+      "kind": "chapter_card",
+      "chapter_id": 3,
+      "title": "The Dehydration Experiment",
+      "subtitle": "No Water, 90\u00b0F Heat, and Choking Dust",
+      "start_s": 192.163,
+      "end_s": 195.363
+    },
+    {
+      "kind": "scene",
+      "chapter_id": 3,
+      "id": "s10",
+      "image": "frames/s10.png",
+      "move": "zoom_in",
+      "callout": "\"PURPOSEFUL DEHYDRATION\"",
+      "start_s": 195.363,
+      "end_s": 215.276
+    },
+    {
+      "kind": "scene",
+      "chapter_id": 3,
+      "id": "s11",
+      "image": "frames/s11.png",
+      "move": "pan_right",
+      "callout": "1 WELL AT MILE 11",
+      "start_s": 215.276,
+      "end_s": 235.19
+    },
+    {
+      "kind": "scene",
+      "chapter_id": 3,
+      "id": "s12",
+      "image": "frames/s12.png",
+      "move": "pan_left",
+      "callout": null,
+      "start_s": 235.19,
+      "end_s": 255.103
+    },
+    {
+      "kind": "scene",
+      "chapter_id": 3,
+      "id": "s13",
+      "image": "frames/s13.png",
+      "move": "zoom_in",
+      "callout": "MILE 1 \u00b7 FIRST CASUALTY",
+      "start_s": 255.103,
+      "end_s": 275.016
+    },
+    {
+      "kind": "scene",
+      "chapter_id": 3,
+      "id": "s14",
+      "image": "frames/s14.png",
+      "move": "zoom_out",
+      "callout": "WILLIAM GARCIA \u00b7 COLLAPSED",
+      "start_s": 275.016,
+      "end_s": 294.929
+    },
+    {
+      "kind": "scene",
+      "chapter_id": 3,
+      "id": "s15",
+      "image": "frames/s15.png",
+      "move": "pan_right",
+      "callout": "FAVORITES DROPPING OUT",
+      "start_s": 294.929,
+      "end_s": 314.843
+    },
+    {
+      "kind": "chapter_card",
+      "chapter_id": 4,
+      "title": "The Cuban Postman in Dress Pants",
+      "subtitle": "F\u00e9lix \"Andar\u00edn\" Carvajal's Unbelievable Run",
+      "start_s": 314.843,
+      "end_s": 318.043
+    },
+    {
+      "kind": "scene",
+      "chapter_id": 4,
+      "id": "s16",
+      "image": "frames/s16.png",
+      "move": "zoom_in",
+      "callout": "HAVANA, CUBA",
+      "start_s": 318.043,
+      "end_s": 336.35
+    },
+    {
+      "kind": "scene",
+      "chapter_id": 4,
+      "id": "s17",
+      "image": "frames/s17.png",
+      "move": "pan_right",
+      "callout": "NEW ORLEANS \u00b7 BROKE",
+      "start_s": 336.35,
+      "end_s": 354.658
+    },
+    {
+      "kind": "scene",
+      "chapter_id": 4,
+      "id": "s18",
+      "image": "frames/s18.png",
+      "move": "pan_left",
+      "callout": "600+ MILES NORTH",
+      "start_s": 354.658,
+      "end_s": 372.966
+    },
+    {
+      "kind": "scene",
+      "chapter_id": 4,
+      "id": "s19",
+      "image": "frames/s19.png",
+      "move": "zoom_in",
+      "callout": "STARTING LINE ALTERATIONS",
+      "start_s": 372.966,
+      "end_s": 391.274
+    },
+    {
+      "kind": "scene",
+      "chapter_id": 4,
+      "id": "s20",
+      "image": "frames/s20.png",
+      "move": "pan_right",
+      "callout": null,
+      "start_s": 391.274,
+      "end_s": 409.582
+    },
+    {
+      "kind": "scene",
+      "chapter_id": 4,
+      "id": "s21",
+      "image": "frames/s21.png",
+      "move": "zoom_out",
+      "callout": "ROTTEN APPLES & A NAP",
+      "start_s": 409.582,
+      "end_s": 427.889
+    },
+    {
+      "kind": "scene",
+      "chapter_id": 4,
+      "id": "s22",
+      "image": "frames/s22.png",
+      "move": "zoom_in",
+      "callout": "FINISHED 4TH OVERALL",
+      "start_s": 427.889,
+      "end_s": 446.197
+    },
+    {
+      "kind": "chapter_card",
+      "chapter_id": 5,
+      "title": "Barefoot Runners and Wild Dogs",
+      "subtitle": "History Made on the Missouri Dirt Roads",
+      "start_s": 446.197,
+      "end_s": 449.397
+    },
+    {
+      "kind": "scene",
+      "chapter_id": 5,
+      "id": "s23",
+      "image": "frames/s23.png",
+      "move": "pan_left",
+      "callout": "FIRST BLACK AFRICAN OLYMPIANS",
+      "start_s": 449.397,
+      "end_s": 472.731
+    },
+    {
+      "kind": "scene",
+      "chapter_id": 5,
+      "id": "s24",
+      "image": "frames/s24.png",
+      "move": "pan_right",
+      "callout": "BAREFOOT ON GRAVEL",
+      "start_s": 472.731,
+      "end_s": 496.064
+    },
+    {
+      "kind": "scene",
+      "chapter_id": 5,
+      "id": "s25",
+      "image": "frames/s25.png",
+      "move": "zoom_in",
+      "callout": "CHASED 1 MILE OFF-COURSE",
+      "start_s": 496.064,
+      "end_s": 519.398
+    },
+    {
+      "kind": "scene",
+      "chapter_id": 5,
+      "id": "s26",
+      "image": "frames/s26.png",
+      "move": "zoom_out",
+      "callout": "9TH & 12TH PLACE",
+      "start_s": 519.398,
+      "end_s": 542.731
+    },
+    {
+      "kind": "chapter_card",
+      "chapter_id": 6,
+      "title": "The Fake Winner in a Motorcar",
+      "subtitle": "Fred Lorz's Infamous 11-Mile Ride",
+      "start_s": 542.731,
+      "end_s": 545.931
+    },
+    {
+      "kind": "scene",
+      "chapter_id": 6,
+      "id": "s27",
+      "image": "frames/s27.png",
+      "move": "zoom_in",
+      "callout": "THE CROWD ERUPTS",
+      "start_s": 545.931,
+      "end_s": 576.076
+    },
+    {
+      "kind": "scene",
+      "chapter_id": 6,
+      "id": "s28",
+      "image": "frames/s28.png",
+      "move": "pan_left",
+      "callout": "ALICE ROOSEVELT \u00b7 GOLD PHOTO",
+      "start_s": 576.076,
+      "end_s": 606.222
+    },
+    {
+      "kind": "scene",
+      "chapter_id": 6,
+      "id": "s29",
+      "image": "frames/s29.png",
+      "move": "pan_right",
+      "callout": "11 MILES BY MOTORCAR",
+      "start_s": 606.222,
+      "end_s": 636.367
+    },
+    {
+      "kind": "scene",
+      "chapter_id": 6,
+      "id": "s30",
+      "image": "frames/s30.png",
+      "move": "zoom_out",
+      "callout": "DISQUALIFIED \u00b7 WON BOSTON 1905",
+      "start_s": 636.367,
+      "end_s": 666.512
+    },
+    {
+      "kind": "chapter_card",
+      "chapter_id": 7,
+      "title": "Rat Poison, Brandy, and the Legacy",
+      "subtitle": "How Disaster Saved the Modern Marathon",
+      "start_s": 666.512,
+      "end_s": 669.712
+    },
+    {
+      "kind": "scene",
+      "chapter_id": 7,
+      "id": "s31",
+      "image": "frames/s31.png",
+      "move": "zoom_in",
+      "callout": "THOMAS HICKS \u00b7 MILE 17",
+      "start_s": 669.712,
+      "end_s": 715.359
+    },
+    {
+      "kind": "scene",
+      "chapter_id": 7,
+      "id": "s32",
+      "image": "frames/s32.png",
+      "move": "card",
+      "callout": null,
+      "start_s": 715.359,
+      "end_s": 761.007
+    },
+    {
+      "kind": "scene",
+      "chapter_id": 7,
+      "id": "s33",
+      "image": "frames/s33.png",
+      "move": "zoom_in",
+      "callout": "3:28:53 \u00b7 SLOWEST GOLD IN HISTORY",
+      "start_s": 761.007,
+      "end_s": 806.655
+    },
+    {
+      "kind": "scene",
+      "chapter_id": 7,
+      "id": "s34",
+      "image": "frames/s34.png",
+      "move": "card",
+      "callout": null,
+      "start_s": 806.655,
+      "end_s": 852.302
+    }
+  ]
+}

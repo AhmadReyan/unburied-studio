@@ -1,0 +1,262 @@
+{
+  "style_bible": "16:9 widescreen 2D illustrated history documentary cartoon in the exact style of Peasant Tales and Gribnax: clean bold black ink outlines, expressive oversized round pale-cream cartoon heads with wide comical eyes and thick eyebrows, thin dark cartoon stick-like arms and legs, detailed authentic 1904 Edwardian period clothing and props, rich flat cel shading with warm ochre/terracotta and cool slate-blue atmospheric gradients, cinematic framing. Strictly ZERO text, ZERO letters, ZERO numbers, ZERO watermarks anywhere in the image.",
+  "thumbnail": {
+    "file": "thumbnail.png",
+    "prompt": "16:9 YouTube thumbnail in the exact viral cartoon documentary style of Peasant Tales and Gribnax: bold black ink outlines, oversized round pale-cream cartoon heads with huge comical eyes, thin black cartoon limbs, vibrant flat cel shading. Split dramatic contrast composition on a dusty 1904 Missouri dirt road: on the LEFT side under a blazing hot orange sun, a sweating exhausted bug-eyed 1904 marathon runner in a linen tank top is sprinting in terror while two snarling scruffy stray dogs chase his heels through thick orange dust clouds; on the RIGHT side against a cool slate-blue sky, a smug grinning runner in a white vest waves cheekily from the back seat of a shiny vintage 1904 open-top brass motorcar speeding past him. At the very TOP center, huge ultra-bold chunky yellow-gold cartoon block letters with thick black outline reading 'WORST RACE EVER' (exact spelling, super crisp and legible at small phone size). No other text anywhere."
+  },
+  "chapters": [
+    {
+      "id": 1,
+      "title": "The Race From Hell",
+      "subtitle": "August 30, 1904 · St. Louis, Missouri",
+      "scenes": [
+        {
+          "id": "s01",
+          "move": "zoom_in",
+          "callout": "AUGUST 30, 1904 · 3:03 PM",
+          "prompt": "Wide establishing shot of Francis Field stadium in St. Louis, August 1904, under a blazing molten orange afternoon sun. Thirty-two goofy cartoon runners with oversized round pale heads and wide nervous eyes line up on a dusty red dirt track wearing vintage 1904 linen tank tops and baggy shorts, sweat pouring off them while wooden grandstands and ornate white World's Fair domes rise behind them."
+        },
+        {
+          "id": "s02",
+          "move": "pan_right",
+          "callout": "90°F · 24.85 MILES · 1 WATER WELL",
+          "prompt": "Wide panoramic view of a brutal unpaved red-clay Missouri country road stretching over seven steep rolling hills under shimmering heat waves. Early 1904 brass motorcars and horse carriages kick up massive choking orange dust clouds while tiny sweating cartoon runners trudge uphill, and a single tiny lonely stone water well sits miles away on the horizon."
+        },
+        {
+          "id": "s03",
+          "move": "zoom_out",
+          "callout": null,
+          "prompt": "Comedic chaotic montage panorama along a dusty 1904 dirt road showing all the absurd disasters at once: a dizzy cartoon runner coughing in brown dust on the left, a short man in a beret napping peacefully under an apple tree in the center-left, a barefoot runner leaping away from two barking stray dogs in the center-right, and a smug runner waving from a vintage 1904 open-top motorcar on the far right."
+        },
+        {
+          "id": "s04",
+          "move": "zoom_in",
+          "callout": "32 STARTED · 14 FINISHED",
+          "prompt": "Dramatic moody afternoon shot of the empty red-dirt stadium finish line at Francis Field with a white finish tape sagging in the breeze. A small exhausted huddle of slumped cartoon runners sits on wooden benches wiping sweat under long golden shadows while stunned Edwardian spectators in straw boater hats stare from the wooden bleachers."
+        }
+      ]
+    },
+    {
+      "id": 2,
+      "title": "The World's Fair Sideshow",
+      "subtitle": "How St. Louis Hijacked the Olympics",
+      "scenes": [
+        {
+          "id": "s05",
+          "move": "pan_left",
+          "callout": "CHICAGO vs. ST. LOUIS",
+          "prompt": "Satirical 2D cartoon scene of an ornate 1904 committee table: a stunned European Olympic official in a tuxedo and monocle stares in panic as a loud wealthy St. Louis businessman in a top hat and waistcoat slams a giant blueprint of a glowing World's Fair palace onto the table, shoving a smaller Chicago sign off the edge."
+        },
+        {
+          "id": "s06",
+          "move": "zoom_out",
+          "callout": "JULY – NOVEMBER 1904",
+          "prompt": "Grand sprawling cartoon vista of the 1904 Louisiana Purchase Exposition World's Fair in St. Louis: giant ivory Beaux-Arts palaces, a massive spinning Ferris wheel, colorful circus flags, fountains, and bustling Edwardian crowds holding parasols, with a tiny overlooked athletic stadium tucked awkwardly into the far corner."
+        },
+        {
+          "id": "s07",
+          "move": "pan_right",
+          "callout": "500+ AMERICANS · FEW EUROPEANS",
+          "prompt": "Illustrated stylized ocean and train journey cartoon: a huge smoky 1904 transatlantic steamship chugging across stormy slate-blue waves on the left while tiny round-headed European athletes stand on a pier shaking their heads at an enormous pile of gold coins and a distant map of Missouri across the ocean."
+        },
+        {
+          "id": "s08",
+          "move": "pan_left",
+          "callout": null,
+          "prompt": "Hilarious horizontal lineup of the mismatched 1904 marathon entrants standing shoulder-to-shoulder at the starting line: a grizzled Boston veteran stretching seriously, a bewildered Greek runner scratching his head, a burly New York bricklayer, a tiny cheerful Cuban man in long wool pants and a beret, and two barefoot young African runners looking calm and composed."
+        },
+        {
+          "id": "s09",
+          "move": "zoom_in",
+          "callout": "JAMES E. SULLIVAN",
+          "prompt": "Dramatic low-angle comedic portrait of chief organizer James E. Sullivan standing over the dusty track in a dark Edwardian three-piece suit, bowler hat, and thick mustache, holding a brass stopwatch and clipboard with a dangerously overconfident smug grin while ominous dark heat clouds gather behind him."
+        }
+      ]
+    },
+    {
+      "id": 3,
+      "title": "The Dehydration Experiment",
+      "subtitle": "No Water, 90°F Heat, and Choking Dust",
+      "scenes": [
+        {
+          "id": "s10",
+          "move": "zoom_in",
+          "callout": "\"PURPOSEFUL DEHYDRATION\"",
+          "prompt": "Satirical 1904 study room cartoon: James E. Sullivan in waistcoat and spectacles stands proudly beside a dusty wooden chalkboard sketching a stick figure sweating under a giant sun while he dramatically pours out a glass of clear water into a potted plant, looking ridiculously self-satisfied."
+        },
+        {
+          "id": "s11",
+          "move": "pan_right",
+          "callout": "1 WELL AT MILE 11",
+          "prompt": "Scorching midday Missouri dirt road scene: a blazing yellow-orange sun beats straight down on a lone rustic stone well with a wooden bucket sitting beside a milepost, while a long line of parched, tongue-hanging cartoon runners crawls slowly up a steep hill in the shimmering background."
+        },
+        {
+          "id": "s12",
+          "move": "pan_left",
+          "callout": null,
+          "prompt": "Chaotic roadside action scene: three noisy 1904 open-top brass automobiles packed with tweed-jacket journalists, doctors with leather bags, and race judges in straw hats roar right alongside coughing cartoon runners, kicking up an enormous opaque wall of thick terracotta-brown clay dust."
+        },
+        {
+          "id": "s13",
+          "move": "zoom_in",
+          "callout": "MILE 1 · FIRST CASUALTY",
+          "prompt": "Comedic yet rough roadside scene just outside the stadium fence: runner John Lordon leans weakly over a wooden split-rail fence holding his stomach with a bright pale-green nauseous cartoon face while other runners sprint past him into a swirling cloud of dust."
+        },
+        {
+          "id": "s14",
+          "move": "zoom_out",
+          "callout": "WILLIAM GARCIA · COLLAPSED",
+          "prompt": "Dramatic tense scene on the unpaved gravel road: American runner William Garcia lies collapsed face-down in thick ochre dust while two alarmed 1904 doctors in white coats and dark hats rush out of a parked brass motorcar carrying black medical satchels through a hazy dust cloud."
+        },
+        {
+          "id": "s15",
+          "move": "pan_right",
+          "callout": "FAVORITES DROPPING OUT",
+          "prompt": "Bleak afternoon roadside ditch along a steep Missouri hill: three exhausted runners including Boston champion Sam Mellor sit slumped in the dry grass with drooping eyes and dust-caked singlets, waving weakly as a wooden ambulance wagon creaks toward them down the dusty lane."
+        }
+      ]
+    },
+    {
+      "id": 4,
+      "title": "The Cuban Postman in Dress Pants",
+      "subtitle": "Félix \"Andarín\" Carvajal's Unbelievable Run",
+      "scenes": [
+        {
+          "id": "s16",
+          "move": "zoom_in",
+          "callout": "HAVANA, CUBA",
+          "prompt": "Warm colorful sunlit colonial plaza in Havana, Cuba, 1904: cheerful diminutive postman Félix Carvajal with a big round smiling cartoon head and beret jogs briskly in a circle around a fountain while smiling Cuban townspeople toss gleaming silver coins into his upturned straw hat."
+        },
+        {
+          "id": "s17",
+          "move": "pan_right",
+          "callout": "NEW ORLEANS · BROKE",
+          "prompt": "Moody dimly lit 1904 New Orleans dockside tavern room: Félix Carvajal stares with huge horrified cartoon eyes and empty turned-out trouser pockets at a pair of tumbling white dice on a wooden table while grinning riverboat gamblers scoop up his entire stack of coins."
+        },
+        {
+          "id": "s18",
+          "move": "pan_left",
+          "callout": "600+ MILES NORTH",
+          "prompt": "Long sunlit American countryside road stretching north toward St. Louis: tiny determined Félix Carvajal in his beret, long-sleeved dress shirt, full wool trousers, and heavy leather street shoes hikes cheerfully beside a wooden wagon with his thumb out hitchhiking under warm golden clouds."
+        },
+        {
+          "id": "s19",
+          "move": "zoom_in",
+          "callout": "STARTING LINE ALTERATIONS",
+          "prompt": "Hilarious close-up cartoon moment at the 1904 Francis Field starting line: a tall muscular American athlete in a singlet kneels down with a small folding pocketknife, carefully snipping the pant legs off Félix Carvajal's heavy wool dress trousers at the knees while Carvajal looks down beaming with gratitude and amused runners watch behind them."
+        },
+        {
+          "id": "s20",
+          "move": "pan_right",
+          "callout": null,
+          "prompt": "Comedic race-day scene on the Missouri dirt road: Félix Carvajal in his jagged cut-off wool trousers, beret, and heavy street shoes jogs effortlessly alongside a vintage open-top spectator car, cheerfully snagging two plump golden peaches straight out of an outraged monocled gentleman's lap."
+        },
+        {
+          "id": "s21",
+          "move": "zoom_out",
+          "callout": "ROTTEN APPLES & A NAP",
+          "prompt": "Hilarious pastoral countryside scene beside the marathon road: inside a leafy apple orchard just behind a wooden fence, Félix Carvajal lies flat on his back snoring peacefully under a shady tree with his beret pulled halfway over his face and half-eaten greenish bruised apples scattered around him, while exhausted runners stagger past on the dusty road behind the fence."
+        },
+        {
+          "id": "s22",
+          "move": "zoom_in",
+          "callout": "FINISHED 4TH OVERALL",
+          "prompt": "Triumphant comedic finish scene at Francis Field: Félix Carvajal jogs across the cinder track waving his beret to cheering crowds in his hacked-off wool trousers and heavy leather shoes, looking fresher and happier than almost anyone else in the stadium."
+        }
+      ]
+    },
+    {
+      "id": 5,
+      "title": "Barefoot Runners and Wild Dogs",
+      "subtitle": "History Made on the Missouri Dirt Roads",
+      "scenes": [
+        {
+          "id": "s23",
+          "move": "pan_left",
+          "callout": "FIRST BLACK AFRICAN OLYMPIANS",
+          "prompt": "Dignified warm-lit 1904 St. Louis World's Fair scene: young South African Tswana runners Len Taunyane and Jan Mashiani step proudly onto the sunlit cinder track at Francis Field wearing simple numbered linen tunics, looking calm, focused, and determined against the backdrop of the stadium grandstands."
+        },
+        {
+          "id": "s24",
+          "move": "pan_right",
+          "callout": "BAREFOOT ON GRAVEL",
+          "prompt": "Dynamic medium shot on the blazing hot red-clay road: Len Taunyane runs smoothly with effortless athletic stride completely barefoot over sharp dust and pebbles, steadily passing two gasping, red-faced runners in heavy lace-up leather boots who look stunned."
+        },
+        {
+          "id": "s25",
+          "move": "zoom_in",
+          "callout": "CHASED 1 MILE OFF-COURSE",
+          "prompt": "Wild comedic action scene across a grassy Missouri cornfield beside the dirt road: Len Taunyane leaps dynamically over a low wooden rail fence in full sprint with wide startled cartoon eyes as three scruffy, barking, snapping stray farm dogs charge furiously at his heels kicking up dust."
+        },
+        {
+          "id": "s26",
+          "move": "zoom_out",
+          "callout": "9TH & 12TH PLACE",
+          "prompt": "Uplifting late-afternoon stadium shot: Len Taunyane and Jan Mashiani cross the finish line at Francis Field to warm applause from the Edwardian spectators in the wooden stands, standing tall and composed despite the brutal detour and blistering heat."
+        }
+      ]
+    },
+    {
+      "id": 6,
+      "title": "The Fake Winner in a Motorcar",
+      "subtitle": "Fred Lorz's Infamous 11-Mile Ride",
+      "scenes": [
+        {
+          "id": "s27",
+          "move": "zoom_in",
+          "callout": "THE CROWD ERUPTS",
+          "prompt": "Grand festive stadium scene at Francis Field: spotless, completely sweat-free Fred Lorz jogs proudly onto the track with arms raised high as an ornate brass marching band plays and cheering spectators toss straw boater hats into the bright afternoon sky."
+        },
+        {
+          "id": "s28",
+          "move": "pan_left",
+          "callout": "ALICE ROOSEVELT · GOLD PHOTO",
+          "prompt": "Comedic podium photo scene: Fred Lorz beams smugly with a laurel wreath draped around his neck beside stylish Edwardian Alice Roosevelt in a broad feathered sun hat while a boxy bellows camera flashes, and an outraged red-faced spectator leaps over the wooden railing behind them pointing furiously."
+        },
+        {
+          "id": "s29",
+          "move": "pan_right",
+          "callout": "11 MILES BY MOTORCAR",
+          "prompt": "Hilarious flashback scene on the dusty rural road: Fred Lorz lounges comfortably with his feet kicked up in the leather back seat of a gleaming 1904 open-top brass automobile, cheerfully waving like a parade king at two furiously coughing, dust-covered marathon runners left eating his exhaust smoke."
+        },
+        {
+          "id": "s30",
+          "move": "zoom_out",
+          "callout": "DISQUALIFIED · WON BOSTON 1905",
+          "prompt": "Comedic split moment by mile nineteen: the vintage 1904 motorcar sits tilted on the roadside with thick grey steam billowing from its open brass radiator hood while Fred Lorz casually hops out onto the gravel to jog the final miles, as stern Olympic officials wag fingers in the foreground."
+        }
+      ]
+    },
+    {
+      "id": 7,
+      "title": "Rat Poison, Brandy, and the Legacy",
+      "subtitle": "How Disaster Saved the Modern Marathon",
+      "scenes": [
+        {
+          "id": "s31",
+          "move": "zoom_in",
+          "callout": "THOMAS HICKS · MILE 17",
+          "prompt": "Dramatic grimly comedic scene on a lonely sunlit Missouri hill: exhausted pale-grey Thomas Hicks drops to one knee gasping with dizzy spiral-like cartoon eyes and slumped shoulders, begging his two frantic Edwardian handlers in vests and tweed caps to let him stop."
+        },
+        {
+          "id": "s32",
+          "move": "pan_right",
+          "callout": "STRYCHNINE · EGG WHITES · BRANDY",
+          "prompt": "Darkly hilarious close-up scene beside a parked 1904 support car: trainer Charles Lucas seriously measures a tiny drop from a small apothecary glass vial with a skull-like warning silhouette into a spoon of raw egg white while a second trainer pours amber brandy into a tin cup and sponges sweating, glassy-eyed Thomas Hicks."
+        },
+        {
+          "id": "s33",
+          "move": "zoom_in",
+          "callout": "3:28:53 · SLOWEST GOLD IN HISTORY",
+          "prompt": "Unforgettable iconic finish-line cartoon scene at Francis Field: glassy-eyed, hallucinating Thomas Hicks with slack jaw and dangling noodle legs is literally carried upright under both arms by his two sweating handlers across the white finish tape as stunned race judges check their pocket watches in disbelief."
+        },
+        {
+          "id": "s34",
+          "move": "zoom_out",
+          "callout": "1908 LONDON · 26.2 MILES",
+          "prompt": "Inspiring sweeping closing panorama contrasting the chaotic dusty 1904 dirt road fading on the left with a clean, paved modern sunlit Olympic marathon avenue on the right lined with cheering crowds, orderly rows of clear water cup tables, and healthy smiling runners striding forward into a bright golden sky."
+        }
+      ]
+    }
+  ]
+}
