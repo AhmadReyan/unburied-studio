@@ -10,7 +10,7 @@
     "The Olympic Marathon \"Winner\" Who Rode 11 Miles by Car"
   ],
   "thumbnail_text": "RAT POISON?",
-  "status": "rendered_awaiting_review",
+  "status": "published_private",
   "api_cost_usd": 0.0,
   "created": "2026-12-19",
   "disclosure_line": "Illustrations AI-generated in 2D comic style, assembled with documentary camera motion, original procedural score, and AI narration.",
@@ -61,5 +61,14 @@
     "mpdecimate_dropped_pct": 0.0,
     "black_borders": 0,
     "encode": "libx264 crf 13 bt709 tv yuv420p"
+  },
+  "youtube": {
+    "video_id": "rF1WAmafOu0",
+    "url": "https://www.youtube.com/watch?v=rF1WAmafOu0",
+    "studio_url": "https://studio.youtube.com/video/rF1WAmafOu0/edit",
+    "privacy": "private",
+    "thumbnail_uploaded": true,
+    "captions_uploaded": true,
+    "posted_at": "2026-12-20T17:59"
   }
 }
