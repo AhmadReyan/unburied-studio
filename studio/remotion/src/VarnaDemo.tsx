@@ -9,6 +9,7 @@ import {
   useCurrentFrame,
   useVideoConfig,
 } from "remotion";
+import { Battlefield3D } from "./Battlefield3D";
 
 export interface VarnaBeat {
   id: number;
@@ -464,15 +465,31 @@ const Scene2MapTrap: React.FC<{ f: number; dur: number }> = ({ f, dur }) => {
         <svg width={1920} height={1080} viewBox="0 0 1920 1080">
           <StrategicMapBase />
 
-          {/* Animated Glowing Crusader March Path (dashed crimson arrow!) */}
+          {/* Animated Glowing Crusader March Path with crisp triangular arrowhead! */}
+          <defs>
+            <marker id="crusArrow" viewBox="0 0 12 12" refX="8" refY="6" markerWidth="6" markerHeight="6" orient="auto">
+              <path d="M 1 1 L 11 6 L 1 11 L 3.8 6 Z" fill={CRUSADER_LIGHT} stroke="#3B0B0B" strokeWidth="1" />
+            </marker>
+          </defs>
+          <path
+            d="M 290,185 Q 470,295 660,320 T 1020,355 L 1122,396"
+            fill="none"
+            stroke="#3B0B0B"
+            strokeWidth={15}
+            strokeLinecap="round"
+            strokeDasharray="1200"
+            strokeDashoffset={1200 * (1 - marchP)}
+            opacity={0.7}
+          />
           <path
             d="M 290,185 Q 470,295 660,320 T 1020,355 L 1122,396"
             fill="none"
             stroke={CRUSADER_LIGHT}
-            strokeWidth={10}
+            strokeWidth={9}
             strokeLinecap="round"
             strokeDasharray="1200"
             strokeDashoffset={1200 * (1 - marchP)}
+            markerEnd={marchP > 0.08 ? "url(#crusArrow)" : undefined}
           />
 
           {/* Marching Crusader Army Counter (King Wladyslaw & Hunyadi) */}
@@ -578,9 +595,14 @@ const Scene3Bosphorus: React.FC<{ f: number; dur: number }> = ({ f, dur }) => {
         <svg width={1920} height={1080} viewBox="0 0 1920 1080">
           <StrategicMapBase />
 
-          {/* Glowing Secret Bosphorus Crossing Corridor */}
+          {/* Glowing Secret Bosphorus Crossing Corridor with crisp gold arrowhead */}
           {crossP > 0.01 && (
             <g>
+              <defs>
+                <marker id="goldArrow" viewBox="0 0 12 12" refX="8" refY="6" markerWidth="5" markerHeight="5" orient="auto">
+                  <path d="M 1 1 L 11 6 L 1 11 L 3.8 6 Z" fill={GOLD_BRIGHT} stroke={INK} strokeWidth="1" />
+                </marker>
+              </defs>
               {/* Animated gold crossing arrow from Asia -> Europe across Bosphorus */}
               <path
                 d="M 1320,662 Q 1272,642 1222,638"
@@ -589,6 +611,7 @@ const Scene3Bosphorus: React.FC<{ f: number; dur: number }> = ({ f, dur }) => {
                 strokeWidth={7}
                 strokeDasharray="14 8"
                 strokeDashoffset={-f * 2.2}
+                markerEnd="url(#goldArrow)"
               />
 
               {/* 4 Animated Genoese Merchant Galleys shuttling back and forth! */}
@@ -814,230 +837,29 @@ const Scene4Forces: React.FC<{ f: number; dur: number }> = ({ f, dur }) => {
 };
 
 // =========================================================================
-// SCENE 5: LIVE KINGS & GENERALS ANIMATED BATTLE OF VARNA + TITLE REVEAL
+// SCENE 5: LIVE 3D-PROJECTED ISOMETRIC BATTLE OF VARNA (178 Animated Soldiers!)
 // =========================================================================
 const Scene5Battle: React.FC<{ f: number; dur: number }> = ({ f, dur }) => {
-  // Exact animation phases locked to Beat 5 narration
-  const flankP = easeIO(prog(f, 15, 165));           // Hunyadi shatters BOTH Ottoman wings!
-  const chargeP = easeIO(prog(f, 185, 315));         // King Wladyslaw recklessly charges straight into Janissary square!
-  const trapP = easeOut(prog(f, 315, 375));          // Encircled & unhorsed by veteran Janissary!
-  const collapseP = easeIO(prog(f, 385, 490));       // Crusade shatters and retreats
-  const titleP = easeOut(prog(f, dur - 98, dur - 60)); // Closing cinematic title reveal
-
-  // Camera smoothly zooms toward the Janissary Square during Wladyslaw's fatal charge!
-  const zoom = interpolate(f, [0, 175, 340, dur - 95], [1.0, 1.05, 1.24, 1.08], { extrapolateRight: "clamp" });
-  const camY = interpolate(f, [175, 340, dur - 95], [0, 48, 0], { extrapolateLeft: "clamp", extrapolateRight: "clamp" });
-
-  // Troop positions animated cleanly
-  // Ottoman left (Anatolian) & right (Rumelian) wings pushed backward by Hunyadi
-  const ottoLeftX = 560 - flankP * 170;
-  const ottoLeftY = 390 - flankP * 115;
-  const ottoRightX = 1360 + flankP * 150;
-  const ottoRightY = 390 - flankP * 110;
-
-  // Crusader flanks advancing, then collapsing after King falls
-  const crusLeftX = 600 - flankP * 110 + collapseP * 120;
-  const crusLeftY = 670 - flankP * 185 + collapseP * 210;
-  const crusRightX = 1320 + flankP * 105 - collapseP * 90;
-  const crusRightY = 670 - flankP * 180 + collapseP * 210;
-
-  // King Wladyslaw's royal knight block charging straight up into Janissary square (960, 415)
-  const kingX = 960;
-  const kingY = 710 - chargeP * 285;
-
-  const UnitBlock: React.FC<{
-    x: number; y: number; w?: number; h?: number; color: string; stroke: string; label: string; sub?: string; opacity?: number; rot?: number;
-  }> = ({ x, y, w = 165, h = 54, color, stroke, label, sub, opacity = 1, rot = 0 }) => (
-    <g transform={`translate(${x}, ${y}) rotate(${rot})`} opacity={opacity}>
-      <rect x={-w / 2} y={-h / 2} width={w} height={h} rx={7} fill={color} stroke={stroke} strokeWidth={3.5} />
-      <text x={0} y={sub ? -3 : 7} textAnchor="middle" fill={CREAM} fontSize={19} fontWeight="bold" fontFamily="Arial, sans-serif">
-        {label}
-      </text>
-      {sub && (
-        <text x={0} y={17} textAnchor="middle" fill={GOLD_BRIGHT} fontSize={13} fontWeight="bold" fontFamily="Arial, sans-serif">
-          {sub}
-        </text>
-      )}
-    </g>
-  );
+  const chargeP = easeIO(prog(f, 175, 310));
+  const trapP = easeOut(prog(f, 308, 375));
+  const routP = easeIO(prog(f, 385, 535));
+  const titleP = easeOut(prog(f, dur - 98, dur - 60));
 
   return (
     <AbsoluteFill style={{ background: PARCH_DARK, overflow: "hidden" }}>
-      <div style={{ position: "absolute", inset: 0, transform: `translateY(${camY}px) scale(${zoom})`, transformOrigin: "50% 44%" }}>
-        <svg width={1920} height={1080} viewBox="0 0 1920 1080">
-          {/* Parchment Battlefield Terrain */}
-          <rect x={0} y={0} width={1920} height={1080} fill="#DEC89E" />
-
-          {/* Franga Plateau Topographic Ridges (top) */}
-          <path d="M -20,235 Q 480,175 960,210 T 1740,185 L 1940,185 L 1940,-20 L -20,-20 Z" fill="#C2A36E" stroke="#7E623F" strokeWidth={3} />
-          <path d="M -20,145 Q 520,100 960,128 T 1700,110 L 1940,110 L 1940,-20 L -20,-20 Z" fill="#AE8D59" opacity={0.7} />
-          <text x={240} y={115} fill="#5C4428" fontSize={24} fontWeight="bold" fontFamily="Georgia, serif" letterSpacing={5}>
-            FRANGA PLATEAU
-          </text>
-
-          {/* Black Sea Coast (right edge) */}
-          <path d="M 1690,-20 C 1650,260 1720,560 1660,1100 L 1940,1100 L 1940,-20 Z" fill={SEA_LIGHT} stroke={INK} strokeWidth={4} />
-          <text x={1805} y={540} textAnchor="middle" fill="#89B3C7" fontSize={30} fontStyle="italic" fontFamily="Georgia, serif" letterSpacing={6} transform="rotate(-90 1805 540)">
-            BLACK SEA
-          </text>
-
-          {/* Lake Varna Marshes (bottom-left) */}
-          <path d="M -20,865 C 240,845 520,905 790,945 C 1020,975 1180,1010 1320,1100 L -20,1100 Z" fill="#2A4D5B" stroke={INK} strokeWidth={4} />
-          <text x={320} y={995} fill="#89B3C7" fontSize={26} fontStyle="italic" fontFamily="Georgia, serif" letterSpacing={5}>
-            LAKE VARNA MARSHES
-          </text>
-
-          {/* Fortified Ottoman Janissary Trench Square (Center!) */}
-          <g transform="translate(960, 415)">
-            <rect x={-148} y={-88} width={296} height={176} rx={12} fill="rgba(20,107,72,0.18)" stroke={OTTOMAN} strokeWidth={5} strokeDasharray="14 8" />
-            {/* Wooden palisade stakes around square */}
-            <rect x={-124} y={-64} width={248} height={128} rx={10} fill={OTTOMAN} stroke={GOLD_BRIGHT} strokeWidth={4.5} />
-            <text x={0} y={-10} textAnchor="middle" fill={GOLD_BRIGHT} fontSize={26} fontWeight="bold" fontFamily="Arial, sans-serif" letterSpacing={1.5}>
-              JANISSARY SQUARE
-            </text>
-            <text x={0} y={18} textAnchor="middle" fill={CREAM} fontSize={18} fontWeight="bold" fontFamily="Arial, sans-serif">
-              SULTAN MURAD II  ·  ELITE GUARD
-            </text>
-            <text x={0} y={44} textAnchor="middle" fill="#FFE08A" fontSize={15} fontStyle="italic" fontFamily="Georgia, serif">
-              (Broken Treaty on Spear)
-            </text>
-          </g>
-
-          {/* Hunyadi's Flank Attack Arrows */}
-          {flankP > 0.05 && collapseP < 0.7 && (
-            <g opacity={(1 - collapseP) * 0.85}>
-              <path
-                d="M 600,645 Q 520,545 480,475"
-                fill="none"
-                stroke={CRUSADER_LIGHT}
-                strokeWidth={9}
-                strokeDasharray="340"
-                strokeDashoffset={340 * (1 - flankP)}
-              />
-              <path
-                d="M 1320,645 Q 1395,545 1435,475"
-                fill="none"
-                stroke={CRUSADER_LIGHT}
-                strokeWidth={9}
-                strokeDasharray="340"
-                strokeDashoffset={340 * (1 - flankP)}
-              />
-            </g>
-          )}
-
-          {/* Ottoman Left & Right Wings (pushed back & routing!) */}
-          <UnitBlock
-            x={ottoLeftX}
-            y={ottoLeftY}
-            color={OTTOMAN}
-            stroke={GOLD}
-            label="ANATOLIAN WING"
-            sub={flankP > 0.55 ? "ROUTED!" : "SIPAHIS"}
-            opacity={1 - flankP * 0.45}
-            rot={-flankP * 14}
-          />
-          <UnitBlock
-            x={ottoRightX}
-            y={ottoRightY}
-            color={OTTOMAN}
-            stroke={GOLD}
-            label="RUMELIAN WING"
-            sub={flankP > 0.55 ? "ROUTED!" : "SIPAHIS"}
-            opacity={1 - flankP * 0.45}
-            rot={flankP * 14}
-          />
-
-          {/* Crusader Flanks (winning early, then collapsing after King's death!) */}
-          <UnitBlock
-            x={crusLeftX}
-            y={crusLeftY}
-            color={CRUSADER}
-            stroke={CREAM}
-            label="HUNYADI'S WING"
-            sub={collapseP > 0.25 ? "RETREATING" : "PUSHING"}
-            opacity={1 - collapseP * 0.5}
-            rot={collapseP * 16}
-          />
-          <UnitBlock
-            x={crusRightX}
-            y={crusRightY}
-            color={CRUSADER}
-            stroke={CREAM}
-            label="RIGHT FLANK"
-            sub={collapseP > 0.25 ? "COLLAPSING" : "WAGENBURG"}
-            opacity={1 - collapseP * 0.5}
-            rot={-collapseP * 16}
-          />
-
-          {/* King Wladyslaw's Reckless Straight Charge Arrow! */}
-          {chargeP > 0.02 && (
-            <line
-              x1={960}
-              y1={720}
-              x2={960}
-              y2={720 - chargeP * 280}
-              stroke="#FF4444"
-              strokeWidth={12}
-              strokeDasharray="16 8"
-            />
-          )}
-
-          {/* King Wladyslaw Royal Unit Block */}
-          <UnitBlock
-            x={kingX}
-            y={kingY}
-            w={205}
-            h={58}
-            color="#8A1414"
-            stroke={GOLD_BRIGHT}
-            label="KING WŁADYSŁAW"
-            sub={trapP > 0.45 ? "UNHORSED · KILLED" : "ROYAL CHARGE (AGE 20)"}
-            opacity={trapP > 0.7 ? Math.max(0.25, 1 - collapseP) : 1}
-          />
-
-          {/* Snapping Emerald Janissary Encirclement Pincers & Shockwave Ring! */}
-          {trapP > 0.05 && (
-            <g transform="translate(960, 425)">
-              <path
-                d="M -175,-40 Q -155,70 -45,55"
-                fill="none"
-                stroke={GOLD_BRIGHT}
-                strokeWidth={9}
-                strokeDasharray="240"
-                strokeDashoffset={240 * (1 - trapP)}
-              />
-              <path
-                d="M 175,-40 Q 155,70 45,55"
-                fill="none"
-                stroke={GOLD_BRIGHT}
-                strokeWidth={9}
-                strokeDasharray="240"
-                strokeDashoffset={240 * (1 - trapP)}
-              />
-              <circle
-                cx={0}
-                cy={0}
-                r={26 + trapP * 115}
-                fill="none"
-                stroke="#FF3B3B"
-                strokeWidth={8 * (1 - trapP * 0.75)}
-                opacity={1 - trapP * 0.8}
-              />
-            </g>
-          )}
-        </svg>
-      </div>
-
-      <Embers frame={f} count={30} />
-      <Vignette strength={0.5} />
+      <Battlefield3D f={f} dur={dur} />
+      <Embers frame={f} count={28} />
+      <Vignette strength={0.46} />
 
       <Badge
         text={
-          trapP > 0.25
-            ? "KING WŁADYSŁAW KILLED  ·  THE CRUSADE COLLAPSES"
-            : chargeP > 0.1
-            ? "FATAL CHARGE INTO THE JANISSARY SQUARE"
-            : "BATTLE OF VARNA  ·  NOVEMBER 10, 1444"
+          routP > 0.25
+            ? "THE CRUSADE SHATTERS  ·  OTTOMAN VICTORY AT VARNA"
+            : trapP > 0.35
+            ? "KING WŁADYSŁAW UNHORSED & KILLED IN THE JANISSARY SQUARE"
+            : chargeP > 0.12
+            ? "KING WŁADYSŁAW CHARGES THE JANISSARY SQUARE"
+            : "BATTLE OF VARNA  ·  HUNYADI SHATTERS BOTH OTTOMAN FLANKS"
         }
         frame={f}
         start={6}
@@ -1056,7 +878,7 @@ const Scene5Battle: React.FC<{ f: number; dur: number }> = ({ f, dur }) => {
         >
           <div style={{ textAlign: "center" }}>
             <div style={{ color: GOLD, fontSize: 32, fontWeight: 800, fontFamily: "Arial, sans-serif", letterSpacing: 8 }}>
-              UNBURIED HISTORY  ·  ANIMATED DEMO
+              UNBURIED HISTORY  ·  3D TACTICAL ENGINE
             </div>
             <div
               style={{
