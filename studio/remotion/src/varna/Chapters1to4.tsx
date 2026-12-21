@@ -1,5 +1,5 @@
 import React, { useLayoutEffect, useRef } from "react";
-import { AbsoluteFill, interpolate, spring, useVideoConfig } from "remotion";
+import { AbsoluteFill, Img, interpolate, spring, staticFile, useVideoConfig } from "remotion";
 import {
   CREAM,
   CRUSADER,
@@ -26,6 +26,7 @@ import {
   project3D,
   samplePath,
 } from "./primitives";
+import { FullPlateCutaway, PortraitSpotlightCutaway } from "./DocumentaryCutaways";
 
 // Shared compact corner date/location badge
 export const CornerBadge: React.FC<{ text: string; f: number; dur: number }> = ({ text, f, dur }) => {
@@ -60,29 +61,33 @@ export const CornerBadge: React.FC<{ text: string; f: number; dur: number }> = (
 };
 
 // =========================================================================
-// CHAPTER 1: THE TORN TREATY ON A SPEAR (Live 3D Preview + Torn Treaty Hook)
+// CHAPTER 1: THE TORN TREATY ON A SPEAR
+// Visual rhythm:
+//   0.00..0.27: Nano Banana oil painting (Janissaries + torn treaty on spear at Varna!)
+//   0.27..0.46: Jan Matejko painting (20,000 Crusader knights from Poland, Hungary & Wallachia)
+//   0.46..0.72: Animated Torn Peace of Szeged Parchment + Diagonal Iron Spear
+//   0.72..1.00: Upgraded 3D Isometric Varna Battlefield + Three Staggering Mistakes strip
 // =========================================================================
 export const Chapter1Hook: React.FC<{ f: number; dur: number }> = ({ f, dur }) => {
   const { fps } = useVideoConfig();
   const canvasRef = useRef<HTMLCanvasElement>(null);
 
   const p = f / Math.max(1, dur);
-  // 0.00..0.34: Live 3D Varna mud plain with Janissaries, torn treaty spear & Crusader knights facing off
-  // 0.30..0.72: Dramatic Torn Peace of Szeged parchment + iron spear overlay
-  // 0.68..1.00: Pull-back to 3D army standoff + 3 staggering mistakes callout strip
-  const treatyIn = easeOut(prog(p, 0.28, 0.34));
-  const treatyOut = 1 - easeIO(prog(p, 0.66, 0.72));
+  const treatyIn = easeOut(prog(p, 0.45, 0.50));
+  const treatyOut = 1 - easeIO(prog(p, 0.69, 0.74));
   const treatyOp = Math.min(treatyIn, treatyOut);
-  const tearP = easeIO(prog(p, 0.44, 0.51));
-  const spearP = easeOut(prog(p, 0.46, 0.54));
-  const mistakesP = easeOut(prog(p, 0.72, 0.79));
+  const tearP = easeIO(prog(p, 0.54, 0.61));
+  const spearP = easeOut(prog(p, 0.56, 0.63));
+  const mistakesP = easeOut(prog(p, 0.74, 0.80));
 
-  const camX = interpolate(p, [0, 0.32, 0.72, 1], [-80, 0, 40, 0]);
-  const camY = interpolate(p, [0, 0.32, 0.72, 1], [65, -20, 40, 10]);
-  const camZoom = interpolate(p, [0, 0.32, 0.72, 1], [1.06, 1.24, 1.0, 1.08]);
-  const tilt = interpolate(p, [0, 0.5, 1], [0.50, 0.54, 0.48]);
+  const camX = interpolate(p, [0, 0.72, 1], [-40, 25, 0]);
+  const camY = interpolate(p, [0, 0.72, 1], [55, 35, 10]);
+  const camZoom = interpolate(p, [0, 0.72, 1], [1.02, 1.0, 1.09]);
+  const tilt = interpolate(p, [0, 0.5, 1], [0.50, 0.52, 0.48]);
 
   useLayoutEffect(() => {
+    // Only need heavy 3D canvas rendering when visible (after 0.66)
+    if (p < 0.62) return;
     const cv = canvasRef.current;
     if (!cv) return;
     const ctx = cv.getContext("2d");
@@ -90,7 +95,6 @@ export const Chapter1Hook: React.FC<{ f: number; dur: number }> = ({ f, dur }) =
 
     const proj = (x: number, y: number, z = 0) => project3D(x, y, z, camX, camY, camZoom, tilt);
 
-    // Muddy Varna autumn plain gradient
     const bgG = ctx.createLinearGradient(0, 0, 0, 1080);
     bgG.addColorStop(0, "#9E8357");
     bgG.addColorStop(0.5, "#C7AF84");
@@ -115,7 +119,6 @@ export const Chapter1Hook: React.FC<{ f: number; dur: number }> = ({ f, dur }) =
       }
     };
 
-    // Franga plateau hills, Black Sea east, Lake Varna marshes south-west
     drawPoly([[-1300, -700], [1300, -700], [1300, -290], [450, -255], [0, -280], [-520, -250], [-1300, -290]], "#8F734A", "#564125", 3);
     drawPoly([[740, -700], [1400, -700], [1400, 750], [700, 750], [770, 120], [720, -220]], "#1D3847", INK, 4);
     drawPoly([[-1300, 320], [-520, 330], [-140, 405], [220, 480], [360, 750], [-1300, 750]], "#22424F", INK, 4);
@@ -135,13 +138,12 @@ export const Chapter1Hook: React.FC<{ f: number; dur: number }> = ({ f, dur }) =
       }
     }
 
-    // Miniature Ottoman armies forming up in the north
     const sway = Math.sin(f * 0.04) * 8;
     drawArmyColumn(ctx, -450 + sway, -125, "ottoman", 20, false, 1, 0.25, f, proj, "ANATOLIAN SIPAHIS", "OTTOMAN RIGHT", 0.96);
     drawArmyColumn(ctx, 440 - sway, -125, "ottoman", 20, false, -1, 0.25, f, proj, "RUMELIAN SIPAHIS", "OTTOMAN LEFT", 0.96);
     drawArmyColumn(ctx, 0, -110, "ottoman", 28, false, 1, 0.15, f, proj, "JANISSARY GUARD", "SULTAN MURAD II", 1.0);
 
-    // Iconic tall iron lance with torn fluttering treaty right in front of the Janissary square!
+    // Tall iron lance with torn fluttering treaty right in front of the square!
     const lanceP = proj(0, -16, 0);
     ctx.save();
     ctx.translate(lanceP.sx, lanceP.sy);
@@ -153,7 +155,6 @@ export const Chapter1Hook: React.FC<{ f: number; dur: number }> = ({ f, dur }) =
     ctx.moveTo(0, 4);
     ctx.lineTo(0, -105);
     ctx.stroke();
-    // Steel tip
     ctx.fillStyle = "#D4DCE3";
     ctx.strokeStyle = INK;
     ctx.lineWidth = 1.6;
@@ -164,7 +165,6 @@ export const Chapter1Hook: React.FC<{ f: number; dur: number }> = ({ f, dur }) =
     ctx.closePath();
     ctx.fill();
     ctx.stroke();
-    // Torn fluttering Peace of Szeged parchment nailed to the spear!
     ctx.fillStyle = "#F4E5C0";
     ctx.strokeStyle = "#593E23";
     ctx.lineWidth = 2;
@@ -177,55 +177,65 @@ export const Chapter1Hook: React.FC<{ f: number; dur: number }> = ({ f, dur }) =
     ctx.closePath();
     ctx.fill();
     ctx.stroke();
-    // Red wax seal dot on parchment
     ctx.fillStyle = CRUSADER;
     ctx.beginPath();
     ctx.arc(22, -80 + flutter * 0.25, 5, 0, Math.PI * 2);
     ctx.fill();
     ctx.restore();
 
-    // Miniature Crusader armies facing the spear from the south!
-    const crusAdv = easeOut(prog(p, 0.05, 0.28)) * 45;
-    drawArmyColumn(ctx, -400, 210 - crusAdv, "crusader", 18, false, 1, p < 0.28 ? 0.9 : 0.2, f, proj, "HUNYADI'S KNIGHTS", "HUNGARY & WALLACHIA", 0.98);
-    drawArmyColumn(ctx, 0, 235 - crusAdv, "crusader", 16, false, 1, p < 0.28 ? 0.9 : 0.2, f, proj, "KING WLADYSLAW III", "20,000 CRUSADERS", 1.0);
-    drawArmyColumn(ctx, 400, 210 - crusAdv, "crusader", 14, true, -1, p < 0.28 ? 0.9 : 0.2, f, proj, "WAGENBURG FLANK", "WAR WAGONS", 0.98);
+    drawArmyColumn(ctx, -400, 175, "crusader", 18, false, 1, 0.25, f, proj, "HUNYADI'S KNIGHTS", "HUNGARY & WALLACHIA", 0.98);
+    drawArmyColumn(ctx, 0, 195, "crusader", 16, false, 1, 0.25, f, proj, "KING WLADYSLAW III", "20,000 CRUSADERS", 1.0);
+    drawArmyColumn(ctx, 400, 175, "crusader", 14, true, -1, 0.25, f, proj, "WAGENBURG FLANK", "WAR WAGONS", 0.98);
 
-    // Subtle tension arrows pointing toward the center in closing third
-    if (p > 0.72) {
-      const tp = easeIO(prog(p, 0.74, 0.92));
-      drawTacticalArrow(ctx, [[0, 155], [0, 80], [0, 10]], tp, CRUSADER_LIGHT, "#420D0D", 10, proj, 0.72);
-      drawTacticalArrow(ctx, [[-380, 145], [-420, 40], [-440, -55]], tp, CRUSADER_LIGHT, "#420D0D", 9, proj, 0.65);
-    }
-
-    // Blowing autumn dust streaks across plain
-    ctx.save();
-    ctx.strokeStyle = "rgba(240, 220, 180, 0.22)";
-    ctx.lineWidth = 2;
-    for (let i = 0; i < 16; i++) {
-      const sx = ((i * 217 + f * 7) % 2100) - 90;
-      const sy = (i * 93) % 1080;
-      ctx.beginPath();
-      ctx.moveTo(sx, sy);
-      ctx.lineTo(sx + 95, sy + 12);
-      ctx.stroke();
-    }
-    ctx.restore();
+    const tp = easeIO(prog(p, 0.74, 0.92));
+    drawTacticalArrow(ctx, [[0, 155], [0, 80], [0, 10]], tp, CRUSADER_LIGHT, "#420D0D", 10, proj, 0.74);
+    drawTacticalArrow(ctx, [[-380, 145], [-420, 40], [-440, -55]], tp, CRUSADER_LIGHT, "#420D0D", 9, proj, 0.68);
   }, [f, p, camX, camY, camZoom, tilt]);
 
-  const scrollIn = spring({ frame: Math.max(0, f - Math.round(dur * 0.28)), fps, config: { damping: 14, stiffness: 80 } });
+  const scrollIn = spring({ frame: Math.max(0, f - Math.round(dur * 0.45)), fps, config: { damping: 14, stiffness: 80 } });
   const tearOffset = tearP * 78;
   const rot = tearP * 4.6;
 
   return (
-    <AbsoluteFill>
+    <AbsoluteFill style={{ backgroundColor: "#0E0B09" }}>
       <canvas ref={canvasRef} width={1920} height={1080} style={{ width: 1920, height: 1080 }} />
 
-      {/* Dramatic Torn Treaty Parchment + Iron Spear Overlay (mid-chapter hook) */}
+      {/* Plate 1 (0:00 - 0:21): Bespoke Nano Banana Janissaries & Torn Treaty on Iron Spear */}
+      <FullPlateCutaway
+        src="p01_varna_spear.jpg"
+        f={f}
+        startF={0}
+        endF={Math.round(dur * 0.275)}
+        kicker="NOVEMBER 10, 1444  ·  VARNA, BLACK SEA"
+        title="THE TORN TREATY ON A SPEAR"
+        subtitle="Nailed to an iron lance before the Sultan's elite Janissary guard."
+        panX={[-14, 16]}
+        panY={[6, -10]}
+        zoom={[1.02, 1.11]}
+        accent={OTTOMAN}
+      />
+
+      {/* Plate 2 (0:21 - 0:36): Jan Matejko Charging Polish-Hungarian Crusader Knights */}
+      <FullPlateCutaway
+        src="p02_varna_battle.jpg"
+        f={f}
+        startF={Math.round(dur * 0.275)}
+        endF={Math.round(dur * 0.46)}
+        kicker="THE LAST GREAT CRUSADE OF THE MIDDLE AGES"
+        title="20,000 CHRISTIAN KNIGHTS"
+        subtitle="Poland, Hungary, and Wallachia assembled to drive the Ottomans out of Europe."
+        panX={[20, -22]}
+        panY={[-6, 10]}
+        zoom={[1.04, 1.13]}
+        accent={CRUSADER}
+      />
+
+      {/* Dramatic Animated Torn Peace of Szeged Parchment + Diagonal Iron Spear (0:35 - 0:56) */}
       {treatyOp > 0.01 && (
         <AbsoluteFill
           style={{
             opacity: treatyOp,
-            background: "radial-gradient(circle at 50% 45%, rgba(36,26,18,0.86) 0%, rgba(14,10,7,0.94) 100%)",
+            background: "radial-gradient(circle at 50% 45%, rgba(36,26,18,0.92) 0%, rgba(14,10,7,0.97) 100%)",
           }}
         >
           <svg width={1920} height={1080} viewBox="0 0 1920 1080">
@@ -242,7 +252,6 @@ export const Chapter1Hook: React.FC<{ f: number; dur: number }> = ({ f, dur }) =
               </clipPath>
             </defs>
 
-            {/* Diagonal Iron Lance sliding behind torn parchment */}
             <g opacity={spearP} transform={`translate(${(1 - spearP) * -420}, ${(1 - spearP) * 260})`}>
               <line x1={230} y1={935} x2={1575} y2={195} stroke="#4A3524" strokeWidth={24} strokeLinecap="round" />
               <line x1={230} y1={935} x2={1575} y2={195} stroke="#78583D" strokeWidth={8} strokeLinecap="round" />
@@ -291,7 +300,7 @@ export const Chapter1Hook: React.FC<{ f: number; dur: number }> = ({ f, dur }) =
         </AbsoluteFill>
       )}
 
-      {/* Three Staggering Mistakes strip at end of Chapter 1 */}
+      {/* Three Staggering Mistakes strip over live 3D battlefield (0:57 - 1:17) */}
       {mistakesP > 0.01 && (
         <div
           style={{
@@ -307,9 +316,9 @@ export const Chapter1Hook: React.FC<{ f: number; dur: number }> = ({ f, dur }) =
           }}
         >
           {[
-            { num: "MISTAKE 1", title: "A BROKEN OATH", sub: "Papal absolution voids the truce", col: CRUSADER, at: 0.74 },
-            { num: "MISTAKE 2", title: "A CHRISTIAN BRIBE", sub: "1 gold coin per Ottoman soldier", col: GOLD, at: 0.81 },
-            { num: "MISTAKE 3", title: "A RECKLESS CHARGE", sub: "A 20-year-old king ignores Hunyadi", col: OTTOMAN, at: 0.88 },
+            { num: "MISTAKE 1", title: "A BROKEN OATH", sub: "Papal absolution voids the truce", col: CRUSADER, at: 0.78 },
+            { num: "MISTAKE 2", title: "A CHRISTIAN BRIBE", sub: "1 gold coin per Ottoman soldier", col: GOLD, at: 0.85 },
+            { num: "MISTAKE 3", title: "A RECKLESS CHARGE", sub: "A 20-year-old king ignores Hunyadi", col: OTTOMAN, at: 0.91 },
           ].map((c, i) => {
             const on = p >= c.at;
             return (
@@ -342,13 +351,22 @@ export const Chapter1Hook: React.FC<{ f: number; dur: number }> = ({ f, dur }) =
         </div>
       )}
 
-      <CornerBadge text="NOVEMBER 10, 1444  ·  VARNA, BLACK SEA" f={f} dur={dur} />
+      {p >= 0.45 && <CornerBadge text="NOVEMBER 10, 1444  ·  VARNA, BLACK SEA" f={f} dur={dur} />}
     </AbsoluteFill>
   );
 };
 
 // =========================================================================
 // CHAPTER 2: THE WINTER WAR & THE BOY SULTAN (1443–1444 Long Campaign)
+// Visual rhythm:
+//   0.00..0.075: Detailed 3D Winter Balkans Map opening
+//   0.075..0.155: Portrait Spotlight -> JOHN HUNYADI
+//   0.155..0.220: Full Plate -> HUSSITE ARMORED WAR WAGON (Wagenburg manuscript)
+//   0.220..0.405: Back to Detailed 3D Winter Map -> Nis & Sofia conquered, Ottoman garrison routs!
+//   0.405..0.565: Full Plate -> NANO BANANA ZLATITSA PASS WINTER BLIZZARD!
+//   0.565..0.680: Portrait Spotlight -> SULTAN MURAD II (Age 40, weary of war)
+//   0.680..0.885: Back to Detailed 3D Map -> Peace of Szeged restores Serbia + Murad rides to Manisa!
+//   0.885..1.000: Portrait Spotlight -> SULTAN MEHMED II (Bellini masterpiece · Age 12!)
 // =========================================================================
 const SNOWFLAKES = (() => {
   const rng = mulberry32(14431212);
@@ -366,18 +384,17 @@ export const Chapter2WinterWar: React.FC<{ f: number; dur: number }> = ({ f, dur
   const canvasRef = useRef<HTMLCanvasElement>(null);
   const p = f / Math.max(1, dur);
 
-  // Story phases across Chapter 2 (~117s)
-  const pNisMarch = easeIO(prog(p, 0.08, 0.28));     // Hunyadi + Brankovic cross Danube -> smash Nis
-  const pSofiaMarch = easeIO(prog(p, 0.28, 0.42));   // Push on -> capture Sofia!
-  const pZlatitsa = easeIO(prog(p, 0.42, 0.56));     // Blocked in snowy Zlatitsa Pass by Murad II
-  const pRetreat = easeIO(prog(p, 0.56, 0.68));      // Retreat west + Kunovica ambush!
-  const pTreaty = easeOut(prog(p, 0.68, 0.80));      // Peace of Szeged -> Serbia + 24 forts restored!
-  const pAbdicate = easeIO(prog(p, 0.80, 0.96));     // Murad rides to Manisa; 12yo Mehmed crowned at Edirne
+  const pNisMarch = easeIO(prog(p, 0.21, 0.34));
+  const pSofiaMarch = easeIO(prog(p, 0.34, 0.43));
+  const pZlatitsa = easeIO(prog(p, 0.43, 0.56));
+  const pRetreat = easeIO(prog(p, 0.56, 0.68));
+  const pTreaty = easeOut(prog(p, 0.68, 0.78));
+  const pAbdicate = easeIO(prog(p, 0.79, 0.94));
 
-  const winterMode = p < 0.66;
-  const camX = interpolate(p, [0, 0.35, 0.65, 0.85, 1], [-360, -240, -180, 140, 260]);
-  const camY = interpolate(p, [0, 0.35, 0.65, 0.85, 1], [-120, -40, -60, 110, 165]);
-  const camZoom = interpolate(p, [0, 0.42, 0.68, 0.90, 1], [1.02, 1.18, 1.04, 1.14, 1.18]);
+  const winterMode = p < 0.67;
+  const camX = interpolate(p, [0, 0.32, 0.66, 0.84, 1], [-360, -250, -180, 140, 260]);
+  const camY = interpolate(p, [0, 0.32, 0.66, 0.84, 1], [-120, -45, -60, 110, 165]);
+  const camZoom = interpolate(p, [0, 0.38, 0.68, 0.86, 1], [1.08, 1.24, 1.10, 1.18, 1.22]);
   const tilt = interpolate(p, [0, 0.5, 1], [0.42, 0.48, 0.44]);
 
   useLayoutEffect(() => {
@@ -389,7 +406,6 @@ export const Chapter2WinterWar: React.FC<{ f: number; dur: number }> = ({ f, dur
 
     drawBalkansMap3D(ctx, proj, winterMode, false);
 
-    // Highlight restored Serbian territory in royal blue once Peace of Szeged is ratified!
     if (pTreaty > 0.05) {
       ctx.save();
       ctx.beginPath();
@@ -402,15 +418,14 @@ export const Chapter2WinterWar: React.FC<{ f: number; dur: number }> = ({ f, dur
         else ctx.lineTo(pt.sx, pt.sy);
       });
       ctx.closePath();
-      ctx.fillStyle = `rgba(59, 89, 152, ${0.26 * pTreaty})`;
+      ctx.fillStyle = `rgba(59, 89, 152, ${0.28 * pTreaty})`;
       ctx.fill();
-      ctx.strokeStyle = `rgba(59, 89, 152, ${0.75 * pTreaty})`;
+      ctx.strokeStyle = `rgba(59, 89, 152, ${0.8 * pTreaty})`;
       ctx.lineWidth = 4;
       ctx.stroke();
       ctx.restore();
     }
 
-    // Campaign arrows (curved with crisp arrowheads!)
     const longPath: [number, number][] = [
       [-510, -225], [-430, -145], [-340, -90], [-220, -65], [-125, -48],
     ];
@@ -420,7 +435,6 @@ export const Chapter2WinterWar: React.FC<{ f: number; dur: number }> = ({ f, dur
       drawTacticalArrow(ctx, longPath, marchProg, CRUSADER_LIGHT, "#420D0D", 11, proj, 0.9 * arrowFade);
     }
 
-    // Retreat arrow back toward Belgrade during winter retreat & Kunovica ambush
     const retPath: [number, number][] = [
       [-125, -48], [-235, -80], [-355, -120], [-495, -215],
     ];
@@ -428,7 +442,6 @@ export const Chapter2WinterWar: React.FC<{ f: number; dur: number }> = ({ f, dur
       drawTacticalArrow(ctx, retPath, pRetreat, "#D67A28", "#472508", 9, proj, 0.85 * (1 - pAbdicate * 2));
     }
 
-    // Murad's retirement journey across Anatolia to Manisa!
     const retirePath: [number, number][] = [
       [110, 145], [220, 230], [310, 305], [345, 425], [315, 515],
     ];
@@ -436,7 +449,6 @@ export const Chapter2WinterWar: React.FC<{ f: number; dur: number }> = ({ f, dur
       drawTacticalArrow(ctx, retirePath, pAbdicate, GOLD_BRIGHT, "#4A360D", 9, proj, 0.9);
     }
 
-    // Fortresses flipping ownership dynamically as cities are conquered or restored!
     const nisOwner = pTreaty > 0.35 ? "serbian" : pNisMarch > 0.82 ? "crusader" : "ottoman";
     const sofiaOwner = pRetreat > 0.45 ? "ottoman" : pSofiaMarch > 0.82 ? "crusader" : "ottoman";
     const belgradeOwner = pTreaty > 0.2 ? "serbian" : "crusader";
@@ -454,8 +466,6 @@ export const Chapter2WinterWar: React.FC<{ f: number; dur: number }> = ({ f, dur
       drawFortress(ctx, fp.sx, fp.sy, fp.sc, ft.name, ft.owner, ft.major);
     }
 
-    // ACTUAL MINIATURE ANIMATED ARMIES (ZERO PLACARDS!)
-    // 1. Hunyadi + Wladyslaw Crusader Knight & War Wagon Column
     let crusX = -510, crusY = -225, crusFacing = 1, crusMoving = 0.2;
     if (pRetreat <= 0.01) {
       const sp = samplePath(longPath, marchProg);
@@ -471,62 +481,24 @@ export const Chapter2WinterWar: React.FC<{ f: number; dur: number }> = ({ f, dur
       crusMoving = pRetreat < 0.96 ? 1.0 : 0.12;
     }
     drawArmyColumn(
-      ctx,
-      crusX,
-      crusY,
-      "crusader",
-      18,
-      true,
-      crusFacing,
-      crusMoving,
-      f,
-      proj,
-      "HUNYADI & WLADYSLAW",
-      pRetreat > 0.05 ? "WINTER RETREAT" : "40,000 LONG CAMPAIGN",
-      1 - pAbdicate * 0.65
+      ctx, crusX, crusY, "crusader", 18, true, crusFacing, crusMoving, f, proj,
+      "HUNYADI & WLADYSLAW", pRetreat > 0.05 ? "WINTER RETREAT" : "40,000 LONG CAMPAIGN", 1 - pAbdicate * 0.65
     );
 
-    // 2. Serbian Despot George Brankovic's miniature blue army (joins Long Campaign, then takes back Serbia!)
-    const serbPos = pTreaty > 0.05
-      ? { x: -420, y: -125 }
-      : { x: crusX - 75, y: crusY + 45 };
+    const serbPos = pTreaty > 0.05 ? { x: -420, y: -125 } : { x: crusX - 75, y: crusY + 45 };
     drawArmyColumn(
-      ctx,
-      serbPos.x,
-      serbPos.y,
-      "serbian",
-      10,
-      false,
-      crusFacing,
-      pTreaty > 0.1 ? 0.1 : crusMoving,
-      f,
-      proj,
-      "GEORGE BRANKOVIĆ",
-      pTreaty > 0.3 ? "24 FORTS RESTORED" : "SERBIAN CAVALRY",
-      1 - pAbdicate * 0.7
+      ctx, serbPos.x, serbPos.y, "serbian", 10, false, crusFacing, pTreaty > 0.1 ? 0.1 : crusMoving, f, proj,
+      "GEORGE BRANKOVIĆ", pTreaty > 0.3 ? "24 FORTS RESTORED" : "SERBIAN CAVALRY", 1 - pAbdicate * 0.7
     );
 
-    // 3. Ottoman garrison at Nis fleeing east after defeat!
     if (pNisMarch > 0.55 && pTreaty < 0.3) {
-      const rout = easeIO(prog(p, 0.22, 0.38));
+      const rout = easeIO(prog(p, 0.28, 0.40));
       drawArmyColumn(
-        ctx,
-        -325 + rout * 320,
-        -90 + rout * 130,
-        "ottoman",
-        10,
-        false,
-        1,
-        1.0,
-        f,
-        proj,
-        "OTTOMAN GARRISON",
-        "ROUTED AT NIŠ",
-        (1 - rout * 0.9) * (1 - pTreaty)
+        ctx, -325 + rout * 320, -90 + rout * 130, "ottoman", 10, false, 1, 1.0, f, proj,
+        "OTTOMAN GARRISON", "ROUTED AT NIŠ", (1 - rout * 0.9) * (1 - pTreaty)
       );
     }
 
-    // 4. Sultan Murad II's Ottoman Field Army blocking Zlatitsa Pass -> then retiring to Manisa!
     let muradX = 80, muradY = 120, muradFacing = -1, muradMoving = 0.2;
     if (pAbdicate > 0.02) {
       const sp = samplePath(retirePath, pAbdicate);
@@ -535,29 +507,17 @@ export const Chapter2WinterWar: React.FC<{ f: number; dur: number }> = ({ f, dur
       muradFacing = 1;
       muradMoving = pAbdicate < 0.96 ? 0.9 : 0.1;
     } else {
-      const blockP = easeIO(prog(p, 0.26, 0.45));
+      const blockP = easeIO(prog(p, 0.28, 0.45));
       muradX = 80 - blockP * 165;
       muradY = 120 - blockP * 160;
       muradFacing = -1;
       muradMoving = blockP > 0.02 && blockP < 0.95 ? 0.95 : 0.15;
     }
     drawArmyColumn(
-      ctx,
-      muradX,
-      muradY,
-      "ottoman",
-      pAbdicate > 0.1 ? 8 : 20,
-      false,
-      muradFacing,
-      muradMoving,
-      f,
-      proj,
-      "SULTAN MURAD II",
-      pAbdicate > 0.1 ? "ABDICATES TO MANISA" : "HOLDS ZLATITSA PASS",
-      1.0
+      ctx, muradX, muradY, "ottoman", pAbdicate > 0.1 ? 8 : 20, false, muradFacing, muradMoving, f, proj,
+      "SULTAN MURAD II", pAbdicate > 0.1 ? "ABDICATES TO MANISA" : "HOLDS ZLATITSA PASS", 1.0
     );
 
-    // 5. Clash sparks at Nis & Kunovica ambush!
     const drawClash = (wx: number, wy: number, intensity: number) => {
       if (intensity <= 0.02) return;
       const cp = proj(wx, wy, 12);
@@ -576,12 +536,10 @@ export const Chapter2WinterWar: React.FC<{ f: number; dur: number }> = ({ f, dur
       }
       ctx.restore();
     };
-    drawClash(-340, -90, Math.sin(prog(p, 0.22, 0.31) * Math.PI));
-    drawClash(-310, -105, Math.sin(prog(p, 0.58, 0.66) * Math.PI));
+    drawClash(-340, -90, Math.sin(prog(p, 0.29, 0.37) * Math.PI));
 
-    // 6. Driving Balkan Winter Snowfall!
     if (winterMode) {
-      const snowOp = Math.min(1, prog(p, 0.02, 0.14)) * (1 - prog(p, 0.58, 0.66));
+      const snowOp = Math.min(1, prog(p, 0.02, 0.14)) * (1 - prog(p, 0.58, 0.67));
       ctx.save();
       ctx.fillStyle = "#F5FAFF";
       for (const s of SNOWFLAKES) {
@@ -596,52 +554,94 @@ export const Chapter2WinterWar: React.FC<{ f: number; dur: number }> = ({ f, dur
     }
   }, [f, p, camX, camY, camZoom, tilt, winterMode, pNisMarch, pSofiaMarch, pZlatitsa, pRetreat, pTreaty, pAbdicate]);
 
-  // Boy Sultan Mehmed II Coronation Badge at Edirne (final 16% of Chapter 2)
-  const boyP = easeOut(prog(p, 0.84, 0.90));
-
   return (
     <AbsoluteFill>
       <canvas ref={canvasRef} width={1920} height={1080} style={{ width: 1920, height: 1080 }} />
-      {boyP > 0.01 && (
-        <div
-          style={{
-            position: "absolute",
-            right: 72,
-            top: 88,
-            opacity: boyP,
-            transform: `translateY(${24 * (1 - boyP)}px)`,
-            background: "rgba(14, 24, 20, 0.94)",
-            border: `3px solid ${GOLD_BRIGHT}`,
-            borderRadius: 14,
-            padding: "22px 34px",
-            boxShadow: "0 16px 40px rgba(0,0,0,0.6)",
-            textAlign: "center",
-          }}
-        >
-          <div style={{ color: GOLD_BRIGHT, fontFamily: "Arial, sans-serif", fontWeight: 800, fontSize: 19, letterSpacing: 3 }}>
-            NEW OTTOMAN SULTAN · EDIRNE
-          </div>
-          <div style={{ color: CREAM, fontFamily: "Georgia, serif", fontWeight: 900, fontSize: 44, marginTop: 6 }}>
-            MEHMED II
-          </div>
-          <div
-            style={{
-              marginTop: 8,
-              display: "inline-block",
-              background: OTTOMAN,
-              color: GOLD_BRIGHT,
-              fontFamily: "Arial, sans-serif",
-              fontWeight: 900,
-              fontSize: 26,
-              padding: "6px 20px",
-              borderRadius: 8,
-              letterSpacing: 1.5,
-            }}
-          >
-            AGE 12 YEARS OLD
-          </div>
-        </div>
-      )}
+
+      {/* Cutaway 1: John Hunyadi Portrait Spotlight */}
+      <PortraitSpotlightCutaway
+        src="p03_hunyadi.jpg"
+        f={f}
+        startF={Math.round(dur * 0.075)}
+        endF={Math.round(dur * 0.155)}
+        roleTag="VOIVODE OF TRANSYLVANIA"
+        name="JOHN HUNYADI"
+        eraLine="CHRISTENDOM'S FOREMOST GENERAL · 1443"
+        bullets={[
+          "Seasoned frontier warlord who mastered Ottoman cavalry tactics",
+          "Paired heavy Hungarian feudal knights with Hussite mobile war wagons",
+          "Led 40,000 men across the Danube in the 1443 Long Campaign",
+        ]}
+        accent={CRUSADER}
+        align="left"
+      />
+
+      {/* Cutaway 2: Hussite Armored War Wagons (15th-c. manuscript art!) */}
+      <FullPlateCutaway
+        src="p03b_war_wagon.jpg"
+        f={f}
+        startF={Math.round(dur * 0.155)}
+        endF={Math.round(dur * 0.220)}
+        kicker="HUNYADI'S SECRET WEAPON  ·  15TH-CENTURY MANUSCRIPT"
+        title="THE WAGENBURG — ARMORED WAR WAGONS"
+        subtitle="Mobile wooden fortresses chained together with crossbowmen and light hand-cannons."
+        panX={[-16, 16]}
+        panY={[8, -8]}
+        zoom={[1.03, 1.11]}
+        accent={CRUSADER}
+      />
+
+      {/* Cutaway 3: Bespoke Nano Banana Zlatitsa Pass Winter Blizzard! */}
+      <FullPlateCutaway
+        src="p04_zlatitsa_blizzard.jpg"
+        f={f}
+        startF={Math.round(dur * 0.405)}
+        endF={Math.round(dur * 0.575)}
+        kicker="DECEMBER 12, 1443  ·  BALKAN MOUNTAINS"
+        title="ZLATITSA PASS — SAVED BY THE WINTER"
+        subtitle="Sultan Murad II blocks the icy mountain road in driving snow, forcing the Crusaders back."
+        panX={[18, -20]}
+        panY={[-6, 10]}
+        zoom={[1.02, 1.11]}
+        accent={OTTOMAN}
+      />
+
+      {/* Cutaway 4: Sultan Murad II Portrait Spotlight */}
+      <PortraitSpotlightCutaway
+        src="p05_murad_ii.jpg"
+        f={f}
+        startF={Math.round(dur * 0.580)}
+        endF={Math.round(dur * 0.680)}
+        roleTag="OTTOMAN SULTAN"
+        name="SULTAN MURAD II"
+        eraLine="AGE 40 · TWENTY YEARS OF CONSTANT WAR"
+        bullets={[
+          "Exhausted by two decades campaigning across Europe and Anatolia",
+          "Deeply grieving the sudden death of his favorite son, Alaeddin",
+          "Offered Europe a generous 10-year truce and retired to Manisa",
+        ]}
+        accent={OTTOMAN}
+        align="right"
+      />
+
+      {/* Cutaway 5: 12-Year-Old Sultan Mehmed II (Bellini Masterpiece!) */}
+      <PortraitSpotlightCutaway
+        src="p06_mehmed_ii.jpg"
+        f={f}
+        startF={Math.round(dur * 0.895)}
+        endF={dur}
+        roleTag="NEW OTTOMAN SULTAN · EDIRNE"
+        name="MEHMED II"
+        eraLine="CROWNED AUGUST 1444 · AGE 12 YEARS OLD"
+        bullets={[
+          "Murad II kept his word, handed back Serbia, and abdicated the throne",
+          "Left the entire Ottoman Empire in the hands of a twelve-year-old boy",
+          "To Christian Europe, it looked like the opportunity of a century",
+        ]}
+        accent={OTTOMAN}
+        align="left"
+      />
+
       <CornerBadge
         text={pTreaty > 0.1 ? "AUGUST 1444  ·  PEACE OF SZEGED & ABDICATION" : "WINTER 1443–1444  ·  THE LONG CAMPAIGN"}
         f={f}
@@ -652,20 +652,27 @@ export const Chapter2WinterWar: React.FC<{ f: number; dur: number }> = ({ f, dur
 };
 
 // =========================================================================
-// CHAPTER 3: THE PAPAL LOOPHOLE & THE MARCH SOUTH (Real Soldiers + Rowing Galleys)
+// CHAPTER 3: THE PAPAL LOOPHOLE & THE MARCH SOUTH
+// Visual rhythm:
+//   0.00..0.205: Portrait Spotlight -> CARDINAL GIULIANO CESARINI / PAPAL COURT
+//   0.205..0.390: Portrait Spotlight -> 20-YEAR-OLD KING WŁADYSŁAW III (Matejko)
+//   0.390..0.545: Full Plate -> SMEDEREVO FORTRESS, SERBIA (Branković refuses war!)
+//   0.545..0.805: Back to Detailed 3D Balkans Map -> Force halves 40k->20k, real knights march Danube->Varna!
+//   0.805..0.905: Full Plate -> VENETIAN & PAPAL WAR GALLEYS (illuminated parchment fleet!)
+//   0.905..1.000: Back to Detailed 3D Map -> 8 rowing galleys slam red blockade chain across Dardanelles!
 // =========================================================================
 export const Chapter3MarchSouth: React.FC<{ f: number; dur: number }> = ({ f, dur }) => {
   const canvasRef = useRef<HTMLCanvasElement>(null);
   const p = f / Math.max(1, dur);
 
-  const pAbsolve = easeOut(prog(p, 0.05, 0.24));      // Papal absolution voids oath
-  const pSerbiaSplit = easeIO(prog(p, 0.24, 0.42));   // Brankovic stays home -> army drops 40k -> 20k
-  const pMarch = easeIO(prog(p, 0.40, 0.84));         // 20,000 miniature Crusaders march Szeged -> Nicopolis -> Varna!
-  const pBlockade = easeIO(prog(p, 0.60, 0.88));      // 8 Venetian rowing galleys slam Dardanelles shut!
+  const pAbsolve = easeOut(prog(p, 0.54, 0.62));
+  const pSerbiaSplit = easeIO(prog(p, 0.54, 0.66));
+  const pMarch = easeIO(prog(p, 0.58, 0.90));
+  const pBlockade = easeIO(prog(p, 0.76, 0.95));
 
-  const camX = interpolate(p, [0, 0.38, 0.65, 0.85, 1], [-320, -140, 60, 145, 70]);
-  const camY = interpolate(p, [0, 0.38, 0.65, 0.85, 1], [-180, -140, -60, 165, 60]);
-  const camZoom = interpolate(p, [0, 0.45, 0.78, 1], [1.04, 1.12, 1.24, 1.04]);
+  const camX = interpolate(p, [0, 0.55, 0.78, 0.92, 1], [-240, -180, 40, 145, 95]);
+  const camY = interpolate(p, [0, 0.55, 0.78, 0.92, 1], [-150, -140, -55, 165, 90]);
+  const camZoom = interpolate(p, [0, 0.55, 0.80, 0.94, 1], [1.10, 1.16, 1.24, 1.28, 1.14]);
   const tilt = interpolate(p, [0, 0.6, 1], [0.42, 0.48, 0.44]);
 
   useLayoutEffect(() => {
@@ -677,7 +684,6 @@ export const Chapter3MarchSouth: React.FC<{ f: number; dur: number }> = ({ f, du
 
     drawBalkansMap3D(ctx, proj, false, false);
 
-    // Serbian neutral border glow (Brankovic refuses to break the treaty!)
     if (pSerbiaSplit > 0.05) {
       ctx.save();
       ctx.beginPath();
@@ -690,7 +696,7 @@ export const Chapter3MarchSouth: React.FC<{ f: number; dur: number }> = ({ f, du
         else ctx.lineTo(pt.sx, pt.sy);
       });
       ctx.closePath();
-      ctx.fillStyle = `rgba(59, 89, 152, ${0.26 * pSerbiaSplit})`;
+      ctx.fillStyle = `rgba(59, 89, 152, ${0.28 * pSerbiaSplit})`;
       ctx.fill();
       ctx.strokeStyle = SERBIA;
       ctx.lineWidth = 4;
@@ -698,19 +704,16 @@ export const Chapter3MarchSouth: React.FC<{ f: number; dur: number }> = ({ f, du
       ctx.restore();
     }
 
-    // Crusader Danube march tactical arrow (Szeged -> Nicopolis -> Varna)
     const crusPath: [number, number][] = [
       [-600, -320], [-430, -235], [-210, -185], [40, -185], [225, -130],
     ];
     drawTacticalArrow(ctx, crusPath, pMarch, CRUSADER_LIGHT, "#420D0D", 12, proj, 0.92);
 
-    // Venetian blockade route into Dardanelles
     const venPath: [number, number][] = [
       [-90, 490], [20, 395], [105, 325],
     ];
     drawTacticalArrow(ctx, venPath, pBlockade, "#3988C4", "#10283D", 10, proj, 0.88);
 
-    // Fortresses
     const forts: { x: number; y: number; name: string; owner: "ottoman" | "crusader" | "serbian" | "neutral"; major: boolean }[] = [
       { x: -600, y: -320, name: "SZEGED", owner: "crusader", major: true },
       { x: -120, y: -195, name: "NICOPOLIS", owner: pMarch > 0.55 ? "crusader" : "ottoman", major: false },
@@ -723,44 +726,19 @@ export const Chapter3MarchSouth: React.FC<{ f: number; dur: number }> = ({ f, du
       drawFortress(ctx, fp.sx, fp.sy, fp.sc, ft.name, ft.owner, ft.major);
     }
 
-    // 1. Serbian Despot Brankovic's blue miniature army staying home in Serbia!
     drawArmyColumn(
-      ctx,
-      -450,
-      -105,
-      "serbian",
-      12,
-      false,
-      1,
-      0.06,
-      f,
-      proj,
-      "SERBIA STAYS HOME",
-      "BRANKOVIĆ REFUSES WAR",
-      0.95
+      ctx, -450, -105, "serbian", 12, false, 1, 0.06, f, proj,
+      "SERBIA STAYS HOME", "BRANKOVIĆ REFUSES WAR", 0.95
     );
 
-    // 2. ACTUAL MINIATURE CRUSADER KNIGHTS, WALLACHIAN HORSEMEN & WAR WAGONS marching to Varna! (NO PLACARD!)
     const pos = samplePath(crusPath, pMarch);
     drawArmyColumn(
-      ctx,
-      pos.x,
-      pos.y,
-      "crusader",
-      18,
-      true,
-      1,
-      pMarch > 0.02 && pMarch < 0.97 ? 1.0 : 0.15,
-      f,
-      proj,
-      "CRUSADER ARMY",
-      "20,000 MEN · HUNYADI & MIRCEA II",
-      1.0
+      ctx, pos.x, pos.y, "crusader", 18, true, 1, pMarch > 0.02 && pMarch < 0.97 ? 1.0 : 0.15, f, proj,
+      "CRUSADER ARMY", "20,000 MEN · HUNYADI & MIRCEA II", 1.0
     );
 
-    // 3. 8 Animated Venetian/Papal/Burgundian Rowing Galleys sealing the Dardanelles Strait!
     if (pBlockade > 0.04) {
-      const chainP = easeOut(prog(p, 0.72, 0.86));
+      const chainP = easeOut(prog(p, 0.86, 0.95));
       for (let g = 0; g < 8; g++) {
         const gp = samplePath(venPath, clamp01(pBlockade * (0.72 + g * 0.04)));
         const gx = gp.x + (g % 2 === 0 ? -24 : 24) + Math.sin(f * 0.08 + g) * 4;
@@ -769,7 +747,6 @@ export const Chapter3MarchSouth: React.FC<{ f: number; dur: number }> = ({ f, du
         drawGalley(ctx, pp.sx, pp.sy, pp.sc * 0.95, f, g * 0.9, VENICE, "#F2E9D5", 1);
       }
 
-      // Iron blockade chain bars slammed across the Dardanelles!
       if (chainP > 0.05) {
         const a = proj(65, 315, 6);
         const b = proj(165, 345, 6);
@@ -793,96 +770,113 @@ export const Chapter3MarchSouth: React.FC<{ f: number; dur: number }> = ({ f, du
       }
     }
 
-    // 4. Trapped Miniature Ottoman Anatolian Regiments pacing on Asian side!
     const pace = Math.sin(f * 0.06) * 12;
-    drawArmyColumn(
-      ctx,
-      360 + pace,
-      390,
-      "ottoman",
-      22,
-      false,
-      -1,
-      0.35,
-      f,
-      proj,
-      "ANATOLIAN ARMY",
-      "TRAPPED IN ASIA",
-      0.98
-    );
-
-    // 5. Small Edirne garrison under 12-year-old Mehmed II & Halil Pasha
-    drawArmyColumn(
-      ctx,
-      110,
-      105,
-      "ottoman",
-      8,
-      false,
-      -1,
-      0.1,
-      f,
-      proj,
-      "MEHMED II & HALIL PASHA",
-      "EDIRNE COURT",
-      0.95
-    );
+    drawArmyColumn(ctx, 360 + pace, 390, "ottoman", 22, false, -1, 0.35, f, proj, "ANATOLIAN ARMY", "TRAPPED IN ASIA", 0.98);
+    drawArmyColumn(ctx, 110, 105, "ottoman", 8, false, -1, 0.1, f, proj, "MEHMED II & HALIL PASHA", "EDIRNE COURT", 0.95);
   }, [f, p, camX, camY, camZoom, tilt, pSerbiaSplit, pMarch, pBlockade]);
 
-  // Force Strength Counter Ticker (40,000 -> 20,000 when Serbia stays home!)
   const crusCount = Math.round(interpolate(pSerbiaSplit, [0, 1], [40000, 20000]));
 
   return (
     <AbsoluteFill>
       <canvas ref={canvasRef} width={1920} height={1080} style={{ width: 1920, height: 1080 }} />
 
-      {/* Papal Loophole + Army Shrinkage HUD card top-right */}
-      <div
-        style={{
-          position: "absolute",
-          right: 54,
-          top: 44,
-          opacity: pAbsolve,
-          background: "rgba(18, 20, 26, 0.92)",
-          border: `2px solid ${GOLD}`,
-          borderTop: `7px solid ${CRUSADER}`,
-          borderRadius: 12,
-          padding: "16px 26px",
-          width: 390,
-          boxShadow: "0 12px 30px rgba(0,0,0,0.5)",
-        }}
-      >
-        <div style={{ color: GOLD_BRIGHT, fontFamily: "Arial, sans-serif", fontWeight: 800, fontSize: 16, letterSpacing: 2 }}>
-          CARDINAL CESARINI · PAPAL ABSOLUTION
-        </div>
-        <div style={{ color: CREAM, fontFamily: "Georgia, serif", fontWeight: 700, fontSize: 22, marginTop: 4 }}>
-          &ldquo;An oath sworn to infidels is void.&rdquo;
-        </div>
+      {/* Force Strength HUD when back on map */}
+      {pAbsolve > 0.01 && (
         <div
           style={{
-            marginTop: 12,
-            paddingTop: 10,
-            borderTop: "1px solid rgba(229,180,73,0.35)",
-            display: "flex",
-            justifyContent: "space-between",
-            alignItems: "baseline",
+            position: "absolute",
+            right: 54,
+            top: 44,
+            opacity: pAbsolve,
+            background: "rgba(18, 20, 26, 0.92)",
+            border: `2px solid ${GOLD}`,
+            borderTop: `7px solid ${CRUSADER}`,
+            borderRadius: 12,
+            padding: "16px 26px",
+            width: 390,
+            boxShadow: "0 12px 30px rgba(0,0,0,0.5)",
           }}
         >
-          <span style={{ color: "#D9CCA9", fontFamily: "Arial, sans-serif", fontWeight: 700, fontSize: 18 }}>
-            CRUSADER FORCE:
-          </span>
-          <span
-            style={{
-              color: pSerbiaSplit > 0.4 ? "#FF6B6B" : GOLD_BRIGHT,
-              fontFamily: "Arial, sans-serif",
-              fontWeight: 900,
-              fontSize: 32,
-            }}
-          >
-            {crusCount.toLocaleString()}
-          </span>
+          <div style={{ color: GOLD_BRIGHT, fontFamily: "Arial, sans-serif", fontWeight: 800, fontSize: 16, letterSpacing: 2 }}>
+            WITHOUT SERBIA · ARMY HALVED
+          </div>
+          <div style={{ display: "flex", justifyContent: "space-between", alignItems: "baseline", marginTop: 8 }}>
+            <span style={{ color: "#D9CCA9", fontFamily: "Arial, sans-serif", fontWeight: 700, fontSize: 18 }}>
+              CRUSADER FORCE:
+            </span>
+            <span style={{ color: pSerbiaSplit > 0.4 ? "#FF6B6B" : GOLD_BRIGHT, fontFamily: "Arial, sans-serif", fontWeight: 900, fontSize: 34 }}>
+              {crusCount.toLocaleString()}
+            </span>
+          </div>
         </div>
-      </div>
+      )}
+
+      {/* Cutaway 1: Cardinal Giuliano Cesarini & Papal Loophole */}
+      <PortraitSpotlightCutaway
+        src="p07_cesarini.jpg"
+        f={f}
+        startF={0}
+        endF={Math.round(dur * 0.205)}
+        roleTag="PAPAL LEGATE OF POPE EUGENE IV"
+        name="CARDINAL CESARINI"
+        eraLine="THE PAPAL LOOPHOLE · AUGUST 1444"
+        bullets={[
+          "Saw a twelve-year-old sultan as Europe's chance of a century",
+          "Venetian, Papal, and Burgundian warships were sailing for the straits",
+          "Declared a truce sworn to Muslims legally and spiritually void",
+        ]}
+        accent="#8F1D1D"
+        align="left"
+      />
+
+      {/* Cutaway 2: 20-Year-Old King Władysław III (Jan Matejko portrait!) */}
+      <PortraitSpotlightCutaway
+        src="p08_wladyslaw.jpg"
+        f={f}
+        startF={Math.round(dur * 0.205)}
+        endF={Math.round(dur * 0.390)}
+        roleTag="KING OF POLAND & HUNGARY"
+        name="KING WŁADYSŁAW III"
+        eraLine="AGE 20 · OFFERED PAPAL ABSOLUTION"
+        bullets={[
+          "Had just sworn a solemn 10-year peace oath on the Gospels",
+          "Cardinal Cesarini offered formal absolution to break his sworn word",
+          "Agreed to lead Europe's last great Crusade south into Ottoman lands",
+        ]}
+        accent={CRUSADER}
+        align="right"
+      />
+
+      {/* Cutaway 3: Smederevo Fortress on the Danube (Branković refuses war!) */}
+      <FullPlateCutaway
+        src="p09_smederevo.jpg"
+        f={f}
+        startF={Math.round(dur * 0.390)}
+        endF={Math.round(dur * 0.545)}
+        kicker="SERBIA · SMEDEREVO FORTRESS ON THE DANUBE"
+        title="GEORGE BRANKOVIĆ REFUSES THE CRUSADE"
+        subtitle="Having just recovered 24 fortresses peacefully, Serbia stays home — cutting the Crusade in half."
+        panX={[-20, 18]}
+        panY={[4, -8]}
+        zoom={[1.03, 1.12]}
+        accent={SERBIA}
+      />
+
+      {/* Cutaway 4: Illuminated Venetian & Papal War Galleys sealing the Dardanelles */}
+      <FullPlateCutaway
+        src="p10_venetian_galleys.jpg"
+        f={f}
+        startF={Math.round(dur * 0.805)}
+        endF={Math.round(dur * 0.905)}
+        kicker="THE DARDANELLES STRAIT  ·  AUTUMN 1444"
+        title="VENETIAN & PAPAL WAR GALLEYS"
+        subtitle="Christian warships seal the narrow strait — trapping Murad's Anatolian veterans in Asia."
+        panX={[22, -20]}
+        panY={[6, -6]}
+        zoom={[1.04, 1.12]}
+        accent={VENICE}
+      />
 
       <CornerBadge text="SEPTEMBER 1444  ·  THE DANUBE MARCH & BLOCKADE" f={f} dur={dur} />
     </AbsoluteFill>
@@ -890,28 +884,31 @@ export const Chapter3MarchSouth: React.FC<{ f: number; dur: number }> = ({ f, du
 };
 
 // =========================================================================
-// CHAPTER 4: ONE GOLD COIN PER SOLDIER (Ultimatum + Night Bosphorus Ferry + Forced March)
+// CHAPTER 4: ONE GOLD COIN PER SOLDIER
+// Visual rhythm:
+//   0.00..0.11: Detailed 3D Anatolia Map -> Ottoman royal courier galloping Edirne -> Manisa
+//   0.11..0.25: 12-Year-Old Mehmed II's Ultimatum Kinetic Quote over soft Bellini portrait backdrop!
+//   0.25..0.38: Back to Detailed 3D Map -> Murad marches north, hits blockade, pivots to Bosphorus!
+//   0.38..0.49: Full Plate -> AIVAZOVSKY GALATA & BOSPHORUS STRAIT painting!
+//   0.49..0.61: Full Plate -> HAMMERED GOLD DUCAT COINS ("One gold ducat per soldier")!
+//   0.61..1.00: Back to Detailed 3D Moonlit Bosphorus Night Crossing & Dawn 200-Mile Forced March!
 // =========================================================================
 export const Chapter4GoldCoin: React.FC<{ f: number; dur: number }> = ({ f, dur }) => {
   const canvasRef = useRef<HTMLCanvasElement>(null);
   const p = f / Math.max(1, dur);
 
-  // 0.00..0.28: Royal courier + 12-year-old Mehmed's Ultimatum quote
-  // 0.28..0.46: Murad marches north, bypasses Venetian Dardanelles -> arrives at Bosphorus
-  // 0.46..0.82: Moonlit Night Genoese Galley Shuttle (1 gold ducat per soldier -> 40,000 crossed!)
-  // 0.82..1.00: Forced march north along Black Sea coast to trap Crusaders at Varna!
-  const pQuoteIn = easeOut(prog(p, 0.08, 0.14));
-  const pQuoteOut = 1 - easeIO(prog(p, 0.27, 0.32));
+  const pQuoteIn = easeOut(prog(p, 0.095, 0.145));
+  const pQuoteOut = 1 - easeIO(prog(p, 0.245, 0.285));
   const quoteOp = Math.min(pQuoteIn, pQuoteOut);
 
-  const pBypass = easeIO(prog(p, 0.30, 0.46));
-  const pFerry = prog(p, 0.46, 0.82);
-  const pForceMarch = easeIO(prog(p, 0.80, 0.97));
-  const isNight = p >= 0.45 && p <= 0.83;
+  const pBypass = easeIO(prog(p, 0.25, 0.42));
+  const pFerry = prog(p, 0.58, 0.84);
+  const pForceMarch = easeIO(prog(p, 0.83, 0.98));
+  const isNight = p >= 0.57 && p <= 0.85;
 
-  const camX = interpolate(p, [0, 0.30, 0.48, 0.78, 1], [220, 290, 320, 310, 235]);
-  const camY = interpolate(p, [0, 0.30, 0.48, 0.78, 1], [290, 260, 200, 185, 25]);
-  const camZoom = interpolate(p, [0, 0.32, 0.52, 0.78, 1], [1.05, 1.15, 1.62, 1.56, 1.12]);
+  const camX = interpolate(p, [0, 0.28, 0.58, 0.80, 1], [220, 290, 320, 310, 235]);
+  const camY = interpolate(p, [0, 0.28, 0.58, 0.80, 1], [290, 260, 200, 185, 25]);
+  const camZoom = interpolate(p, [0, 0.30, 0.62, 0.80, 1], [1.08, 1.18, 1.64, 1.58, 1.14]);
   const tilt = interpolate(p, [0, 0.5, 1], [0.42, 0.48, 0.46]);
 
   useLayoutEffect(() => {
@@ -923,7 +920,6 @@ export const Chapter4GoldCoin: React.FC<{ f: number; dur: number }> = ({ f, dur 
 
     drawBalkansMap3D(ctx, proj, false, isNight);
 
-    // Moonlit shimmer across Bosphorus during night crossing
     if (isNight) {
       const mp = proj(335, 205, 0);
       const mg = ctx.createRadialGradient(mp.sx, mp.sy, 15, mp.sx, mp.sy, 380);
@@ -933,13 +929,11 @@ export const Chapter4GoldCoin: React.FC<{ f: number; dur: number }> = ({ f, dur 
       ctx.fillRect(0, 0, 1920, 1080);
     }
 
-    // Venetian blockade still stuck down at the Dardanelles!
     for (let g = 0; g < 6; g++) {
       const pp = proj(95 + (g % 2) * 32, 310 + Math.floor(g / 2) * 20, 2);
       drawGalley(ctx, pp.sx, pp.sy, pp.sc * 0.85, f, g * 1.1, VENICE, "#DCE6EE", 1);
     }
 
-    // Arrows: Murad's bypass north from Manisa -> Bosphorus, then forced march north to Varna!
     const bypassPath: [number, number][] = [
       [330, 480], [365, 360], [385, 235],
     ];
@@ -952,7 +946,6 @@ export const Chapter4GoldCoin: React.FC<{ f: number; dur: number }> = ({ f, dur 
       drawTacticalArrow(ctx, forcePath, pForceMarch, GOLD_BRIGHT, "#0E4730", 13, proj, 0.95);
     }
 
-    // Fortresses
     const forts: { x: number; y: number; name: string; owner: "ottoman" | "crusader" | "neutral"; major: boolean }[] = [
       { x: 245, y: -120, name: "VARNA", owner: "crusader", major: true },
       { x: 110, y: 145, name: "EDIRNE", owner: "ottoman", major: false },
@@ -964,9 +957,8 @@ export const Chapter4GoldCoin: React.FC<{ f: number; dur: number }> = ({ f, dur 
       drawFortress(ctx, fp.sx, fp.sy, fp.sc, ft.name, ft.owner, ft.major);
     }
 
-    // Lone Ottoman courier galloping Edirne -> Manisa in opening phase!
-    if (p < 0.30) {
-      const cp = easeIO(prog(p, 0.01, 0.14));
+    if (p < 0.25) {
+      const cp = easeIO(prog(p, 0.01, 0.11));
       const cPath: [number, number][] = [[110, 145], [215, 250], [320, 465]];
       drawTacticalArrow(ctx, cPath, cp, GOLD_BRIGHT, "#4D370C", 7, proj, 0.85);
       const sp = samplePath(cPath, cp);
@@ -974,49 +966,33 @@ export const Chapter4GoldCoin: React.FC<{ f: number; dur: number }> = ({ f, dur 
       drawMiniSoldier(ctx, "cavalry", "ottoman", rp.sx, rp.sy, rp.sc * 1.15, f, 0.5, 1.0, 1, false);
     }
 
-    // Murad's miniature army marching to Bosphorus -> splitting across -> force marching north!
     if (pFerry <= 0.01) {
       const mp = samplePath(bypassPath, pBypass);
       drawArmyColumn(
-        ctx,
-        mp.x,
-        mp.y,
-        "ottoman",
-        24,
-        false,
-        -1,
-        pBypass > 0.02 && pBypass < 0.98 ? 1.0 : 0.15,
-        f,
-        proj,
-        "MURAD II RETURNS",
-        "40,000 ANATOLIAN ARMY",
-        1.0
+        ctx, mp.x, mp.y, "ottoman", 24, false, -1, pBypass > 0.02 && pBypass < 0.98 ? 1.0 : 0.15, f, proj,
+        "MURAD II RETURNS", "40,000 ANATOLIAN ARMY", 1.0
       );
     } else if (pForceMarch <= 0.02) {
-      // ASIAN SIDE shrinking as soldiers board Genoese galleys!
       const asiaLeft = Math.max(4, Math.round(24 * (1 - pFerry * 0.82)));
       const euroArrived = Math.max(4, Math.round(24 * pFerry));
 
       drawArmyColumn(ctx, 415, 220, "ottoman", asiaLeft, false, -1, 0.45, f, proj, "BOARDING IN ASIA", "1 GOLD DUCAT / MAN", 1 - pFerry * 0.55);
       drawArmyColumn(ctx, 250, 175, "ottoman", euroArrived, false, -1, 0.65, f, proj, "LANDING IN EUROPE", `${Math.round(pFerry * 40000).toLocaleString()} CROSSED`, Math.min(1, pFerry * 2.5));
 
-      // 8 Animated Golden Genoese Rowing Galleys shuttling back and forth across the Bosphorus!
       for (let g = 0; g < 8; g++) {
         const cyc = (pFerry * 5.5 + g * 0.37) % 2;
         const goingWest = cyc < 1;
-        const t = goingWest ? cyc : 2 - cyc; // 0 (Asia 375) -> 1 (Europe 305)
+        const t = goingWest ? cyc : 2 - cyc;
         const gx = 372 - t * 72 + (g % 2) * 8;
         const gy = 165 + g * 9;
         const pp = proj(gx, gy, 2);
         drawGalley(ctx, pp.sx, pp.sy, pp.sc * 0.85, f, g * 0.8, "#B88424", GOLD_BRIGHT, goingWest ? -1 : 1);
-        // Tiny Ottoman soldiers visibly riding aboard each westward galley!
         if (goingWest) {
           drawMiniSoldier(ctx, "infantry", "ottoman", pp.sx - 6, pp.sy - 4, pp.sc * 0.52, f, g, 0.1, -1, false);
           drawMiniSoldier(ctx, "infantry", "ottoman", pp.sx + 6, pp.sy - 4, pp.sc * 0.52, f, g + 1, 0.1, -1, false);
         }
       }
 
-      // Ottoman shore battery cannon flashes protecting the crossing!
       if (f % 24 < 6) {
         const bp = proj(362, 162, 10);
         const fg = ctx.createRadialGradient(bp.sx, bp.sy, 2, bp.sx, bp.sy, 32 * bp.sc);
@@ -1028,74 +1004,105 @@ export const Chapter4GoldCoin: React.FC<{ f: number; dur: number }> = ({ f, dur 
         ctx.fill();
       }
     } else {
-      // Forced march north to Varna!
       const fp = samplePath(forcePath, pForceMarch);
       drawArmyColumn(
-        ctx,
-        fp.x,
-        fp.y,
-        "ottoman",
-        28,
-        false,
-        -1,
-        pForceMarch < 0.96 ? 1.0 : 0.2,
-        f,
-        proj,
-        "MURAD'S FORCED MARCH",
-        "200 MILES IN DAYS",
-        1.0
+        ctx, fp.x, fp.y, "ottoman", 28, false, -1, pForceMarch < 0.96 ? 1.0 : 0.2, f, proj,
+        "MURAD'S FORCED MARCH", "200 MILES IN DAYS", 1.0
       );
-      // Crusaders waiting expectantly at Varna looking at an empty sea!
       drawArmyColumn(ctx, 255, -135, "crusader", 16, true, 1, 0.1, f, proj, "CRUSADERS AT VARNA", "NO VENETIAN FLEET", 1.0);
     }
   }, [f, p, camX, camY, camZoom, tilt, isNight, pBypass, pFerry, pForceMarch]);
 
   const goldCount = Math.round(clamp01(pFerry) * 40000);
-  const hudOp = easeOut(prog(p, 0.46, 0.52)) * (1 - easeOut(prog(p, 0.84, 0.90)));
+  const hudOp = easeOut(prog(p, 0.61, 0.65)) * (1 - easeOut(prog(p, 0.85, 0.90)));
 
   return (
     <AbsoluteFill>
       <canvas ref={canvasRef} width={1920} height={1080} style={{ width: 1920, height: 1080 }} />
 
-      {/* Mehmed II's Famous Ultimatum Kinetic Quote Card */}
+      {/* 12-Year-Old Mehmed II's Famous Ultimatum Kinetic Quote Card (with framed Bellini portrait!) */}
       {quoteOp > 0.01 && (
         <AbsoluteFill
           style={{
             opacity: quoteOp,
-            background: "rgba(12, 15, 18, 0.88)",
+            background: "radial-gradient(ellipse at 50% 45%, rgba(22,18,14,0.92) 0%, rgba(10,10,10,0.97) 100%)",
             display: "flex",
-            flexDirection: "column",
+            flexDirection: "row",
             justifyContent: "center",
             alignItems: "center",
-            padding: "0 170px",
+            gap: 72,
+            padding: "0 110px",
           }}
         >
-          <div style={{ color: GOLD_BRIGHT, fontFamily: "Arial, sans-serif", fontWeight: 800, fontSize: 24, letterSpacing: 4, marginBottom: 24 }}>
-            SULTAN MEHMED II (AGE 12) TO HIS FATHER MURAD II
-          </div>
           <div
             style={{
-              color: CREAM,
-              fontFamily: "Georgia, serif",
-              fontWeight: 700,
-              fontSize: 56,
-              lineHeight: 1.38,
-              textAlign: "center",
-              maxWidth: 1460,
-              textShadow: "0 6px 24px rgba(0,0,0,0.7)",
+              width: 390,
+              height: 490,
+              borderRadius: 12,
+              border: `4px solid ${GOLD}`,
+              overflow: "hidden",
+              flexShrink: 0,
+              boxShadow: "0 20px 50px rgba(0,0,0,0.7)",
             }}
           >
-            &ldquo;If you are the sultan, come and lead your army.
-            <br />
-            <span style={{ color: GOLD_BRIGHT }}>
-              If I am the sultan, I order you to come and lead my army.&rdquo;
-            </span>
+            <Img src={staticFile("varna/p06_mehmed_ii.jpg")} style={{ width: "100%", height: "100%", objectFit: "cover" }} />
           </div>
-          <div style={{ width: 280, height: 5, background: OTTOMAN_LIGHT, marginTop: 34, borderRadius: 3 }} />
+          <div style={{ maxWidth: 1120 }}>
+            <div style={{ color: GOLD_BRIGHT, fontFamily: "Arial, sans-serif", fontWeight: 800, fontSize: 22, letterSpacing: 4, marginBottom: 20 }}>
+              SULTAN MEHMED II (AGE 12) TO HIS FATHER MURAD II
+            </div>
+            <div
+              style={{
+                color: CREAM,
+                fontFamily: "Georgia, serif",
+                fontWeight: 700,
+                fontSize: 50,
+                lineHeight: 1.38,
+                textShadow: "0 6px 24px rgba(0,0,0,0.7)",
+              }}
+            >
+              &ldquo;If you are the sultan, come and lead your army.
+              <br />
+              <span style={{ color: GOLD_BRIGHT }}>
+                If I am the sultan, I order you to come and lead my army.&rdquo;
+              </span>
+            </div>
+            <div style={{ width: 260, height: 5, background: OTTOMAN_LIGHT, marginTop: 28, borderRadius: 3 }} />
+          </div>
         </AbsoluteFill>
       )}
 
-      {/* Live Gold Ducat Ferry Ticker during night crossing */}
+      {/* Cutaway 1: Aivazovsky's Constantinople & Bosphorus Strait (Genoese Galata) */}
+      <FullPlateCutaway
+        src="p11_galata_bosphorus.jpg"
+        f={f}
+        startF={Math.round(dur * 0.38)}
+        endF={Math.round(dur * 0.495)}
+        kicker="THE BOSPHORUS STRAIT  ·  GENOESE GALATA"
+        title="A SECRET DEAL WITH VENICE'S RIVALS"
+        subtitle="Blocked at the Dardanelles, Murad turns north to the Genoese merchants of Galata."
+        panX={[-22, 18]}
+        panY={[6, -8]}
+        zoom={[1.03, 1.12]}
+        accent={GOLD}
+      />
+
+      {/* Cutaway 2: Hammered 15th-Century Gold Ducat Coins */}
+      <FullPlateCutaway
+        src="p12_gold_ducat.jpg"
+        f={f}
+        startF={Math.round(dur * 0.495)}
+        endF={Math.round(dur * 0.615)}
+        kicker="THE PRICE OF CHRISTENDOM'S LAST CRUSADE"
+        title="ONE GOLD DUCAT PER SOLDIER"
+        subtitle="Genoese captains quietly accept Ottoman gold to ferry 40,000 troops past the Venetian blockade."
+        panX={[16, -16]}
+        panY={[-4, 8]}
+        zoom={[1.04, 1.14]}
+        accent={GOLD_BRIGHT}
+      />
+
+      {/* Live Gold Ducat Ferry Ticker during 3D moonlit crossing */}
       {hudOp > 0.01 && (
         <div
           style={{

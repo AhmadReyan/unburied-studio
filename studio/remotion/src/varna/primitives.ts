@@ -592,18 +592,52 @@ export function drawFortress(
 }
 
 // Draw reusable 3D-projected Balkans + Black Sea + Straits + Anatolia campaign map
+// Upgraded with archival parchment gridlines, bathymetric sea contours, 3D forests,
+// regional cartography labels, and an ornate compass rose!
 export function drawBalkansMap3D(
   ctx: CanvasRenderingContext2D,
   proj: (x: number, y: number, z?: number) => ProjPt,
   winter: boolean = false,
   night: boolean = false
 ) {
-  // Sea fill
+  // Deep Sea gradient fill
   const seaG = ctx.createLinearGradient(0, 0, 1920, 1080);
   seaG.addColorStop(0, night ? "#12212B" : SEA_LIGHT);
   seaG.addColorStop(1, night ? "#0A141B" : SEA_DARK);
   ctx.fillStyle = seaG;
   ctx.fillRect(0, 0, 1920, 1080);
+
+  // Archival rhumb/nautical gridlines across the water
+  ctx.save();
+  ctx.strokeStyle = night ? "rgba(180, 215, 235, 0.08)" : "rgba(229, 196, 128, 0.11)";
+  ctx.lineWidth = 1.2;
+  for (let gx = -1000; gx <= 1200; gx += 160) {
+    const a = proj(gx, -700, 0);
+    const b = proj(gx, 750, 0);
+    ctx.beginPath();
+    ctx.moveTo(a.sx, a.sy);
+    ctx.lineTo(b.sx, b.sy);
+    ctx.stroke();
+  }
+  for (let gy = -600; gy <= 700; gy += 150) {
+    const a = proj(-1200, gy, 0);
+    const b = proj(1250, gy, 0);
+    ctx.beginPath();
+    ctx.moveTo(a.sx, a.sy);
+    ctx.lineTo(b.sx, b.sy);
+    ctx.stroke();
+  }
+  ctx.restore();
+
+  const euroPoly: [number, number][] = [
+    [-1200, -700], [380, -700], [320, -340], [260, -210], [275, -100], [245, -10],
+    [230, 80], [265, 145], [325, 195], [310, 215], [225, 238], [140, 275], [95, 315],
+    [55, 345], [10, 325], [-50, 335], [-140, 395], [-220, 480], [-300, 720], [-1200, 720],
+  ];
+  const asiaPoly: [number, number][] = [
+    [345, 192], [470, 160], [660, 130], [920, 120], [1250, 110], [1250, 750],
+    [40, 750], [75, 520], [105, 385], [132, 338], [225, 305], [295, 270], [338, 232],
+  ];
 
   const drawPoly = (pts: [number, number][], fill: string, stroke?: string, lw = 3.5) => {
     ctx.beginPath();
@@ -622,59 +656,103 @@ export function drawBalkansMap3D(
     }
   };
 
-  // European Landmass (Hungary, Serbia, Wallachia, Bulgaria, Thrace, Greece)
+  // Coastal shallow-water contour halos around shorelines!
+  for (const [lw, al] of [[24, 0.14], [12, 0.22]]) {
+    for (const poly of [euroPoly, asiaPoly]) {
+      ctx.save();
+      ctx.beginPath();
+      poly.forEach(([x, y], i) => {
+        const p = proj(x, y, 0);
+        if (i === 0) ctx.moveTo(p.sx, p.sy);
+        else ctx.lineTo(p.sx, p.sy);
+      });
+      ctx.closePath();
+      ctx.strokeStyle = night ? `rgba(110, 168, 196, ${al})` : `rgba(135, 196, 218, ${al})`;
+      ctx.lineWidth = lw;
+      ctx.stroke();
+      ctx.restore();
+    }
+  }
+
+  // European & Anatolian Landmasses
   const landEuro = night ? "#8C7654" : winter ? "#DDD9CF" : PARCH_LIGHT;
   const landAsia = night ? "#7C6646" : winter ? "#D2C4A8" : "#D5B783";
-  drawPoly(
-    [
-      [-1200, -700], [380, -700], [320, -340], [260, -210], [275, -100], [245, -10],
-      [230, 80], [265, 145], [325, 195], [310, 215], [225, 238], [140, 275], [95, 315],
-      [55, 345], [10, 325], [-50, 335], [-140, 395], [-220, 480], [-300, 720], [-1200, 720],
-    ],
-    landEuro,
-    INK,
-    4
-  );
+  drawPoly(euroPoly, landEuro, INK, 4);
+  drawPoly(asiaPoly, landAsia, INK, 4);
 
-  // Anatolia (Asian Ottoman side across Bosphorus & Dardanelles)
-  drawPoly(
-    [
-      [345, 192], [470, 160], [660, 130], [920, 120], [1250, 110], [1250, 750],
-      [40, 750], [75, 520], [105, 385], [132, 338], [225, 305], [295, 270], [338, 232],
-    ],
-    landAsia,
-    INK,
-    4
-  );
-
-  // Danube River
-  const danube: [number, number][] = [
-    [-820, -350], [-650, -280], [-480, -210], [-280, -175], [-60, -205], [130, -245], [270, -295],
-  ];
+  // Subtle parchment elevation contour curves & regional border dashes
   ctx.save();
-  ctx.lineCap = "round";
-  ctx.beginPath();
-  danube.forEach(([x, y], i) => {
-    const p = proj(x, y, 1);
-    if (i === 0) ctx.moveTo(p.sx, p.sy);
-    else ctx.lineTo(p.sx, p.sy);
-  });
-  ctx.strokeStyle = "#31607A";
-  ctx.lineWidth = 10;
-  ctx.stroke();
-  ctx.strokeStyle = "#76B2CE";
-  ctx.lineWidth = 3;
-  ctx.stroke();
+  ctx.strokeStyle = night ? "rgba(40,30,18,0.28)" : "rgba(122, 92, 54, 0.25)";
+  ctx.lineWidth = 2;
+  ctx.setLineDash([8, 7]);
+  const borders: [number, number][][] = [
+    [[-340, -195], [-290, -80], [-255, 65]], // Serbia-Bulgaria frontier
+    [[-260, -185], [-20, -230], [215, -265]], // Wallachia north of Danube
+    [[-120, 65], [65, 80], [235, 105]], // Thrace / Rumelia
+  ];
+  for (const brd of borders) {
+    ctx.beginPath();
+    brd.forEach(([x, y], i) => {
+      const p = proj(x, y, 1);
+      if (i === 0) ctx.moveTo(p.sx, p.sy);
+      else ctx.lineTo(p.sx, p.sy);
+    });
+    ctx.stroke();
+  }
   ctx.restore();
 
-  // Balkan Mountains (3D peaks!)
+  // Danube River + Sava/Morava tributaries
+  const drawRiver = (pts: [number, number][], w1: number, w2: number) => {
+    ctx.save();
+    ctx.lineCap = "round";
+    ctx.beginPath();
+    pts.forEach(([x, y], i) => {
+      const p = proj(x, y, 1);
+      if (i === 0) ctx.moveTo(p.sx, p.sy);
+      else ctx.lineTo(p.sx, p.sy);
+    });
+    ctx.strokeStyle = "#31607A";
+    ctx.lineWidth = w1;
+    ctx.stroke();
+    ctx.strokeStyle = "#76B2CE";
+    ctx.lineWidth = w2;
+    ctx.stroke();
+    ctx.restore();
+  };
+  drawRiver([[-820, -350], [-650, -280], [-480, -210], [-280, -175], [-60, -205], [130, -245], [270, -295]], 10, 3);
+  drawRiver([[-475, -208], [-415, -130], [-365, -45]], 5, 1.8); // Morava river toward Nis
+
+  // 3D Miniature Cartographic Forests across Wallachia, Serbia, Bulgaria, and Anatolia
+  const trees: [number, number][] = [
+    [-640, -190], [-610, -178], [-585, -196],
+    [-210, -255], [-175, -268], [-145, -252], [45, -285], [80, -272],
+    [-25, 18], [15, 25], [50, 12], [-290, 65], [-255, 78],
+    [455, 255], [490, 268], [525, 248], [410, 410], [445, 425],
+  ];
+  for (const [tx, ty] of trees) {
+    const bp = proj(tx, ty, 0);
+    const tp = proj(tx, ty, 17);
+    ctx.fillStyle = winter ? "#7C9188" : night ? "#294234" : "#4A6E4D";
+    ctx.strokeStyle = "#263827";
+    ctx.lineWidth = 1.2;
+    ctx.beginPath();
+    ctx.moveTo(bp.sx - 8 * bp.sc, bp.sy);
+    ctx.lineTo(tp.sx, tp.sy);
+    ctx.lineTo(bp.sx + 8 * bp.sc, bp.sy);
+    ctx.closePath();
+    ctx.fill();
+    ctx.stroke();
+  }
+
+  // Balkan Mountains (3D peaks with shaded facets & snow caps!)
   const peaks: [number, number][] = [
     [-360, -40], [-300, -52], [-240, -42], [-180, -55], [-120, -45], [-60, -56], [0, -44], [60, -52], [120, -42],
   ];
   for (const [mx, my] of peaks) {
     const baseL = proj(mx - 28, my + 16, 0);
     const baseR = proj(mx + 28, my + 16, 0);
-    const tip = proj(mx, my - 6, 32);
+    const baseM = proj(mx + 2, my + 18, 0);
+    const tip = proj(mx, my - 6, 34);
     ctx.fillStyle = winter ? "#C9CDD2" : "#B59664";
     ctx.strokeStyle = "#5F492E";
     ctx.lineWidth = 2;
@@ -685,8 +763,15 @@ export function drawBalkansMap3D(
     ctx.closePath();
     ctx.fill();
     ctx.stroke();
+    // Shaded eastern mountain facet for crisp 3D relief
+    ctx.fillStyle = winter ? "rgba(75,88,104,0.32)" : "rgba(84,60,32,0.28)";
+    ctx.beginPath();
+    ctx.moveTo(baseM.sx, baseM.sy);
+    ctx.lineTo(tip.sx, tip.sy);
+    ctx.lineTo(baseR.sx, baseR.sy);
+    ctx.closePath();
+    ctx.fill();
     if (winter) {
-      // Snow cap
       ctx.fillStyle = "#F5F8FA";
       ctx.beginPath();
       ctx.moveTo((baseL.sx + tip.sx) / 2, (baseL.sy + tip.sy) / 2);
@@ -695,6 +780,47 @@ export function drawBalkansMap3D(
       ctx.closePath();
       ctx.fill();
     }
+  }
+
+  // Ornate Cartographic Compass Rose in the Black Sea!
+  const cp = proj(570, -25, 0);
+  if (cp.sx > 80 && cp.sx < 1860 && cp.sy > 80 && cp.sy < 1000) {
+    ctx.save();
+    ctx.translate(cp.sx, cp.sy);
+    ctx.scale(cp.sc * 0.85, cp.sc * 0.85);
+    ctx.globalAlpha = 0.62;
+    ctx.strokeStyle = GOLD;
+    ctx.lineWidth = 2;
+    ctx.beginPath();
+    ctx.arc(0, 0, 42, 0, Math.PI * 2);
+    ctx.stroke();
+    ctx.beginPath();
+    ctx.arc(0, 0, 34, 0, Math.PI * 2);
+    ctx.stroke();
+    for (let k = 0; k < 4; k++) {
+      ctx.save();
+      ctx.rotate((k * Math.PI) / 2);
+      ctx.fillStyle = k === 0 ? GOLD_BRIGHT : "#B89758";
+      ctx.beginPath();
+      ctx.moveTo(0, -48);
+      ctx.lineTo(8, 0);
+      ctx.lineTo(0, -10);
+      ctx.closePath();
+      ctx.fill();
+      ctx.fillStyle = "#5F4A24";
+      ctx.beginPath();
+      ctx.moveTo(0, -48);
+      ctx.lineTo(-8, 0);
+      ctx.lineTo(0, -10);
+      ctx.closePath();
+      ctx.fill();
+      ctx.restore();
+    }
+    ctx.fillStyle = GOLD_BRIGHT;
+    ctx.font = "bold 16px Georgia, serif";
+    ctx.textAlign = "center";
+    ctx.fillText("N", 0, -54);
+    ctx.restore();
   }
 
   // Water & Region Labels
@@ -707,9 +833,14 @@ export function drawBalkansMap3D(
     ctx.fillText(txt, p.sx, p.sy);
     ctx.restore();
   };
-  lbl("BLACK SEA", 620, -140, "#89B6CA", 34);
+  const landInk = night ? "#C7AE82" : "#5D442A";
+  lbl("BLACK SEA", 620, -155, "#89B6CA", 34);
   lbl("AEGEAN SEA", -70, 520, "#89B6CA", 26);
-  lbl("ANATOLIA", 620, 380, night ? "#C7AE82" : "#5D442A", 34);
-  lbl("HUNGARY", -580, -340, night ? "#C7AE82" : "#5D442A", 28);
-  lbl("SERBIA", -440, -110, night ? "#C7AE82" : "#5D442A", 22);
+  lbl("ANATOLIA", 620, 380, landInk, 34);
+  lbl("HUNGARY", -580, -340, landInk, 28);
+  lbl("WALLACHIA", -50, -285, landInk, 20);
+  lbl("SERBIA", -440, -110, landInk, 22);
+  lbl("BULGARIA", -60, -120, landInk, 21);
+  lbl("THRACE", 45, 205, landInk, 20);
+  lbl("DANUBE RIVER", -260, -198, "#8BC6E0", 15);
 }
