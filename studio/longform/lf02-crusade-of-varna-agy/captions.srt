@@ -1,507 +1,515 @@
 1
-00:00:00,400 --> 00:00:07,769
+00:00:00,400 --> 00:00:07,799
 On November tenth, 1444, an Ottoman army formed up on a muddy plain outside the Black Sea port of Varna.
 
 2
-00:00:08,189 --> 00:00:12,756
+00:00:08,219 --> 00:00:12,797
 At the very front of the Sultan's elite Janissary guard stood a tall iron lance.
 
 3
-00:00:12,756 --> 00:00:20,920
+00:00:12,797 --> 00:00:20,980
 Nailed to the top of it was a torn sheet of parchment — a ten-year peace treaty signed and sworn on the Gospels less than three months earlier.
 
 4
-00:00:21,340 --> 00:00:26,839
+00:00:21,400 --> 00:00:26,912
 Facing that spear stood twenty thousand Christian knights from Poland, Hungary, and Wallachia.
 
 5
-00:00:26,839 --> 00:00:34,796
+00:00:26,912 --> 00:00:34,886
 They were supposed to be the last great Crusade of the Middle Ages — the army that would drive the Ottoman Empire out of Europe forever.
 
 6
-00:00:35,216 --> 00:00:38,503
+00:00:35,306 --> 00:00:38,601
 They had already beaten the Ottomans the winter before.
 
 7
-00:00:38,503 --> 00:00:42,268
+00:00:38,601 --> 00:00:42,375
 Their Venetian allies had sealed the sea straits with warships.
 
 8
-00:00:42,268 --> 00:00:47,408
+00:00:42,375 --> 00:00:47,528
 The Ottoman Sultan had literally retired, leaving a twelve-year-old boy on the throne.
 
 9
-00:00:47,828 --> 00:00:49,809
+00:00:47,948 --> 00:00:49,959
 On paper, Europe could not lose.
 
 10
-00:00:50,229 --> 00:00:56,897
+00:00:50,379 --> 00:00:57,062
 Yet by sunset that afternoon, the Christian king's head would be mounted on a pike right beside that broken treaty.
 
 11
-00:00:56,897 --> 00:00:58,520
+00:00:57,062 --> 00:00:58,689
 His army would be shattered.
 
 12
-00:00:58,520 --> 00:01:03,332
+00:00:58,689 --> 00:01:03,512
 And the Balkans would belong to the Ottoman Empire for the next four hundred years.
 
 13
-00:01:03,752 --> 00:01:16,066
+00:01:03,932 --> 00:01:16,276
 Everything that happened at Varna turned on three staggering mistakes: a broken oath, a bribe paid to Christian merchants, and a twenty-year-old king who refused to listen to the one general who had already won the battle for him.
 
 14
-00:01:17,216 --> 00:01:25,362
+00:01:17,526 --> 00:01:25,702
 To understand how an Ottoman sultan ended up marching back out of retirement, start one year earlier — in the freezing winter of 1443.
 
 15
-00:01:25,782 --> 00:01:29,895
+00:01:26,122 --> 00:01:30,243
 For decades, Ottoman armies had pushed steadily into southeastern Europe.
 
 16
-00:01:29,895 --> 00:01:41,614
+00:01:30,243 --> 00:01:41,984
 Then Hungary found a commander who actually knew how to beat them: John Hunyadi, a seasoned Transylvanian warlord who paired heavy feudal knights with mobile armored war wagons borrowed from the Hussite wars.
 
 17
-00:01:42,034 --> 00:01:52,219
+00:01:42,404 --> 00:01:52,613
 In October 1443, Hunyadi, the young Polish-Hungarian King Władysław the Third, and Serbian Despot George Branković crossed the Danube with nearly forty thousand men.
 
 18
-00:01:52,219 --> 00:01:54,503
+00:01:52,613 --> 00:01:54,903
 Historians call it the Long Campaign.
 
 19
-00:01:54,923 --> 00:01:58,734
+00:01:55,323 --> 00:01:59,148
 In November, Hunyadi smashed an Ottoman force at Niš.
 
 20
-00:01:58,734 --> 00:02:00,388
+00:01:59,148 --> 00:02:00,807
 Days later, Sofia fell.
 
 21
-00:02:00,388 --> 00:02:03,409
+00:02:00,807 --> 00:02:03,839
 Panic swept the Ottoman capital at Edirne.
 
 22
-00:02:03,829 --> 00:02:06,424
+00:02:04,259 --> 00:02:06,858
 Only the Balkan winter saved the empire.
 
 23
-00:02:06,424 --> 00:02:14,537
+00:02:06,858 --> 00:02:14,982
 On December twelfth, 1443, Sultan Murad the Second blocked the narrow mountain road at Zlatitsa Pass in driving snow and ice.
 
 24
-00:02:14,537 --> 00:02:24,790
+00:02:14,982 --> 00:02:25,250
 Frozen and starving, the Crusaders turned back toward Hungary — though Hunyadi still ambushed and routed Murad's pursuing columns at Kunovica on the way home.
 
 25
-00:02:25,210 --> 00:02:34,333
+00:02:25,670 --> 00:02:34,820
 Murad the Second was forty years old, exhausted by twenty years of constant war, and grieving the sudden death of his favorite son, Alaeddin.
 
 26
-00:02:34,333 --> 00:02:35,368
+00:02:34,820 --> 00:02:35,858
 He wanted peace.
 
 27
-00:02:35,788 --> 00:02:41,560
+00:02:36,278 --> 00:02:42,060
 By August fifteenth, 1444, Ottoman and Christian envoys ratified the Peace of Szeged at Oradea.
 
 28
-00:02:41,560 --> 00:02:54,138
+00:02:42,060 --> 00:02:54,658
 It was the most generous treaty the Ottomans had ever offered Europe: a ten-year truce, a massive cash indemnity, and the complete restoration of Serbia along with twenty-four fortresses to George Branković.
 
 29
-00:02:54,558 --> 00:02:56,798
+00:02:55,078 --> 00:02:57,324
 Murad kept his word immediately.
 
 30
-00:02:56,798 --> 00:03:06,039
+00:02:57,324 --> 00:03:06,589
 He handed back the Serbian forts, abdicated the Ottoman throne, and retired to a quiet estate in Manisa, across the sea in Anatolia.
 
 31
-00:03:06,459 --> 00:03:10,478
+00:03:07,009 --> 00:03:11,058
 In his place, he crowned his surviving son, Mehmed the Second.
 
 32
-00:03:10,898 --> 00:03:12,560
+00:03:11,478 --> 00:03:13,170
 Mehmed was twelve years old.
 
 33
-00:03:13,710 --> 00:03:22,077
+00:03:14,420 --> 00:03:22,817
 In Hungary, the ink on the Peace of Szeged was barely dry when Cardinal Giuliano Cesarini, the Papal Legate of Pope Eugene the Fourth, went to work.
 
 34
-00:03:22,497 --> 00:03:24,784
+00:03:23,237 --> 00:03:25,529
 Cesarini saw the chance of a century.
 
 35
-00:03:24,784 --> 00:03:26,515
+00:03:25,529 --> 00:03:27,264
 The Ottoman Sultan was gone.
 
 36
-00:03:26,515 --> 00:03:28,123
+00:03:27,264 --> 00:03:28,875
 A child sat on the throne.
 
 37
-00:03:28,123 --> 00:03:36,407
+00:03:28,875 --> 00:03:37,177
 Venetian, Papal, and Burgundian warships were already sailing toward the Dardanelles Strait to sever Ottoman Asia from Ottoman Europe.
 
 38
-00:03:36,827 --> 00:03:43,393
+00:03:37,597 --> 00:03:44,193
 There was just one obstacle: King Władysław had just sworn a solemn oath on the Bible to keep peace for ten years.
 
 39
-00:03:43,813 --> 00:03:45,438
+00:03:44,613 --> 00:03:46,242
 Cesarini brushed it aside.
 
 40
-00:03:45,438 --> 00:03:53,874
+00:03:46,242 --> 00:03:54,696
 He argued that a promise sworn to Muslims — infidels, in the language of the papal court — was legally and spiritually void before God.
 
 41
-00:03:53,874 --> 00:03:57,811
+00:03:54,696 --> 00:03:58,641
 He offered Władysław formal papal absolution to break his word.
 
 42
-00:03:58,231 --> 00:03:59,463
-Not everyone agreed.
+00:03:58,961 --> 00:04:06,707
+"An oath sworn to infidels is null and void before God. By the authority of Rome, I absolve you of your word."
 
 43
-00:03:59,463 --> 00:04:05,191
-George Branković of Serbia had just won his entire country back peacefully under that treaty.
+00:04:07,127 --> 00:04:08,361
+Not everyone agreed.
 
 44
-00:04:05,191 --> 00:04:09,440
-He refused to join the broken-oath crusade and kept his army at home.
+00:04:08,361 --> 00:04:14,099
+George Branković of Serbia had just won his entire country back peacefully under that treaty.
 
 45
-00:04:09,440 --> 00:04:14,922
-Worse, he reportedly blocked Albanian allies from marching north to link up with Hunyadi.
+00:04:14,099 --> 00:04:18,357
+He refused to join the broken-oath crusade and kept his army at home.
 
 46
-00:04:15,342 --> 00:04:28,277
-Without Serbia, the great Crusade shrank overnight to roughly twenty thousand men — Polish and Hungarian knights, Hunyadi's war wagons, and a few thousand Wallachian horsemen led by Mircea the Second, the elder brother of Vlad the Impaler.
+00:04:18,357 --> 00:04:23,848
+Worse, he reportedly blocked Albanian allies from marching north to link up with Hunyadi.
 
 47
-00:04:28,697 --> 00:04:32,853
-Still, in September 1444, they crossed the Danube anyway.
+00:04:24,268 --> 00:04:37,233
+Without Serbia, the great Crusade shrank overnight to roughly twenty thousand men — Polish and Hungarian knights, Hunyadi's war wagons, and a few thousand Wallachian horsemen led by Mircea the Second, the elder brother of Vlad the Impaler.
 
 48
-00:04:33,273 --> 00:04:44,357
-Their plan was simple: march east along the river toward the Black Sea coast at Varna, link up with the Christian fleet, and sweep south to Constantinople while the Ottomans in Europe collapsed without Murad.
+00:04:37,653 --> 00:04:41,839
+Still, in September 1444, they crossed the Danube anyway.
 
 49
-00:04:44,777 --> 00:04:51,073
-Down south, Venetian galleys rowed into the narrow Dardanelles Strait and slammed the sea lanes shut.
+00:04:42,259 --> 00:04:53,373
+Their plan was simple: march east along the river toward the Black Sea coast at Varna, link up with the Christian fleet, and sweep south to Constantinople while the Ottomans in Europe collapsed without Murad.
 
 50
-00:04:51,073 --> 00:04:55,063
-Murad's veteran Anatolian armies were trapped on the Asian side.
+00:04:53,793 --> 00:05:00,108
+Down south, Venetian galleys rowed into the narrow Dardanelles Strait and slammed the sea lanes shut.
 
 51
-00:04:55,483 --> 00:05:05,156
-In Edirne, twelve-year-old Sultan Mehmed and his nervous Grand Vizier, Çandarlı Halil Pasha, watched the Christian columns roll unopposed across Bulgaria.
+00:05:00,108 --> 00:05:04,109
+Murad's veteran Anatolian armies were trapped on the Asian side.
 
 52
-00:05:06,306 --> 00:05:08,603
-Panic gripped the Ottoman court.
+00:05:04,529 --> 00:05:14,232
+In Edirne, twelve-year-old Sultan Mehmed and his nervous Grand Vizier, Çandarlı Halil Pasha, watched the Christian columns roll unopposed across Bulgaria.
 
 53
-00:05:08,603 --> 00:05:12,263
-Halil Pasha begged the retired Sultan to come back.
+00:05:15,482 --> 00:05:17,786
+Panic gripped the Ottoman court.
 
 54
-00:05:12,263 --> 00:05:13,986
-At first, Murad refused.
+00:05:17,786 --> 00:05:21,457
+Halil Pasha begged the retired Sultan to come back.
 
 55
-00:05:13,986 --> 00:05:16,139
-He had sworn to live in peace.
+00:05:21,457 --> 00:05:23,185
+At first, Murad refused.
 
 56
-00:05:16,559 --> 00:05:23,437
-Then, according to Ottoman tradition, twelve-year-old Mehmed sent his father one of the sharpest ultimatums in political history.
+00:05:23,185 --> 00:05:25,345
+He had sworn to live in peace.
 
 57
-00:05:23,857 --> 00:05:28,429
-"If you are the sultan," the boy wrote, "come and lead your army.
+00:05:25,765 --> 00:05:32,673
+Then, according to Ottoman tradition, twelve-year-old Mehmed sent his father one of the sharpest ultimatums in political history.
 
 58
-00:05:28,429 --> 00:05:32,508
-If I am the sultan, I order you to come and lead my army."
+00:05:33,093 --> 00:05:39,436
+"If you are the sultan, come and lead your army. If I am the sultan, I order you to come and lead my army."
 
 59
-00:05:32,928 --> 00:05:37,650
+00:05:39,856 --> 00:05:44,609
 Murad mounted his horse and rode north toward the straits with his Anatolian army.
 
 60
-00:05:38,070 --> 00:05:40,078
+00:05:45,029 --> 00:05:47,043
 There was still a massive problem.
 
 61
-00:05:40,078 --> 00:05:43,386
+00:05:47,043 --> 00:05:50,361
 The Venetian and Papal fleet held the Dardanelles tight.
 
 62
-00:05:43,386 --> 00:05:47,225
+00:05:50,361 --> 00:05:54,213
 Every mile Murad delayed brought Hunyadi closer to the Black Sea.
 
 63
-00:05:47,645 --> 00:05:57,811
+00:05:54,633 --> 00:06:04,830
 So Murad turned north to the narrower Bosphorus Strait, just above Constantinople — and struck a deal with Venice's bitterest Christian rivals: the Genoese merchants of Galata.
 
 64
-00:05:58,231 --> 00:06:06,465
+00:06:05,250 --> 00:06:13,500
 While Venetian warships patrolled the southern strait to protect Christendom, Genoese captains quietly accepted cold cash from the Sultan.
 
 65
-00:06:06,465 --> 00:06:12,908
+00:06:13,500 --> 00:06:19,956
 Contemporary chronicles record the price: one gold ducat for every Ottoman soldier ferried across the water.
 
 66
-00:06:13,328 --> 00:06:21,708
+00:06:20,376 --> 00:06:28,772
 Night after night, Genoese galleys rowed back and forth across the narrow strait under cover of darkness and Ottoman shore batteries.
 
 67
-00:06:21,708 --> 00:06:29,774
+00:06:28,772 --> 00:06:36,852
 Forty thousand soldiers, horses, wagons, and elite Janissaries slipped silently from Asia into Europe right behind the blockade.
 
 68
-00:06:30,194 --> 00:06:37,195
+00:06:37,272 --> 00:06:44,303
 Historians still note the irony: the last great Crusade of Europe was doomed by Christian ships taking one gold coin a head.
 
 69
-00:06:37,615 --> 00:06:43,710
+00:06:44,723 --> 00:06:50,829
 Once across, Murad force-marched north at terrifying speed, covering more than two hundred miles in days.
 
 70
-00:06:43,710 --> 00:06:54,217
+00:06:50,829 --> 00:07:01,355
 When the Crusaders reached Varna expecting to see Venetian rescue sails on the horizon, they found an empty sea — and forty to sixty thousand Ottomans blocking the road behind them.
 
 71
-00:06:55,367 --> 00:07:00,652
+00:07:02,605 --> 00:07:07,921
 By the evening of November ninth, 1444, the Crusade was cornered.
 
 72
-00:07:01,072 --> 00:07:02,301
+00:07:08,341 --> 00:07:09,571
 Look at the terrain.
 
 73
-00:07:02,301 --> 00:07:05,310
+00:07:09,571 --> 00:07:12,585
 Behind the Christian camp lay the open Black Sea.
 
 74
-00:07:05,310 --> 00:07:10,223
+00:07:12,585 --> 00:07:17,506
 To their south stretched the impassable reeds and mud of the Lake Varna marshes.
 
 75
-00:07:10,223 --> 00:07:15,075
+00:07:17,506 --> 00:07:22,365
 Rising above their northern flank stood the steep slopes of the Franga Plateau.
 
 76
-00:07:15,075 --> 00:07:20,234
+00:07:22,365 --> 00:07:27,532
 And sealing the western plain in a vast crescent sat Murad the Second's entire army.
 
 77
-00:07:20,654 --> 00:07:22,462
+00:07:27,952 --> 00:07:29,776
 There was nowhere to retreat.
 
 78
-00:07:22,462 --> 00:07:24,147
+00:07:29,776 --> 00:07:31,475
 The Crusaders had to fight.
 
 79
-00:07:24,567 --> 00:07:39,560
+00:07:31,895 --> 00:07:46,918
 Hunyadi arranged his twenty thousand men in a tight arc anchored by his mobile wooden war wagons — the Wagenburg — on the right, Hungarian and Wallachian cavalry across the wings, and twenty-year-old King Władysław commanding the center reserve with five hundred handpicked Polish knights.
 
 80
-00:07:39,980 --> 00:07:48,453
+00:07:47,338 --> 00:07:55,827
 Across the valley stood an Ottoman army two to three times larger — chronicles estimate anywhere from forty thousand to sixty thousand men.
 
 81
-00:07:48,453 --> 00:07:52,964
+00:07:55,827 --> 00:08:00,346
 On the Ottoman right waited the Anatolian Sipahi cavalry under Karaca Bey.
 
 82
-00:07:52,964 --> 00:07:56,805
+00:08:00,346 --> 00:08:04,193
 On the left waited the Rumelian cavalry under Şihabeddin Pasha.
 
 83
-00:07:57,225 --> 00:08:07,557
+00:08:04,613 --> 00:08:14,965
 And anchoring the center, behind a deep earth trench and a bristling ring of sharpened wooden stakes, stood the Sultan's personal guard: the elite Janissary infantry square.
 
 84
-00:08:07,557 --> 00:08:12,992
+00:08:14,965 --> 00:08:20,410
 Beside Murad's crimson pavilion rose that tall iron lance bearing the torn Peace of Szeged.
 
 85
-00:08:13,412 --> 00:08:17,931
+00:08:20,830 --> 00:08:25,366
 Hunyadi knew the Ottoman wings could be broken by disciplined heavy cavalry.
 
 86
-00:08:17,931 --> 00:08:22,035
+00:08:25,366 --> 00:08:29,483
 He also knew the Janissary trench square was a death trap for horses.
 
 87
-00:08:22,455 --> 00:08:32,414
+00:08:29,903 --> 00:08:39,892
 Before the horns sounded on the morning of November tenth, Hunyadi gave the young king one strict order: hold the center, do not charge the square, and let me break the flanks first.
 
 88
-00:08:33,564 --> 00:08:36,730
-The battle opened in howling wind and swirling dust.
+00:08:40,212 --> 00:08:47,878
+"Hold the center, Your Majesty. Do not charge the Janissary square. Let me break their flanks first."
 
 89
-00:08:37,150 --> 00:08:43,878
-Ottoman light cavalry probed the Crusader right, where Bishop Jan Dominis's banner held the line near the hills.
+00:08:49,128 --> 00:08:52,324
+The battle opened in howling wind and swirling dust.
 
 90
-00:08:43,878 --> 00:08:46,761
-Karaca Bey threw his Anatolian horsemen forward.
+00:08:52,744 --> 00:08:59,486
+Ottoman light cavalry probed the Crusader right, where Bishop Jan Dominis's banner held the line near the hills.
 
 91
-00:08:46,761 --> 00:08:50,966
-The Crusader right buckled and began to give ground toward the wagons.
+00:08:59,486 --> 00:09:02,376
+Karaca Bey threw his Anatolian horsemen forward.
 
 92
-00:08:51,386 --> 00:08:54,486
-Instantly, John Hunyadi launched his counterstroke.
+00:09:02,376 --> 00:09:06,590
+The Crusader right buckled and began to give ground toward the wagons.
 
 93
-00:08:54,486 --> 00:09:00,808
-Leading his heavy Hungarian knights straight across the field, Hunyadi smashed into the Anatolian flank.
+00:09:07,010 --> 00:09:10,115
+Instantly, John Hunyadi launched his counterstroke.
 
 94
-00:09:00,808 --> 00:09:09,501
-In brutal close-quarters fighting, the Ottoman commander Karaca Bey was killed — reportedly right after begging Murad not to abandon the field.
+00:09:10,115 --> 00:09:16,448
+Leading his heavy Hungarian knights straight across the field, Hunyadi smashed into the Anatolian flank.
 
 95
-00:09:09,921 --> 00:09:15,002
-Without their general, the entire Anatolian wing shattered and fled off the northern slopes.
+00:09:16,448 --> 00:09:25,155
+In brutal close-quarters fighting, the Ottoman commander Karaca Bey was killed — reportedly right after begging Murad not to abandon the field.
 
 96
-00:09:15,422 --> 00:09:16,688
-Hunyadi didn't stop.
+00:09:25,575 --> 00:09:30,686
+Without their general, the entire Anatolian wing shattered and fled off the northern slopes.
 
 97
-00:09:16,688 --> 00:09:23,396
-Wheeling his knights across the plain, he struck Şihabeddin Pasha's Rumelian cavalry on the opposite wing.
+00:09:31,106 --> 00:09:32,375
+Hunyadi didn't stop.
 
 98
-00:09:23,396 --> 00:09:29,407
-Within an hour, both Ottoman flanks had broken and were streaming off the battlefield in panic.
+00:09:32,375 --> 00:09:39,097
+Wheeling his knights across the plain, he struck Şihabeddin Pasha's Rumelian cavalry on the opposite wing.
 
 99
-00:09:29,827 --> 00:09:37,957
-Chronicles say Murad himself briefly turned his horse to retreat before his commanders grabbed his reins and forced him to stand inside the Janissary square.
+00:09:39,097 --> 00:09:45,121
+Within an hour, both Ottoman flanks had broken and were streaming off the battlefield in panic.
 
 100
-00:09:38,377 --> 00:09:40,141
-The impossible was happening.
+00:09:45,541 --> 00:09:53,702
+Chronicles say Murad himself briefly turned his horse to retreat before his commanders grabbed his reins and forced him to stand inside the Janissary square.
 
 101
-00:09:40,141 --> 00:09:45,430
-Outnumbered more than two to one, John Hunyadi had practically won the Battle of Varna.
+00:09:54,122 --> 00:09:55,890
+The impossible was happening.
 
 102
-00:09:45,430 --> 00:09:48,106
-Only the isolated Janissary square remained.
+00:09:55,890 --> 00:10:01,196
+Outnumbered more than two to one, John Hunyadi had practically won the Battle of Varna.
 
 103
-00:09:48,526 --> 00:09:56,595
-Hunyadi galloped back to Władysław and urged him once more: stay put, let the infantry and wagons grind the square down safely.
+00:10:01,196 --> 00:10:03,880
+Only the isolated Janissary square remained.
 
 104
-00:09:56,595 --> 00:09:59,962
-Then Hunyadi rode back to finish clearing the flanks.
+00:10:04,300 --> 00:10:12,390
+Hunyadi galloped back to Władysław and urged him once more: stay put, let the infantry and wagons grind the square down safely.
 
 105
-00:10:00,382 --> 00:10:04,509
-And that was the moment twenty-year-old King Władysław lost his patience.
+00:10:12,390 --> 00:10:15,766
+Then Hunyadi rode back to finish clearing the flanks.
 
 106
-00:10:04,929 --> 00:10:17,158
-Surrounded by eager young Polish nobles who whispered that Hunyadi was stealing all the glory, the king pointed his lance straight at Murad's pavilion — and charged with five hundred knights directly into the teeth of the Janissary square.
+00:10:16,186 --> 00:10:20,343
+And that was the moment twenty-year-old King Władysław lost his patience.
 
 107
-00:10:17,578 --> 00:10:21,106
-A storm of arrows rained down from behind the wooden stakes.
+00:10:20,663 --> 00:10:26,768
+"Hunyadi will not claim all the glory of this day. Sound the charge — straight for the Sultan's tent!"
 
 108
-00:10:21,106 --> 00:10:30,574
-The royal knights crashed over the trench, carving deep toward the Sultan's tent — until the disciplined Janissary ranks snapped shut behind them like iron jaws.
+00:10:27,188 --> 00:10:39,447
+Surrounded by eager young Polish nobles who whispered that Hunyadi was stealing all the glory, the king pointed his lance straight at Murad's pavilion — and charged with five hundred knights directly into the teeth of the Janissary square.
 
 109
-00:10:30,994 --> 00:10:33,607
-Horses stumbled in the mud and stakes.
+00:10:39,867 --> 00:10:43,404
+A storm of arrows rained down from behind the wooden stakes.
 
 110
-00:10:33,607 --> 00:10:35,532
-Władysław's mount went down.
+00:10:43,404 --> 00:10:52,894
+The royal knights crashed over the trench, carving deep toward the Sultan's tent — until the disciplined Janissary ranks snapped shut behind them like iron jaws.
 
 111
-00:10:35,532 --> 00:10:44,675
-A veteran Janissary soldier — named in chronicles as Coja Hızır — stepped forward, struck the fallen king down, and severed his head.
+00:10:53,314 --> 00:10:55,932
+Horses stumbled in the mud and stakes.
 
 112
-00:10:45,095 --> 00:10:50,853
-Moments later, the young king's head was hoisted high on a pike beside the torn Peace of Szeged.
+00:10:55,932 --> 00:10:57,861
+Władysław's mount went down.
 
 113
-00:10:51,273 --> 00:10:53,845
-Word tore across the plain like wildfire.
+00:10:57,861 --> 00:11:07,025
+A veteran Janissary soldier — named in chronicles as Coja Hızır — stepped forward, struck the fallen king down, and severed his head.
 
 114
-00:10:53,845 --> 00:11:00,119
-The knights who had been moments from total victory froze, saw their royal standard fall, and broke.
+00:11:07,445 --> 00:11:13,233
+Moments later, the young king's head was hoisted high on a pike beside the torn Peace of Szeged.
 
 115
-00:11:00,119 --> 00:11:06,769
-From the square, Murad's Janissaries and rallying horsemen surged outward in a devastating counter-attack.
+00:11:13,653 --> 00:11:16,230
+Word tore across the plain like wildfire.
 
 116
-00:11:07,189 --> 00:11:18,288
-Hunyadi fought desperately to cut back through the swarm and recover the king's body, failed, and was forced to flee south as the entire Crusade disintegrated across the field and marshes.
+00:11:16,230 --> 00:11:22,515
+The knights who had been moments from total victory froze, saw their royal standard fall, and broke.
 
 117
-00:11:18,288 --> 00:11:24,073
-Cardinal Cesarini, the man who had talked the king into breaking his oath, was killed in the rout.
+00:11:22,515 --> 00:11:29,178
+From the square, Murad's Janissaries and rallying horsemen surged outward in a devastating counter-attack.
 
 118
-00:11:24,493 --> 00:11:28,739
-Only a fraction of the Crusader army ever made it back across the Danube.
+00:11:29,598 --> 00:11:40,717
+Hunyadi fought desperately to cut back through the swarm and recover the king's body, failed, and was forced to flee south as the entire Crusade disintegrated across the field and marshes.
 
 119
-00:11:29,889 --> 00:11:33,240
-The collapse at Varna didn't just end a single campaign.
+00:11:40,717 --> 00:11:46,513
+Cardinal Cesarini, the man who had talked the king into breaking his oath, was killed in the rout.
 
 120
-00:11:33,240 --> 00:11:36,291
-It redrew the map of Europe for four hundred years.
+00:11:46,933 --> 00:11:51,208
+Only a fraction of the Crusader army ever made it back across the Danube.
 
 121
-00:11:36,711 --> 00:11:41,414
-Murad the Second resumed full command of the empire until his death in 1451.
+00:11:52,458 --> 00:11:55,825
+The collapse at Varna didn't just end a single campaign.
 
 122
-00:11:41,414 --> 00:11:50,758
-Then the twelve-year-old boy who had ordered his father out of retirement returned to the throne — now nineteen, hardened, and obsessed with one prize.
+00:11:55,825 --> 00:11:58,890
+It redrew the map of Europe for four hundred years.
 
 123
-00:11:51,178 --> 00:11:59,684
-Nine years after Varna, in May 1453, Mehmed the Second conquered Constantinople, ending the thousand-year Byzantine Empire.
+00:11:59,310 --> 00:12:04,023
+Murad the Second resumed full command of the empire until his death in 1451.
 
 124
-00:11:59,684 --> 00:12:12,270
-With no unified Crusade left in Europe capable of rescuing them, the Balkans fell piece by piece — Serbia in 1459, Bosnia in 1463, and Hungary itself at the Battle of Mohács in 1526.
+00:12:04,023 --> 00:12:13,387
+Then the twelve-year-old boy who had ordered his father out of retirement returned to the throne — now nineteen, hardened, and obsessed with one prize.
 
 125
-00:12:12,690 --> 00:12:18,163
-For more than four centuries, Ottoman rule stretched from the Black Sea nearly to the gates of Vienna.
+00:12:13,807 --> 00:12:22,325
+Nine years after Varna, in May 1453, Mehmed the Second conquered Constantinople, ending the thousand-year Byzantine Empire.
 
 126
-00:12:18,583 --> 00:12:23,622
-Historians still debate whether a Crusader victory at Varna could have saved Constantinople.
+00:12:22,325 --> 00:12:34,929
+With no unified Crusade left in Europe capable of rescuing them, the Balkans fell piece by piece — Serbia in 1459, Bosnia in 1463, and Hungary itself at the Battle of Mohács in 1526.
 
 127
-00:12:23,622 --> 00:12:37,096
+00:12:35,349 --> 00:12:40,853
+For more than four centuries, Ottoman rule stretched from the Black Sea nearly to the gates of Vienna.
+
+128
+00:12:41,273 --> 00:12:46,320
+Historians still debate whether a Crusader victory at Varna could have saved Constantinople.
+
+129
+00:12:46,320 --> 00:12:59,816
 What isn't in doubt is how razor-thin the margin was: a broken treaty, forty thousand soldiers ferried across a strait for one gold coin apiece, and one reckless cavalry charge that turned a historic European victory into the end of the Crusades.

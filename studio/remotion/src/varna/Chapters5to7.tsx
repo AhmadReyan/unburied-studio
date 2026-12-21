@@ -25,6 +25,7 @@ import {
 } from "./primitives";
 import { CornerBadge } from "./Chapters1to4";
 import { FullPlateCutaway } from "./DocumentaryCutaways";
+import { BlueprintSchematic, DualTonePunchline, LetterboxBars, SlamStamp, TelestratorOval } from "./MotionOverlays";
 
 // =========================================================================
 // CHAPTER 5: THE TRAP AT VARNA
@@ -217,12 +218,47 @@ export const Chapter5TrapAtVarna: React.FC<{ f: number; dur: number }> = ({ f, d
         accent="#2A586E"
       />
 
-      {/* Cutaway 2: Ottoman Elite Janissaries & Sultan's Center Square */}
+      {/* Slammed NO RETREAT stamp right over the Varna terrain trap! */}
+      <SlamStamp
+        text="NO RETREAT"
+        f={f}
+        startF={Math.round(dur * 0.23)}
+        endF={Math.round(dur * 0.30)}
+        x={1360}
+        y={250}
+        rotate={-7}
+        size={58}
+      />
+
+      {/* Cutaway 2: Authentic Sultan's Crimson-and-Gold Imperial Pavilion Tent! */}
+      <FullPlateCutaway
+        src="p27_murad_pavilion.jpg"
+        f={f}
+        startF={Math.round(dur * 0.57)}
+        endF={Math.round(dur * 0.65)}
+        kicker="MURAD II'S IMPERIAL COMMAND CENTER  ·  OTAĞ-I HÜMAYUN"
+        title="THE SULTAN'S PAVILION & TORN TREATY"
+        subtitle="Beside Murad's ornate imperial tent rose the iron lance bearing the broken Peace of Szeged."
+        panX={[-16, 16]}
+        panY={[6, -6]}
+        zoom={[1.03, 1.12]}
+        accent={OTTOMAN}
+      />
+
+      {/* Cutaway 2b: Glowing Cyan Blueprint FIG. 3 — The Janissary Trench Square Death Trap! */}
+      <BlueprintSchematic
+        kind="janissary_square"
+        f={f}
+        startF={Math.round(dur * 0.65)}
+        endF={Math.round(dur * 0.755)}
+      />
+
+      {/* Cutaway 3: Ottoman Elite Janissaries Oil Painting */}
       <FullPlateCutaway
         src="p14_janissary_corps.jpg"
         f={f}
-        startF={Math.round(dur * 0.630)}
-        endF={Math.round(dur * 0.790)}
+        startF={Math.round(dur * 0.755)}
+        endF={Math.round(dur * 0.84)}
         kicker="THE SULTAN'S PERSONAL GUARD  ·  CENTER OF THE LINE"
         title="THE FORTIFIED JANISSARY SQUARE"
         subtitle="Behind a deep earth trench and sharpened wooden stakes stood the deadliest infantry in Europe."
@@ -230,6 +266,16 @@ export const Chapter5TrapAtVarna: React.FC<{ f: number; dur: number }> = ({ f, d
         panY={[-6, 8]}
         zoom={[1.03, 1.12]}
         accent={OTTOMAN}
+      />
+      <SlamStamp
+        text="DEATH TRAP"
+        f={f}
+        startF={Math.round(dur * 0.855)}
+        endF={Math.round(dur * 0.915)}
+        x={960}
+        y={340}
+        rotate={-6}
+        size={60}
       />
 
       <CornerBadge text="NOVEMBER 9–10, 1444  ·  THE TRAP AT VARNA" f={f} dur={dur} />
@@ -870,6 +916,62 @@ export const Chapter6Battle3D: React.FC<{ f: number; dur: number }> = ({ f, dur 
         accent={CRUSADER}
       />
 
+      {/* Battle Cutaway 1b: 16th-c. Hunername Topkapi Manuscript of Ottoman Horsemen & Murad II */}
+      <FullPlateCutaway
+        src="p29_janissary_archers.jpg"
+        f={f}
+        startF={Math.round(dur * 0.345)}
+        endF={Math.round(dur * 0.425)}
+        kicker="16TH-CENTURY OTTOMAN HÜNERNAME MANUSCRIPT"
+        title="MURAD HELD INSIDE THE SQUARE"
+        subtitle="Chronicles say Murad briefly turned his horse to retreat before commanders seized his reins."
+        panX={[-16, 18]}
+        panY={[6, -6]}
+        zoom={[1.04, 1.13]}
+        accent={OTTOMAN}
+      />
+
+      {/* Don Explains History Signature: Dual-Tone Contrast Punchline + Slammed Stamps + Telestrator Oval! */}
+      <SlamStamp
+        text="FLANKS SHATTERED"
+        f={f}
+        startF={Math.round(dur * 0.295)}
+        endF={Math.round(dur * 0.345)}
+        x={960}
+        y={250}
+        rotate={-6}
+        color={GOLD_BRIGHT}
+        size={58}
+      />
+      <DualTonePunchline
+        topText="VICTORY IN SIGHT..."
+        bottomText="...NOW A TRAP"
+        f={f}
+        startF={Math.round(dur * 0.56)}
+        twistF={Math.round(dur * 0.615)}
+        endF={Math.round(dur * 0.665)}
+      />
+      <TelestratorOval
+        cx={960}
+        cy={465}
+        rx={265}
+        ry={155}
+        label="IRON JAWS SNAP SHUT"
+        f={f}
+        startF={Math.round(dur * 0.61)}
+        endF={Math.round(dur * 0.665)}
+      />
+      <SlamStamp
+        text="KING FALLS"
+        f={f}
+        startF={Math.round(dur * 0.725)}
+        endF={Math.round(dur * 0.78)}
+        x={1380}
+        y={260}
+        rotate={-8}
+        size={64}
+      />
+
       {/* Battle Cutaway 2: Stanisław Chlebowski's 1879 Painting — Death of King Władysław III at Varna! */}
       <FullPlateCutaway
         src="p16_varna_climax.jpg"
@@ -899,6 +1001,9 @@ export const Chapter6Battle3D: React.FC<{ f: number; dur: number }> = ({ f, dur 
         zoom={[1.04, 1.13]}
         accent={OTTOMAN}
       />
+
+      {/* Cinematic Letterbox Bars sliding in during the Death of King Wladyslaw! */}
+      <LetterboxBars active={easeIO(prog(p, 0.64, 0.68)) * (1 - easeIO(prog(p, 0.78, 0.82)))} />
 
       <CornerBadge text="NOVEMBER 10, 1444  ·  THE BATTLE OF VARNA" f={f} dur={dur} />
     </AbsoluteFill>
@@ -954,7 +1059,7 @@ export const Chapter7AftermathAndEndScreen: React.FC<{
     if (!ctx) return;
     const proj = (x: number, y: number, z = 0) => project3D(x, y, z, camX, camY, camZoom, tilt);
 
-    drawBalkansMap3D(ctx, proj, false, false);
+    drawBalkansMap3D(ctx, proj, false, false, f);
 
     const shadeRegion = (pts: [number, number][], alpha: number) => {
       if (alpha <= 0.02) return;
@@ -1052,6 +1157,19 @@ export const Chapter7AftermathAndEndScreen: React.FC<{
         zoom={[1.03, 1.12]}
         accent={GOLD}
       />
+
+      <SlamStamp
+        text="400+ YEARS"
+        f={f}
+        startF={Math.round(mapDur * 0.77)}
+        endF={Math.round(mapDur * 0.92)}
+        x={960}
+        y={255}
+        rotate={-6}
+        color={GOLD_BRIGHT}
+        size={64}
+      />
+      <LetterboxBars active={easeIO(prog(p, 0.25, 0.28)) * (1 - easeIO(prog(p, 0.45, 0.48)))} />
 
       {endOp < 0.95 && (
         <div style={{ opacity: 1 - endOp }}>

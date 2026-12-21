@@ -31,7 +31,7 @@ export const FullPlateCutaway: React.FC<{
   zoom = [1.03, 1.12],
   accent = GOLD,
 }) => {
-  const XF = 16;
+  const XF = 8; // Momentum-first crisp 8-frame cuts (inspired by Don Explains History!)
   if (f < startF - XF || f > endF + XF) return null;
 
   const opIn = easeIO(prog(f, startF - XF, startF + XF));
@@ -43,7 +43,11 @@ export const FullPlateCutaway: React.FC<{
   const sc = interpolate(t, [0, 1], zoom);
   const tx = interpolate(t, [0, 1], panX);
   const ty = interpolate(t, [0, 1], panY);
-  const cardIn = easeOut(prog(f, startF + 6, startF + 26));
+  const cardIn = easeOut(prog(f, startF + 3, startF + 18));
+  const chalkW = easeOut(prog(f, startF + 14, startF + 34));
+  // True 2.5D foreground parallax particles drifting at 1.8x camera speed!
+  const fgShiftX = tx * 1.9;
+  const fgShiftY = ty * 1.9;
 
   return (
     <AbsoluteFill style={{ opacity: op, backgroundColor: "#0E0B09", overflow: "hidden" }}>
@@ -61,13 +65,31 @@ export const FullPlateCutaway: React.FC<{
         />
       </div>
 
+      {/* 2.5D Foreground Parallax Floating Sparks/Dust Layer */}
+      <svg
+        width={1920}
+        height={1080}
+        style={{
+          position: "absolute",
+          inset: 0,
+          pointerEvents: "none",
+          transform: `translate(${fgShiftX}px, ${fgShiftY}px)`,
+        }}
+      >
+        {Array.from({ length: 14 }, (_, i) => {
+          const px = ((i * 251 + f * (0.9 + (i % 3) * 0.4)) % 1920 + 1920) % 1920;
+          const py = ((i * 173 - f * (0.6 + (i % 4) * 0.35)) % 1080 + 1080) % 1080;
+          return <circle key={i} cx={px} cy={py} r={2.2 + (i % 3) * 1.4} fill={GOLD_BRIGHT} opacity={0.34} />;
+        })}
+      </svg>
+
       {/* Subtle cinematic lower gradient & warm archival vignette */}
       <div
         style={{
           position: "absolute",
           inset: 0,
           background:
-            "linear-gradient(180deg, rgba(12,10,8,0.22) 0%, rgba(12,10,8,0.02) 48%, rgba(12,10,8,0.72) 100%)",
+            "linear-gradient(180deg, rgba(12,10,8,0.22) 0%, rgba(12,10,8,0.02) 48%, rgba(12,10,8,0.74) 100%)",
         }}
       />
 
@@ -82,14 +104,14 @@ export const FullPlateCutaway: React.FC<{
         }}
       />
 
-      {/* Documentary Location / Event Plaque (lower-left) */}
+      {/* Documentary Location / Event Plaque (lower-left) with animated gold chalk underline! */}
       <div
         style={{
           position: "absolute",
           left: 64,
           bottom: 58,
           opacity: cardIn,
-          transform: `translateY(${22 * (1 - cardIn)}px)`,
+          transform: `translateY(${20 * (1 - cardIn)}px)`,
           background: "rgba(14, 15, 20, 0.90)",
           border: `2px solid ${GOLD}`,
           borderLeft: `10px solid ${accent}`,
@@ -121,6 +143,7 @@ export const FullPlateCutaway: React.FC<{
         >
           {title}
         </div>
+        <div style={{ height: 4, width: `${Math.round(chalkW * 320)}px`, background: GOLD_BRIGHT, marginTop: 6, borderRadius: 2 }} />
         {subtitle && (
           <div
             style={{
@@ -128,7 +151,7 @@ export const FullPlateCutaway: React.FC<{
               fontFamily: "Arial, sans-serif",
               fontWeight: 600,
               fontSize: 22,
-              marginTop: 6,
+              marginTop: 8,
             }}
           >
             {subtitle}

@@ -27,6 +27,7 @@ import {
   samplePath,
 } from "./primitives";
 import { FullPlateCutaway, PortraitSpotlightCutaway } from "./DocumentaryCutaways";
+import { BlueprintSchematic, SlamStamp, TelestratorOval } from "./MotionOverlays";
 
 // Shared compact corner date/location badge
 export const CornerBadge: React.FC<{ text: string; f: number; dur: number }> = ({ text, f, dur }) => {
@@ -351,6 +352,18 @@ export const Chapter1Hook: React.FC<{ f: number; dur: number }> = ({ f, dur }) =
         </div>
       )}
 
+      {/* Slammed Red Ink Verdict Stamp right as the Peace of Szeged rips apart! */}
+      <SlamStamp
+        text="BROKEN OATH"
+        f={f}
+        startF={Math.round(dur * 0.60)}
+        endF={Math.round(dur * 0.72)}
+        x={960}
+        y={540}
+        rotate={-8}
+        size={74}
+      />
+
       {p >= 0.45 && <CornerBadge text="NOVEMBER 10, 1444  ·  VARNA, BLACK SEA" f={f} dur={dur} />}
     </AbsoluteFill>
   );
@@ -404,7 +417,7 @@ export const Chapter2WinterWar: React.FC<{ f: number; dur: number }> = ({ f, dur
     if (!ctx) return;
     const proj = (x: number, y: number, z = 0) => project3D(x, y, z, camX, camY, camZoom, tilt);
 
-    drawBalkansMap3D(ctx, proj, winterMode, false);
+    drawBalkansMap3D(ctx, proj, winterMode, false, f);
 
     if (pTreaty > 0.05) {
       ctx.save();
@@ -576,22 +589,30 @@ export const Chapter2WinterWar: React.FC<{ f: number; dur: number }> = ({ f, dur
         align="left"
       />
 
-      {/* Cutaway 2: Hussite Armored War Wagons (15th-c. manuscript art!) */}
-      <FullPlateCutaway
-        src="p03b_war_wagon.jpg"
+      {/* Cutaway 2: Glowing Cyan Blueprint Schematic FIG. 1 — Hunyadi's Wagenburg + Manuscript! */}
+      <BlueprintSchematic
+        kind="wagenburg"
         f={f}
-        startF={Math.round(dur * 0.155)}
-        endF={Math.round(dur * 0.220)}
-        kicker="HUNYADI'S SECRET WEAPON  ·  15TH-CENTURY MANUSCRIPT"
-        title="THE WAGENBURG — ARMORED WAR WAGONS"
-        subtitle="Mobile wooden fortresses chained together with crossbowmen and light hand-cannons."
-        panX={[-16, 16]}
-        panY={[8, -8]}
-        zoom={[1.03, 1.11]}
+        startF={Math.round(dur * 0.145)}
+        endF={Math.round(dur * 0.215)}
+      />
+
+      {/* Cutaway 2b: Authentic Ottoman Hunername Siege Painting on Nis & Sofia! */}
+      <FullPlateCutaway
+        src="p20_nis_siege.jpg"
+        f={f}
+        startF={Math.round(dur * 0.315)}
+        endF={Math.round(dur * 0.398)}
+        kicker="NOVEMBER 1443  ·  NIŠ & SOFIA FALL"
+        title="PANIC SWEEPS THE OTTOMAN CAPITAL"
+        subtitle="Hunyadi smashes Ottoman forces at Niš and captures Sofia — pushing straight toward Edirne."
+        panX={[-18, 18]}
+        panY={[6, -6]}
+        zoom={[1.03, 1.12]}
         accent={CRUSADER}
       />
 
-      {/* Cutaway 3: Bespoke Nano Banana Zlatitsa Pass Winter Blizzard! */}
+      {/* Cutaway 3: Bespoke Nano Banana Zlatitsa Pass Winter Blizzard + Slammed Stamp! */}
       <FullPlateCutaway
         src="p04_zlatitsa_blizzard.jpg"
         f={f}
@@ -604,6 +625,17 @@ export const Chapter2WinterWar: React.FC<{ f: number; dur: number }> = ({ f, dur
         panY={[-6, 10]}
         zoom={[1.02, 1.11]}
         accent={OTTOMAN}
+      />
+      <SlamStamp
+        text="SAVED BY WINTER"
+        f={f}
+        startF={Math.round(dur * 0.48)}
+        endF={Math.round(dur * 0.57)}
+        x={1360}
+        y={310}
+        rotate={-7}
+        color={GOLD_BRIGHT}
+        size={52}
       />
 
       {/* Cutaway 4: Sultan Murad II Portrait Spotlight */}
@@ -640,6 +672,18 @@ export const Chapter2WinterWar: React.FC<{ f: number; dur: number }> = ({ f, dur
         ]}
         accent={OTTOMAN}
         align="left"
+      />
+
+      <SlamStamp
+        text="AGE 12"
+        f={f}
+        startF={Math.round(dur * 0.962)}
+        endF={dur}
+        x={1390}
+        y={250}
+        rotate={-8}
+        color={GOLD_BRIGHT}
+        size={64}
       />
 
       <CornerBadge
@@ -682,7 +726,7 @@ export const Chapter3MarchSouth: React.FC<{ f: number; dur: number }> = ({ f, du
     if (!ctx) return;
     const proj = (x: number, y: number, z = 0) => project3D(x, y, z, camX, camY, camZoom, tilt);
 
-    drawBalkansMap3D(ctx, proj, false, false);
+    drawBalkansMap3D(ctx, proj, false, false, f);
 
     if (pSerbiaSplit > 0.05) {
       ctx.save();
@@ -863,6 +907,56 @@ export const Chapter3MarchSouth: React.FC<{ f: number; dur: number }> = ({ f, du
         accent={SERBIA}
       />
 
+      {/* Cutaway 3b: Wallachian Horsemen (Mircea II, Elder Brother of Vlad the Impaler!) */}
+      <PortraitSpotlightCutaway
+        src="p23_wallachia_riders.jpg"
+        f={f}
+        startF={Math.round(dur * 0.555)}
+        endF={Math.round(dur * 0.655)}
+        roleTag="WALLACHIAN CAVALRY CONTINGENT"
+        name="MIRCEA II OF WALLACHIA"
+        eraLine="ELDER BROTHER OF VLAD THE IMPALER · 1444"
+        bullets={[
+          "Without Serbia, the Crusade shrank overnight to ~20,000 men",
+          "Joined by Polish & Hungarian knights plus Hunyadi's war wagons",
+          "Wallachian horsemen marched east down the Danube toward Varna",
+        ]}
+        accent={CRUSADER}
+        align="left"
+      />
+
+      {/* Slammed Verdict Stamps & Telestrator Oval on Dardanelles Blockade! */}
+      <SlamStamp
+        text="OATH VOIDED"
+        f={f}
+        startF={Math.round(dur * 0.14)}
+        endF={Math.round(dur * 0.20)}
+        x={1420}
+        y={230}
+        rotate={-7}
+        size={56}
+      />
+      <SlamStamp
+        text="ARMY HALVED"
+        f={f}
+        startF={Math.round(dur * 0.50)}
+        endF={Math.round(dur * 0.555)}
+        x={1420}
+        y={280}
+        rotate={-8}
+        size={54}
+      />
+      <TelestratorOval
+        cx={965}
+        cy={720}
+        rx={165}
+        ry={85}
+        label="DARDANELLES SEALED"
+        f={f}
+        startF={Math.round(dur * 0.91)}
+        endF={Math.round(dur * 0.99)}
+      />
+
       {/* Cutaway 4: Illuminated Venetian & Papal War Galleys sealing the Dardanelles */}
       <FullPlateCutaway
         src="p10_venetian_galleys.jpg"
@@ -918,7 +1012,7 @@ export const Chapter4GoldCoin: React.FC<{ f: number; dur: number }> = ({ f, dur 
     if (!ctx) return;
     const proj = (x: number, y: number, z = 0) => project3D(x, y, z, camX, camY, camZoom, tilt);
 
-    drawBalkansMap3D(ctx, proj, false, isNight);
+    drawBalkansMap3D(ctx, proj, false, isNight, f);
 
     if (isNight) {
       const mp = proj(335, 205, 0);
@@ -1020,64 +1114,35 @@ export const Chapter4GoldCoin: React.FC<{ f: number; dur: number }> = ({ f, dur 
     <AbsoluteFill>
       <canvas ref={canvasRef} width={1920} height={1080} style={{ width: 1920, height: 1080 }} />
 
-      {/* 12-Year-Old Mehmed II's Famous Ultimatum Kinetic Quote Card (with framed Bellini portrait!) */}
-      {quoteOp > 0.01 && (
-        <AbsoluteFill
-          style={{
-            opacity: quoteOp,
-            background: "radial-gradient(ellipse at 50% 45%, rgba(22,18,14,0.92) 0%, rgba(10,10,10,0.97) 100%)",
-            display: "flex",
-            flexDirection: "row",
-            justifyContent: "center",
-            alignItems: "center",
-            gap: 72,
-            padding: "0 110px",
-          }}
-        >
-          <div
-            style={{
-              width: 390,
-              height: 490,
-              borderRadius: 12,
-              border: `4px solid ${GOLD}`,
-              overflow: "hidden",
-              flexShrink: 0,
-              boxShadow: "0 20px 50px rgba(0,0,0,0.7)",
-            }}
-          >
-            <Img src={staticFile("varna/p06_mehmed_ii.jpg")} style={{ width: "100%", height: "100%", objectFit: "cover" }} />
-          </div>
-          <div style={{ maxWidth: 1120 }}>
-            <div style={{ color: GOLD_BRIGHT, fontFamily: "Arial, sans-serif", fontWeight: 800, fontSize: 22, letterSpacing: 4, marginBottom: 20 }}>
-              SULTAN MEHMED II (AGE 12) TO HIS FATHER MURAD II
-            </div>
-            <div
-              style={{
-                color: CREAM,
-                fontFamily: "Georgia, serif",
-                fontWeight: 700,
-                fontSize: 50,
-                lineHeight: 1.38,
-                textShadow: "0 6px 24px rgba(0,0,0,0.7)",
-              }}
-            >
-              &ldquo;If you are the sultan, come and lead your army.
-              <br />
-              <span style={{ color: GOLD_BRIGHT }}>
-                If I am the sultan, I order you to come and lead my army.&rdquo;
-              </span>
-            </div>
-            <div style={{ width: 260, height: 5, background: OTTOMAN_LIGHT, marginTop: 28, borderRadius: 3 }} />
-          </div>
-        </AbsoluteFill>
-      )}
+      {/* Cutaway 0: Met Museum Armored Ottoman Horseman (Murad rides north with his Anatolian army!) */}
+      <FullPlateCutaway
+        src="p25_ottoman_courier.jpg"
+        f={f}
+        startF={Math.round(dur * 0.255)}
+        endF={Math.round(dur * 0.325)}
+        kicker="MURAD II RETURNS FROM RETIREMENT"
+        title="ANATOLIAN VETERANS RIDE NORTH"
+        subtitle="Answering his twelve-year-old son's ultimatum, Murad leads 40,000 troops toward the straits."
+        panX={[-16, 16]}
+        panY={[6, -6]}
+        zoom={[1.03, 1.12]}
+        accent={OTTOMAN}
+      />
+
+      {/* Glowing Cyan Blueprint FIG. 2: The Two-Strait Bottleneck (Dardanelles vs Bosphorus)! */}
+      <BlueprintSchematic
+        kind="straits"
+        f={f}
+        startF={Math.round(dur * 0.325)}
+        endF={Math.round(dur * 0.405)}
+      />
 
       {/* Cutaway 1: Aivazovsky's Constantinople & Bosphorus Strait (Genoese Galata) */}
       <FullPlateCutaway
         src="p11_galata_bosphorus.jpg"
         f={f}
-        startF={Math.round(dur * 0.38)}
-        endF={Math.round(dur * 0.495)}
+        startF={Math.round(dur * 0.405)}
+        endF={Math.round(dur * 0.505)}
         kicker="THE BOSPHORUS STRAIT  ·  GENOESE GALATA"
         title="A SECRET DEAL WITH VENICE'S RIVALS"
         subtitle="Blocked at the Dardanelles, Murad turns north to the Genoese merchants of Galata."
@@ -1087,11 +1152,11 @@ export const Chapter4GoldCoin: React.FC<{ f: number; dur: number }> = ({ f, dur 
         accent={GOLD}
       />
 
-      {/* Cutaway 2: Hammered 15th-Century Gold Ducat Coins */}
+      {/* Cutaway 2: Hammered 15th-Century Gold Ducat Coins + Slammed Stamp! */}
       <FullPlateCutaway
         src="p12_gold_ducat.jpg"
         f={f}
-        startF={Math.round(dur * 0.495)}
+        startF={Math.round(dur * 0.505)}
         endF={Math.round(dur * 0.615)}
         kicker="THE PRICE OF CHRISTENDOM'S LAST CRUSADE"
         title="ONE GOLD DUCAT PER SOLDIER"
@@ -1100,6 +1165,32 @@ export const Chapter4GoldCoin: React.FC<{ f: number; dur: number }> = ({ f, dur 
         panY={[-4, 8]}
         zoom={[1.04, 1.14]}
         accent={GOLD_BRIGHT}
+      />
+      <SlamStamp
+        text="1 COIN / SOLDIER"
+        f={f}
+        startF={Math.round(dur * 0.555)}
+        endF={Math.round(dur * 0.615)}
+        x={1360}
+        y={260}
+        rotate={-7}
+        color={GOLD_BRIGHT}
+        size={52}
+      />
+
+      {/* Cutaway 3: Sweeping Renaissance Galley Fleet crossing the straits! */}
+      <FullPlateCutaway
+        src="p26_genoese_fleet.jpg"
+        f={f}
+        startF={Math.round(dur * 0.745)}
+        endF={Math.round(dur * 0.825)}
+        kicker="THE ULTIMATE IRONY OF 1444"
+        title="CHRISTIAN SHIPS FERRY THE OTTOMAN ARMY"
+        subtitle="40,000 soldiers, horses, and elite Janissaries slip silently into Europe behind the blockade."
+        panX={[-20, 20]}
+        panY={[6, -6]}
+        zoom={[1.04, 1.13]}
+        accent={OTTOMAN}
       />
 
       {/* Live Gold Ducat Ferry Ticker during 3D moonlit crossing */}

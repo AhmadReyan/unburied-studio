@@ -1,6 +1,6 @@
 import React from "react";
 import { AbsoluteFill, useCurrentFrame } from "remotion";
-import { CREAM, GOLD, GOLD_BRIGHT, easeOut, prog } from "./primitives";
+import { CREAM, CRUSADER, GOLD, GOLD_BRIGHT, OTTOMAN, easeOut, prog } from "./primitives";
 import {
   Chapter1Hook,
   Chapter2WinterWar,
@@ -12,6 +12,7 @@ import {
   Chapter6Battle3D,
   Chapter7AftermathAndEndScreen,
 } from "./Chapters5to7";
+import { QuillQuoteCard } from "./MotionOverlays";
 
 export interface VarnaChapterMeta {
   index: number;
@@ -22,20 +23,40 @@ export interface VarnaChapterMeta {
   end_frame: number;
 }
 
+export interface VarnaQuoteEvent {
+  chapter: number;
+  speaker_key: string;
+  speaker: string;
+  role: string;
+  text: string;
+  start_s: number;
+  end_s: number;
+  start_frame: number;
+  end_frame: number;
+}
+
 export interface VarnaFullDocProps {
   durationInFrames: number;
   endScreenStartFrame: number;
   chapters: VarnaChapterMeta[];
+  quoteEvents?: VarnaQuoteEvent[];
 }
 
-// Smooth lower-third documentary chapter banner (PART 2..7) — ZERO silent black chapter cards!
+const SPEAKER_VISUALS: Record<string, { src: string; accent: string }> = {
+  cesarini: { src: "p07_cesarini.jpg", accent: "#8F1D1D" },
+  mehmed: { src: "p06_mehmed_ii.jpg", accent: OTTOMAN },
+  hunyadi: { src: "p03_hunyadi.jpg", accent: CRUSADER },
+  wladyslaw: { src: "p08_wladyslaw.jpg", accent: "#B82020" },
+};
+
+// Smooth lower-third documentary chapter banner (PART 2..7)
 const ChapterLowerThird: React.FC<{ index: number; title: string; localFrame: number }> = ({
   index,
   title,
   localFrame,
 }) => {
   if (index <= 1 || localFrame < 6 || localFrame > 118) return null;
-  const pIn = easeOut(prog(localFrame, 6, 22));
+  const pIn = easeOut(prog(localFrame, 6, 20));
   const pOut = 1 - easeOut(prog(localFrame, 100, 118));
   const op = Math.min(pIn, pOut);
   if (op <= 0.01) return null;
@@ -47,7 +68,7 @@ const ChapterLowerThird: React.FC<{ index: number; title: string; localFrame: nu
         left: 60,
         bottom: 120,
         opacity: op,
-        transform: `translateY(${28 * (1 - pIn)}px)`,
+        transform: `translateY(${24 * (1 - pIn)}px)`,
         background: "rgba(14, 16, 22, 0.93)",
         border: `2px solid ${GOLD}`,
         borderLeft: `10px solid ${GOLD_BRIGHT}`,
@@ -56,33 +77,17 @@ const ChapterLowerThird: React.FC<{ index: number; title: string; localFrame: nu
         boxShadow: "0 14px 36px rgba(0,0,0,0.6)",
       }}
     >
-      <div
-        style={{
-          color: GOLD_BRIGHT,
-          fontFamily: "Arial, sans-serif",
-          fontWeight: 900,
-          fontSize: 18,
-          letterSpacing: 3,
-        }}
-      >
+      <div style={{ color: GOLD_BRIGHT, fontFamily: "Arial, sans-serif", fontWeight: 900, fontSize: 18, letterSpacing: 3 }}>
         PART {index} OF 7
       </div>
-      <div
-        style={{
-          color: CREAM,
-          fontFamily: "Georgia, serif",
-          fontWeight: 900,
-          fontSize: 34,
-          marginTop: 4,
-        }}
-      >
+      <div style={{ color: CREAM, fontFamily: "Georgia, serif", fontWeight: 900, fontSize: 34, marginTop: 4 }}>
         {title}
       </div>
     </div>
   );
 };
 
-// Subtle ambient floating golden embers + cinematic vignette over every chapter
+// Subtle ambient floating golden embers + cinematic vignette
 const AmbientEmbersAndVignette: React.FC<{ frame: number }> = ({ frame }) => {
   const dots = React.useMemo(
     () =>
@@ -123,11 +128,11 @@ export const VarnaFullDocComposition: React.FC<VarnaFullDocProps> = ({
   durationInFrames,
   endScreenStartFrame,
   chapters,
+  quoteEvents = [],
 }) => {
   const frame = useCurrentFrame();
-  const XFADE = 14;
+  const XFADE = 8; // Crisp momentum-first transitions!
 
-  // Render active chapter(s) with smooth 14-frame crossfade overlaps
   const renderChapter = (ch: VarnaChapterMeta) => {
     const start = ch.start_frame;
     const end = ch.index === 7 ? durationInFrames : ch.end_frame;
@@ -164,6 +169,25 @@ export const VarnaFullDocComposition: React.FC<VarnaFullDocProps> = ({
   return (
     <AbsoluteFill style={{ backgroundColor: "#0E0C0A" }}>
       {chapters.map(renderChapter)}
+
+      {/* Synchronized Animated Quill-Pen Character-Voice Quote Overlays (all 4 historical voices!) */}
+      {quoteEvents.map((q, idx) => {
+        const vis = SPEAKER_VISUALS[q.speaker_key] || { src: "p06_mehmed_ii.jpg", accent: GOLD };
+        return (
+          <QuillQuoteCard
+            key={idx}
+            f={frame}
+            startF={q.start_frame}
+            endF={q.end_frame}
+            speaker={q.speaker}
+            role={q.role}
+            text={q.text}
+            portraitSrc={vis.src}
+            accent={vis.accent}
+          />
+        );
+      })}
+
       <AmbientEmbersAndVignette frame={frame} />
     </AbsoluteFill>
   );

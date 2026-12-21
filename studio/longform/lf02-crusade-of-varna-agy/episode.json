@@ -32,26 +32,27 @@
   ],
   "disclosure_line": "3D tactical battle animations, war maps, and original Ottoman Hijaz documentary score generated procedurally in code, with AI narration.",
   "final": {
-    "duration_s": 773.1,
-    "audio_duration_s": 773.1,
+    "duration_s": 795.8,
+    "audio_duration_s": 795.8,
     "resolution": "1920x1080",
     "fps": 30,
     "color": "yuv420p tv bt709",
-    "size_mb": 918.3,
-    "bitrate_mbps": 9.96,
-    "min_speech_snr_db": 10.5,
-    "loudness_summary": "I:         -14.0 LUFS | LRA:         2.2 LU | Peak:       -1.4 dBFS",
+    "size_mb": 927.2,
+    "bitrate_mbps": 9.77,
+    "min_speech_snr_db": 11.0,
+    "loudness_summary": "I:         -14.1 LUFS | LRA:         2.0 LU | Peak:       -0.4 dBFS",
     "mpdecimate_drop_pct_samples": [
-      0.11,
       0.0,
-      2.94
+      2.11,
+      1.0
     ],
-    "words": 1994,
+    "words": 1991,
     "chapters": 7,
-    "cutaway_plates": 20,
-    "battle_sfx": "War horns, galloping cavalry hoofbeats, metallic sword-on-sword clashes, Janissary arrow volley rain, howling battlefield wind, King fall sub-impact & Constantinople siege bombard",
+    "cutaway_plates": 26,
+    "character_voices": 4,
+    "orchestral_tracks": 10,
     "cost_usd": 0.0,
-    "animation_engine": "Remotion v3: 20 theme-graded museum/Nano-Banana cutaways across all 7 chapters + detailed 3D cartography + supercharged 202-unit Battle of Varna with melee VFX, flaming wagons, impact shake & live Battle Momentum meter"
+    "animation_engine": "Remotion v4: Don-Explains-History-inspired multi-canvas engine (26 museum/Nano-Banana plates + 3 cyan Blueprint schematics + 10 slammed verdict stamps + 4 quill-pen multi-voice character quote cards + live river/wave/cloud 3D maps + 202-unit Battle of Varna with dual-tone punchlines, telestrator ovals & letterbox bars) + 10 faction-adaptive CC-BY 4.0 orchestral tracks & real CC0 battle SFX"
   },
-  "version": "v3"
+  "version": "v4"
 }

@@ -127,6 +127,17 @@ export function drawTacticalArrow(
   ctx.strokeStyle = outline;
   ctx.stroke();
   ctx.restore();
+
+  // Glowing leading waypoint pin pulsing at the tip of the moving route (Don Explains History style!)
+  if (progress > 0.05 && progress < 0.98) {
+    ctx.beginPath();
+    ctx.arc(tip.sx, tip.sy, Math.max(7, width * 0.72) * Math.min(1.2, tip.sc), 0, Math.PI * 2);
+    ctx.fillStyle = "#FFFFFF";
+    ctx.fill();
+    ctx.lineWidth = 3;
+    ctx.strokeStyle = color;
+    ctx.stroke();
+  }
   ctx.restore();
 }
 
@@ -598,7 +609,8 @@ export function drawBalkansMap3D(
   ctx: CanvasRenderingContext2D,
   proj: (x: number, y: number, z?: number) => ProjPt,
   winter: boolean = false,
-  night: boolean = false
+  night: boolean = false,
+  f: number = 0
 ) {
   // Deep Sea gradient fill
   const seaG = ctx.createLinearGradient(0, 0, 1920, 1080);
@@ -701,7 +713,7 @@ export function drawBalkansMap3D(
   }
   ctx.restore();
 
-  // Danube River + Sava/Morava tributaries
+  // Animated flowing Danube + Morava river currents!
   const drawRiver = (pts: [number, number][], w1: number, w2: number) => {
     ctx.save();
     ctx.lineCap = "round";
@@ -717,21 +729,48 @@ export function drawBalkansMap3D(
     ctx.strokeStyle = "#76B2CE";
     ctx.lineWidth = w2;
     ctx.stroke();
+    // Shimmering animated water current dashes flowing downstream!
+    ctx.strokeStyle = "rgba(210, 240, 255, 0.52)";
+    ctx.lineWidth = Math.max(1.5, w2 * 0.65);
+    ctx.setLineDash([12, 22]);
+    ctx.lineDashOffset = -f * 1.4;
+    ctx.stroke();
+    ctx.setLineDash([]);
     ctx.restore();
   };
   drawRiver([[-820, -350], [-650, -280], [-480, -210], [-280, -175], [-60, -205], [130, -245], [270, -295]], 10, 3);
   drawRiver([[-475, -208], [-415, -130], [-365, -45]], 5, 1.8); // Morava river toward Nis
 
-  // 3D Miniature Cartographic Forests across Wallachia, Serbia, Bulgaria, and Anatolia
+  // Animated Shimmering Ocean Wave Glints across Black Sea & Aegean Sea!
+  ctx.save();
+  ctx.strokeStyle = night ? "rgba(180, 222, 245, 0.24)" : "rgba(185, 228, 245, 0.34)";
+  ctx.lineWidth = 2;
+  const waves: [number, number][] = [
+    [430, -240], [540, -195], [680, -110], [490, -55], [640, 35], [460, 85],
+    [-110, 440], [-30, 480], [20, 420], [-160, 560], [720, -230], [590, -285],
+  ];
+  waves.forEach(([wx, wy], i) => {
+    const shift = Math.sin(f * 0.05 + i * 1.3) * 14;
+    const wp = proj(wx + shift, wy, 1);
+    const len = 18 * wp.sc;
+    ctx.beginPath();
+    ctx.moveTo(wp.sx - len, wp.sy);
+    ctx.quadraticCurveTo(wp.sx, wp.sy - 4 * wp.sc, wp.sx + len, wp.sy);
+    ctx.stroke();
+  });
+  ctx.restore();
+
+  // Gently Swaying 3D Miniature Cartographic Forests
   const trees: [number, number][] = [
     [-640, -190], [-610, -178], [-585, -196],
     [-210, -255], [-175, -268], [-145, -252], [45, -285], [80, -272],
     [-25, 18], [15, 25], [50, 12], [-290, 65], [-255, 78],
     [455, 255], [490, 268], [525, 248], [410, 410], [445, 425],
   ];
-  for (const [tx, ty] of trees) {
+  trees.forEach(([tx, ty], idx) => {
+    const sway = Math.sin(f * 0.06 + idx * 0.9) * 2.2;
     const bp = proj(tx, ty, 0);
-    const tp = proj(tx, ty, 17);
+    const tp = proj(tx + sway, ty, 17);
     ctx.fillStyle = winter ? "#7C9188" : night ? "#294234" : "#4A6E4D";
     ctx.strokeStyle = "#263827";
     ctx.lineWidth = 1.2;
@@ -742,7 +781,23 @@ export function drawBalkansMap3D(
     ctx.closePath();
     ctx.fill();
     ctx.stroke();
+  });
+
+  // Drifting Translucent Cloud Shadows gliding slowly over the map!
+  ctx.save();
+  for (let ci = 0; ci < 3; ci++) {
+    const cx = (((ci * 560 + f * 1.1) % 2100) - 950);
+    const cy = -210 + ci * 220;
+    const cp = proj(cx, cy, 40);
+    const cg = ctx.createRadialGradient(cp.sx, cp.sy, 10, cp.sx, cp.sy, 180 * cp.sc);
+    cg.addColorStop(0, night ? "rgba(8, 12, 18, 0.14)" : "rgba(255, 252, 240, 0.12)");
+    cg.addColorStop(1, "rgba(255, 252, 240, 0)");
+    ctx.fillStyle = cg;
+    ctx.beginPath();
+    ctx.ellipse(cp.sx, cp.sy, 195 * cp.sc, 75 * cp.sc, -0.15, 0, Math.PI * 2);
+    ctx.fill();
   }
+  ctx.restore();
 
   // Balkan Mountains (3D peaks with shaded facets & snow caps!)
   const peaks: [number, number][] = [

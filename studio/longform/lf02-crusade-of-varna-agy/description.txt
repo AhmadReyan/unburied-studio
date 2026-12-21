@@ -2,23 +2,25 @@ On November 10, 1444, an Ottoman sultan came out of retirement and rode into bat
 
 Six weeks earlier, Sultan Murad II had abdicated the throne to his 12-year-old son, Mehmed II — the future conqueror of Constantinople. Seeing a child on the Ottoman throne, Papal Legate Cardinal Cesarini declared the Peace of Szeged void and launched Europe's last great Crusade down the Danube while Venetian warships sealed the Dardanelles.
 
-Then Genoese merchants secretly ferried 40,000 Ottoman soldiers across the Bosphorus for one gold ducat per man — setting up one of the most dramatic reversals in medieval military history at the Battle of Varna.
+Everything that happened next turned on three staggering mistakes: a broken oath, a bribe paid to Christian merchants — one gold coin per Ottoman soldier — and a 20-year-old king who defied the one general who had already won the battle for him.
 
-Chapters:
+CHAPTERS
 0:00 The Torn Treaty on a Spear
 1:17 The Winter War and the Boy Sultan
 3:14 The Papal Loophole and the March South
-5:06 One Gold Coin Per Soldier
-6:55 The Trap at Varna
-8:33 Victory Snatched Into Disaster
-11:30 Four Centuries Decided in One Afternoon
+5:15 One Gold Coin Per Soldier
+7:02 The Trap at Varna
+8:49 Victory Snatched Into Disaster
+11:52 Four Centuries Decided in One Afternoon
 
-Sources:
-- Colin Imber, The Crusade of Varna, 1443–45 (Ashgate, 2006)
-- John Jefferson, The Holy Wars of King Wladislas and Sultan Murad (Brill, 2012)
-- Encyclopaedia Britannica, "Battle of Varna (1444)" & "Murad II"
-- Contemporary Venetian, Genoese & Ottoman chronicles (Gazavat-i Sultan Murad, Jehan de Wavrin)
+SOURCES
+• Colin Imber, The Crusade of Varna, 1443–45 (Ashgate, 2006)
+• John Jefferson, The Holy Wars of King Władysław and Sultan Murad (Brill, 2012)
+• Gazavat-ı Sultan Murad b. Mehemmed Han (15th-century Ottoman chronicle)
+• Jan Długosz, Annales seu cronicae incliti Regni Poloniae
+• Encyclopædia Britannica — Battle of Varna (1444)
 
-3D tactical battle animations, war maps, and original Ottoman Hijaz documentary score generated procedurally in code, with AI narration.
+MUSIC CREDITS (CC-BY 4.0)
+"Crusade", "Clash Defiant", "Curse of the Scarab", "Desert City", "Echoes of Time", "Intrepid", "Ossuary 6 - Air", "The Descent", "Volatile Reaction", "Ancient Rite" — Kevin MacLeod (incompetech.com), licensed under Creative Commons: By Attribution 4.0 License (http://creativecommons.org/licenses/by/4.0/).
 
-#OttomanEmpire #CrusadeOfVarna #AnimatedHistory #MedievalHistory #HistoryDocumentary #Unburied
+Narration voice synthesized with AI; maps, animated troops, and historical reconstructions produced for educational documentary storytelling.

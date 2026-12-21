@@ -43,6 +43,7 @@ def write_props() -> dict:
     props = {
         "durationInFrames": int(tl["total_frames"]),
         "endScreenStartFrame": int(tl["end_screen_start_frame"]),
+        "quoteEvents": tl.get("quote_events", []),
         "chapters": [
             {
                 "index": int(c.get("index", c.get("id"))),
