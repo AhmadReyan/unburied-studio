@@ -1,0 +1,54 @@
+{
+  "slug": "lf02-crusade-of-varna-agy",
+  "format": "youtube_longform_16x9",
+  "title": "How a 12-Year-Old Sultan Crushed the Last Great Crusade",
+  "title_alternates": [
+    "The Broken Treaty That Sealed Europe for 400 Years (Varna, 1444)",
+    "Why Christian Ships Ferried 40,000 Ottomans for 1 Gold Coin a Head"
+  ],
+  "thumbnail_text": "BROKE THE TREATY",
+  "producer": "agy",
+  "style": "3D Isometric Code-Animated Miniature Armies + Remotion Tactical War Maps (1920x1080, 30fps, $0 local)",
+  "status": "reviewed",
+  "created": "2026-12-20",
+  "voice": "edge:en-US-BrianMultilingualNeural rate=+2% chunks=chapter",
+  "tags": [
+    "crusade of varna",
+    "battle of varna 1444",
+    "ottoman empire",
+    "ottoman history",
+    "crusades",
+    "murad ii",
+    "mehmed the conqueror",
+    "john hunyadi",
+    "janissaries",
+    "medieval warfare",
+    "animated history",
+    "battle animation",
+    "history documentary",
+    "kings and generals style",
+    "weird history",
+    "unburied"
+  ],
+  "disclosure_line": "3D tactical battle animations, war maps, and original Ottoman Hijaz documentary score generated procedurally in code, with AI narration.",
+  "final": {
+    "duration_s": 773.1,
+    "audio_duration_s": 773.1,
+    "resolution": "1920x1080",
+    "fps": 30,
+    "color": "yuv420p tv bt709",
+    "size_mb": 669.3,
+    "bitrate_mbps": 7.26,
+    "min_speech_snr_db": 12.0,
+    "loudness_summary": "I:         -14.0 LUFS | LRA:         2.2 LU | Peak:       -1.4 dBFS",
+    "mpdecimate_drop_pct_samples": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "words": 1994,
+    "chapters": 7,
+    "cost_usd": 0.0,
+    "animation_engine": "Remotion 3D-projected isometric miniature-armies + rowing galleys + tactical war-map engine (zero placards)"
+  }
+}

@@ -2,6 +2,7 @@ import React from "react";
 import { Composition } from "remotion";
 import { ReelComposition, ReelProps } from "./ReelComposition";
 import { VarnaDemoComposition, VarnaDemoProps } from "./VarnaDemo";
+import { VarnaFullDocComposition, VarnaFullDocProps } from "./varna/VarnaFullDoc";
 
 const defaultProps: ReelProps = {
   videoSrc: "",
@@ -23,6 +24,20 @@ const defaultVarnaProps: VarnaDemoProps = {
     { id: 3, title: "Beat 3", start_s: 26.63, end_s: 41.48, start_frame: 799, end_frame: 1244 },
     { id: 4, title: "Beat 4", start_s: 41.48, end_s: 53.37, start_frame: 1244, end_frame: 1601 },
     { id: 5, title: "Beat 5", start_s: 53.37, end_s: 75.13, start_frame: 1601, end_frame: 2254 },
+  ],
+};
+
+const defaultVarnaFullProps: VarnaFullDocProps = {
+  durationInFrames: 21000,
+  endScreenStartFrame: 20520,
+  chapters: [
+    { index: 1, title: "The Torn Treaty on a Spear", start_s: 0, end_s: 77, start_frame: 0, end_frame: 2310 },
+    { index: 2, title: "The Winter War and the Boy Sultan", start_s: 77, end_s: 194, start_frame: 2310, end_frame: 5820 },
+    { index: 3, title: "The Papal Loophole and the March South", start_s: 194, end_s: 306, start_frame: 5820, end_frame: 9180 },
+    { index: 4, title: "One Gold Coin Per Soldier", start_s: 306, end_s: 415, start_frame: 9180, end_frame: 12450 },
+    { index: 5, title: "The Trap at Varna", start_s: 415, end_s: 513, start_frame: 12450, end_frame: 15390 },
+    { index: 6, title: "Victory Snatched Into Disaster", start_s: 513, end_s: 630, start_frame: 15390, end_frame: 18900 },
+    { index: 7, title: "Four Centuries Decided in One Afternoon", start_s: 630, end_s: 700, start_frame: 18900, end_frame: 21000 },
   ],
 };
 
@@ -54,6 +69,21 @@ export const RemotionRoot: React.FC = () => {
         defaultProps={defaultVarnaProps}
         calculateMetadata={({ props }) => ({
           durationInFrames: props.durationInFrames || 2254,
+          fps: 30,
+          width: 1920,
+          height: 1080,
+        })}
+      />
+      <Composition
+        id="VarnaFullDoc"
+        component={VarnaFullDocComposition}
+        durationInFrames={defaultVarnaFullProps.durationInFrames}
+        fps={30}
+        width={1920}
+        height={1080}
+        defaultProps={defaultVarnaFullProps}
+        calculateMetadata={({ props }) => ({
+          durationInFrames: props.durationInFrames || 21000,
           fps: 30,
           width: 1920,
           height: 1080,
