@@ -37,20 +37,21 @@
     "resolution": "1920x1080",
     "fps": 30,
     "color": "yuv420p tv bt709",
-    "size_mb": 821.4,
-    "bitrate_mbps": 8.91,
-    "min_speech_snr_db": 12.0,
+    "size_mb": 918.3,
+    "bitrate_mbps": 9.96,
+    "min_speech_snr_db": 10.5,
     "loudness_summary": "I:         -14.0 LUFS | LRA:         2.2 LU | Peak:       -1.4 dBFS",
     "mpdecimate_drop_pct_samples": [
-      0.0,
       0.11,
-      0.0
+      0.0,
+      2.94
     ],
     "words": 1994,
     "chapters": 7,
-    "cutaway_plates": 13,
+    "cutaway_plates": 20,
+    "battle_sfx": "War horns, galloping cavalry hoofbeats, metallic sword-on-sword clashes, Janissary arrow volley rain, howling battlefield wind, King fall sub-impact & Constantinople siege bombard",
     "cost_usd": 0.0,
-    "animation_engine": "Remotion v2: 13 theme-graded museum/Nano-Banana person & place cutaways + upgraded 3D cartography + 184-soldier isometric Battle of Varna (zero placards)"
+    "animation_engine": "Remotion v3: 20 theme-graded museum/Nano-Banana cutaways across all 7 chapters + detailed 3D cartography + supercharged 202-unit Battle of Varna with melee VFX, flaming wagons, impact shake & live Battle Momentum meter"
   },
-  "version": "v2"
+  "version": "v3"
 }

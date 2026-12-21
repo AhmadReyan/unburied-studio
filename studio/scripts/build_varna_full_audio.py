@@ -228,6 +228,117 @@ def synth_coins(rng: np.random.Generator) -> np.ndarray:
     return out
 
 
+def synth_war_horn(dur: float = 2.8, f0: float = 110.0) -> np.ndarray:
+    """Deep medieval brass war horn / Ottoman battle call."""
+    n = int(dur * SR)
+    t = np.arange(n) / SR
+    vib = 1.0 + 0.008 * np.sin(2 * np.pi * 4.5 * t)
+    ph = 2 * np.pi * f0 * np.cumsum(vib) / SR
+    sig = (
+        0.55 * np.sin(ph)
+        + 0.42 * np.sin(2 * ph)
+        + 0.28 * np.sin(3 * ph)
+        + 0.16 * np.sin(4 * ph)
+        + 0.08 * np.sin(5 * ph)
+    )
+    sos = signal.butter(3, 1150.0, btype="low", fs=SR, output="sos")
+    sig = signal.sosfilt(sos, sig)
+    return np.tanh(sig * 0.9) * env_ad(n, 0.22, 0.65)
+
+
+def synth_hoofbeats(dur: float, rng: np.random.Generator) -> np.ndarray:
+    """Thundering medieval cavalry gallop rhythm (layered low dirt thuds)."""
+    n = int(dur * SR)
+    out = np.zeros(n, dtype=np.float64)
+    # 3-beat gallop bursts across multiple horses
+    for horse in range(3):
+        t = horse * 0.09
+        while t < dur - 0.15:
+            for step_off, amp in [(0.0, 0.75), (0.09, 0.55), (0.19, 0.95)]:
+                i0 = int((t + step_off + rng.uniform(-0.01, 0.01)) * SR)
+                hn = int(0.085 * SR)
+                if i0 < 0 or i0 + hn >= n:
+                    continue
+                ht = np.arange(hn) / SR
+                thud = (
+                    np.sin(2 * np.pi * (95.0 * np.exp(-ht * 24.0) + 42.0) * ht) * np.exp(-ht * 26.0)
+                    + rng.standard_normal(hn) * np.exp(-ht * 35.0) * 0.28
+                )
+                out[i0 : i0 + hn] += thud * amp * 0.34
+            t += rng.uniform(0.36, 0.44)
+    sos = signal.butter(2, 420.0, btype="low", fs=SR, output="sos")
+    return np.tanh(signal.sosfilt(sos, out) * 1.1) * env_ad(n, 0.35, 0.55)
+
+
+def synth_melee_clash(dur: float, rng: np.random.Generator, intensity: float = 1.0) -> np.ndarray:
+    """Layered steel-on-steel sword clashes, shield impacts, and battle chaos."""
+    n = int(dur * SR)
+    out = np.zeros(n, dtype=np.float64)
+    t = 0.05
+    while t < dur - 0.35:
+        i0 = int(t * SR)
+        # Metallic sword ring (inharmonic steel partials)
+        cn = int(0.36 * SR)
+        if i0 + cn < n:
+            ct = np.arange(cn) / SR
+            f1 = rng.uniform(1750.0, 3200.0)
+            f2 = f1 * rng.uniform(1.41, 1.72)
+            f3 = f1 * rng.uniform(2.15, 2.55)
+            ring = (
+                0.55 * np.sin(2 * np.pi * f1 * ct)
+                + 0.38 * np.sin(2 * np.pi * f2 * ct)
+                + 0.22 * np.sin(2 * np.pi * f3 * ct)
+            ) * np.exp(-ct * rng.uniform(11.0, 19.0))
+            # Crisp steel impact transient + wooden shield thud
+            thud = np.sin(2 * np.pi * (120.0 * np.exp(-ct * 22.0) + 52.0) * ct) * np.exp(-ct * 18.0) * 0.65
+            spark = rng.standard_normal(cn) * np.exp(-ct * 60.0) * 0.32
+            out[i0 : i0 + cn] += (ring * 0.48 + thud + spark) * rng.uniform(0.45, 1.0) * intensity
+        t += rng.uniform(0.16, 0.48)
+    return np.tanh(out * 0.85) * env_ad(n, 0.15, 0.45)
+
+
+def synth_arrow_volley(dur: float, rng: np.random.Generator) -> np.ndarray:
+    """Storm of Janissary arrows hissing through air + wooden stake thwacks."""
+    n = int(dur * SR)
+    out = np.zeros(n, dtype=np.float64)
+    t = 0.05
+    while t < dur - 0.35:
+        i0 = int(t * SR)
+        an = int(0.28 * SR)
+        if i0 + an < n:
+            at = np.arange(an) / SR
+            # Air whoosh (bandpass noise burst)
+            noise = rng.standard_normal(an)
+            sos = signal.butter(2, [950.0, 3400.0], btype="bandpass", fs=SR, output="sos")
+            whoosh = signal.sosfilt(sos, noise) * np.sin(np.pi * at / 0.28) ** 1.5
+            # Crisp wooden thwack at end of arrow flight
+            thw = np.sin(2 * np.pi * 210.0 * np.maximum(0.0, at - 0.18)) * np.exp(-np.maximum(0.0, at - 0.18) * 45.0) * (at > 0.18)
+            out[i0 : i0 + an] += (whoosh * 0.55 + thw * 0.40) * rng.uniform(0.45, 1.0)
+        t += rng.uniform(0.07, 0.18)
+    return np.tanh(out * 1.1) * env_ad(n, 0.18, 0.35)
+
+
+def synth_battle_wind(dur: float, rng: np.random.Generator) -> np.ndarray:
+    """Low moody howling Varna battlefield wind bed."""
+    n = int(dur * SR)
+    t = np.arange(n) / SR
+    noise = rng.standard_normal(n)
+    sos = signal.butter(3, [190.0, 620.0], btype="bandpass", fs=SR, output="sos")
+    w = signal.sosfilt(sos, noise)
+    swell = 0.65 + 0.35 * np.sin(2 * np.pi * 0.13 * t)
+    return w * swell * 0.28 * env_ad(n, 1.5, 2.0)
+
+
+def synth_king_fall_impact(rng: np.random.Generator) -> np.ndarray:
+    """Massive cinematic sub-boom + shattering steel ring on King Wladyslaw's death."""
+    n = int(3.2 * SR)
+    t = np.arange(n) / SR
+    boom = np.sin(2 * np.pi * (78.0 * np.exp(-t * 4.5) + 32.0) * t) * np.exp(-t * 2.1)
+    steel = (np.sin(2 * np.pi * 1980 * t) + 0.6 * np.sin(2 * np.pi * 2940 * t)) * np.exp(-t * 6.5) * 0.42
+    crash = rng.standard_normal(n) * np.exp(-t * 14.0) * 0.35
+    return np.tanh((boom * 1.2 + steel + crash) * 1.1) * env_ad(n, 0.004, 0.6)
+
+
 def score_chapter(buf: np.ndarray, start_s: float, end_s: float, mood: str) -> None:
     """Lay down chapter-tailored Ottoman Hijaz / medieval epic documentary cue."""
     configs = {
@@ -364,17 +475,55 @@ async def main_async() -> None:
         if idx > 0:
             add_st(sfx, synth_chapter_sting(rng), float(ch["start_s"]) - 0.15, gain=0.34)
 
-    # Synced narrative SFX on key paragraphs
+    # Synced narrative & BATTLE FIGHTING SFX on key paragraphs!
     # Ch 4: Gold ducat coin clinks on the "one gold ducat" paragraph
     for p in tl_chapters[3]["paragraphs"]:
         if "ducat" in p["text"].lower():
-            add_st(sfx, synth_coins(rng), p["start_s"] + 1.2, gain=0.40, pan=0.18)
-    # Ch 6: Clashes on Hunyadi counterstroke & King's death
+            add_st(sfx, synth_coins(rng), p["start_s"] + 1.2, gain=0.42, pan=0.18)
+
+    # Ch 5: Opening war horn tucked cleanly into the silence gap right before Battle of Varna
+    ch5_end = float(tl_chapters[4]["end_s"])
+    add_st(sfx, synth_war_horn(2.2, 110.0), ch5_end - 0.55, gain=0.28, pan=-0.15)
+
+    # Ch 6 (Battle of Varna): Layered wind, war horns, cavalry hoofbeats, sword clashes, arrow volleys & King's fall!
+    ch6_s = float(tl_chapters[5]["start_s"])
+    ch6_e = float(tl_chapters[5]["end_s"])
+    add_st(sfx, synth_battle_wind(ch6_e - ch6_s, rng), ch6_s, gain=0.22, pan=0.0)
+    add_st(sfx, synth_war_horn(2.6, 146.83), ch6_s + 0.3, gain=0.40, pan=0.18)
+
     for p in tl_chapters[5]["paragraphs"]:
-        if "karaca bey" in p["text"].lower():
-            add_st(sfx, synth_clash(rng), p["start_s"] + 1.0, gain=0.40)
-        if "coja hızır" in p["text"].lower():
-            add_st(sfx, synth_clash(rng), p["start_s"] + 2.2, gain=0.55)
+        pt = p["text"].lower()
+        ps, pd = float(p["start_s"]), max(2.0, float(p["end_s"]) - float(p["start_s"]))
+        if "karaca bey" in pt and "probed" in pt:
+            add_st(sfx, synth_hoofbeats(min(pd, 11.0), rng), ps + 0.5, gain=0.44, pan=-0.25)
+            add_st(sfx, synth_melee_clash(min(pd * 0.7, 7.0), rng, 0.8), ps + 3.0, gain=0.36, pan=-0.18)
+        elif "counterstroke" in pt:
+            add_st(sfx, synth_hoofbeats(min(pd, 12.0), rng), ps + 0.3, gain=0.48, pan=0.15)
+            add_st(sfx, synth_melee_clash(min(pd * 0.8, 11.0), rng, 1.0), ps + 2.5, gain=0.44, pan=-0.20)
+        elif "şihabeddin" in pt or "rumelian" in pt:
+            add_st(sfx, synth_hoofbeats(min(pd, 10.0), rng), ps + 0.4, gain=0.44, pan=0.25)
+            add_st(sfx, synth_melee_clash(min(pd * 0.75, 9.0), rng, 0.95), ps + 1.8, gain=0.42, pan=0.22)
+        elif "pointed his lance" in pt or "five hundred knights" in pt:
+            add_st(sfx, synth_war_horn(2.2, 130.81), ps + 0.6, gain=0.34, pan=-0.12)
+            add_st(sfx, synth_hoofbeats(min(pd, 10.0), rng), ps + 1.5, gain=0.52, pan=0.0)
+        elif "storm of arrows" in pt:
+            add_st(sfx, synth_arrow_volley(min(pd, 11.0), rng), ps + 0.2, gain=0.52, pan=0.08)
+            add_st(sfx, synth_melee_clash(min(pd * 0.65, 8.0), rng, 0.9), ps + 3.2, gain=0.42, pan=-0.10)
+        elif "coja hızır" in pt:
+            add_st(sfx, synth_melee_clash(4.5, rng, 1.0), ps + 0.4, gain=0.42, pan=0.0)
+            add_st(sfx, synth_king_fall_impact(rng), ps + 4.8, gain=0.62, pan=0.0)
+        elif "counter-attack" in pt or "surged outward" in pt:
+            add_st(sfx, synth_war_horn(2.8, 110.0), ps + 1.2, gain=0.40, pan=0.20)
+            add_st(sfx, synth_hoofbeats(min(pd, 12.0), rng), ps + 2.0, gain=0.46, pan=-0.15)
+            add_st(sfx, synth_melee_clash(min(pd * 0.7, 9.0), rng, 0.9), ps + 2.8, gain=0.40, pan=0.12)
+        elif "cut back through" in pt or "cesarini" in pt:
+            add_st(sfx, synth_hoofbeats(min(pd * 0.75, 10.0), rng), ps + 0.5, gain=0.40, pan=-0.22)
+            add_st(sfx, synth_melee_clash(min(pd * 0.55, 7.0), rng, 0.75), ps + 1.5, gain=0.34, pan=0.18)
+
+    # Ch 7: Distant siege bombard boom on Constantinople 1453!
+    for p in tl_chapters[6]["paragraphs"]:
+        if "1453" in p["text"]:
+            add_st(sfx, synth_king_fall_impact(rng), float(p["start_s"]) + 2.4, gain=0.45, pan=0.12)
 
     # Strictly L2-normalized hall reverb
     ir_n = int(1.2 * SR)
@@ -391,7 +540,7 @@ async def main_async() -> None:
 
     m_rms = float(np.sqrt(np.mean(music ** 2))) + 1e-9
     s_rms = float(np.sqrt(np.mean(sfx ** 2))) + 1e-9
-    bed = music * (v_rms * 10 ** (-20.0 / 20.0) / m_rms) + sfx * (v_rms * 10 ** (-19.0 / 20.0) / s_rms)
+    bed = music * (v_rms * 10 ** (-20.0 / 20.0) / m_rms) + sfx * (v_rms * 10 ** (-20.5 / 20.0) / s_rms)
 
     bed_wet = np.column_stack([
         signal.fftconvolve(bed[:, 0], tl_ir, mode="full")[:n_total],
