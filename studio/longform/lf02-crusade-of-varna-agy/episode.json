@@ -9,7 +9,7 @@
   "thumbnail_text": "BROKE THE TREATY",
   "producer": "agy",
   "style": "3D Isometric Code-Animated Miniature Armies + Remotion Tactical War Maps (1920x1080, 30fps, $0 local)",
-  "status": "reviewed",
+  "status": "published_private",
   "created": "2026-12-20",
   "voice": "edge:en-US-BrianMultilingualNeural rate=+2% chunks=chapter",
   "tags": [
@@ -54,5 +54,14 @@
     "cost_usd": 0.0,
     "animation_engine": "Remotion v4: Don-Explains-History-inspired multi-canvas engine (26 museum/Nano-Banana plates + 3 cyan Blueprint schematics + 10 slammed verdict stamps + 4 quill-pen multi-voice character quote cards + live river/wave/cloud 3D maps + 202-unit Battle of Varna with dual-tone punchlines, telestrator ovals & letterbox bars) + 10 faction-adaptive CC-BY 4.0 orchestral tracks & real CC0 battle SFX"
   },
-  "version": "v4"
+  "version": "v4",
+  "youtube": {
+    "video_id": "7iXoB3SbkAo",
+    "url": "https://www.youtube.com/watch?v=7iXoB3SbkAo",
+    "studio_url": "https://studio.youtube.com/video/7iXoB3SbkAo/edit",
+    "privacy": "private",
+    "thumbnail_uploaded": true,
+    "captions_uploaded": true,
+    "posted_at": "2026-12-21T22:28"
+  }
 }
