@@ -4,13 +4,30 @@
 
 # Unburied Studio
 
-**An open-source, code-driven animated short-form film studio for `1080×1920` (30 fps, <60s) true-story Reels & YouTube Shorts.**
+**An open-source, code-driven animated documentary & short-form film studio for both `1920×1080` YouTube Long-Form Documentaries (10–15 min) and `1080×1920` (30 fps, <60s) true-story Reels & YouTube Shorts.**
 
-Unburied Studio combines **Blender 5.3 (EEVEE)**, **Nano Banana character-consistent cel art**, **Depth Anything V2 (ONNX)** neural depth/normal maps, **HappyWan 1080p Image-to-Video (`fal.ai`)**, **Edge-TTS / Kokoro-82M + Whisper word-level timing**, **pure-Python procedural physics audio**, and **Remotion** safe-zone captions — engineered to run cleanly even on a modest **2 GB VRAM laptop GPU** (NVIDIA MX250) and co-operated by **Claude Code** and **Google Antigravity**.
+Unburied Studio combines a **Remotion 3D-projected miniature-army & multi-canvas documentary engine** (live animated 3D maps, 200+ unit battles, cyan blueprint schematics, slammed verdict stamps, feather-quill character quotes, and theme-graded museum art), **Blender 5.3 (EEVEE)**, **Nano Banana character-consistent cel art**, **Depth Anything V2 (ONNX)** neural depth/normal maps, **HappyWan 1080p Image-to-Video (`fal.ai`)**, **multi-voice Edge-TTS / Kokoro-82M + Whisper timing**, and **faction-adaptive cinema orchestral audio + CC0/procedural physics SFX** — engineered to run cleanly even on a modest **2 GB VRAM laptop GPU** (NVIDIA MX250) and co-operated by **Claude Code** and **Google Antigravity**.
 
 ---
 
 ## Published Examples & Visual Showcase
+
+### Long-Form YouTube Documentaries (`1920×1080`, 16:9, `$0` Local)
+
+| Episode | Title | Pipeline | Status / Link | Metrics |
+|---|---|---|---|---|
+| **LF02 (v4)** | *How a 12-Year-Old Sultan Crushed the Last Great Crusade* (Varna, 1444) | **3D Miniature-Armies Remotion Engine + Multi-Canvas Overlays (Blueprints, Stamps, Quill Quotes, Telestrator) + 26 Museum Plates + 4 Character Voices + Faction-Adaptive Cinema BGM** | [YouTube](https://www.youtube.com/watch?v=7iXoB3SbkAo) | `13:16`, `9.77 Mbps`, `-14.1 LUFS`, `0.0–2.1%` drops, `$0` |
+| **LF01 (v3)** | *The Olympic Marathon Where a Runner Was Given Rat Poison* (1904) | **4K Supersampled Ken Burns + 79 Smooth Camera Glides + Animated Stat Cards + Word-Locked Narration** | [YouTube](https://www.youtube.com/watch?v=rF1WAmafOu0) | `10:43`, `-14.1 LUFS`, `0.0%` drops, `$0` |
+
+<p align="center">
+  <img src="examples/lf02_varna_showcase.jpg" alt="LF02 v4 Crusade of Varna animation showcase: stamps, cyan blueprints, quill-pen character quotes, telestrator overlays & 202-unit 3D battle" width="100%" />
+</p>
+
+<p align="center">
+  <img src="examples/lf02_varna_contact.jpg" alt="LF02 v4 full 16-frame documentary contact sheet" width="100%" />
+</p>
+
+### Short-Form Vertical Reels & Shorts (`1080×1920`, 9:16, <60s)
 
 | Episode | Title | Pipeline | Watch Live | Metrics |
 |---|---|---|---|---|
@@ -67,8 +84,9 @@ flowchart LR
 
 | Pipeline | Core Builder | Best For | Cost |
 |---|---|---|---|
+| **16:9 Long-Form Documentary (v4)** | `studio/remotion/src/varna/` + `build_varna_v4_audio.py` + `render_varna_full.py` | 10–15 min YouTube history/war documentaries: 3D miniature armies (zero placards), cyan blueprints, slammed stamps, feather-quill character quotes, museum plates & faction-adaptive orchestral BGM | `$0` local |
 | **Cel-Shorts v1** | `studio/scripts/build_cel_scene.py` | Fast-cut painted cartoon true stories (1.5–2.2s shots, locked pose swaps) | `$0` local |
-| **Cel-Shorts + HappyWan** | `studio/scripts/generate_happywan.py` | Smooth 1080p character & action animation via `fal.ai` (`alibaba/happy-wan/image-to-video`, first + last frame) | `~$0.025/sec` (`~$1.45`/ep full, or `~$0.50` hybrid) |
+| **Cel-Shorts + HappyWan** | `studio/scripts/generate_happywan.py` | Smooth 1080p character & action animation via `fal.ai` (`alibaba/happy-wan/image-to-video`, `480p=$0.025/s`, `720p=$0.05/s`, `1080p=$0.10/s`) | `$1–$11`/ep |
 | **2.5D Neural Depth + Relighting** | `studio/scripts/make_depth_maps.py` + `build_parallax_scene.py` | Atmospheric science/engineering stories with moving 3D lights + procedural physics audio | `$0` local |
 | **2.5D Cutouts + 3D Sets** | `studio/scripts/rig_character.py` + `build_scene.py` | Multi-character dialogue scenes with real lofted 3D hero props | `$0` local |
 
@@ -157,16 +175,17 @@ unburied-studio/
 ├── CLAUDE.md                        # Non-negotiable studio rules & paths
 ├── AGENTS.md                        # Multi-agent handoff protocol (Claude Code + Antigravity)
 ├── examples/                        # Web-optimized visual showcase panels
-├── .claude/skills/                  # Agent workflow skills
+├── .claude/skills/                  # Agent workflow skills (incl. longform-documentary)
 └── studio/
     ├── STUDIO_RULES.md              # Format, safe zones, pacing & fact integrity rules
     ├── docs/
     │   ├── PRODUCTION_PLAYBOOK.md   # Step-by-step method, gates & episode lessons log
     │   └── CEL_SHORTS_FORMAT.md     # Fast-cut cel-shorts + HappyWan format spec
-    ├── scripts/                     # Voice, depth/normal, Blender builders, HappyWan, audio, gates, publish
+    ├── scripts/                     # Voice, multi-voice BGM, depth/normal, Blender, HappyWan, gates, publish
     ├── sets/ & props/               # Procedural 3D Blender sets & lofted hero prop builders
-    ├── remotion/                    # React/Remotion 1080x1920 safe-zone caption compositor
-    └── episodes/                    # Episode scripts, verified sources, shotlists & storyboards
+    ├── remotion/                    # React/Remotion 1920x1080 documentary engine (src/varna/) & 1080x1920 Shorts compositor
+    ├── longform/                    # 16:9 YouTube documentary episodes (LF01, LF02+)
+    └── episodes/                    # 9:16 Reels/Shorts episodes, scripts, verified sources & storyboards
 ```
 
 ---
