@@ -1,0 +1,12 @@
+import os, sys; sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
+import kit, math
+kit.reset(); c = kit.collection("t")
+st, gr, br, wd = kit.mat_masonry("st"), kit.mat_ground(), kit.mat_plain("bronze",(.42,.22,.08),.35,metallic=1.0), kit.mat_wood()
+g = kit.Mesh(); g.box(-300,300,-300,300,-1,0); g.obj("g",[gr],c)
+w = kit.Mesh(); w.box(-40,40,10,15,0,12)
+for i in range(32): w.box(-40+i*2.5,-38.5+i*2.5,10,10.6,12,13.6)
+w.prism([(5.5*math.cos(a*math.pi/4+.39),8+5.5*math.sin(a*math.pi/4+.39)) for a in range(8)],0,19)
+w.obj("w",[st],c)
+b = kit.Mesh(); b.lathe([(0,0),(.6,0),(.6,8),(.38,8),(.38,3),(0,3)],axis="Y",origin=(-8,-12,1.2)); b.obj("gun",[br],c,smooth_angle=35)
+k = kit.Mesh(); k.box(-9,-7,-12,-5,0,.7); k.obj("bed",[wd],c)
+kit.lighting(); kit.camera((-22,-26,5),(0,8,6),28); kit.render("kit_test")

@@ -1,0 +1,9 @@
+# raw downloads and rebuildable binaries stay out of the public repo
+plates/raw/
+plates/*p04*
+models/
+# source sound downloads and large rebuildable audio/video
+audio/sfx_src/
+audio/_chunks/
+*.wav
+out/

@@ -3,6 +3,7 @@ import { Composition } from "remotion";
 import { ReelComposition, ReelProps } from "./ReelComposition";
 import { VarnaDemoComposition, VarnaDemoProps } from "./VarnaDemo";
 import { VarnaFullDocComposition, VarnaFullDocProps } from "./varna/VarnaFullDoc";
+import { ConstantinopleFull, FILM_FRAMES, calcFull } from "./constantinople/ConstantinopleFull";
 
 const defaultProps: ReelProps = {
   videoSrc: "",
@@ -88,6 +89,16 @@ export const RemotionRoot: React.FC = () => {
           width: 1920,
           height: 1080,
         })}
+      />
+      <Composition
+        id="ConstantinopleFull"
+        component={ConstantinopleFull}
+        durationInFrames={FILM_FRAMES}
+        fps={30}
+        width={1920}
+        height={1080}
+        defaultProps={{ manifest: [] }}
+        calculateMetadata={calcFull}
       />
     </>
   );

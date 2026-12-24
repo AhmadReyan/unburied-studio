@@ -1,0 +1,340 @@
+{
+ "duration_s": 718.361,
+ "samples": 34481328,
+ "same_length": true,
+ "speech_over_bed_min_db_500ms": 11.899999618530273,
+ "at_s": 134.76,
+ "windows_checked": 4738,
+ "windows_below_11db": 0.0,
+ "five_worst": [
+  [
+   11.899999618530273,
+   134.76
+  ],
+  [
+   12.0,
+   196.8
+  ],
+  [
+   12.0,
+   239.4
+  ],
+  [
+   12.0,
+   443.52
+  ],
+  [
+   12.0,
+   546.0
+  ]
+ ],
+ "median_db": 17.100000381469727,
+ "speech_over_bed_min_db_2s": 15.300000190734863,
+ "lf02_method_min_db": 0.30000001192092896,
+ "lf02_method_at_s": 278.0,
+ "integrated_lufs": -14.1,
+ "true_peak_dbtp": -1.7,
+ "lra": 2.0,
+ "sample_peak": 0.8217,
+ "samples_at_full_scale": 0,
+ "limiter_max_reduction_db": 2.2,
+ "limiter_active_pct": 3.85,
+ "silences_over_1s_below_70db": 0,
+ "longest_digital_zero_s": 0.0,
+ "joins_checked": 128,
+ "clicks_at_joins": [
+  [
+   502.0,
+   0.031
+  ]
+ ],
+ "used_sfx": [
+  "door_close_03",
+  "hit_01",
+  "hit_03",
+  "hit_04",
+  "k/bookFlip1",
+  "k/bookFlip2",
+  "k/bookFlip3",
+  "k/bookPlace1",
+  "k/chop",
+  "k/cloth1",
+  "k/cloth2",
+  "k/cloth3",
+  "k/doorClose_4",
+  "k/dropLeather",
+  "k/footstep00",
+  "k/footstep01",
+  "k/footstep02",
+  "k/footstep03",
+  "k/footstep04",
+  "k/footstep05",
+  "k/footstep06",
+  "k/footstep07",
+  "k/footstep08",
+  "k/footstep09",
+  "k/handleCoins",
+  "k/handleCoins2",
+  "k/knifeSlice2",
+  "metal_02",
+  "metal_05",
+  "metal_06",
+  "metal_08",
+  "metal_11",
+  "metal_12",
+  "paper_02",
+  "plop_01",
+  "slam_02",
+  "slam_04",
+  "splash_01",
+  "splash_02",
+  "src/bangs/bang_03.ogg",
+  "src/bangs/cannon_02.ogg",
+  "src/cannon_fire.ogg",
+  "src/cannon_hit_ship.ogg",
+  "src/cannon_hit_wall.ogg",
+  "src/crowd_shouting.ogg",
+  "src/horse_trot.ogg",
+  "src/river_waves.mp3",
+  "src/storm_arwen.mp3",
+  "src/wave_1.flac",
+  "src/wind1.wav",
+  "src/wind_real.wav",
+  "v2/air_01",
+  "v2/hit_01",
+  "v2/hit_02",
+  "v2/loop_water_02",
+  "v2/metal_01",
+  "v2/metal_02",
+  "v2/metal_03",
+  "v2/metal_04",
+  "v2/metal_05",
+  "v2/metal_06",
+  "v2/metal_hit_01",
+  "v2/stones_01",
+  "v2/stones_02",
+  "v2/stones_03",
+  "v2/wood_02",
+  "v2/wood_03",
+  "v2/wood_hit_01",
+  "v2/wood_hit_02",
+  "v2/wood_hit_03",
+  "wooden_01"
+ ],
+ "music": [
+  {
+   "track": "Curse of the Scarab",
+   "in_s": 0.0,
+   "out_s": 26.9,
+   "from_s": 1.0,
+   "why": "haul theme: warships over a hill"
+  },
+  {
+   "track": "Echoes of Time",
+   "in_s": 26.5,
+   "out_s": 52.4,
+   "from_s": 47.0,
+   "why": "Mehmed theme"
+  },
+  {
+   "track": "Lost Frontier",
+   "in_s": 52.2,
+   "out_s": 87.1,
+   "from_s": 67.0,
+   "why": "the walls: age, awe"
+  },
+  {
+   "track": "Intrepid",
+   "in_s": 86.7,
+   "out_s": 111.7,
+   "from_s": 42.0,
+   "why": "Constantine, old and short of money"
+  },
+  {
+   "track": "Echoes of Time",
+   "in_s": 111.3,
+   "out_s": 138.0,
+   "from_s": 112.0,
+   "why": "Mehmed awake at night"
+  },
+  {
+   "track": "Crusade",
+   "in_s": 137.7,
+   "out_s": 190.5,
+   "from_s": 0.0,
+   "why": "the gun; out before the test shot"
+  },
+  {
+   "track": "Desert City",
+   "in_s": 194.7,
+   "out_s": 222.0,
+   "from_s": 0.0,
+   "why": "the road and the army; out before the emperor's question"
+  },
+  {
+   "track": "Private Reflection",
+   "in_s": 224.7,
+   "out_s": 262.9,
+   "from_s": 0.0,
+   "why": "the secret number"
+  },
+  {
+   "track": "Crusade",
+   "in_s": 263.2,
+   "out_s": 305.0,
+   "from_s": 96.0,
+   "why": "Giustiniani, the bombardment, the repairs"
+  },
+  {
+   "track": "The Descent",
+   "in_s": 317.3,
+   "out_s": 335.2,
+   "from_s": 8.0,
+   "why": "the chain; stops when the wind dies"
+  },
+  {
+   "track": "Curse of the Scarab",
+   "in_s": 335.6,
+   "out_s": 369.3,
+   "from_s": 80.2,
+   "why": "sea fight, then the ships on the hill"
+  },
+  {
+   "track": "Lightless Dawn",
+   "in_s": 368.0,
+   "out_s": 386.7,
+   "from_s": 8.0,
+   "why": "night attack betrayed, the line thins"
+  },
+  {
+   "track": "Ossuary 6 - Air",
+   "in_s": 386.7,
+   "out_s": 415.7,
+   "from_s": 62.0,
+   "why": "empty sea; gone before Constantine weeps"
+  },
+  {
+   "track": "Crypto",
+   "in_s": 421.1,
+   "out_s": 438.6,
+   "from_s": 4.0,
+   "why": "tunnels"
+  },
+  {
+   "track": "Lightless Dawn",
+   "in_s": 438.3,
+   "out_s": 469.5,
+   "from_s": 172.0,
+   "why": "eclipse, omens, fog"
+  },
+  {
+   "track": "Intrepid",
+   "in_s": 469.7,
+   "out_s": 495.4,
+   "from_s": 92.0,
+   "why": "the offer and the refusal"
+  },
+  {
+   "track": "Ancient Rite",
+   "in_s": 495.5,
+   "out_s": 502.1,
+   "from_s": 0.0,
+   "why": "before dawn"
+  },
+  {
+   "track": "Clash Defiant",
+   "in_s": 501.9,
+   "out_s": 528.3,
+   "from_s": 8.5,
+   "why": "first and second wave; cut by the big gun"
+  },
+  {
+   "track": "Clash Defiant",
+   "in_s": 529.0,
+   "out_s": 541.4,
+   "from_s": 150.4,
+   "why": "Janissaries; stops dead when Giustiniani is hit"
+  },
+  {
+   "track": "Crypto",
+   "in_s": 542.9,
+   "out_s": 579.3,
+   "from_s": 100.0,
+   "why": "five stories of one wound; the little gate"
+  },
+  {
+   "track": "Clash Defiant",
+   "in_s": 579.5,
+   "out_s": 592.0,
+   "from_s": 250.0,
+   "why": "everyone sent in; gone as the emperor dies"
+  },
+  {
+   "track": "Private Reflection",
+   "in_s": 605.5,
+   "out_s": 641.2,
+   "from_s": 42.0,
+   "why": "sack and slavery"
+  },
+  {
+   "track": "Teller of the Tales",
+   "in_s": 648.9,
+   "out_s": 674.5,
+   "from_s": 0.0,
+   "why": "the city filled again"
+  },
+  {
+   "track": "Ancient Rite",
+   "in_s": 674.9,
+   "out_s": 718.4,
+   "from_s": 69.0,
+   "why": "what the city ran out of; the track's own ending lands under the end screen"
+  }
+ ],
+ "blasts": [
+  {
+   "frame": 5779,
+   "pause_s": 0.4,
+   "loudest_100ms_vs_voice_db": 7.9,
+   "peak_dbfs_in_mix": -3.5
+  },
+  {
+   "frame": 8366,
+   "pause_s": 0.37,
+   "loudest_100ms_vs_voice_db": 8.5,
+   "peak_dbfs_in_mix": -3.3
+  },
+  {
+   "frame": 8851,
+   "pause_s": 0.37,
+   "loudest_100ms_vs_voice_db": 8.0,
+   "peak_dbfs_in_mix": -2.8
+  },
+  {
+   "frame": 8917,
+   "pause_s": 0.41,
+   "loudest_100ms_vs_voice_db": 7.2,
+   "peak_dbfs_in_mix": -3.6
+  },
+  {
+   "frame": 11285,
+   "pause_s": 0.18,
+   "loudest_100ms_vs_voice_db": 3.2,
+   "peak_dbfs_in_mix": -1.7
+  },
+  {
+   "frame": 15850,
+   "pause_s": 0.39,
+   "loudest_100ms_vs_voice_db": 8.4,
+   "peak_dbfs_in_mix": -3.6
+  }
+ ],
+ "gates": {
+  "speech>=11": true,
+  "lufs": true,
+  "tp": true,
+  "len": true,
+  "clip": true,
+  "silence": true
+ }
+}

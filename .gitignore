@@ -27,6 +27,12 @@ studio/episodes/*/clips/
 studio/episodes/*/keyframes/
 studio/episodes/*/frames/
 studio/episodes/*/characters/
+studio/longform/*/out/
+studio/longform/*/frames/
+studio/longform/*/plates/
+studio/longform/*/audio/v1_backup/
+studio/longform/*/review/*
+!studio/longform/*/review/*.md
 studio/sets/*.blend
 studio/props/*.blend
 *.blend

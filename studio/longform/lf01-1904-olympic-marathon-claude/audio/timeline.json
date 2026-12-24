@@ -1,0 +1,11090 @@
+{
+ "title": "Why an Olympic Marathon Winner Was Fed Rat Poison",
+ "voice": "edge:en-US-BrianMultilingualNeural rate=+1%",
+ "sample_rate": 48000,
+ "duration_s": 642.798,
+ "total_frames_30fps": 19284,
+ "total_words": 1775,
+ "chapters": [
+  {
+   "id": 1,
+   "title": "The Winner Was Poisoned",
+   "timestamp": "0:00",
+   "start_s": 0.0,
+   "end_s": 60.149,
+   "words": 162
+  },
+  {
+   "id": 2,
+   "title": "One Well in Twenty-Five Miles",
+   "timestamp": "1:00",
+   "start_s": 60.149,
+   "end_s": 170.637,
+   "words": 317
+  },
+  {
+   "id": 3,
+   "title": "The Dust",
+   "timestamp": "2:50",
+   "start_s": 170.637,
+   "end_s": 223.95,
+   "words": 155
+  },
+  {
+   "id": 4,
+   "title": "The Mail Carrier in Long Trousers",
+   "timestamp": "3:43",
+   "start_s": 223.95,
+   "end_s": 329.072,
+   "words": 300
+  },
+  {
+   "id": 5,
+   "title": "A Mile Off Course",
+   "timestamp": "5:29",
+   "start_s": 329.072,
+   "end_s": 397.151,
+   "words": 197
+  },
+  {
+   "id": 6,
+   "title": "The Man Who Arrived by Car",
+   "timestamp": "6:37",
+   "start_s": 397.151,
+   "end_s": 470.361,
+   "words": 212
+  },
+  {
+   "id": 7,
+   "title": "Strychnine and Brandy",
+   "timestamp": "7:50",
+   "start_s": 470.361,
+   "end_s": 642.798,
+   "words": 432
+  }
+ ],
+ "items": [
+  {
+   "kind": "chapter_card",
+   "chapter_id": 2,
+   "title": "One Well in Twenty-Five Miles",
+   "start_s": 60.149,
+   "end_s": 61.099000000000004
+  },
+  {
+   "kind": "chapter_card",
+   "chapter_id": 3,
+   "title": "The Dust",
+   "start_s": 170.637,
+   "end_s": 171.587
+  },
+  {
+   "kind": "chapter_card",
+   "chapter_id": 4,
+   "title": "The Mail Carrier in Long Trousers",
+   "start_s": 223.95,
+   "end_s": 224.89999999999998
+  },
+  {
+   "kind": "chapter_card",
+   "chapter_id": 5,
+   "title": "A Mile Off Course",
+   "start_s": 329.072,
+   "end_s": 330.022
+  },
+  {
+   "kind": "chapter_card",
+   "chapter_id": 6,
+   "title": "The Man Who Arrived by Car",
+   "start_s": 397.151,
+   "end_s": 398.101
+  },
+  {
+   "kind": "chapter_card",
+   "chapter_id": 7,
+   "title": "Strychnine and Brandy",
+   "start_s": 470.361,
+   "end_s": 471.311
+  }
+ ],
+ "shots": [
+  {
+   "image": "s33",
+   "region": "trio",
+   "move": "in",
+   "text": "The man who won the 1904 Olympic marathon was given strychnine twice during the race, by his own handlers.",
+   "chapter": 1,
+   "para": 0,
+   "speech_s": 0.233,
+   "speech_e": 6.421,
+   "para_first": true,
+   "start_s": 0.0,
+   "end_s": 6.68
+  },
+  {
+   "image": "s31",
+   "region": "hicks_face",
+   "move": "in",
+   "callout": "STRYCHNINE",
+   "text": "Strychnine is rat poison.",
+   "chapter": 1,
+   "para": 0,
+   "speech_s": 6.78,
+   "speech_e": 8.451,
+   "para_first": false,
+   "start_s": 6.68,
+   "end_s": 8.734
+  },
+  {
+   "image": "s33",
+   "region": "finish_group",
+   "move": "out",
+   "text": "He reached the finish hallucinating, and barely able to stand.",
+   "chapter": 1,
+   "para": 0,
+   "speech_s": 8.834,
+   "speech_e": 12.572,
+   "para_first": false,
+   "start_s": 8.734,
+   "end_s": 12.831
+  },
+  {
+   "image": "s27",
+   "region": "lorz",
+   "move": "in",
+   "text": "And he was not the first runner across the line.",
+   "chapter": 1,
+   "para": 0,
+   "speech_s": 12.931,
+   "speech_e": 15.567,
+   "para_first": false,
+   "start_s": 12.831,
+   "end_s": 15.863
+  },
+  {
+   "image": "s29",
+   "region": "lorz_wave",
+   "move": "in",
+   "callout": "11 MILES BY CAR",
+   "text": "That man had covered eleven miles of the course in a car.",
+   "chapter": 1,
+   "para": 0,
+   "speech_s": 15.963,
+   "speech_e": 19.292,
+   "para_first": false,
+   "start_s": 15.863,
+   "end_s": 19.588
+  },
+  {
+   "image": "s01",
+   "region": "full",
+   "move": "in",
+   "text": "Thirty-two runners started that afternoon in St. Louis.",
+   "chapter": 1,
+   "para": 0,
+   "speech_s": 19.688,
+   "speech_e": 22.918,
+   "para_first": false,
+   "start_s": 19.588,
+   "end_s": 23.202
+  },
+  {
+   "image": "s04",
+   "region": "bench_runners",
+   "move": "in",
+   "callout": "32 STARTED · 14 FINISHED",
+   "text": "Fourteen finished.",
+   "chapter": 1,
+   "para": 0,
+   "speech_s": 23.302,
+   "speech_e": 24.329,
+   "para_first": false,
+   "start_s": 23.202,
+   "end_s": 24.622
+  },
+  {
+   "image": "s01",
+   "region": "domes_and_sun",
+   "move": "out",
+   "callout": "AUGUST 30, 1904 · ST. LOUIS",
+   "text": "It was the thirtieth of August, 1904.",
+   "chapter": 1,
+   "para": 1,
+   "speech_s": 24.722,
+   "speech_e": 27.568,
+   "para_first": true,
+   "start_s": 24.622,
+   "end_s": 27.839
+  },
+  {
+   "image": "s01",
+   "region": "runners_left_trio",
+   "move": "in",
+   "text": "Ninety degrees in the shade.",
+   "chapter": 1,
+   "para": 1,
+   "speech_s": 27.939,
+   "speech_e": 29.597,
+   "para_first": false,
+   "start_s": 27.839,
+   "end_s": 29.869
+  },
+  {
+   "image": "s02",
+   "region": "full",
+   "move": "right",
+   "text": "The course was forty kilometres of dirt road, just under twenty-five miles.",
+   "chapter": 1,
+   "para": 1,
+   "speech_s": 29.969,
+   "speech_e": 34.585,
+   "para_first": false,
+   "start_s": 29.869,
+   "end_s": 34.844
+  },
+  {
+   "image": "s02",
+   "region": "hills_fence",
+   "move": "left",
+   "text": "It climbed seven hills,",
+   "chapter": 1,
+   "para": 1,
+   "speech_s": 34.944,
+   "speech_e": 36.331,
+   "para_first": false,
+   "start_s": 34.844,
+   "end_s": 36.515
+  },
+  {
+   "image": "s02",
+   "region": "horse_carriages",
+   "move": "in",
+   "text": "on open roads shared with horses, carriages and early motorcars.",
+   "chapter": 1,
+   "para": 1,
+   "speech_s": 36.615,
+   "speech_e": 40.798,
+   "para_first": false,
+   "start_s": 36.515,
+   "end_s": 41.149
+  },
+  {
+   "image": "s14",
+   "region": "garcia_wide",
+   "move": "in",
+   "text": "Over the next three and a half hours, one runner would nearly bleed to death.",
+   "chapter": 1,
+   "para": 2,
+   "speech_s": 41.249,
+   "speech_e": 45.432,
+   "para_first": true,
+   "start_s": 41.149,
+   "end_s": 45.691
+  },
+  {
+   "image": "s03",
+   "region": "cougher_and_napper",
+   "move": "right",
+   "text": "Another would stop for fruit, fall asleep beside the road, and still finish fourth.",
+   "chapter": 1,
+   "para": 2,
+   "speech_s": 45.791,
+   "speech_e": 50.965,
+   "para_first": false,
+   "start_s": 45.691,
+   "end_s": 51.224
+  },
+  {
+   "image": "s25",
+   "region": "taunyane",
+   "move": "in",
+   "text": "A third would be chased a mile off the course.",
+   "chapter": 1,
+   "para": 2,
+   "speech_s": 51.324,
+   "speech_e": 53.737,
+   "para_first": false,
+   "start_s": 51.224,
+   "end_s": 54.081
+  },
+  {
+   "image": "s11",
+   "region": "well_bucket",
+   "move": "in",
+   "text": "Some of this was bad luck.",
+   "chapter": 1,
+   "para": 3,
+   "speech_s": 54.181,
+   "speech_e": 55.728,
+   "para_first": true,
+   "start_s": 54.081,
+   "end_s": 56.023
+  },
+  {
+   "image": "s09",
+   "region": "sullivan_face",
+   "move": "in",
+   "text": "Some of it, by one account, was the plan of the man in charge.",
+   "chapter": 1,
+   "para": 3,
+   "speech_s": 56.123,
+   "speech_e": 59.589,
+   "para_first": false,
+   "start_s": 56.023,
+   "end_s": 60.501
+  },
+  {
+   "image": "s09",
+   "region": "full",
+   "move": "in",
+   "callout": "JAMES E. SULLIVAN · CHIEF ORGANIZER",
+   "text": "His name was James Edward Sullivan, and he was the chief organizer of the 1904 Games.",
+   "chapter": 2,
+   "para": 0,
+   "speech_s": 60.601,
+   "speech_e": 66.232,
+   "para_first": true,
+   "start_s": 60.501,
+   "end_s": 66.491
+  },
+  {
+   "image": "s09",
+   "region": "stopwatch_clipboard",
+   "move": "in",
+   "text": "In 1904, sports medicine was mostly guesswork.",
+   "chapter": 2,
+   "para": 0,
+   "speech_s": 66.591,
+   "speech_e": 70.254,
+   "para_first": false,
+   "start_s": 66.491,
+   "end_s": 70.55
+  },
+  {
+   "image": "s10",
+   "region": "sullivan_and_board",
+   "move": "in",
+   "text": "According to Smithsonian Magazine, Sullivan wanted to keep the runners' drinking to a minimum.",
+   "chapter": 2,
+   "para": 0,
+   "speech_s": 70.65,
+   "speech_e": 75.749,
+   "para_first": false,
+   "start_s": 70.55,
+   "end_s": 76.045
+  },
+  {
+   "image": "s10",
+   "region": "chalk_drawing",
+   "move": "in",
+   "text": "The aim was to test what dehydration does to an athlete.",
+   "chapter": 2,
+   "para": 0,
+   "speech_s": 76.145,
+   "speech_e": 79.437,
+   "para_first": false,
+   "start_s": 76.045,
+   "end_s": 79.697
+  },
+  {
+   "image": "s10",
+   "region": "water_into_plant",
+   "move": "in",
+   "text": "It was a fashionable research question at the time.",
+   "chapter": 2,
+   "para": 0,
+   "speech_s": 79.797,
+   "speech_e": 82.544,
+   "para_first": false,
+   "start_s": 79.697,
+   "end_s": 82.91
+  },
+  {
+   "image": "s11",
+   "region": "sun_heat",
+   "move": "out",
+   "callout": "START · 3:03 PM",
+   "text": "The race started at three in the afternoon, in the worst heat of a Missouri summer day.",
+   "chapter": 2,
+   "para": 1,
+   "speech_s": 83.01,
+   "speech_e": 87.911,
+   "para_first": true,
+   "start_s": 82.91,
+   "end_s": 88.182
+  },
+  {
+   "image": "s11",
+   "region": "well_and_first_runner",
+   "move": "in",
+   "text": "And along the whole course, the official account lists one place to get fresh water.",
+   "chapter": 2,
+   "para": 1,
+   "speech_s": 88.282,
+   "speech_e": 92.812,
+   "para_first": false,
+   "start_s": 88.182,
+   "end_s": 93.07
+  },
+  {
+   "image": "s11",
+   "region": "well_bucket",
+   "move": "in",
+   "callout": "ONE WELL · MILE 12",
+   "text": "A roadside well, twelve miles in.",
+   "chapter": 2,
+   "para": 1,
+   "speech_s": 93.17,
+   "speech_e": 95.163,
+   "para_first": false,
+   "start_s": 93.07,
+   "end_s": 95.523
+  },
+  {
+   "image": "s12",
+   "region": "lead_car",
+   "move": "right",
+   "text": "The judges, the doctors and the journalists followed the runners in motorcars.",
+   "chapter": 2,
+   "para": 2,
+   "speech_s": 95.623,
+   "speech_e": 99.769,
+   "para_first": true,
+   "start_s": 95.523,
+   "end_s": 100.052
+  },
+  {
+   "image": "s12",
+   "region": "second_car_dust",
+   "move": "in",
+   "text": "The roads were unpaved. The wheels threw up clouds of dust,",
+   "chapter": 2,
+   "para": 2,
+   "speech_s": 100.152,
+   "speech_e": 103.989,
+   "para_first": false,
+   "start_s": 100.052,
+   "end_s": 104.322
+  },
+  {
+   "image": "s12",
+   "region": "coughing_runners",
+   "move": "in",
+   "text": "and the runners behind had to breathe it.",
+   "chapter": 2,
+   "para": 2,
+   "speech_s": 104.422,
+   "speech_e": 106.415,
+   "para_first": false,
+   "start_s": 104.322,
+   "end_s": 106.77
+  },
+  {
+   "image": "s06",
+   "region": "full",
+   "move": "out",
+   "text": "The field was strange too, and that was the city's doing.",
+   "chapter": 2,
+   "para": 3,
+   "speech_s": 106.87,
+   "speech_e": 110.187,
+   "para_first": true,
+   "start_s": 106.77,
+   "end_s": 110.47
+  },
+  {
+   "image": "s05",
+   "region": "two_officials",
+   "move": "in",
+   "text": "The 1904 Games had first been awarded to Chicago.",
+   "chapter": 2,
+   "para": 3,
+   "speech_s": 110.57,
+   "speech_e": 113.937,
+   "para_first": false,
+   "start_s": 110.47,
+   "end_s": 114.233
+  },
+  {
+   "image": "s06",
+   "region": "grand_palace",
+   "move": "right",
+   "callout": "THE 1904 WORLD'S FAIR",
+   "text": "But St. Louis was hosting a World's Fair that summer.",
+   "chapter": 2,
+   "para": 3,
+   "speech_s": 114.333,
+   "speech_e": 117.328,
+   "para_first": false,
+   "start_s": 114.233,
+   "end_s": 117.624
+  },
+  {
+   "image": "s05",
+   "region": "businessman",
+   "move": "in",
+   "text": "It threatened to stage rival athletics championships of its own, unless the Olympics came to St. Louis.",
+   "chapter": 2,
+   "para": 3,
+   "speech_s": 117.724,
+   "speech_e": 123.59,
+   "para_first": false,
+   "start_s": 117.624,
+   "end_s": 123.862
+  },
+  {
+   "image": "s05",
+   "region": "monocle_official",
+   "move": "in",
+   "text": "The Olympic committee gave in.",
+   "chapter": 2,
+   "para": 3,
+   "speech_s": 123.962,
+   "speech_e": 125.509,
+   "para_first": false,
+   "start_s": 123.862,
+   "end_s": 125.862
+  },
+  {
+   "image": "s06",
+   "region": "stadium_corner",
+   "move": "in",
+   "text": "So the Olympics were bolted onto the side of the fair, and they dragged on for nearly five months.",
+   "chapter": 2,
+   "para": 4,
+   "speech_s": 125.962,
+   "speech_e": 131.247,
+   "para_first": true,
+   "start_s": 125.862,
+   "end_s": 131.543
+  },
+  {
+   "image": "s07",
+   "region": "full",
+   "move": "in",
+   "text": "For a European athlete, getting to Missouri meant a steamship, and then a long train ride.",
+   "chapter": 2,
+   "para": 4,
+   "speech_s": 131.643,
+   "speech_e": 136.284,
+   "para_first": false,
+   "start_s": 131.543,
+   "end_s": 136.543
+  },
+  {
+   "image": "s07",
+   "region": "man_gold_bag",
+   "move": "in",
+   "text": "Most could not afford it.",
+   "chapter": 2,
+   "para": 4,
+   "speech_s": 136.643,
+   "speech_e": 138.128,
+   "para_first": false,
+   "start_s": 136.543,
+   "end_s": 138.424
+  },
+  {
+   "image": "s07",
+   "region": "athletes",
+   "move": "left",
+   "callout": "650 ATHLETES · OVER 500 AMERICAN",
+   "text": "Of roughly six hundred and fifty athletes at the Games, more than five hundred were American.",
+   "chapter": 2,
+   "para": 4,
+   "speech_s": 138.524,
+   "speech_e": 143.623,
+   "para_first": false,
+   "start_s": 138.424,
+   "end_s": 143.982
+  },
+  {
+   "image": "s08",
+   "region": "full",
+   "move": "right",
+   "text": "The marathon field was whoever turned up.",
+   "chapter": 2,
+   "para": 5,
+   "speech_s": 144.082,
+   "speech_e": 146.495,
+   "para_first": true,
+   "start_s": 143.982,
+   "end_s": 146.779
+  },
+  {
+   "image": "s08",
+   "region": "veteran_and_greek",
+   "move": "in",
+   "text": "There were three winners of the Boston Marathon.",
+   "chapter": 2,
+   "para": 5,
+   "speech_s": 146.879,
+   "speech_e": 149.329,
+   "para_first": false,
+   "start_s": 146.779,
+   "end_s": 149.625
+  },
+  {
+   "image": "s08",
+   "region": "greek_and_bricklayer",
+   "move": "right",
+   "text": "There were ten Greeks, already living in America. Not one of them had trained for the race.",
+   "chapter": 2,
+   "para": 5,
+   "speech_s": 149.725,
+   "speech_e": 154.874,
+   "para_first": false,
+   "start_s": 149.625,
+   "end_s": 155.17
+  },
+  {
+   "image": "s08",
+   "region": "bricklayer_carvajal",
+   "move": "right",
+   "text": "There was a bricklayer from New York, and a mail carrier from Cuba.",
+   "chapter": 2,
+   "para": 5,
+   "speech_s": 155.27,
+   "speech_e": 158.958,
+   "para_first": false,
+   "start_s": 155.17,
+   "end_s": 159.266
+  },
+  {
+   "image": "s08",
+   "region": "carvajal_and_africans",
+   "move": "in",
+   "text": "And there were two men from South Africa, who had come to St. Louis to work at the fair.",
+   "chapter": 2,
+   "para": 5,
+   "speech_s": 159.366,
+   "speech_e": 164.082,
+   "para_first": false,
+   "start_s": 159.266,
+   "end_s": 164.394
+  },
+  {
+   "image": "s01",
+   "region": "runners_right_group",
+   "move": "left",
+   "text": "At three minutes past three, they set off.",
+   "chapter": 2,
+   "para": 6,
+   "speech_s": 164.494,
+   "speech_e": 166.982,
+   "para_first": true,
+   "start_s": 164.394,
+   "end_s": 167.265
+  },
+  {
+   "image": "s13",
+   "region": "lordon_stadium_fence",
+   "move": "in",
+   "text": "The first man was out of the race within a mile.",
+   "chapter": 2,
+   "para": 6,
+   "speech_s": 167.365,
+   "speech_e": 170.075,
+   "para_first": false,
+   "start_s": 167.265,
+   "end_s": 171.0
+  },
+  {
+   "image": "s13",
+   "region": "lordon_face",
+   "move": "in",
+   "callout": "JOHN LORDON · BOSTON WINNER, 1903",
+   "text": "His name was John Lordon. He had won the Boston Marathon the year before.",
+   "chapter": 3,
+   "para": 0,
+   "speech_s": 171.1,
+   "speech_e": 175.642,
+   "para_first": true,
+   "start_s": 171.0,
+   "end_s": 175.938
+  },
+  {
+   "image": "s13",
+   "region": "lordon_and_pack",
+   "move": "right",
+   "text": "Barely out of the stadium, he started vomiting, and gave up.",
+   "chapter": 3,
+   "para": 0,
+   "speech_s": 176.038,
+   "speech_e": 179.454,
+   "para_first": false,
+   "start_s": 175.938,
+   "end_s": 179.823
+  },
+  {
+   "image": "s14",
+   "region": "full",
+   "move": "in",
+   "callout": "WILLIAM GARCIA · SAN FRANCISCO",
+   "text": "The dust did worse to William Garcia, of San Francisco.",
+   "chapter": 3,
+   "para": 1,
+   "speech_s": 179.923,
+   "speech_e": 183.327,
+   "para_first": true,
+   "start_s": 179.823,
+   "end_s": 183.623
+  },
+  {
+   "image": "s14",
+   "region": "garcia_face",
+   "move": "in",
+   "text": "Past the halfway mark, he was found lying by the roadside, bleeding from the stomach.",
+   "chapter": 3,
+   "para": 1,
+   "speech_s": 183.723,
+   "speech_e": 188.946,
+   "para_first": false,
+   "start_s": 183.623,
+   "end_s": 189.217
+  },
+  {
+   "image": "s02",
+   "region": "motorcar_dust",
+   "move": "right",
+   "text": "The explanation given at the time was dust. He had swallowed so much that it wore through his stomach lining.",
+   "chapter": 3,
+   "para": 1,
+   "speech_s": 189.317,
+   "speech_e": 195.604,
+   "para_first": false,
+   "start_s": 189.217,
+   "end_s": 195.912
+  },
+  {
+   "image": "s14",
+   "region": "doctors",
+   "move": "in",
+   "text": "One of the men following the race wrote that with another hour unaided, Garcia would have bled to death.",
+   "chapter": 3,
+   "para": 1,
+   "speech_s": 196.012,
+   "speech_e": 201.879,
+   "para_first": false,
+   "start_s": 195.912,
+   "end_s": 202.212
+  },
+  {
+   "image": "s15",
+   "region": "mellor_and_runner",
+   "move": "in",
+   "callout": "SAM MELLOR · LED AT HALFWAY",
+   "text": "Sam Mellor was a former Boston champion too, and at halfway he was leading.",
+   "chapter": 3,
+   "para": 2,
+   "speech_s": 202.312,
+   "speech_e": 206.768,
+   "para_first": true,
+   "start_s": 202.212,
+   "end_s": 207.052
+  },
+  {
+   "image": "s15",
+   "region": "trio",
+   "move": "out",
+   "text": "Then the cramps took him. He slowed to a walk, and quit.",
+   "chapter": 3,
+   "para": 2,
+   "speech_s": 207.152,
+   "speech_e": 210.654,
+   "para_first": false,
+   "start_s": 207.052,
+   "end_s": 210.962
+  },
+  {
+   "image": "s15",
+   "region": "ambulance_wagon",
+   "move": "in",
+   "text": "More than half the field would never reach the stadium.",
+   "chapter": 3,
+   "para": 2,
+   "speech_s": 211.062,
+   "speech_e": 214.008,
+   "para_first": false,
+   "start_s": 210.962,
+   "end_s": 214.355
+  },
+  {
+   "image": "s20",
+   "region": "carvajal",
+   "move": "in",
+   "text": "One man on that road was not suffering at all.",
+   "chapter": 3,
+   "para": 3,
+   "speech_s": 214.455,
+   "speech_e": 217.115,
+   "para_first": true,
+   "start_s": 214.355,
+   "end_s": 217.399
+  },
+  {
+   "image": "s18",
+   "region": "legs_shoes",
+   "move": "right",
+   "text": "He was about five feet tall. He was wearing street shoes.",
+   "chapter": 3,
+   "para": 3,
+   "speech_s": 217.499,
+   "speech_e": 220.915,
+   "para_first": false,
+   "start_s": 217.399,
+   "end_s": 221.174
+  },
+  {
+   "image": "s18",
+   "region": "carvajal_thumb",
+   "move": "in",
+   "text": "And he kept stopping to talk to the crowd.",
+   "chapter": 3,
+   "para": 3,
+   "speech_s": 221.274,
+   "speech_e": 223.403,
+   "para_first": false,
+   "start_s": 221.174,
+   "end_s": 224.311
+  },
+  {
+   "image": "s16",
+   "region": "carvajal",
+   "move": "in",
+   "callout": "FÉLIX CARVAJAL · HAVANA",
+   "text": "He was Félix Carvajal, a former mail carrier from Cuba.",
+   "chapter": 4,
+   "para": 0,
+   "speech_s": 224.411,
+   "speech_e": 227.975,
+   "para_first": true,
+   "start_s": 224.311,
+   "end_s": 228.271
+  },
+  {
+   "image": "s16",
+   "region": "plaza_top",
+   "move": "down",
+   "text": "He wanted to run at the Olympics, and he had no money to get there.",
+   "chapter": 4,
+   "para": 0,
+   "speech_s": 228.371,
+   "speech_e": 231.725,
+   "para_first": false,
+   "start_s": 228.271,
+   "end_s": 231.984
+  },
+  {
+   "image": "s16",
+   "region": "carvajal_and_crowd",
+   "move": "in",
+   "text": "So he raised the fare by staging running exhibitions across Cuba.",
+   "chapter": 4,
+   "para": 0,
+   "speech_s": 232.084,
+   "speech_e": 235.921,
+   "para_first": false,
+   "start_s": 231.984,
+   "end_s": 236.217
+  },
+  {
+   "image": "s16",
+   "region": "left_crowd",
+   "move": "right",
+   "text": "Once, it is said, he ran the entire length of the island.",
+   "chapter": 4,
+   "para": 0,
+   "speech_s": 236.317,
+   "speech_e": 239.497,
+   "para_first": false,
+   "start_s": 236.217,
+   "end_s": 239.869
+  },
+  {
+   "image": "s17",
+   "region": "full",
+   "move": "in",
+   "callout": "NEW ORLEANS",
+   "text": "The money got him as far as New Orleans.",
+   "chapter": 4,
+   "para": 1,
+   "speech_s": 239.969,
+   "speech_e": 242.296,
+   "para_first": true,
+   "start_s": 239.869,
+   "end_s": 242.58
+  },
+  {
+   "image": "s17",
+   "region": "dice_and_coins",
+   "move": "in",
+   "text": "There, reportedly, he found a dice game.",
+   "chapter": 4,
+   "para": 1,
+   "speech_s": 242.68,
+   "speech_e": 244.994,
+   "para_first": false,
+   "start_s": 242.58,
+   "end_s": 245.253
+  },
+  {
+   "image": "s17",
+   "region": "carvajal_face",
+   "move": "in",
+   "text": "He lost every penny.",
+   "chapter": 4,
+   "para": 1,
+   "speech_s": 245.353,
+   "speech_e": 246.615,
+   "para_first": false,
+   "start_s": 245.253,
+   "end_s": 246.972
+  },
+  {
+   "image": "s18",
+   "region": "full",
+   "move": "right",
+   "callout": "600 MILES TO ST. LOUIS",
+   "text": "St. Louis was six hundred miles to the north.",
+   "chapter": 4,
+   "para": 2,
+   "speech_s": 247.072,
+   "speech_e": 249.733,
+   "para_first": true,
+   "start_s": 246.972,
+   "end_s": 250.017
+  },
+  {
+   "image": "s18",
+   "region": "carvajal_walk",
+   "move": "left",
+   "text": "He walked. And where he could,",
+   "chapter": 4,
+   "para": 2,
+   "speech_s": 250.117,
+   "speech_e": 251.874,
+   "para_first": false,
+   "start_s": 250.017,
+   "end_s": 251.799
+  },
+  {
+   "image": "s18",
+   "region": "wagon",
+   "move": "in",
+   "text": "he hitched a ride.",
+   "chapter": 4,
+   "para": 2,
+   "speech_s": 251.899,
+   "speech_e": 252.976,
+   "para_first": false,
+   "start_s": 251.799,
+   "end_s": 253.334
+  },
+  {
+   "image": "s19",
+   "region": "carvajal_and_runners",
+   "move": "in",
+   "text": "He turned up on race day wearing everything he had.",
+   "chapter": 4,
+   "para": 3,
+   "speech_s": 253.434,
+   "speech_e": 256.206,
+   "para_first": true,
+   "start_s": 253.334,
+   "end_s": 256.502
+  },
+  {
+   "image": "s08",
+   "region": "shoes_vs_barefoot",
+   "move": "in",
+   "text": "Heavy street shoes. Full-length trousers.",
+   "chapter": 4,
+   "para": 3,
+   "speech_s": 256.602,
+   "speech_e": 259.35,
+   "para_first": false,
+   "start_s": 256.502,
+   "end_s": 259.634
+  },
+  {
+   "image": "s19",
+   "region": "two_shot",
+   "move": "out",
+   "text": "A long-sleeved shirt, and a beret.",
+   "chapter": 4,
+   "para": 3,
+   "speech_s": 259.734,
+   "speech_e": 262.122,
+   "para_first": false,
+   "start_s": 259.634,
+   "end_s": 262.508
+  },
+  {
+   "image": "s19",
+   "region": "sheridan",
+   "move": "in",
+   "callout": "MARTIN SHERIDAN · DISCUS CHAMPION",
+   "text": "The story goes that the American discus champion, Martin Sheridan, took pity on him,",
+   "chapter": 4,
+   "para": 4,
+   "speech_s": 262.608,
+   "speech_e": 267.757,
+   "para_first": true,
+   "start_s": 262.508,
+   "end_s": 267.88
+  },
+  {
+   "image": "s19",
+   "region": "knife_cut",
+   "move": "in",
+   "text": "and cut the trousers off at the knee.",
+   "chapter": 4,
+   "para": 4,
+   "speech_s": 267.98,
+   "speech_e": 269.799,
+   "para_first": false,
+   "start_s": 267.88,
+   "end_s": 270.083
+  },
+  {
+   "image": "s19",
+   "region": "two_shot",
+   "move": "in",
+   "text": "The one eyewitness account says Carvajal cut them himself.",
+   "chapter": 4,
+   "para": 4,
+   "speech_s": 270.183,
+   "speech_e": 273.462,
+   "para_first": false,
+   "start_s": 270.083,
+   "end_s": 273.756
+  },
+  {
+   "image": "s20",
+   "region": "legs_dust",
+   "move": "right",
+   "text": "Either way, he ran in them. His pace was slow. One witness called it less than a dog-trot.",
+   "chapter": 4,
+   "para": 5,
+   "speech_s": 273.856,
+   "speech_e": 279.735,
+   "para_first": true,
+   "start_s": 273.756,
+   "end_s": 280.018
+  },
+  {
+   "image": "s20",
+   "region": "carvajal",
+   "move": "in",
+   "text": "But he did not tire. He chatted to the spectators in broken English as he went.",
+   "chapter": 4,
+   "para": 5,
+   "speech_s": 280.118,
+   "speech_e": 285.081,
+   "para_first": false,
+   "start_s": 280.018,
+   "end_s": 285.34
+  },
+  {
+   "image": "s20",
+   "region": "full",
+   "move": "in",
+   "text": "At one point he came alongside a car, and saw the men inside eating peaches. He asked for one.",
+   "chapter": 4,
+   "para": 5,
+   "speech_s": 285.44,
+   "speech_e": 291.467,
+   "para_first": false,
+   "start_s": 285.34,
+   "end_s": 291.738
+  },
+  {
+   "image": "s20",
+   "region": "gent_and_driver",
+   "move": "in",
+   "text": "They said no.",
+   "chapter": 4,
+   "para": 5,
+   "speech_s": 291.838,
+   "speech_e": 292.569,
+   "para_first": false,
+   "start_s": 291.738,
+   "end_s": 292.84
+  },
+  {
+   "image": "s20",
+   "region": "peach_grab",
+   "move": "in",
+   "callout": "TOOK TWO",
+   "text": "Carvajal took two, and trotted off.",
+   "chapter": 4,
+   "para": 5,
+   "speech_s": 292.94,
+   "speech_e": 295.341,
+   "para_first": false,
+   "start_s": 292.84,
+   "end_s": 295.682
+  },
+  {
+   "image": "s21",
+   "region": "apple_tree",
+   "move": "down",
+   "text": "Then, the story goes, he stopped at an orchard, and filled up on apples.",
+   "chapter": 4,
+   "para": 6,
+   "speech_s": 295.782,
+   "speech_e": 300.027,
+   "para_first": true,
+   "start_s": 295.682,
+   "end_s": 300.323
+  },
+  {
+   "image": "s21",
+   "region": "full",
+   "move": "in",
+   "text": "Green apples in one telling. Rotten in another.",
+   "chapter": 4,
+   "para": 6,
+   "speech_s": 300.423,
+   "speech_e": 303.728,
+   "para_first": false,
+   "start_s": 300.323,
+   "end_s": 303.987
+  },
+  {
+   "image": "s03",
+   "region": "cougher_and_napper",
+   "move": "in",
+   "text": "Either way, cramps doubled him over.",
+   "chapter": 4,
+   "para": 6,
+   "speech_s": 304.087,
+   "speech_e": 306.141,
+   "para_first": false,
+   "start_s": 303.987,
+   "end_s": 306.4
+  },
+  {
+   "image": "s21",
+   "region": "sleeping",
+   "move": "in",
+   "callout": "A NAP. MID-RACE.",
+   "text": "So he lay down beside the road, and went to sleep.",
+   "chapter": 4,
+   "para": 6,
+   "speech_s": 306.5,
+   "speech_e": 309.285,
+   "para_first": false,
+   "start_s": 306.4,
+   "end_s": 309.596
+  },
+  {
+   "image": "s21",
+   "region": "runners",
+   "move": "left",
+   "text": "When he woke up, he got back on the course.",
+   "chapter": 4,
+   "para": 7,
+   "speech_s": 309.696,
+   "speech_e": 311.825,
+   "para_first": true,
+   "start_s": 309.596,
+   "end_s": 312.084
+  },
+  {
+   "image": "s22",
+   "region": "full",
+   "move": "in",
+   "text": "And he ran to the finish.",
+   "chapter": 4,
+   "para": 7,
+   "speech_s": 312.184,
+   "speech_e": 313.681,
+   "para_first": false,
+   "start_s": 312.084,
+   "end_s": 313.965
+  },
+  {
+   "image": "s22",
+   "region": "carvajal",
+   "move": "in",
+   "callout": "FÉLIX CARVAJAL · 4TH PLACE",
+   "text": "He came fourth.",
+   "chapter": 4,
+   "para": 7,
+   "speech_s": 314.065,
+   "speech_e": 314.907,
+   "para_first": false,
+   "start_s": 313.965,
+   "end_s": 315.215
+  },
+  {
+   "image": "s22",
+   "region": "cutoff_legs",
+   "move": "right",
+   "text": "One of the winner's own handlers wrote that if Carvajal had had anyone looking after him, he would have won the race.",
+   "chapter": 4,
+   "para": 7,
+   "speech_s": 315.315,
+   "speech_e": 321.528,
+   "para_first": false,
+   "start_s": 315.215,
+   "end_s": 321.888
+  },
+  {
+   "image": "s24",
+   "region": "boots",
+   "move": "in",
+   "text": "Carvajal lost his time to an orchard.",
+   "chapter": 4,
+   "para": 8,
+   "speech_s": 321.988,
+   "speech_e": 324.365,
+   "para_first": true,
+   "start_s": 321.888,
+   "end_s": 324.661
+  },
+  {
+   "image": "s24",
+   "region": "taunyane",
+   "move": "in",
+   "text": "Further back, another runner was about to lose his to a dog.",
+   "chapter": 4,
+   "para": 8,
+   "speech_s": 324.761,
+   "speech_e": 328.474,
+   "para_first": false,
+   "start_s": 324.661,
+   "end_s": 329.429
+  },
+  {
+   "image": "s23",
+   "region": "pair_medium",
+   "move": "in",
+   "callout": "LEN TAUNYANE · JAN MASHIANI",
+   "text": "Len Taunyane and Jan Mashiani were Tswana men from South Africa.",
+   "chapter": 5,
+   "para": 0,
+   "speech_s": 329.529,
+   "speech_e": 333.576,
+   "para_first": true,
+   "start_s": 329.429,
+   "end_s": 333.86
+  },
+  {
+   "image": "s23",
+   "region": "faces",
+   "move": "in",
+   "text": "They were said to have carried dispatches on foot in the Boer War.",
+   "chapter": 5,
+   "para": 0,
+   "speech_s": 333.96,
+   "speech_e": 337.289,
+   "para_first": false,
+   "start_s": 333.86,
+   "end_s": 337.573
+  },
+  {
+   "image": "s06",
+   "region": "lagoon_fountains",
+   "move": "right",
+   "text": "They had not come to America for the Olympics. They were working at the fair, in its Boer War show.",
+   "chapter": 5,
+   "para": 0,
+   "speech_s": 337.673,
+   "speech_e": 343.267,
+   "para_first": false,
+   "start_s": 337.573,
+   "end_s": 343.55
+  },
+  {
+   "image": "s23",
+   "region": "crowd",
+   "move": "right",
+   "text": "Then they entered the marathon.",
+   "chapter": 5,
+   "para": 0,
+   "speech_s": 343.65,
+   "speech_e": 345.321,
+   "para_first": false,
+   "start_s": 343.55,
+   "end_s": 345.605
+  },
+  {
+   "image": "s23",
+   "region": "full",
+   "move": "in",
+   "callout": "THE FIRST BLACK AFRICAN OLYMPIANS",
+   "text": "When they stepped onto the track, they became the first Black Africans to compete in the Olympic Games.",
+   "chapter": 5,
+   "para": 0,
+   "speech_s": 345.705,
+   "speech_e": 351.249,
+   "para_first": false,
+   "start_s": 345.605,
+   "end_s": 351.632
+  },
+  {
+   "image": "s23",
+   "region": "bare_feet",
+   "move": "in",
+   "text": "Taunyane ran the course barefoot.",
+   "chapter": 5,
+   "para": 1,
+   "speech_s": 351.732,
+   "speech_e": 353.65,
+   "para_first": true,
+   "start_s": 351.632,
+   "end_s": 353.946
+  },
+  {
+   "image": "s24",
+   "region": "gasping_runners",
+   "move": "in",
+   "text": "Men with years of racing behind them were dropping out around him.",
+   "chapter": 5,
+   "para": 1,
+   "speech_s": 354.046,
+   "speech_e": 357.672,
+   "para_first": false,
+   "start_s": 353.946,
+   "end_s": 357.956
+  },
+  {
+   "image": "s24",
+   "region": "bare_feet",
+   "move": "right",
+   "text": "He kept a steady pace through the dust.",
+   "chapter": 5,
+   "para": 1,
+   "speech_s": 358.056,
+   "speech_e": 360.098,
+   "para_first": false,
+   "start_s": 357.956,
+   "end_s": 360.432
+  },
+  {
+   "image": "s25",
+   "region": "taunyane",
+   "move": "in",
+   "text": "Then a dog came after him.",
+   "chapter": 5,
+   "para": 2,
+   "speech_s": 360.532,
+   "speech_e": 362.166,
+   "para_first": true,
+   "start_s": 360.432,
+   "end_s": 362.462
+  },
+  {
+   "image": "s25",
+   "region": "bare_feet",
+   "move": "right",
+   "text": "It chased him off the road and across a stubble field, for almost a mile.",
+   "chapter": 5,
+   "para": 2,
+   "speech_s": 362.562,
+   "speech_e": 366.931,
+   "para_first": false,
+   "start_s": 362.462,
+   "end_s": 367.227
+  },
+  {
+   "image": "s25",
+   "region": "dogs",
+   "move": "in",
+   "text": "Later tellings turned it into a pack of wild dogs.",
+   "chapter": 5,
+   "para": 2,
+   "speech_s": 367.327,
+   "speech_e": 370.285,
+   "para_first": false,
+   "start_s": 367.227,
+   "end_s": 370.556
+  },
+  {
+   "image": "s25",
+   "region": "full",
+   "move": "in",
+   "callout": "THE OFFICIAL ACCOUNT: ONE DOG",
+   "text": "The official account says a dog. A St. Louis newspaper called it a plain yellow cur.",
+   "chapter": 5,
+   "para": 2,
+   "speech_s": 370.656,
+   "speech_e": 375.928,
+   "para_first": false,
+   "start_s": 370.556,
+   "end_s": 376.2
+  },
+  {
+   "image": "s25",
+   "region": "taunyane",
+   "move": "out",
+   "text": "It cost him six or seven minutes.",
+   "chapter": 5,
+   "para": 2,
+   "speech_s": 376.3,
+   "speech_e": 378.181,
+   "para_first": false,
+   "start_s": 376.2,
+   "end_s": 378.522
+  },
+  {
+   "image": "s26",
+   "region": "pair_medium",
+   "move": "in",
+   "text": "He found his way back to the course, and kept going.",
+   "chapter": 5,
+   "para": 3,
+   "speech_s": 378.622,
+   "speech_e": 381.172,
+   "para_first": true,
+   "start_s": 378.522,
+   "end_s": 381.456
+  },
+  {
+   "image": "s26",
+   "region": "finish_feet",
+   "move": "in",
+   "callout": "TAUNYANE 9TH · MASHIANI 12TH",
+   "text": "He finished ninth. Mashiani finished twelfth.",
+   "chapter": 5,
+   "para": 3,
+   "speech_s": 381.556,
+   "speech_e": 384.526,
+   "para_first": false,
+   "start_s": 381.456,
+   "end_s": 384.81
+  },
+  {
+   "image": "s26",
+   "region": "faces",
+   "move": "in",
+   "text": "The official account says Taunyane ran very well.",
+   "chapter": 5,
+   "para": 3,
+   "speech_s": 384.91,
+   "speech_e": 387.645,
+   "para_first": false,
+   "start_s": 384.81,
+   "end_s": 387.995
+  },
+  {
+   "image": "s27",
+   "region": "crowd",
+   "move": "right",
+   "text": "Back at the stadium, the crowd was already on its feet.",
+   "chapter": 5,
+   "para": 4,
+   "speech_s": 388.095,
+   "speech_e": 391.264,
+   "para_first": true,
+   "start_s": 387.995,
+   "end_s": 391.535
+  },
+  {
+   "image": "s27",
+   "region": "full",
+   "move": "in",
+   "text": "A runner had just come through the gates in first place.",
+   "chapter": 5,
+   "para": 4,
+   "speech_s": 391.635,
+   "speech_e": 394.568,
+   "para_first": false,
+   "start_s": 391.535,
+   "end_s": 394.852
+  },
+  {
+   "image": "s27",
+   "region": "band",
+   "move": "in",
+   "text": "He looked remarkably fresh.",
+   "chapter": 5,
+   "para": 4,
+   "speech_s": 394.952,
+   "speech_e": 396.561,
+   "para_first": false,
+   "start_s": 394.852,
+   "end_s": 397.513
+  },
+  {
+   "image": "s27",
+   "region": "lorz",
+   "move": "in",
+   "callout": "FRED LORZ · AGE 20",
+   "text": "The runner was Fred Lorz, twenty years old, a bricklayer from New York.",
+   "chapter": 6,
+   "para": 0,
+   "speech_s": 397.613,
+   "speech_e": 402.217,
+   "para_first": true,
+   "start_s": 397.513,
+   "end_s": 402.488
+  },
+  {
+   "image": "s08",
+   "region": "greek_and_bricklayer",
+   "move": "right",
+   "text": "He trained at night, after a day's work.",
+   "chapter": 6,
+   "para": 0,
+   "speech_s": 402.588,
+   "speech_e": 404.828,
+   "para_first": false,
+   "start_s": 402.488,
+   "end_s": 405.099
+  },
+  {
+   "image": "s22",
+   "region": "crowd",
+   "move": "in",
+   "text": "He had been out for a little over three hours, and the crowd roared.",
+   "chapter": 6,
+   "para": 0,
+   "speech_s": 405.199,
+   "speech_e": 408.429,
+   "para_first": false,
+   "start_s": 405.099,
+   "end_s": 408.726
+  },
+  {
+   "image": "s28",
+   "region": "alice_photographer",
+   "move": "in",
+   "text": "In the version told ever since, Alice Roosevelt, the President's daughter,",
+   "chapter": 6,
+   "para": 0,
+   "speech_s": 408.826,
+   "speech_e": 413.491,
+   "para_first": false,
+   "start_s": 408.726,
+   "end_s": 413.75
+  },
+  {
+   "image": "s28",
+   "region": "lorz_alice",
+   "move": "in",
+   "text": "was about to crown him with the winner's wreath.",
+   "chapter": 6,
+   "para": 0,
+   "speech_s": 413.85,
+   "speech_e": 416.115,
+   "para_first": false,
+   "start_s": 413.75,
+   "end_s": 416.411
+  },
+  {
+   "image": "s28",
+   "region": "accusation",
+   "move": "in",
+   "text": "Then someone called a halt.",
+   "chapter": 6,
+   "para": 0,
+   "speech_s": 416.511,
+   "speech_e": 417.947,
+   "para_first": false,
+   "start_s": 416.411,
+   "end_s": 418.206
+  },
+  {
+   "image": "s28",
+   "region": "full",
+   "move": "out",
+   "text": "Officials following the race had seen Lorz out on the road. He had not been running.",
+   "chapter": 6,
+   "para": 0,
+   "speech_s": 418.306,
+   "speech_e": 423.17,
+   "para_first": false,
+   "start_s": 418.206,
+   "end_s": 423.509
+  },
+  {
+   "image": "s02",
+   "region": "runners_front",
+   "move": "left",
+   "text": "Around mile nine, Lorz had gone down with cramps, and dropped out.",
+   "chapter": 6,
+   "para": 1,
+   "speech_s": 423.609,
+   "speech_e": 427.544,
+   "para_first": true,
+   "start_s": 423.509,
+   "end_s": 427.816
+  },
+  {
+   "image": "s29",
+   "region": "full",
+   "move": "in",
+   "text": "Then he got into a car.",
+   "chapter": 6,
+   "para": 1,
+   "speech_s": 427.916,
+   "speech_e": 429.376,
+   "para_first": false,
+   "start_s": 427.816,
+   "end_s": 429.647
+  },
+  {
+   "image": "s29",
+   "region": "lorz_wave",
+   "move": "in",
+   "callout": "ELEVEN MILES",
+   "text": "He rode for eleven miles.",
+   "chapter": 6,
+   "para": 1,
+   "speech_s": 429.747,
+   "speech_e": 431.369,
+   "para_first": false,
+   "start_s": 429.647,
+   "end_s": 431.652
+  },
+  {
+   "image": "s29",
+   "region": "coughing_runners",
+   "move": "in",
+   "text": "He waved to the runners as he passed them.",
+   "chapter": 6,
+   "para": 1,
+   "speech_s": 431.752,
+   "speech_e": 434.091,
+   "para_first": false,
+   "start_s": 431.652,
+   "end_s": 434.363
+  },
+  {
+   "image": "s30",
+   "region": "steaming_radiator",
+   "move": "in",
+   "text": "Then the car broke down.",
+   "chapter": 6,
+   "para": 1,
+   "speech_s": 434.463,
+   "speech_e": 435.812,
+   "para_first": false,
+   "start_s": 434.363,
+   "end_s": 436.071
+  },
+  {
+   "image": "s30",
+   "region": "driver_steam",
+   "move": "in",
+   "text": "So Lorz got out, and ran the last five miles to the stadium.",
+   "chapter": 6,
+   "para": 1,
+   "speech_s": 436.171,
+   "speech_e": 439.562,
+   "para_first": false,
+   "start_s": 436.071,
+   "end_s": 439.833
+  },
+  {
+   "image": "s27",
+   "region": "full",
+   "move": "out",
+   "text": "He came through the gates first, and thousands of people cheered.",
+   "chapter": 6,
+   "para": 1,
+   "speech_s": 439.933,
+   "speech_e": 443.522,
+   "para_first": false,
+   "start_s": 439.833,
+   "end_s": 443.818
+  },
+  {
+   "image": "s27",
+   "region": "lorz",
+   "move": "in",
+   "text": "Lorz went along with it.",
+   "chapter": 6,
+   "para": 1,
+   "speech_s": 443.918,
+   "speech_e": 445.465,
+   "para_first": false,
+   "start_s": 443.818,
+   "end_s": 445.794
+  },
+  {
+   "image": "s30",
+   "region": "officials",
+   "move": "in",
+   "text": "Afterwards, he said it was a joke.",
+   "chapter": 6,
+   "para": 2,
+   "speech_s": 445.894,
+   "speech_e": 447.824,
+   "para_first": true,
+   "start_s": 445.794,
+   "end_s": 448.095
+  },
+  {
+   "image": "s30",
+   "region": "full",
+   "move": "in",
+   "callout": "BANNED FOR LIFE",
+   "text": "The Amateur Athletic Union banned him for life.",
+   "chapter": 6,
+   "para": 2,
+   "speech_s": 448.195,
+   "speech_e": 450.955,
+   "para_first": false,
+   "start_s": 448.095,
+   "end_s": 451.239
+  },
+  {
+   "image": "s30",
+   "region": "lorz",
+   "move": "in",
+   "text": "Within six months, the ban was lifted.",
+   "chapter": 6,
+   "para": 2,
+   "speech_s": 451.339,
+   "speech_e": 453.629,
+   "para_first": false,
+   "start_s": 451.239,
+   "end_s": 453.888
+  },
+  {
+   "image": "s27",
+   "region": "lorz",
+   "move": "out",
+   "callout": "1905 · WON THE BOSTON MARATHON",
+   "text": "And in the spring of 1905, Fred Lorz won the Boston Marathon. He ran all of it.",
+   "chapter": 6,
+   "para": 2,
+   "speech_s": 453.988,
+   "speech_e": 459.953,
+   "para_first": false,
+   "start_s": 453.888,
+   "end_s": 460.295
+  },
+  {
+   "image": "s04",
+   "region": "finish_tape",
+   "move": "in",
+   "text": "St. Louis now had a finish line, a crowd, and no winner.",
+   "chapter": 6,
+   "para": 3,
+   "speech_s": 460.395,
+   "speech_e": 464.455,
+   "para_first": true,
+   "start_s": 460.295,
+   "end_s": 464.738
+  },
+  {
+   "image": "s31",
+   "region": "full",
+   "move": "in",
+   "text": "The real leader was still out on the road. He was in no state to know he was leading.",
+   "chapter": 6,
+   "para": 3,
+   "speech_s": 464.838,
+   "speech_e": 469.789,
+   "para_first": false,
+   "start_s": 464.738,
+   "end_s": 470.727
+  },
+  {
+   "image": "s31",
+   "region": "hicks_face",
+   "move": "in",
+   "callout": "THOMAS HICKS · USA",
+   "text": "His name was Thomas Hicks. He was born in England, and he was running for the United States.",
+   "chapter": 7,
+   "para": 0,
+   "speech_s": 470.827,
+   "speech_e": 476.198,
+   "para_first": true,
+   "start_s": 470.727,
+   "end_s": 476.494
+  },
+  {
+   "image": "s31",
+   "region": "handlers",
+   "move": "in",
+   "callout": "CHARLES LUCAS · HUGH McGRATH",
+   "text": "Two handlers were with him, Charles Lucas and Hugh McGrath.",
+   "chapter": 7,
+   "para": 0,
+   "speech_s": 476.594,
+   "speech_e": 480.307,
+   "para_first": false,
+   "start_s": 476.494,
+   "end_s": 480.578
+  },
+  {
+   "image": "s31",
+   "region": "hicks_handler1",
+   "move": "in",
+   "text": "He begged them for water. They refused.",
+   "chapter": 7,
+   "para": 0,
+   "speech_s": 480.678,
+   "speech_e": 483.265,
+   "para_first": false,
+   "start_s": 480.578,
+   "end_s": 483.536
+  },
+  {
+   "image": "s31",
+   "region": "three_shot",
+   "move": "out",
+   "text": "They sponged out his mouth with warm water, and that was all.",
+   "chapter": 7,
+   "para": 0,
+   "speech_s": 483.636,
+   "speech_e": 487.201,
+   "para_first": false,
+   "start_s": 483.536,
+   "end_s": 487.549
+  },
+  {
+   "image": "s31",
+   "region": "hicks_legs",
+   "move": "in",
+   "callout": "7 MILES TO GO",
+   "text": "Seven miles from the finish, he was fading.",
+   "chapter": 7,
+   "para": 1,
+   "speech_s": 487.649,
+   "speech_e": 490.161,
+   "para_first": true,
+   "start_s": 487.549,
+   "end_s": 490.47
+  },
+  {
+   "image": "s31",
+   "region": "three_shot",
+   "move": "in",
+   "text": "His handlers had something for that. Strychnine.",
+   "chapter": 7,
+   "para": 1,
+   "speech_s": 490.57,
+   "speech_e": 493.528,
+   "para_first": false,
+   "start_s": 490.47,
+   "end_s": 493.787
+  },
+  {
+   "image": "gfx_strychnine",
+   "region": "full",
+   "move": "in",
+   "text": "It was sold as rat poison.",
+   "chapter": 7,
+   "para": 1,
+   "speech_s": 493.887,
+   "speech_e": 495.62,
+   "para_first": false,
+   "start_s": 493.787,
+   "end_s": 495.915
+  },
+  {
+   "image": "gfx_tonic",
+   "region": "full",
+   "move": "in",
+   "text": "In 1904, doctors also prescribed it in tiny doses as a tonic,",
+   "chapter": 7,
+   "para": 1,
+   "speech_s": 496.015,
+   "speech_e": 500.731,
+   "para_first": false,
+   "start_s": 495.915,
+   "end_s": 500.804
+  },
+  {
+   "image": "s31",
+   "region": "handlers",
+   "move": "out",
+   "text": "because it fires up the nervous system.",
+   "chapter": 7,
+   "para": 1,
+   "speech_s": 500.904,
+   "speech_e": 502.735,
+   "para_first": false,
+   "start_s": 500.804,
+   "end_s": 503.032
+  },
+  {
+   "image": "s31",
+   "region": "hicks_face",
+   "move": "in",
+   "text": "In large doses it kills, by convulsion.",
+   "chapter": 7,
+   "para": 1,
+   "speech_s": 503.132,
+   "speech_e": 505.681,
+   "para_first": false,
+   "start_s": 503.032,
+   "end_s": 505.977
+  },
+  {
+   "image": "gfx_dose1",
+   "region": "full",
+   "move": "in",
+   "text": "Lucas gave him one sixtieth of a grain, with the white of an egg.",
+   "chapter": 7,
+   "para": 1,
+   "speech_s": 506.077,
+   "speech_e": 510.161,
+   "para_first": false,
+   "start_s": 505.977,
+   "end_s": 510.499
+  },
+  {
+   "image": "s31",
+   "region": "three_shot",
+   "move": "in",
+   "text": "For a while it worked. Then he faded again.",
+   "chapter": 7,
+   "para": 2,
+   "speech_s": 510.599,
+   "speech_e": 513.408,
+   "para_first": true,
+   "start_s": 510.499,
+   "end_s": 513.704
+  },
+  {
+   "image": "s30",
+   "region": "lorz",
+   "move": "right",
+   "text": "Four miles out, a fresh-looking runner trotted past him. It was Lorz, out of his car.",
+   "chapter": 7,
+   "para": 2,
+   "speech_s": 513.804,
+   "speech_e": 519.213,
+   "para_first": false,
+   "start_s": 513.704,
+   "end_s": 519.496
+  },
+  {
+   "image": "s31",
+   "region": "hicks_handler1",
+   "move": "in",
+   "text": "His handlers told him Lorz was out of the race. Hicks kept going.",
+   "chapter": 7,
+   "para": 2,
+   "speech_s": 519.596,
+   "speech_e": 523.606,
+   "para_first": false,
+   "start_s": 519.496,
+   "end_s": 523.902
+  },
+  {
+   "image": "s31",
+   "region": "hicks_legs",
+   "move": "right",
+   "text": "A little further on, he asked to lie down and rest. They kept him moving.",
+   "chapter": 7,
+   "para": 2,
+   "speech_s": 524.002,
+   "speech_e": 528.408,
+   "para_first": false,
+   "start_s": 523.902,
+   "end_s": 528.758
+  },
+  {
+   "image": "gfx_dose2",
+   "region": "full",
+   "move": "in",
+   "text": "At the twenty-mile post, they gave him a second dose. This time with two more eggs, and a sip of French brandy.",
+   "chapter": 7,
+   "para": 3,
+   "speech_s": 528.858,
+   "speech_e": 535.455,
+   "para_first": true,
+   "start_s": 528.758,
+   "end_s": 535.751
+  },
+  {
+   "image": "s30",
+   "region": "steaming_radiator",
+   "move": "out",
+   "text": "Then they bathed him in water they had kept warm on the boiler of a steam car.",
+   "chapter": 7,
+   "para": 3,
+   "speech_s": 535.851,
+   "speech_e": 540.084,
+   "para_first": false,
+   "start_s": 535.751,
+   "end_s": 540.431
+  },
+  {
+   "image": "s31",
+   "region": "hicks_face",
+   "move": "in",
+   "text": "By now his face was ashen.",
+   "chapter": 7,
+   "para": 4,
+   "speech_s": 540.531,
+   "speech_e": 542.227,
+   "para_first": true,
+   "start_s": 540.431,
+   "end_s": 542.51
+  },
+  {
+   "image": "s33",
+   "region": "trio",
+   "move": "in",
+   "text": "He believed the finish line was still twenty miles away.",
+   "chapter": 7,
+   "para": 4,
+   "speech_s": 542.61,
+   "speech_e": 545.692,
+   "para_first": false,
+   "start_s": 542.51,
+   "end_s": 545.976
+  },
+  {
+   "image": "s31",
+   "region": "three_shot",
+   "move": "in",
+   "text": "He kept asking for something to eat.",
+   "chapter": 7,
+   "para": 4,
+   "speech_s": 546.076,
+   "speech_e": 548.006,
+   "para_first": false,
+   "start_s": 545.976,
+   "end_s": 548.382
+  },
+  {
+   "image": "s33",
+   "region": "full",
+   "move": "in",
+   "text": "He reached the stadium after three hours, twenty-eight minutes and fifty-three seconds.",
+   "chapter": 7,
+   "para": 5,
+   "speech_s": 548.482,
+   "speech_e": 553.309,
+   "para_first": true,
+   "start_s": 548.382,
+   "end_s": 553.63
+  },
+  {
+   "image": "s33",
+   "region": "finish_group",
+   "move": "in",
+   "text": "By most accounts, his handlers were holding him up as he crossed the line,",
+   "chapter": 7,
+   "para": 5,
+   "speech_s": 553.73,
+   "speech_e": 557.678,
+   "para_first": false,
+   "start_s": 553.63,
+   "end_s": 557.751
+  },
+  {
+   "image": "s33",
+   "region": "legs",
+   "move": "in",
+   "text": "his feet still shuffling beneath him.",
+   "chapter": 7,
+   "para": 5,
+   "speech_s": 557.851,
+   "speech_e": 560.302,
+   "para_first": false,
+   "start_s": 557.751,
+   "end_s": 560.598
+  },
+  {
+   "image": "s33",
+   "region": "judge_left",
+   "move": "in",
+   "text": "Lucas, the handler who wrote it all down, insists that Hicks broke the tape himself.",
+   "chapter": 7,
+   "para": 5,
+   "speech_s": 560.698,
+   "speech_e": 565.388,
+   "para_first": false,
+   "start_s": 560.598,
+   "end_s": 565.672
+  },
+  {
+   "image": "s33",
+   "region": "judge_right",
+   "move": "in",
+   "callout": "3:28:53 · SLOWEST WINNING TIME EVER",
+   "text": "No Olympic marathon has ever been won more slowly.",
+   "chapter": 7,
+   "para": 5,
+   "speech_s": 565.772,
+   "speech_e": 568.878,
+   "para_first": false,
+   "start_s": 565.672,
+   "end_s": 569.23
+  },
+  {
+   "image": "s33",
+   "region": "trio",
+   "move": "out",
+   "text": "Four doctors examined him. It was an hour before he could leave the grounds.",
+   "chapter": 7,
+   "para": 6,
+   "speech_s": 569.33,
+   "speech_e": 573.786,
+   "para_first": true,
+   "start_s": 569.23,
+   "end_s": 574.069
+  },
+  {
+   "image": "s04",
+   "region": "bench_runners",
+   "move": "right",
+   "text": "He left by streetcar, asleep.",
+   "chapter": 7,
+   "para": 6,
+   "speech_s": 574.169,
+   "speech_e": 576.533,
+   "para_first": false,
+   "start_s": 574.069,
+   "end_s": 576.805
+  },
+  {
+   "image": "s33",
+   "region": "legs",
+   "move": "in",
+   "callout": "8 POUNDS LOST",
+   "text": "He had lost eight pounds in one afternoon.",
+   "chapter": 7,
+   "para": 6,
+   "speech_s": 576.905,
+   "speech_e": 579.244,
+   "para_first": false,
+   "start_s": 576.805,
+   "end_s": 579.527
+  },
+  {
+   "image": "s04",
+   "region": "domes_empty_stands",
+   "move": "in",
+   "text": "He said he was finished with running. The next spring, he was back at the Boston Marathon.",
+   "chapter": 7,
+   "para": 6,
+   "speech_s": 579.627,
+   "speech_e": 584.615,
+   "para_first": false,
+   "start_s": 579.527,
+   "end_s": 584.966
+  },
+  {
+   "image": "s09",
+   "region": "sullivan_face",
+   "move": "in",
+   "text": "Afterwards, Sullivan is quoted calling the marathon indefensible.",
+   "chapter": 7,
+   "para": 7,
+   "speech_s": 585.066,
+   "speech_e": 589.212,
+   "para_first": true,
+   "start_s": 584.966,
+   "end_s": 589.472
+  },
+  {
+   "image": "s04",
+   "region": "finish_tape",
+   "move": "out",
+   "text": "It stayed in the Olympics anyway.",
+   "chapter": 7,
+   "para": 7,
+   "speech_s": 589.572,
+   "speech_e": 591.589,
+   "para_first": false,
+   "start_s": 589.472,
+   "end_s": 591.885
+  },
+  {
+   "image": "gfx_1908",
+   "region": "full",
+   "move": "in",
+   "text": "Four years later, in London, the runners set off in afternoon heat again. And stimulants were handed out again.",
+   "chapter": 7,
+   "para": 7,
+   "speech_s": 591.985,
+   "speech_e": 599.089,
+   "para_first": false,
+   "start_s": 591.885,
+   "end_s": 599.385
+  },
+  {
+   "image": "s31",
+   "region": "handlers",
+   "move": "in",
+   "text": "Lucas drew his own lesson from St. Louis.",
+   "chapter": 7,
+   "para": 7,
+   "speech_s": 599.485,
+   "speech_e": 602.232,
+   "para_first": false,
+   "start_s": 599.385,
+   "end_s": 602.528
+  },
+  {
+   "image": "s31",
+   "region": "three_shot",
+   "move": "out",
+   "text": "He wrote that the race had shown drugs are of much benefit to athletes on the road.",
+   "chapter": 7,
+   "para": 7,
+   "speech_s": 602.628,
+   "speech_e": 606.947,
+   "para_first": false,
+   "start_s": 602.528,
+   "end_s": 607.206
+  },
+  {
+   "image": "gfx_1928",
+   "region": "full",
+   "move": "in",
+   "text": "Athletics did not ban doping until 1928.",
+   "chapter": 7,
+   "para": 7,
+   "speech_s": 607.306,
+   "speech_e": 610.599,
+   "para_first": false,
+   "start_s": 607.206,
+   "end_s": 610.934
+  },
+  {
+   "image": "s33",
+   "region": "finish_group",
+   "move": "in",
+   "text": "So Thomas Hicks is still the 1904 Olympic marathon champion.",
+   "chapter": 7,
+   "para": 8,
+   "speech_s": 611.034,
+   "speech_e": 615.019,
+   "para_first": true,
+   "start_s": 610.934,
+   "end_s": 615.303
+  },
+  {
+   "image": "s31",
+   "region": "hicks_face",
+   "move": "in",
+   "text": "He was given rat poison twice.",
+   "chapter": 7,
+   "para": 8,
+   "speech_s": 615.403,
+   "speech_e": 617.259,
+   "para_first": false,
+   "start_s": 615.303,
+   "end_s": 617.518
+  },
+  {
+   "image": "s33",
+   "region": "trio",
+   "move": "in",
+   "text": "And no one has ever won the race more slowly.",
+   "chapter": 7,
+   "para": 8,
+   "speech_s": 617.618,
+   "speech_e": 620.18,
+   "para_first": false,
+   "start_s": 617.518,
+   "end_s": 620.543
+  },
+  {
+   "image": "gfx_end",
+   "region": "full",
+   "move": "in",
+   "tail": "16",
+   "text": "Every source for this story is in the description. More true stories from Unburied are on screen now.",
+   "chapter": 7,
+   "para": 9,
+   "speech_s": 620.643,
+   "speech_e": 626.695,
+   "para_first": true,
+   "start_s": 620.543,
+   "end_s": 642.798
+  }
+ ],
+ "words": [
+  {
+   "w": "The",
+   "s": 0.233,
+   "e": 0.319
+  },
+  {
+   "w": "man",
+   "s": 0.332,
+   "e": 0.641
+  },
+  {
+   "w": "who",
+   "s": 0.653,
+   "e": 0.864
+  },
+  {
+   "w": "won",
+   "s": 0.876,
+   "e": 1.148
+  },
+  {
+   "w": "the",
+   "s": 1.161,
+   "e": 1.235
+  },
+  {
+   "w": "1904",
+   "s": 1.247,
+   "e": 1.953
+  },
+  {
+   "w": "Olympic",
+   "s": 1.965,
+   "e": 2.361
+  },
+  {
+   "w": "marathon",
+   "s": 2.374,
+   "e": 2.931
+  },
+  {
+   "w": "was",
+   "s": 2.943,
+   "e": 3.104
+  },
+  {
+   "w": "given",
+   "s": 3.116,
+   "e": 3.351
+  },
+  {
+   "w": "strychnine",
+   "s": 3.364,
+   "e": 3.797
+  },
+  {
+   "w": "twice",
+   "s": 3.809,
+   "e": 4.242
+  },
+  {
+   "w": "during",
+   "s": 4.255,
+   "e": 4.527
+  },
+  {
+   "w": "the",
+   "s": 4.54,
+   "e": 4.601
+  },
+  {
+   "w": "race",
+   "s": 4.614,
+   "e": 5.072
+  },
+  {
+   "w": "by",
+   "s": 5.233,
+   "e": 5.418
+  },
+  {
+   "w": "his",
+   "s": 5.431,
+   "e": 5.591
+  },
+  {
+   "w": "own",
+   "s": 5.604,
+   "e": 5.777
+  },
+  {
+   "w": "handlers",
+   "s": 5.79,
+   "e": 6.421
+  },
+  {
+   "w": "Strychnine",
+   "s": 6.78,
+   "e": 7.324
+  },
+  {
+   "w": "is",
+   "s": 7.337,
+   "e": 7.547
+  },
+  {
+   "w": "rat",
+   "s": 7.56,
+   "e": 7.844
+  },
+  {
+   "w": "poison",
+   "s": 7.857,
+   "e": 8.451
+  },
+  {
+   "w": "He",
+   "s": 8.834,
+   "e": 8.933
+  },
+  {
+   "w": "reached",
+   "s": 8.945,
+   "e": 9.379
+  },
+  {
+   "w": "the",
+   "s": 9.391,
+   "e": 9.49
+  },
+  {
+   "w": "finish",
+   "s": 9.502,
+   "e": 9.837
+  },
+  {
+   "w": "hallucinating",
+   "s": 9.849,
+   "e": 10.69
+  },
+  {
+   "w": "and",
+   "s": 10.988,
+   "e": 11.247
+  },
+  {
+   "w": "barely",
+   "s": 11.26,
+   "e": 11.668
+  },
+  {
+   "w": "able",
+   "s": 11.681,
+   "e": 11.879
+  },
+  {
+   "w": "to",
+   "s": 11.891,
+   "e": 11.99
+  },
+  {
+   "w": "stand",
+   "s": 12.002,
+   "e": 12.572
+  },
+  {
+   "w": "And",
+   "s": 12.931,
+   "e": 13.055
+  },
+  {
+   "w": "he",
+   "s": 13.067,
+   "e": 13.215
+  },
+  {
+   "w": "was",
+   "s": 13.228,
+   "e": 13.389
+  },
+  {
+   "w": "not",
+   "s": 13.401,
+   "e": 13.711
+  },
+  {
+   "w": "the",
+   "s": 13.723,
+   "e": 13.81
+  },
+  {
+   "w": "first",
+   "s": 13.822,
+   "e": 14.193
+  },
+  {
+   "w": "runner",
+   "s": 14.206,
+   "e": 14.577
+  },
+  {
+   "w": "across",
+   "s": 14.589,
+   "e": 15.01
+  },
+  {
+   "w": "the",
+   "s": 15.022,
+   "e": 15.109
+  },
+  {
+   "w": "line",
+   "s": 15.121,
+   "e": 15.567
+  },
+  {
+   "w": "That",
+   "s": 15.963,
+   "e": 16.161
+  },
+  {
+   "w": "man",
+   "s": 16.173,
+   "e": 16.483
+  },
+  {
+   "w": "had",
+   "s": 16.495,
+   "e": 16.742
+  },
+  {
+   "w": "covered",
+   "s": 16.755,
+   "e": 17.151
+  },
+  {
+   "w": "eleven",
+   "s": 17.163,
+   "e": 17.559
+  },
+  {
+   "w": "miles",
+   "s": 17.572,
+   "e": 18.03
+  },
+  {
+   "w": "of",
+   "s": 18.042,
+   "e": 18.141
+  },
+  {
+   "w": "the",
+   "s": 18.153,
+   "e": 18.24
+  },
+  {
+   "w": "course",
+   "s": 18.252,
+   "e": 18.624
+  },
+  {
+   "w": "in",
+   "s": 18.636,
+   "e": 18.76
+  },
+  {
+   "w": "a",
+   "s": 18.772,
+   "e": 18.834
+  },
+  {
+   "w": "car",
+   "s": 18.846,
+   "e": 19.292
+  },
+  {
+   "w": "Thirty-two",
+   "s": 19.688,
+   "e": 20.134
+  },
+  {
+   "w": "runners",
+   "s": 20.146,
+   "e": 20.579
+  },
+  {
+   "w": "started",
+   "s": 20.591,
+   "e": 21.037
+  },
+  {
+   "w": "that",
+   "s": 21.049,
+   "e": 21.26
+  },
+  {
+   "w": "afternoon",
+   "s": 21.272,
+   "e": 21.891
+  },
+  {
+   "w": "in St. Louis",
+   "s": 21.903,
+   "e": 22.918
+  },
+  {
+   "w": "Fourteen",
+   "s": 23.302,
+   "e": 23.723
+  },
+  {
+   "w": "finished",
+   "s": 23.735,
+   "e": 24.329
+  },
+  {
+   "w": "It",
+   "s": 24.722,
+   "e": 24.858
+  },
+  {
+   "w": "was",
+   "s": 24.87,
+   "e": 24.994
+  },
+  {
+   "w": "the",
+   "s": 25.006,
+   "e": 25.118
+  },
+  {
+   "w": "thirtieth",
+   "s": 25.13,
+   "e": 25.625
+  },
+  {
+   "w": "of",
+   "s": 25.637,
+   "e": 25.761
+  },
+  {
+   "w": "August",
+   "s": 25.774,
+   "e": 26.368
+  },
+  {
+   "w": "1904",
+   "s": 26.578,
+   "e": 27.568
+  },
+  {
+   "w": "Ninety",
+   "s": 27.939,
+   "e": 28.273
+  },
+  {
+   "w": "degrees",
+   "s": 28.286,
+   "e": 28.818
+  },
+  {
+   "w": "in",
+   "s": 28.83,
+   "e": 28.979
+  },
+  {
+   "w": "the",
+   "s": 28.991,
+   "e": 29.065
+  },
+  {
+   "w": "shade",
+   "s": 29.078,
+   "e": 29.597
+  },
+  {
+   "w": "The",
+   "s": 29.969,
+   "e": 30.031
+  },
+  {
+   "w": "course",
+   "s": 30.043,
+   "e": 30.389
+  },
+  {
+   "w": "was",
+   "s": 30.402,
+   "e": 30.625
+  },
+  {
+   "w": "forty",
+   "s": 30.637,
+   "e": 30.984
+  },
+  {
+   "w": "kilometres",
+   "s": 30.996,
+   "e": 31.627
+  },
+  {
+   "w": "of",
+   "s": 31.639,
+   "e": 31.776
+  },
+  {
+   "w": "dirt",
+   "s": 31.788,
+   "e": 32.048
+  },
+  {
+   "w": "road",
+   "s": 32.06,
+   "e": 32.469
+  },
+  {
+   "w": "just",
+   "s": 32.902,
+   "e": 33.187
+  },
+  {
+   "w": "under",
+   "s": 33.199,
+   "e": 33.446
+  },
+  {
+   "w": "twenty-five",
+   "s": 33.459,
+   "e": 34.003
+  },
+  {
+   "w": "miles",
+   "s": 34.016,
+   "e": 34.585
+  },
+  {
+   "w": "It",
+   "s": 34.944,
+   "e": 35.068
+  },
+  {
+   "w": "climbed",
+   "s": 35.081,
+   "e": 35.464
+  },
+  {
+   "w": "seven",
+   "s": 35.477,
+   "e": 35.798
+  },
+  {
+   "w": "hills",
+   "s": 35.811,
+   "e": 36.331
+  },
+  {
+   "w": "on",
+   "s": 36.615,
+   "e": 36.801
+  },
+  {
+   "w": "open",
+   "s": 36.813,
+   "e": 37.135
+  },
+  {
+   "w": "roads",
+   "s": 37.147,
+   "e": 37.494
+  },
+  {
+   "w": "shared",
+   "s": 37.506,
+   "e": 37.878
+  },
+  {
+   "w": "with",
+   "s": 37.89,
+   "e": 38.001
+  },
+  {
+   "w": "horses",
+   "s": 38.014,
+   "e": 38.608
+  },
+  {
+   "w": "carriages",
+   "s": 38.979,
+   "e": 39.585
+  },
+  {
+   "w": "and",
+   "s": 39.598,
+   "e": 39.771
+  },
+  {
+   "w": "early",
+   "s": 39.796,
+   "e": 40.081
+  },
+  {
+   "w": "motorcars",
+   "s": 40.093,
+   "e": 40.798
+  },
+  {
+   "w": "Over",
+   "s": 41.249,
+   "e": 41.435
+  },
+  {
+   "w": "the",
+   "s": 41.447,
+   "e": 41.522
+  },
+  {
+   "w": "next",
+   "s": 41.534,
+   "e": 41.843
+  },
+  {
+   "w": "three",
+   "s": 41.856,
+   "e": 42.178
+  },
+  {
+   "w": "and",
+   "s": 42.19,
+   "e": 42.264
+  },
+  {
+   "w": "a",
+   "s": 42.277,
+   "e": 42.326
+  },
+  {
+   "w": "half",
+   "s": 42.338,
+   "e": 42.623
+  },
+  {
+   "w": "hours",
+   "s": 42.635,
+   "e": 43.155
+  },
+  {
+   "w": "one",
+   "s": 43.341,
+   "e": 43.65
+  },
+  {
+   "w": "runner",
+   "s": 43.663,
+   "e": 44.022
+  },
+  {
+   "w": "would",
+   "s": 44.034,
+   "e": 44.195
+  },
+  {
+   "w": "nearly",
+   "s": 44.207,
+   "e": 44.554
+  },
+  {
+   "w": "bleed",
+   "s": 44.566,
+   "e": 44.838
+  },
+  {
+   "w": "to",
+   "s": 44.851,
+   "e": 44.937
+  },
+  {
+   "w": "death",
+   "s": 44.95,
+   "e": 45.432
+  },
+  {
+   "w": "Another",
+   "s": 45.791,
+   "e": 46.15
+  },
+  {
+   "w": "would",
+   "s": 46.163,
+   "e": 46.286
+  },
+  {
+   "w": "stop",
+   "s": 46.299,
+   "e": 46.658
+  },
+  {
+   "w": "for",
+   "s": 46.67,
+   "e": 46.794
+  },
+  {
+   "w": "fruit",
+   "s": 46.806,
+   "e": 47.252
+  },
+  {
+   "w": "fall",
+   "s": 47.685,
+   "e": 48.019
+  },
+  {
+   "w": "asleep",
+   "s": 48.031,
+   "e": 48.452
+  },
+  {
+   "w": "beside",
+   "s": 48.465,
+   "e": 48.786
+  },
+  {
+   "w": "the",
+   "s": 48.799,
+   "e": 48.848
+  },
+  {
+   "w": "road",
+   "s": 48.861,
+   "e": 49.306
+  },
+  {
+   "w": "and",
+   "s": 49.69,
+   "e": 49.863
+  },
+  {
+   "w": "still",
+   "s": 49.876,
+   "e": 50.173
+  },
+  {
+   "w": "finish",
+   "s": 50.185,
+   "e": 50.482
+  },
+  {
+   "w": "fourth",
+   "s": 50.494,
+   "e": 50.965
+  },
+  {
+   "w": "A",
+   "s": 51.324,
+   "e": 51.385
+  },
+  {
+   "w": "third",
+   "s": 51.398,
+   "e": 51.782
+  },
+  {
+   "w": "would",
+   "s": 51.794,
+   "e": 51.955
+  },
+  {
+   "w": "be",
+   "s": 51.967,
+   "e": 52.079
+  },
+  {
+   "w": "chased",
+   "s": 52.091,
+   "e": 52.512
+  },
+  {
+   "w": "a",
+   "s": 52.524,
+   "e": 52.574
+  },
+  {
+   "w": "mile",
+   "s": 52.586,
+   "e": 52.908
+  },
+  {
+   "w": "off",
+   "s": 52.92,
+   "e": 53.131
+  },
+  {
+   "w": "the",
+   "s": 53.143,
+   "e": 53.217
+  },
+  {
+   "w": "course",
+   "s": 53.23,
+   "e": 53.737
+  },
+  {
+   "w": "Some",
+   "s": 54.181,
+   "e": 54.403
+  },
+  {
+   "w": "of",
+   "s": 54.416,
+   "e": 54.49
+  },
+  {
+   "w": "this",
+   "s": 54.502,
+   "e": 54.725
+  },
+  {
+   "w": "was",
+   "s": 54.738,
+   "e": 54.923
+  },
+  {
+   "w": "bad",
+   "s": 54.936,
+   "e": 55.233
+  },
+  {
+   "w": "luck",
+   "s": 55.245,
+   "e": 55.728
+  },
+  {
+   "w": "Some",
+   "s": 56.123,
+   "e": 56.371
+  },
+  {
+   "w": "of",
+   "s": 56.383,
+   "e": 56.482
+  },
+  {
+   "w": "it",
+   "s": 56.495,
+   "e": 56.693
+  },
+  {
+   "w": "by",
+   "s": 56.718,
+   "e": 56.928
+  },
+  {
+   "w": "one",
+   "s": 56.94,
+   "e": 57.101
+  },
+  {
+   "w": "account",
+   "s": 57.114,
+   "e": 57.609
+  },
+  {
+   "w": "was",
+   "s": 57.633,
+   "e": 57.869
+  },
+  {
+   "w": "the",
+   "s": 57.881,
+   "e": 57.992
+  },
+  {
+   "w": "plan",
+   "s": 58.005,
+   "e": 58.376
+  },
+  {
+   "w": "of",
+   "s": 58.388,
+   "e": 58.487
+  },
+  {
+   "w": "the",
+   "s": 58.5,
+   "e": 58.574
+  },
+  {
+   "w": "man",
+   "s": 58.586,
+   "e": 58.859
+  },
+  {
+   "w": "in",
+   "s": 58.871,
+   "e": 58.995
+  },
+  {
+   "w": "charge",
+   "s": 59.007,
+   "e": 59.589
+  },
+  {
+   "w": "His",
+   "s": 60.601,
+   "e": 60.811
+  },
+  {
+   "w": "name",
+   "s": 60.823,
+   "e": 61.158
+  },
+  {
+   "w": "was",
+   "s": 61.17,
+   "e": 61.356
+  },
+  {
+   "w": "James",
+   "s": 61.368,
+   "e": 61.838
+  },
+  {
+   "w": "Edward",
+   "s": 61.863,
+   "e": 62.185
+  },
+  {
+   "w": "Sullivan",
+   "s": 62.197,
+   "e": 62.779
+  },
+  {
+   "w": "and",
+   "s": 63.076,
+   "e": 63.262
+  },
+  {
+   "w": "he",
+   "s": 63.274,
+   "e": 63.422
+  },
+  {
+   "w": "was",
+   "s": 63.435,
+   "e": 63.62
+  },
+  {
+   "w": "the",
+   "s": 63.633,
+   "e": 63.732
+  },
+  {
+   "w": "chief",
+   "s": 63.744,
+   "e": 64.078
+  },
+  {
+   "w": "organizer",
+   "s": 64.091,
+   "e": 64.809
+  },
+  {
+   "w": "of",
+   "s": 64.821,
+   "e": 64.92
+  },
+  {
+   "w": "the",
+   "s": 64.932,
+   "e": 65.007
+  },
+  {
+   "w": "1904",
+   "s": 65.019,
+   "e": 65.737
+  },
+  {
+   "w": "Games",
+   "s": 65.749,
+   "e": 66.232
+  },
+  {
+   "w": "In 1904",
+   "s": 66.591,
+   "e": 67.791
+  },
+  {
+   "w": "sports",
+   "s": 67.965,
+   "e": 68.422
+  },
+  {
+   "w": "medicine",
+   "s": 68.435,
+   "e": 68.917
+  },
+  {
+   "w": "was",
+   "s": 68.93,
+   "e": 69.14
+  },
+  {
+   "w": "mostly",
+   "s": 69.153,
+   "e": 69.573
+  },
+  {
+   "w": "guesswork",
+   "s": 69.586,
+   "e": 70.254
+  },
+  {
+   "w": "According",
+   "s": 70.65,
+   "e": 71.046
+  },
+  {
+   "w": "to",
+   "s": 71.059,
+   "e": 71.195
+  },
+  {
+   "w": "Smithsonian",
+   "s": 71.207,
+   "e": 71.838
+  },
+  {
+   "w": "Magazine",
+   "s": 71.851,
+   "e": 72.531
+  },
+  {
+   "w": "Sullivan",
+   "s": 72.841,
+   "e": 73.336
+  },
+  {
+   "w": "wanted",
+   "s": 73.348,
+   "e": 73.67
+  },
+  {
+   "w": "to",
+   "s": 73.682,
+   "e": 73.781
+  },
+  {
+   "w": "keep",
+   "s": 73.794,
+   "e": 74.066
+  },
+  {
+   "w": "the",
+   "s": 74.078,
+   "e": 74.153
+  },
+  {
+   "w": "runners'",
+   "s": 74.165,
+   "e": 74.561
+  },
+  {
+   "w": "drinking",
+   "s": 74.573,
+   "e": 75.007
+  },
+  {
+   "w": "to",
+   "s": 75.019,
+   "e": 75.167
+  },
+  {
+   "w": "a",
+   "s": 75.18,
+   "e": 75.229
+  },
+  {
+   "w": "minimum",
+   "s": 75.242,
+   "e": 75.749
+  },
+  {
+   "w": "The",
+   "s": 76.145,
+   "e": 76.195
+  },
+  {
+   "w": "aim",
+   "s": 76.207,
+   "e": 76.578
+  },
+  {
+   "w": "was",
+   "s": 76.591,
+   "e": 76.801
+  },
+  {
+   "w": "to",
+   "s": 76.814,
+   "e": 76.937
+  },
+  {
+   "w": "test",
+   "s": 76.95,
+   "e": 77.37
+  },
+  {
+   "w": "what",
+   "s": 77.383,
+   "e": 77.593
+  },
+  {
+   "w": "dehydration",
+   "s": 77.606,
+   "e": 78.336
+  },
+  {
+   "w": "does",
+   "s": 78.348,
+   "e": 78.596
+  },
+  {
+   "w": "to",
+   "s": 78.608,
+   "e": 78.732
+  },
+  {
+   "w": "an",
+   "s": 78.744,
+   "e": 78.843
+  },
+  {
+   "w": "athlete",
+   "s": 78.856,
+   "e": 79.437
+  },
+  {
+   "w": "It",
+   "s": 79.797,
+   "e": 79.958
+  },
+  {
+   "w": "was",
+   "s": 79.97,
+   "e": 80.143
+  },
+  {
+   "w": "a",
+   "s": 80.156,
+   "e": 80.242
+  },
+  {
+   "w": "fashionable",
+   "s": 80.255,
+   "e": 80.873
+  },
+  {
+   "w": "research",
+   "s": 80.886,
+   "e": 81.307
+  },
+  {
+   "w": "question",
+   "s": 81.319,
+   "e": 81.802
+  },
+  {
+   "w": "at",
+   "s": 81.814,
+   "e": 81.95
+  },
+  {
+   "w": "the",
+   "s": 81.963,
+   "e": 82.037
+  },
+  {
+   "w": "time",
+   "s": 82.049,
+   "e": 82.544
+  },
+  {
+   "w": "The",
+   "s": 83.01,
+   "e": 83.071
+  },
+  {
+   "w": "race",
+   "s": 83.084,
+   "e": 83.393
+  },
+  {
+   "w": "started",
+   "s": 83.406,
+   "e": 83.826
+  },
+  {
+   "w": "at",
+   "s": 83.839,
+   "e": 83.963
+  },
+  {
+   "w": "three",
+   "s": 83.975,
+   "e": 84.408
+  },
+  {
+   "w": "in",
+   "s": 84.42,
+   "e": 84.544
+  },
+  {
+   "w": "the",
+   "s": 84.557,
+   "e": 84.618
+  },
+  {
+   "w": "afternoon",
+   "s": 84.631,
+   "e": 85.336
+  },
+  {
+   "w": "in",
+   "s": 85.646,
+   "e": 85.794
+  },
+  {
+   "w": "the",
+   "s": 85.807,
+   "e": 85.893
+  },
+  {
+   "w": "worst",
+   "s": 85.906,
+   "e": 86.227
+  },
+  {
+   "w": "heat",
+   "s": 86.24,
+   "e": 86.574
+  },
+  {
+   "w": "of",
+   "s": 86.599,
+   "e": 86.71
+  },
+  {
+   "w": "a",
+   "s": 86.722,
+   "e": 86.784
+  },
+  {
+   "w": "Missouri",
+   "s": 86.797,
+   "e": 87.242
+  },
+  {
+   "w": "summer",
+   "s": 87.255,
+   "e": 87.564
+  },
+  {
+   "w": "day",
+   "s": 87.576,
+   "e": 87.911
+  },
+  {
+   "w": "And",
+   "s": 88.282,
+   "e": 88.381
+  },
+  {
+   "w": "along",
+   "s": 88.393,
+   "e": 88.74
+  },
+  {
+   "w": "the",
+   "s": 88.752,
+   "e": 88.826
+  },
+  {
+   "w": "whole",
+   "s": 88.839,
+   "e": 89.074
+  },
+  {
+   "w": "course",
+   "s": 89.086,
+   "e": 89.618
+  },
+  {
+   "w": "the",
+   "s": 89.841,
+   "e": 89.928
+  },
+  {
+   "w": "official",
+   "s": 89.94,
+   "e": 90.312
+  },
+  {
+   "w": "account",
+   "s": 90.324,
+   "e": 90.72
+  },
+  {
+   "w": "lists",
+   "s": 90.732,
+   "e": 91.079
+  },
+  {
+   "w": "one",
+   "s": 91.091,
+   "e": 91.364
+  },
+  {
+   "w": "place",
+   "s": 91.376,
+   "e": 91.735
+  },
+  {
+   "w": "to",
+   "s": 91.747,
+   "e": 91.846
+  },
+  {
+   "w": "get",
+   "s": 91.859,
+   "e": 92.044
+  },
+  {
+   "w": "fresh",
+   "s": 92.057,
+   "e": 92.354
+  },
+  {
+   "w": "water",
+   "s": 92.366,
+   "e": 92.812
+  },
+  {
+   "w": "A",
+   "s": 93.17,
+   "e": 93.22
+  },
+  {
+   "w": "roadside",
+   "s": 93.232,
+   "e": 93.777
+  },
+  {
+   "w": "well",
+   "s": 93.789,
+   "e": 94.111
+  },
+  {
+   "w": "twelve",
+   "s": 94.136,
+   "e": 94.482
+  },
+  {
+   "w": "miles",
+   "s": 94.495,
+   "e": 94.854
+  },
+  {
+   "w": "in",
+   "s": 94.866,
+   "e": 95.163
+  },
+  {
+   "w": "The",
+   "s": 95.623,
+   "e": 95.709
+  },
+  {
+   "w": "judges",
+   "s": 95.722,
+   "e": 96.34
+  },
+  {
+   "w": "the",
+   "s": 96.365,
+   "e": 96.501
+  },
+  {
+   "w": "doctors",
+   "s": 96.514,
+   "e": 97.12
+  },
+  {
+   "w": "and",
+   "s": 97.133,
+   "e": 97.281
+  },
+  {
+   "w": "the",
+   "s": 97.293,
+   "e": 97.368
+  },
+  {
+   "w": "journalists",
+   "s": 97.38,
+   "e": 97.949
+  },
+  {
+   "w": "followed",
+   "s": 97.962,
+   "e": 98.345
+  },
+  {
+   "w": "the",
+   "s": 98.358,
+   "e": 98.42
+  },
+  {
+   "w": "runners",
+   "s": 98.432,
+   "e": 98.865
+  },
+  {
+   "w": "in",
+   "s": 98.878,
+   "e": 99.026
+  },
+  {
+   "w": "motorcars",
+   "s": 99.039,
+   "e": 99.769
+  },
+  {
+   "w": "The",
+   "s": 100.152,
+   "e": 100.214
+  },
+  {
+   "w": "roads",
+   "s": 100.227,
+   "e": 100.66
+  },
+  {
+   "w": "were",
+   "s": 100.672,
+   "e": 100.895
+  },
+  {
+   "w": "unpaved",
+   "s": 100.907,
+   "e": 101.588
+  },
+  {
+   "w": "The",
+   "s": 101.972,
+   "e": 102.071
+  },
+  {
+   "w": "wheels",
+   "s": 102.083,
+   "e": 102.516
+  },
+  {
+   "w": "threw",
+   "s": 102.529,
+   "e": 102.776
+  },
+  {
+   "w": "up",
+   "s": 102.789,
+   "e": 102.937
+  },
+  {
+   "w": "clouds",
+   "s": 102.949,
+   "e": 103.358
+  },
+  {
+   "w": "of",
+   "s": 103.37,
+   "e": 103.482
+  },
+  {
+   "w": "dust",
+   "s": 103.494,
+   "e": 103.989
+  },
+  {
+   "w": "and",
+   "s": 104.422,
+   "e": 104.571
+  },
+  {
+   "w": "the",
+   "s": 104.583,
+   "e": 104.657
+  },
+  {
+   "w": "runners",
+   "s": 104.67,
+   "e": 105.103
+  },
+  {
+   "w": "behind",
+   "s": 105.115,
+   "e": 105.548
+  },
+  {
+   "w": "had",
+   "s": 105.561,
+   "e": 105.746
+  },
+  {
+   "w": "to",
+   "s": 105.759,
+   "e": 105.845
+  },
+  {
+   "w": "breathe",
+   "s": 105.858,
+   "e": 106.143
+  },
+  {
+   "w": "it",
+   "s": 106.155,
+   "e": 106.415
+  },
+  {
+   "w": "The",
+   "s": 106.87,
+   "e": 106.944
+  },
+  {
+   "w": "field",
+   "s": 106.957,
+   "e": 107.328
+  },
+  {
+   "w": "was",
+   "s": 107.34,
+   "e": 107.464
+  },
+  {
+   "w": "strange",
+   "s": 107.476,
+   "e": 107.971
+  },
+  {
+   "w": "too",
+   "s": 107.984,
+   "e": 108.368
+  },
+  {
+   "w": "and",
+   "s": 108.652,
+   "e": 108.838
+  },
+  {
+   "w": "that",
+   "s": 108.85,
+   "e": 109.073
+  },
+  {
+   "w": "was",
+   "s": 109.085,
+   "e": 109.259
+  },
+  {
+   "w": "the",
+   "s": 109.271,
+   "e": 109.358
+  },
+  {
+   "w": "city's",
+   "s": 109.37,
+   "e": 109.741
+  },
+  {
+   "w": "doing",
+   "s": 109.754,
+   "e": 110.187
+  },
+  {
+   "w": "The",
+   "s": 110.57,
+   "e": 110.632
+  },
+  {
+   "w": "1904",
+   "s": 110.645,
+   "e": 111.375
+  },
+  {
+   "w": "Games",
+   "s": 111.387,
+   "e": 111.845
+  },
+  {
+   "w": "had",
+   "s": 111.858,
+   "e": 112.105
+  },
+  {
+   "w": "first",
+   "s": 112.118,
+   "e": 112.489
+  },
+  {
+   "w": "been",
+   "s": 112.501,
+   "e": 112.637
+  },
+  {
+   "w": "awarded",
+   "s": 112.65,
+   "e": 113.12
+  },
+  {
+   "w": "to",
+   "s": 113.132,
+   "e": 113.231
+  },
+  {
+   "w": "Chicago",
+   "s": 113.244,
+   "e": 113.937
+  },
+  {
+   "w": "But St. Louis",
+   "s": 114.333,
+   "e": 115.162
+  },
+  {
+   "w": "was",
+   "s": 115.174,
+   "e": 115.348
+  },
+  {
+   "w": "hosting",
+   "s": 115.36,
+   "e": 115.83
+  },
+  {
+   "w": "a",
+   "s": 115.843,
+   "e": 115.942
+  },
+  {
+   "w": "World's",
+   "s": 115.954,
+   "e": 116.35
+  },
+  {
+   "w": "Fair",
+   "s": 116.363,
+   "e": 116.66
+  },
+  {
+   "w": "that",
+   "s": 116.672,
+   "e": 116.858
+  },
+  {
+   "w": "summer",
+   "s": 116.87,
+   "e": 117.328
+  },
+  {
+   "w": "It",
+   "s": 117.724,
+   "e": 117.811
+  },
+  {
+   "w": "threatened",
+   "s": 117.823,
+   "e": 118.244
+  },
+  {
+   "w": "to",
+   "s": 118.256,
+   "e": 118.343
+  },
+  {
+   "w": "stage",
+   "s": 118.355,
+   "e": 118.813
+  },
+  {
+   "w": "rival",
+   "s": 118.825,
+   "e": 119.296
+  },
+  {
+   "w": "athletics",
+   "s": 119.308,
+   "e": 119.803
+  },
+  {
+   "w": "championships",
+   "s": 119.816,
+   "e": 120.509
+  },
+  {
+   "w": "of",
+   "s": 120.521,
+   "e": 120.62
+  },
+  {
+   "w": "its",
+   "s": 120.632,
+   "e": 120.781
+  },
+  {
+   "w": "own",
+   "s": 120.793,
+   "e": 121.177
+  },
+  {
+   "w": "unless",
+   "s": 121.486,
+   "e": 121.87
+  },
+  {
+   "w": "the",
+   "s": 121.882,
+   "e": 121.944
+  },
+  {
+   "w": "Olympics",
+   "s": 121.957,
+   "e": 122.452
+  },
+  {
+   "w": "came",
+   "s": 122.464,
+   "e": 122.699
+  },
+  {
+   "w": "to St. Louis",
+   "s": 122.712,
+   "e": 123.59
+  },
+  {
+   "w": "The",
+   "s": 123.962,
+   "e": 124.023
+  },
+  {
+   "w": "Olympic",
+   "s": 124.036,
+   "e": 124.494
+  },
+  {
+   "w": "committee",
+   "s": 124.506,
+   "e": 124.902
+  },
+  {
+   "w": "gave",
+   "s": 124.915,
+   "e": 125.187
+  },
+  {
+   "w": "in",
+   "s": 125.199,
+   "e": 125.509
+  },
+  {
+   "w": "So",
+   "s": 125.962,
+   "e": 126.123
+  },
+  {
+   "w": "the",
+   "s": 126.136,
+   "e": 126.21
+  },
+  {
+   "w": "Olympics",
+   "s": 126.222,
+   "e": 126.73
+  },
+  {
+   "w": "were",
+   "s": 126.742,
+   "e": 126.89
+  },
+  {
+   "w": "bolted",
+   "s": 126.903,
+   "e": 127.336
+  },
+  {
+   "w": "onto",
+   "s": 127.348,
+   "e": 127.633
+  },
+  {
+   "w": "the",
+   "s": 127.645,
+   "e": 127.732
+  },
+  {
+   "w": "side",
+   "s": 127.744,
+   "e": 128.017
+  },
+  {
+   "w": "of",
+   "s": 128.029,
+   "e": 128.079
+  },
+  {
+   "w": "the",
+   "s": 128.091,
+   "e": 128.178
+  },
+  {
+   "w": "fair",
+   "s": 128.19,
+   "e": 128.648
+  },
+  {
+   "w": "and",
+   "s": 128.97,
+   "e": 129.155
+  },
+  {
+   "w": "they",
+   "s": 129.168,
+   "e": 129.291
+  },
+  {
+   "w": "dragged",
+   "s": 129.304,
+   "e": 129.675
+  },
+  {
+   "w": "on",
+   "s": 129.688,
+   "e": 129.947
+  },
+  {
+   "w": "for",
+   "s": 129.96,
+   "e": 130.121
+  },
+  {
+   "w": "nearly",
+   "s": 130.133,
+   "e": 130.455
+  },
+  {
+   "w": "five",
+   "s": 130.467,
+   "e": 130.764
+  },
+  {
+   "w": "months",
+   "s": 130.777,
+   "e": 131.247
+  },
+  {
+   "w": "For",
+   "s": 131.643,
+   "e": 131.878
+  },
+  {
+   "w": "a",
+   "s": 131.89,
+   "e": 131.94
+  },
+  {
+   "w": "European",
+   "s": 131.952,
+   "e": 132.435
+  },
+  {
+   "w": "athlete",
+   "s": 132.447,
+   "e": 132.967
+  },
+  {
+   "w": "getting",
+   "s": 132.992,
+   "e": 133.264
+  },
+  {
+   "w": "to",
+   "s": 133.277,
+   "e": 133.376
+  },
+  {
+   "w": "Missouri",
+   "s": 133.388,
+   "e": 133.846
+  },
+  {
+   "w": "meant",
+   "s": 133.858,
+   "e": 134.056
+  },
+  {
+   "w": "a",
+   "s": 134.069,
+   "e": 134.106
+  },
+  {
+   "w": "steamship",
+   "s": 134.118,
+   "e": 134.774
+  },
+  {
+   "w": "and",
+   "s": 134.799,
+   "e": 134.935
+  },
+  {
+   "w": "then",
+   "s": 134.947,
+   "e": 135.071
+  },
+  {
+   "w": "a",
+   "s": 135.084,
+   "e": 135.158
+  },
+  {
+   "w": "long",
+   "s": 135.17,
+   "e": 135.467
+  },
+  {
+   "w": "train",
+   "s": 135.48,
+   "e": 135.826
+  },
+  {
+   "w": "ride",
+   "s": 135.839,
+   "e": 136.284
+  },
+  {
+   "w": "Most",
+   "s": 136.643,
+   "e": 136.99
+  },
+  {
+   "w": "could",
+   "s": 137.002,
+   "e": 137.138
+  },
+  {
+   "w": "not",
+   "s": 137.15,
+   "e": 137.398
+  },
+  {
+   "w": "afford",
+   "s": 137.41,
+   "e": 137.843
+  },
+  {
+   "w": "it",
+   "s": 137.856,
+   "e": 138.128
+  },
+  {
+   "w": "Of",
+   "s": 138.524,
+   "e": 138.772
+  },
+  {
+   "w": "roughly",
+   "s": 138.784,
+   "e": 139.18
+  },
+  {
+   "w": "six",
+   "s": 139.192,
+   "e": 139.452
+  },
+  {
+   "w": "hundred",
+   "s": 139.465,
+   "e": 139.725
+  },
+  {
+   "w": "and",
+   "s": 139.737,
+   "e": 139.799
+  },
+  {
+   "w": "fifty",
+   "s": 139.811,
+   "e": 140.158
+  },
+  {
+   "w": "athletes",
+   "s": 140.17,
+   "e": 140.702
+  },
+  {
+   "w": "at",
+   "s": 140.715,
+   "e": 140.851
+  },
+  {
+   "w": "the",
+   "s": 140.863,
+   "e": 140.938
+  },
+  {
+   "w": "Games",
+   "s": 140.95,
+   "e": 141.507
+  },
+  {
+   "w": "more",
+   "s": 141.804,
+   "e": 142.076
+  },
+  {
+   "w": "than",
+   "s": 142.089,
+   "e": 142.225
+  },
+  {
+   "w": "five",
+   "s": 142.237,
+   "e": 142.472
+  },
+  {
+   "w": "hundred",
+   "s": 142.485,
+   "e": 142.831
+  },
+  {
+   "w": "were",
+   "s": 142.843,
+   "e": 143.004
+  },
+  {
+   "w": "American",
+   "s": 143.017,
+   "e": 143.623
+  },
+  {
+   "w": "The",
+   "s": 144.082,
+   "e": 144.143
+  },
+  {
+   "w": "marathon",
+   "s": 144.156,
+   "e": 144.651
+  },
+  {
+   "w": "field",
+   "s": 144.663,
+   "e": 145.158
+  },
+  {
+   "w": "was",
+   "s": 145.171,
+   "e": 145.381
+  },
+  {
+   "w": "whoever",
+   "s": 145.393,
+   "e": 145.827
+  },
+  {
+   "w": "turned",
+   "s": 145.839,
+   "e": 146.136
+  },
+  {
+   "w": "up",
+   "s": 146.148,
+   "e": 146.495
+  },
+  {
+   "w": "There",
+   "s": 146.879,
+   "e": 146.99
+  },
+  {
+   "w": "were",
+   "s": 147.002,
+   "e": 147.126
+  },
+  {
+   "w": "three",
+   "s": 147.138,
+   "e": 147.473
+  },
+  {
+   "w": "winners",
+   "s": 147.485,
+   "e": 147.968
+  },
+  {
+   "w": "of",
+   "s": 147.98,
+   "e": 148.141
+  },
+  {
+   "w": "the",
+   "s": 148.153,
+   "e": 148.252
+  },
+  {
+   "w": "Boston",
+   "s": 148.265,
+   "e": 148.685
+  },
+  {
+   "w": "Marathon",
+   "s": 148.698,
+   "e": 149.329
+  },
+  {
+   "w": "There",
+   "s": 149.725,
+   "e": 149.836
+  },
+  {
+   "w": "were",
+   "s": 149.849,
+   "e": 149.973
+  },
+  {
+   "w": "ten",
+   "s": 149.985,
+   "e": 150.282
+  },
+  {
+   "w": "Greeks",
+   "s": 150.294,
+   "e": 150.789
+  },
+  {
+   "w": "already",
+   "s": 150.814,
+   "e": 151.185
+  },
+  {
+   "w": "living",
+   "s": 151.198,
+   "e": 151.507
+  },
+  {
+   "w": "in",
+   "s": 151.52,
+   "e": 151.619
+  },
+  {
+   "w": "America",
+   "s": 151.631,
+   "e": 152.237
+  },
+  {
+   "w": "Not",
+   "s": 152.634,
+   "e": 152.955
+  },
+  {
+   "w": "one",
+   "s": 152.968,
+   "e": 153.153
+  },
+  {
+   "w": "of",
+   "s": 153.166,
+   "e": 153.252
+  },
+  {
+   "w": "them",
+   "s": 153.265,
+   "e": 153.463
+  },
+  {
+   "w": "had",
+   "s": 153.475,
+   "e": 153.648
+  },
+  {
+   "w": "trained",
+   "s": 153.661,
+   "e": 154.119
+  },
+  {
+   "w": "for",
+   "s": 154.131,
+   "e": 154.28
+  },
+  {
+   "w": "the",
+   "s": 154.292,
+   "e": 154.366
+  },
+  {
+   "w": "race",
+   "s": 154.379,
+   "e": 154.874
+  },
+  {
+   "w": "There",
+   "s": 155.27,
+   "e": 155.369
+  },
+  {
+   "w": "was",
+   "s": 155.381,
+   "e": 155.505
+  },
+  {
+   "w": "a",
+   "s": 155.517,
+   "e": 155.591
+  },
+  {
+   "w": "bricklayer",
+   "s": 155.604,
+   "e": 156.148
+  },
+  {
+   "w": "from",
+   "s": 156.161,
+   "e": 156.346
+  },
+  {
+   "w": "New",
+   "s": 156.359,
+   "e": 156.483
+  },
+  {
+   "w": "York",
+   "s": 156.495,
+   "e": 156.854
+  },
+  {
+   "w": "and",
+   "s": 157.386,
+   "e": 157.46
+  },
+  {
+   "w": "a",
+   "s": 157.473,
+   "e": 157.51
+  },
+  {
+   "w": "mail",
+   "s": 157.522,
+   "e": 157.844
+  },
+  {
+   "w": "carrier",
+   "s": 157.856,
+   "e": 158.339
+  },
+  {
+   "w": "from",
+   "s": 158.351,
+   "e": 158.537
+  },
+  {
+   "w": "Cuba",
+   "s": 158.549,
+   "e": 158.958
+  },
+  {
+   "w": "And",
+   "s": 159.366,
+   "e": 159.478
+  },
+  {
+   "w": "there",
+   "s": 159.49,
+   "e": 159.626
+  },
+  {
+   "w": "were",
+   "s": 159.638,
+   "e": 159.75
+  },
+  {
+   "w": "two",
+   "s": 159.762,
+   "e": 159.973
+  },
+  {
+   "w": "men",
+   "s": 159.985,
+   "e": 160.282
+  },
+  {
+   "w": "from",
+   "s": 160.294,
+   "e": 160.455
+  },
+  {
+   "w": "South",
+   "s": 160.468,
+   "e": 160.777
+  },
+  {
+   "w": "Africa",
+   "s": 160.789,
+   "e": 161.346
+  },
+  {
+   "w": "who",
+   "s": 161.631,
+   "e": 161.804
+  },
+  {
+   "w": "had",
+   "s": 161.817,
+   "e": 161.965
+  },
+  {
+   "w": "come",
+   "s": 161.978,
+   "e": 162.2
+  },
+  {
+   "w": "to St. Louis",
+   "s": 162.213,
+   "e": 162.968
+  },
+  {
+   "w": "to",
+   "s": 162.98,
+   "e": 163.079
+  },
+  {
+   "w": "work",
+   "s": 163.091,
+   "e": 163.413
+  },
+  {
+   "w": "at",
+   "s": 163.426,
+   "e": 163.537
+  },
+  {
+   "w": "the",
+   "s": 163.549,
+   "e": 163.636
+  },
+  {
+   "w": "fair",
+   "s": 163.648,
+   "e": 164.082
+  },
+  {
+   "w": "At",
+   "s": 164.494,
+   "e": 164.606
+  },
+  {
+   "w": "three",
+   "s": 164.618,
+   "e": 164.841
+  },
+  {
+   "w": "minutes",
+   "s": 164.853,
+   "e": 165.187
+  },
+  {
+   "w": "past",
+   "s": 165.2,
+   "e": 165.546
+  },
+  {
+   "w": "three",
+   "s": 165.559,
+   "e": 165.979
+  },
+  {
+   "w": "they",
+   "s": 166.177,
+   "e": 166.326
+  },
+  {
+   "w": "set",
+   "s": 166.338,
+   "e": 166.561
+  },
+  {
+   "w": "off",
+   "s": 166.574,
+   "e": 166.982
+  },
+  {
+   "w": "The",
+   "s": 167.365,
+   "e": 167.439
+  },
+  {
+   "w": "first",
+   "s": 167.452,
+   "e": 167.786
+  },
+  {
+   "w": "man",
+   "s": 167.798,
+   "e": 168.132
+  },
+  {
+   "w": "was",
+   "s": 168.145,
+   "e": 168.405
+  },
+  {
+   "w": "out",
+   "s": 168.429,
+   "e": 168.64
+  },
+  {
+   "w": "of",
+   "s": 168.652,
+   "e": 168.739
+  },
+  {
+   "w": "the",
+   "s": 168.751,
+   "e": 168.838
+  },
+  {
+   "w": "race",
+   "s": 168.85,
+   "e": 169.234
+  },
+  {
+   "w": "within",
+   "s": 169.246,
+   "e": 169.519
+  },
+  {
+   "w": "a",
+   "s": 169.531,
+   "e": 169.58
+  },
+  {
+   "w": "mile",
+   "s": 169.593,
+   "e": 170.075
+  },
+  {
+   "w": "His",
+   "s": 171.1,
+   "e": 171.236
+  },
+  {
+   "w": "name",
+   "s": 171.249,
+   "e": 171.608
+  },
+  {
+   "w": "was",
+   "s": 171.62,
+   "e": 171.818
+  },
+  {
+   "w": "John",
+   "s": 171.831,
+   "e": 172.14
+  },
+  {
+   "w": "Lordon",
+   "s": 172.152,
+   "e": 172.635
+  },
+  {
+   "w": "He",
+   "s": 173.031,
+   "e": 173.155
+  },
+  {
+   "w": "had",
+   "s": 173.167,
+   "e": 173.378
+  },
+  {
+   "w": "won",
+   "s": 173.39,
+   "e": 173.699
+  },
+  {
+   "w": "the",
+   "s": 173.712,
+   "e": 173.823
+  },
+  {
+   "w": "Boston",
+   "s": 173.835,
+   "e": 174.256
+  },
+  {
+   "w": "Marathon",
+   "s": 174.269,
+   "e": 174.764
+  },
+  {
+   "w": "the",
+   "s": 174.776,
+   "e": 174.838
+  },
+  {
+   "w": "year",
+   "s": 174.85,
+   "e": 175.098
+  },
+  {
+   "w": "before",
+   "s": 175.11,
+   "e": 175.642
+  },
+  {
+   "w": "Barely",
+   "s": 176.038,
+   "e": 176.434
+  },
+  {
+   "w": "out",
+   "s": 176.447,
+   "e": 176.595
+  },
+  {
+   "w": "of",
+   "s": 176.608,
+   "e": 176.682
+  },
+  {
+   "w": "the",
+   "s": 176.694,
+   "e": 176.769
+  },
+  {
+   "w": "stadium",
+   "s": 176.781,
+   "e": 177.338
+  },
+  {
+   "w": "he",
+   "s": 177.363,
+   "e": 177.486
+  },
+  {
+   "w": "started",
+   "s": 177.499,
+   "e": 177.821
+  },
+  {
+   "w": "vomiting",
+   "s": 177.833,
+   "e": 178.439
+  },
+  {
+   "w": "and",
+   "s": 178.687,
+   "e": 178.885
+  },
+  {
+   "w": "gave",
+   "s": 178.897,
+   "e": 179.145
+  },
+  {
+   "w": "up",
+   "s": 179.157,
+   "e": 179.454
+  },
+  {
+   "w": "The",
+   "s": 179.923,
+   "e": 180.022
+  },
+  {
+   "w": "dust",
+   "s": 180.035,
+   "e": 180.468
+  },
+  {
+   "w": "did",
+   "s": 180.48,
+   "e": 180.678
+  },
+  {
+   "w": "worse",
+   "s": 180.691,
+   "e": 181.062
+  },
+  {
+   "w": "to",
+   "s": 181.074,
+   "e": 181.21
+  },
+  {
+   "w": "William",
+   "s": 181.223,
+   "e": 181.582
+  },
+  {
+   "w": "Garcia",
+   "s": 181.594,
+   "e": 182.213
+  },
+  {
+   "w": "of",
+   "s": 182.238,
+   "e": 182.374
+  },
+  {
+   "w": "San",
+   "s": 182.386,
+   "e": 182.634
+  },
+  {
+   "w": "Francisco",
+   "s": 182.646,
+   "e": 183.327
+  },
+  {
+   "w": "Past",
+   "s": 183.723,
+   "e": 184.094
+  },
+  {
+   "w": "the",
+   "s": 184.107,
+   "e": 184.168
+  },
+  {
+   "w": "halfway",
+   "s": 184.181,
+   "e": 184.626
+  },
+  {
+   "w": "mark",
+   "s": 184.639,
+   "e": 185.01
+  },
+  {
+   "w": "he",
+   "s": 185.468,
+   "e": 185.555
+  },
+  {
+   "w": "was",
+   "s": 185.567,
+   "e": 185.728
+  },
+  {
+   "w": "found",
+   "s": 185.74,
+   "e": 186.05
+  },
+  {
+   "w": "lying",
+   "s": 186.062,
+   "e": 186.409
+  },
+  {
+   "w": "by",
+   "s": 186.421,
+   "e": 186.557
+  },
+  {
+   "w": "the",
+   "s": 186.569,
+   "e": 186.656
+  },
+  {
+   "w": "roadside",
+   "s": 186.668,
+   "e": 187.275
+  },
+  {
+   "w": "bleeding",
+   "s": 187.819,
+   "e": 188.191
+  },
+  {
+   "w": "from",
+   "s": 188.203,
+   "e": 188.364
+  },
+  {
+   "w": "the",
+   "s": 188.376,
+   "e": 188.451
+  },
+  {
+   "w": "stomach",
+   "s": 188.463,
+   "e": 188.946
+  },
+  {
+   "w": "The",
+   "s": 189.317,
+   "e": 189.379
+  },
+  {
+   "w": "explanation",
+   "s": 189.391,
+   "e": 190.171
+  },
+  {
+   "w": "given",
+   "s": 190.183,
+   "e": 190.567
+  },
+  {
+   "w": "at",
+   "s": 190.579,
+   "e": 190.728
+  },
+  {
+   "w": "the",
+   "s": 190.74,
+   "e": 190.814
+  },
+  {
+   "w": "time",
+   "s": 190.827,
+   "e": 191.173
+  },
+  {
+   "w": "was",
+   "s": 191.186,
+   "e": 191.371
+  },
+  {
+   "w": "dust",
+   "s": 191.384,
+   "e": 191.904
+  },
+  {
+   "w": "He",
+   "s": 192.312,
+   "e": 192.46
+  },
+  {
+   "w": "had",
+   "s": 192.473,
+   "e": 192.584
+  },
+  {
+   "w": "swallowed",
+   "s": 192.597,
+   "e": 193.116
+  },
+  {
+   "w": "so",
+   "s": 193.129,
+   "e": 193.352
+  },
+  {
+   "w": "much",
+   "s": 193.364,
+   "e": 193.698
+  },
+  {
+   "w": "that",
+   "s": 193.71,
+   "e": 193.871
+  },
+  {
+   "w": "it",
+   "s": 193.884,
+   "e": 194.008
+  },
+  {
+   "w": "wore",
+   "s": 194.02,
+   "e": 194.366
+  },
+  {
+   "w": "through",
+   "s": 194.379,
+   "e": 194.552
+  },
+  {
+   "w": "his",
+   "s": 194.564,
+   "e": 194.701
+  },
+  {
+   "w": "stomach",
+   "s": 194.713,
+   "e": 195.109
+  },
+  {
+   "w": "lining",
+   "s": 195.121,
+   "e": 195.604
+  },
+  {
+   "w": "One",
+   "s": 196.012,
+   "e": 196.198
+  },
+  {
+   "w": "of",
+   "s": 196.21,
+   "e": 196.285
+  },
+  {
+   "w": "the",
+   "s": 196.297,
+   "e": 196.371
+  },
+  {
+   "w": "men",
+   "s": 196.384,
+   "e": 196.693
+  },
+  {
+   "w": "following",
+   "s": 196.706,
+   "e": 197.213
+  },
+  {
+   "w": "the",
+   "s": 197.225,
+   "e": 197.3
+  },
+  {
+   "w": "race",
+   "s": 197.312,
+   "e": 197.659
+  },
+  {
+   "w": "wrote",
+   "s": 197.671,
+   "e": 198.005
+  },
+  {
+   "w": "that",
+   "s": 198.03,
+   "e": 198.24
+  },
+  {
+   "w": "with",
+   "s": 198.253,
+   "e": 198.401
+  },
+  {
+   "w": "another",
+   "s": 198.413,
+   "e": 198.772
+  },
+  {
+   "w": "hour",
+   "s": 198.785,
+   "e": 199.131
+  },
+  {
+   "w": "unaided",
+   "s": 199.144,
+   "e": 199.738
+  },
+  {
+   "w": "Garcia",
+   "s": 200.171,
+   "e": 200.715
+  },
+  {
+   "w": "would",
+   "s": 200.728,
+   "e": 200.864
+  },
+  {
+   "w": "have",
+   "s": 200.876,
+   "e": 201.012
+  },
+  {
+   "w": "bled",
+   "s": 201.025,
+   "e": 201.285
+  },
+  {
+   "w": "to",
+   "s": 201.297,
+   "e": 201.396
+  },
+  {
+   "w": "death",
+   "s": 201.409,
+   "e": 201.879
+  },
+  {
+   "w": "Sam",
+   "s": 202.312,
+   "e": 202.597
+  },
+  {
+   "w": "Mellor",
+   "s": 202.609,
+   "e": 202.956
+  },
+  {
+   "w": "was",
+   "s": 202.968,
+   "e": 203.129
+  },
+  {
+   "w": "a",
+   "s": 203.142,
+   "e": 203.216
+  },
+  {
+   "w": "former",
+   "s": 203.228,
+   "e": 203.6
+  },
+  {
+   "w": "Boston",
+   "s": 203.612,
+   "e": 203.996
+  },
+  {
+   "w": "champion",
+   "s": 204.008,
+   "e": 204.466
+  },
+  {
+   "w": "too",
+   "s": 204.478,
+   "e": 204.862
+  },
+  {
+   "w": "and",
+   "s": 205.184,
+   "e": 205.431
+  },
+  {
+   "w": "at",
+   "s": 205.444,
+   "e": 205.543
+  },
+  {
+   "w": "halfway",
+   "s": 205.555,
+   "e": 206.001
+  },
+  {
+   "w": "he",
+   "s": 206.013,
+   "e": 206.137
+  },
+  {
+   "w": "was",
+   "s": 206.149,
+   "e": 206.322
+  },
+  {
+   "w": "leading",
+   "s": 206.335,
+   "e": 206.768
+  },
+  {
+   "w": "Then",
+   "s": 207.152,
+   "e": 207.387
+  },
+  {
+   "w": "the",
+   "s": 207.399,
+   "e": 207.486
+  },
+  {
+   "w": "cramps",
+   "s": 207.498,
+   "e": 207.993
+  },
+  {
+   "w": "took",
+   "s": 208.006,
+   "e": 208.228
+  },
+  {
+   "w": "him",
+   "s": 208.241,
+   "e": 208.587
+  },
+  {
+   "w": "He",
+   "s": 208.971,
+   "e": 209.033
+  },
+  {
+   "w": "slowed",
+   "s": 209.045,
+   "e": 209.429
+  },
+  {
+   "w": "to",
+   "s": 209.441,
+   "e": 209.54
+  },
+  {
+   "w": "a",
+   "s": 209.553,
+   "e": 209.639
+  },
+  {
+   "w": "walk",
+   "s": 209.652,
+   "e": 210.048
+  },
+  {
+   "w": "and",
+   "s": 210.072,
+   "e": 210.208
+  },
+  {
+   "w": "quit",
+   "s": 210.221,
+   "e": 210.654
+  },
+  {
+   "w": "More",
+   "s": 211.062,
+   "e": 211.322
+  },
+  {
+   "w": "than",
+   "s": 211.335,
+   "e": 211.471
+  },
+  {
+   "w": "half",
+   "s": 211.483,
+   "e": 211.855
+  },
+  {
+   "w": "the",
+   "s": 211.867,
+   "e": 211.954
+  },
+  {
+   "w": "field",
+   "s": 211.966,
+   "e": 212.449
+  },
+  {
+   "w": "would",
+   "s": 212.461,
+   "e": 212.647
+  },
+  {
+   "w": "never",
+   "s": 212.659,
+   "e": 213.006
+  },
+  {
+   "w": "reach",
+   "s": 213.018,
+   "e": 213.303
+  },
+  {
+   "w": "the",
+   "s": 213.315,
+   "e": 213.402
+  },
+  {
+   "w": "stadium",
+   "s": 213.414,
+   "e": 214.008
+  },
+  {
+   "w": "One",
+   "s": 214.455,
+   "e": 214.69
+  },
+  {
+   "w": "man",
+   "s": 214.702,
+   "e": 214.962
+  },
+  {
+   "w": "on",
+   "s": 214.974,
+   "e": 215.123
+  },
+  {
+   "w": "that",
+   "s": 215.135,
+   "e": 215.358
+  },
+  {
+   "w": "road",
+   "s": 215.37,
+   "e": 215.705
+  },
+  {
+   "w": "was",
+   "s": 215.717,
+   "e": 215.89
+  },
+  {
+   "w": "not",
+   "s": 215.903,
+   "e": 216.15
+  },
+  {
+   "w": "suffering",
+   "s": 216.162,
+   "e": 216.645
+  },
+  {
+   "w": "at",
+   "s": 216.658,
+   "e": 216.744
+  },
+  {
+   "w": "all",
+   "s": 216.757,
+   "e": 217.115
+  },
+  {
+   "w": "He",
+   "s": 217.499,
+   "e": 217.573
+  },
+  {
+   "w": "was",
+   "s": 217.586,
+   "e": 217.722
+  },
+  {
+   "w": "about",
+   "s": 217.734,
+   "e": 218.044
+  },
+  {
+   "w": "five",
+   "s": 218.056,
+   "e": 218.365
+  },
+  {
+   "w": "feet",
+   "s": 218.378,
+   "e": 218.625
+  },
+  {
+   "w": "tall",
+   "s": 218.638,
+   "e": 219.059
+  },
+  {
+   "w": "He",
+   "s": 219.442,
+   "e": 219.516
+  },
+  {
+   "w": "was",
+   "s": 219.529,
+   "e": 219.702
+  },
+  {
+   "w": "wearing",
+   "s": 219.714,
+   "e": 220.061
+  },
+  {
+   "w": "street",
+   "s": 220.073,
+   "e": 220.408
+  },
+  {
+   "w": "shoes",
+   "s": 220.42,
+   "e": 220.915
+  },
+  {
+   "w": "And",
+   "s": 221.274,
+   "e": 221.361
+  },
+  {
+   "w": "he",
+   "s": 221.373,
+   "e": 221.497
+  },
+  {
+   "w": "kept",
+   "s": 221.509,
+   "e": 221.757
+  },
+  {
+   "w": "stopping",
+   "s": 221.769,
+   "e": 222.239
+  },
+  {
+   "w": "to",
+   "s": 222.252,
+   "e": 222.363
+  },
+  {
+   "w": "talk",
+   "s": 222.375,
+   "e": 222.66
+  },
+  {
+   "w": "to",
+   "s": 222.672,
+   "e": 222.771
+  },
+  {
+   "w": "the",
+   "s": 222.784,
+   "e": 222.87
+  },
+  {
+   "w": "crowd",
+   "s": 222.883,
+   "e": 223.403
+  },
+  {
+   "w": "He",
+   "s": 224.411,
+   "e": 224.485
+  },
+  {
+   "w": "was",
+   "s": 224.497,
+   "e": 224.671
+  },
+  {
+   "w": "Félix",
+   "s": 224.683,
+   "e": 225.091
+  },
+  {
+   "w": "Carvajal",
+   "s": 225.104,
+   "e": 225.797
+  },
+  {
+   "w": "a",
+   "s": 226.082,
+   "e": 226.181
+  },
+  {
+   "w": "former",
+   "s": 226.193,
+   "e": 226.589
+  },
+  {
+   "w": "mail",
+   "s": 226.601,
+   "e": 226.874
+  },
+  {
+   "w": "carrier",
+   "s": 226.886,
+   "e": 227.319
+  },
+  {
+   "w": "from",
+   "s": 227.332,
+   "e": 227.505
+  },
+  {
+   "w": "Cuba",
+   "s": 227.517,
+   "e": 227.975
+  },
+  {
+   "w": "He",
+   "s": 228.371,
+   "e": 228.483
+  },
+  {
+   "w": "wanted",
+   "s": 228.495,
+   "e": 228.78
+  },
+  {
+   "w": "to",
+   "s": 228.792,
+   "e": 228.879
+  },
+  {
+   "w": "run",
+   "s": 228.891,
+   "e": 229.237
+  },
+  {
+   "w": "at",
+   "s": 229.25,
+   "e": 229.374
+  },
+  {
+   "w": "the",
+   "s": 229.386,
+   "e": 229.448
+  },
+  {
+   "w": "Olympics",
+   "s": 229.46,
+   "e": 230.067
+  },
+  {
+   "w": "and",
+   "s": 230.091,
+   "e": 230.24
+  },
+  {
+   "w": "he",
+   "s": 230.252,
+   "e": 230.388
+  },
+  {
+   "w": "had",
+   "s": 230.401,
+   "e": 230.574
+  },
+  {
+   "w": "no",
+   "s": 230.586,
+   "e": 230.747
+  },
+  {
+   "w": "money",
+   "s": 230.76,
+   "e": 231.032
+  },
+  {
+   "w": "to",
+   "s": 231.044,
+   "e": 231.143
+  },
+  {
+   "w": "get",
+   "s": 231.156,
+   "e": 231.379
+  },
+  {
+   "w": "there",
+   "s": 231.391,
+   "e": 231.725
+  },
+  {
+   "w": "So",
+   "s": 232.084,
+   "e": 232.233
+  },
+  {
+   "w": "he",
+   "s": 232.245,
+   "e": 232.394
+  },
+  {
+   "w": "raised",
+   "s": 232.406,
+   "e": 232.839
+  },
+  {
+   "w": "the",
+   "s": 232.852,
+   "e": 232.938
+  },
+  {
+   "w": "fare",
+   "s": 232.951,
+   "e": 233.359
+  },
+  {
+   "w": "by",
+   "s": 233.371,
+   "e": 233.545
+  },
+  {
+   "w": "staging",
+   "s": 233.557,
+   "e": 234.114
+  },
+  {
+   "w": "running",
+   "s": 234.126,
+   "e": 234.411
+  },
+  {
+   "w": "exhibitions",
+   "s": 234.423,
+   "e": 235.079
+  },
+  {
+   "w": "across",
+   "s": 235.092,
+   "e": 235.463
+  },
+  {
+   "w": "Cuba",
+   "s": 235.475,
+   "e": 235.921
+  },
+  {
+   "w": "Once",
+   "s": 236.317,
+   "e": 236.688
+  },
+  {
+   "w": "it",
+   "s": 236.713,
+   "e": 236.849
+  },
+  {
+   "w": "is",
+   "s": 236.861,
+   "e": 236.985
+  },
+  {
+   "w": "said",
+   "s": 236.997,
+   "e": 237.319
+  },
+  {
+   "w": "he",
+   "s": 237.344,
+   "e": 237.53
+  },
+  {
+   "w": "ran",
+   "s": 237.542,
+   "e": 237.888
+  },
+  {
+   "w": "the",
+   "s": 237.901,
+   "e": 237.963
+  },
+  {
+   "w": "entire",
+   "s": 237.975,
+   "e": 238.445
+  },
+  {
+   "w": "length",
+   "s": 238.458,
+   "e": 238.78
+  },
+  {
+   "w": "of",
+   "s": 238.792,
+   "e": 238.879
+  },
+  {
+   "w": "the",
+   "s": 238.891,
+   "e": 238.953
+  },
+  {
+   "w": "island",
+   "s": 238.965,
+   "e": 239.497
+  },
+  {
+   "w": "The",
+   "s": 239.969,
+   "e": 240.031
+  },
+  {
+   "w": "money",
+   "s": 240.043,
+   "e": 240.34
+  },
+  {
+   "w": "got",
+   "s": 240.353,
+   "e": 240.576
+  },
+  {
+   "w": "him",
+   "s": 240.588,
+   "e": 240.823
+  },
+  {
+   "w": "as",
+   "s": 240.848,
+   "e": 241.034
+  },
+  {
+   "w": "far",
+   "s": 241.046,
+   "e": 241.318
+  },
+  {
+   "w": "as",
+   "s": 241.331,
+   "e": 241.454
+  },
+  {
+   "w": "New",
+   "s": 241.467,
+   "e": 241.652
+  },
+  {
+   "w": "Orleans",
+   "s": 241.665,
+   "e": 242.296
+  },
+  {
+   "w": "There",
+   "s": 242.68,
+   "e": 242.977
+  },
+  {
+   "w": "reportedly",
+   "s": 243.001,
+   "e": 243.707
+  },
+  {
+   "w": "he",
+   "s": 243.732,
+   "e": 243.905
+  },
+  {
+   "w": "found",
+   "s": 243.917,
+   "e": 244.19
+  },
+  {
+   "w": "a",
+   "s": 244.202,
+   "e": 244.264
+  },
+  {
+   "w": "dice",
+   "s": 244.276,
+   "e": 244.598
+  },
+  {
+   "w": "game",
+   "s": 244.61,
+   "e": 244.994
+  },
+  {
+   "w": "He",
+   "s": 245.353,
+   "e": 245.452
+  },
+  {
+   "w": "lost",
+   "s": 245.464,
+   "e": 245.848
+  },
+  {
+   "w": "every",
+   "s": 245.873,
+   "e": 246.157
+  },
+  {
+   "w": "penny",
+   "s": 246.17,
+   "e": 246.615
+  },
+  {
+   "w": "St. Louis",
+   "s": 247.072,
+   "e": 247.802
+  },
+  {
+   "w": "was",
+   "s": 247.815,
+   "e": 247.975
+  },
+  {
+   "w": "six",
+   "s": 247.988,
+   "e": 248.26
+  },
+  {
+   "w": "hundred",
+   "s": 248.272,
+   "e": 248.569
+  },
+  {
+   "w": "miles",
+   "s": 248.582,
+   "e": 249.04
+  },
+  {
+   "w": "to",
+   "s": 249.052,
+   "e": 249.164
+  },
+  {
+   "w": "the",
+   "s": 249.176,
+   "e": 249.263
+  },
+  {
+   "w": "north",
+   "s": 249.275,
+   "e": 249.733
+  },
+  {
+   "w": "He",
+   "s": 250.117,
+   "e": 250.203
+  },
+  {
+   "w": "walked",
+   "s": 250.216,
+   "e": 250.661
+  },
+  {
+   "w": "And",
+   "s": 251.02,
+   "e": 251.194
+  },
+  {
+   "w": "where",
+   "s": 251.206,
+   "e": 251.392
+  },
+  {
+   "w": "he",
+   "s": 251.404,
+   "e": 251.553
+  },
+  {
+   "w": "could",
+   "s": 251.565,
+   "e": 251.874
+  },
+  {
+   "w": "he",
+   "s": 251.899,
+   "e": 252.11
+  },
+  {
+   "w": "hitched",
+   "s": 252.122,
+   "e": 252.431
+  },
+  {
+   "w": "a",
+   "s": 252.444,
+   "e": 252.468
+  },
+  {
+   "w": "ride",
+   "s": 252.481,
+   "e": 252.976
+  },
+  {
+   "w": "He",
+   "s": 253.434,
+   "e": 253.521
+  },
+  {
+   "w": "turned",
+   "s": 253.533,
+   "e": 253.805
+  },
+  {
+   "w": "up",
+   "s": 253.818,
+   "e": 253.979
+  },
+  {
+   "w": "on",
+   "s": 253.991,
+   "e": 254.177
+  },
+  {
+   "w": "race",
+   "s": 254.189,
+   "e": 254.474
+  },
+  {
+   "w": "day",
+   "s": 254.486,
+   "e": 254.771
+  },
+  {
+   "w": "wearing",
+   "s": 254.783,
+   "e": 255.167
+  },
+  {
+   "w": "everything",
+   "s": 255.179,
+   "e": 255.612
+  },
+  {
+   "w": "he",
+   "s": 255.625,
+   "e": 255.773
+  },
+  {
+   "w": "had",
+   "s": 255.786,
+   "e": 256.206
+  },
+  {
+   "w": "Heavy street",
+   "s": 256.602,
+   "e": 257.172
+  },
+  {
+   "w": "shoes",
+   "s": 257.184,
+   "e": 257.704
+  },
+  {
+   "w": "Full-length",
+   "s": 258.1,
+   "e": 258.62
+  },
+  {
+   "w": "trousers",
+   "s": 258.632,
+   "e": 259.35
+  },
+  {
+   "w": "A",
+   "s": 259.734,
+   "e": 259.795
+  },
+  {
+   "w": "long-sleeved",
+   "s": 259.808,
+   "e": 260.451
+  },
+  {
+   "w": "shirt",
+   "s": 260.464,
+   "e": 260.909
+  },
+  {
+   "w": "and",
+   "s": 261.355,
+   "e": 261.516
+  },
+  {
+   "w": "a",
+   "s": 261.528,
+   "e": 261.602
+  },
+  {
+   "w": "beret",
+   "s": 261.615,
+   "e": 262.122
+  },
+  {
+   "w": "The",
+   "s": 262.608,
+   "e": 262.67
+  },
+  {
+   "w": "story",
+   "s": 262.683,
+   "e": 263.103
+  },
+  {
+   "w": "goes",
+   "s": 263.116,
+   "e": 263.376
+  },
+  {
+   "w": "that",
+   "s": 263.388,
+   "e": 263.574
+  },
+  {
+   "w": "the",
+   "s": 263.586,
+   "e": 263.648
+  },
+  {
+   "w": "American",
+   "s": 263.66,
+   "e": 264.106
+  },
+  {
+   "w": "discus",
+   "s": 264.118,
+   "e": 264.465
+  },
+  {
+   "w": "champion",
+   "s": 264.477,
+   "e": 265.084
+  },
+  {
+   "w": "Martin",
+   "s": 265.319,
+   "e": 265.641
+  },
+  {
+   "w": "Sheridan",
+   "s": 265.653,
+   "e": 266.259
+  },
+  {
+   "w": "took",
+   "s": 266.73,
+   "e": 266.953
+  },
+  {
+   "w": "pity",
+   "s": 266.965,
+   "e": 267.237
+  },
+  {
+   "w": "on",
+   "s": 267.25,
+   "e": 267.398
+  },
+  {
+   "w": "him",
+   "s": 267.41,
+   "e": 267.757
+  },
+  {
+   "w": "and",
+   "s": 267.98,
+   "e": 268.19
+  },
+  {
+   "w": "cut",
+   "s": 268.203,
+   "e": 268.413
+  },
+  {
+   "w": "the",
+   "s": 268.425,
+   "e": 268.487
+  },
+  {
+   "w": "trousers",
+   "s": 268.5,
+   "e": 268.995
+  },
+  {
+   "w": "off",
+   "s": 269.007,
+   "e": 269.255
+  },
+  {
+   "w": "at",
+   "s": 269.267,
+   "e": 269.353
+  },
+  {
+   "w": "the",
+   "s": 269.366,
+   "e": 269.44
+  },
+  {
+   "w": "knee",
+   "s": 269.453,
+   "e": 269.799
+  },
+  {
+   "w": "The",
+   "s": 270.183,
+   "e": 270.282
+  },
+  {
+   "w": "one",
+   "s": 270.294,
+   "e": 270.542
+  },
+  {
+   "w": "eyewitness",
+   "s": 270.554,
+   "e": 271.037
+  },
+  {
+   "w": "account",
+   "s": 271.049,
+   "e": 271.47
+  },
+  {
+   "w": "says",
+   "s": 271.482,
+   "e": 271.767
+  },
+  {
+   "w": "Carvajal",
+   "s": 271.779,
+   "e": 272.398
+  },
+  {
+   "w": "cut",
+   "s": 272.41,
+   "e": 272.621
+  },
+  {
+   "w": "them",
+   "s": 272.633,
+   "e": 272.757
+  },
+  {
+   "w": "himself",
+   "s": 272.769,
+   "e": 273.462
+  },
+  {
+   "w": "Either",
+   "s": 273.856,
+   "e": 274.091
+  },
+  {
+   "w": "way",
+   "s": 274.104,
+   "e": 274.401
+  },
+  {
+   "w": "he",
+   "s": 274.426,
+   "e": 274.599
+  },
+  {
+   "w": "ran",
+   "s": 274.611,
+   "e": 274.921
+  },
+  {
+   "w": "in",
+   "s": 274.933,
+   "e": 275.069
+  },
+  {
+   "w": "them",
+   "s": 275.082,
+   "e": 275.391
+  },
+  {
+   "w": "His",
+   "s": 275.774,
+   "e": 275.91
+  },
+  {
+   "w": "pace",
+   "s": 275.923,
+   "e": 276.244
+  },
+  {
+   "w": "was",
+   "s": 276.257,
+   "e": 276.405
+  },
+  {
+   "w": "slow",
+   "s": 276.418,
+   "e": 276.9
+  },
+  {
+   "w": "One",
+   "s": 277.309,
+   "e": 277.556
+  },
+  {
+   "w": "witness",
+   "s": 277.569,
+   "e": 277.989
+  },
+  {
+   "w": "called",
+   "s": 278.002,
+   "e": 278.274
+  },
+  {
+   "w": "it",
+   "s": 278.287,
+   "e": 278.435
+  },
+  {
+   "w": "less",
+   "s": 278.447,
+   "e": 278.806
+  },
+  {
+   "w": "than",
+   "s": 278.819,
+   "e": 278.942
+  },
+  {
+   "w": "a",
+   "s": 278.955,
+   "e": 279.029
+  },
+  {
+   "w": "dog-trot",
+   "s": 279.041,
+   "e": 279.735
+  },
+  {
+   "w": "But",
+   "s": 280.118,
+   "e": 280.205
+  },
+  {
+   "w": "he",
+   "s": 280.217,
+   "e": 280.341
+  },
+  {
+   "w": "did",
+   "s": 280.353,
+   "e": 280.514
+  },
+  {
+   "w": "not",
+   "s": 280.527,
+   "e": 280.762
+  },
+  {
+   "w": "tire",
+   "s": 280.774,
+   "e": 281.306
+  },
+  {
+   "w": "He",
+   "s": 281.702,
+   "e": 281.801
+  },
+  {
+   "w": "chatted",
+   "s": 281.814,
+   "e": 282.272
+  },
+  {
+   "w": "to",
+   "s": 282.284,
+   "e": 282.395
+  },
+  {
+   "w": "the",
+   "s": 282.408,
+   "e": 282.494
+  },
+  {
+   "w": "spectators",
+   "s": 282.507,
+   "e": 283.274
+  },
+  {
+   "w": "in",
+   "s": 283.287,
+   "e": 283.46
+  },
+  {
+   "w": "broken",
+   "s": 283.472,
+   "e": 283.806
+  },
+  {
+   "w": "English",
+   "s": 283.819,
+   "e": 284.326
+  },
+  {
+   "w": "as",
+   "s": 284.351,
+   "e": 284.524
+  },
+  {
+   "w": "he",
+   "s": 284.537,
+   "e": 284.66
+  },
+  {
+   "w": "went",
+   "s": 284.673,
+   "e": 285.081
+  },
+  {
+   "w": "At",
+   "s": 285.44,
+   "e": 285.589
+  },
+  {
+   "w": "one",
+   "s": 285.601,
+   "e": 285.799
+  },
+  {
+   "w": "point",
+   "s": 285.811,
+   "e": 286.096
+  },
+  {
+   "w": "he",
+   "s": 286.108,
+   "e": 286.232
+  },
+  {
+   "w": "came",
+   "s": 286.245,
+   "e": 286.455
+  },
+  {
+   "w": "alongside",
+   "s": 286.467,
+   "e": 287.012
+  },
+  {
+   "w": "a",
+   "s": 287.024,
+   "e": 287.086
+  },
+  {
+   "w": "car",
+   "s": 287.099,
+   "e": 287.581
+  },
+  {
+   "w": "and",
+   "s": 287.878,
+   "e": 288.051
+  },
+  {
+   "w": "saw",
+   "s": 288.064,
+   "e": 288.324
+  },
+  {
+   "w": "the",
+   "s": 288.336,
+   "e": 288.423
+  },
+  {
+   "w": "men",
+   "s": 288.435,
+   "e": 288.72
+  },
+  {
+   "w": "inside",
+   "s": 288.732,
+   "e": 289.24
+  },
+  {
+   "w": "eating",
+   "s": 289.252,
+   "e": 289.524
+  },
+  {
+   "w": "peaches",
+   "s": 289.537,
+   "e": 290.081
+  },
+  {
+   "w": "He",
+   "s": 290.452,
+   "e": 290.576
+  },
+  {
+   "w": "asked",
+   "s": 290.588,
+   "e": 290.91
+  },
+  {
+   "w": "for",
+   "s": 290.923,
+   "e": 291.084
+  },
+  {
+   "w": "one",
+   "s": 291.096,
+   "e": 291.467
+  },
+  {
+   "w": "They",
+   "s": 291.838,
+   "e": 291.925
+  },
+  {
+   "w": "said",
+   "s": 291.938,
+   "e": 292.197
+  },
+  {
+   "w": "no",
+   "s": 292.21,
+   "e": 292.569
+  },
+  {
+   "w": "Carvajal",
+   "s": 292.94,
+   "e": 293.447
+  },
+  {
+   "w": "took",
+   "s": 293.46,
+   "e": 293.683
+  },
+  {
+   "w": "two",
+   "s": 293.695,
+   "e": 294.116
+  },
+  {
+   "w": "and",
+   "s": 294.363,
+   "e": 294.549
+  },
+  {
+   "w": "trotted",
+   "s": 294.561,
+   "e": 294.933
+  },
+  {
+   "w": "off",
+   "s": 294.945,
+   "e": 295.341
+  },
+  {
+   "w": "Then",
+   "s": 295.782,
+   "e": 296.091
+  },
+  {
+   "w": "the",
+   "s": 296.116,
+   "e": 296.215
+  },
+  {
+   "w": "story",
+   "s": 296.228,
+   "e": 296.624
+  },
+  {
+   "w": "goes",
+   "s": 296.636,
+   "e": 297.02
+  },
+  {
+   "w": "he",
+   "s": 297.044,
+   "e": 297.255
+  },
+  {
+   "w": "stopped",
+   "s": 297.267,
+   "e": 297.713
+  },
+  {
+   "w": "at",
+   "s": 297.725,
+   "e": 297.799
+  },
+  {
+   "w": "an",
+   "s": 297.812,
+   "e": 297.911
+  },
+  {
+   "w": "orchard",
+   "s": 297.923,
+   "e": 298.468
+  },
+  {
+   "w": "and",
+   "s": 298.666,
+   "e": 298.851
+  },
+  {
+   "w": "filled",
+   "s": 298.864,
+   "e": 299.161
+  },
+  {
+   "w": "up",
+   "s": 299.173,
+   "e": 299.309
+  },
+  {
+   "w": "on",
+   "s": 299.322,
+   "e": 299.458
+  },
+  {
+   "w": "apples",
+   "s": 299.47,
+   "e": 300.027
+  },
+  {
+   "w": "Green",
+   "s": 300.423,
+   "e": 300.72
+  },
+  {
+   "w": "apples",
+   "s": 300.733,
+   "e": 301.24
+  },
+  {
+   "w": "in",
+   "s": 301.252,
+   "e": 301.438
+  },
+  {
+   "w": "one",
+   "s": 301.45,
+   "e": 301.698
+  },
+  {
+   "w": "telling",
+   "s": 301.71,
+   "e": 302.218
+  },
+  {
+   "w": "Rotten",
+   "s": 302.589,
+   "e": 302.973
+  },
+  {
+   "w": "in",
+   "s": 302.985,
+   "e": 303.146
+  },
+  {
+   "w": "another",
+   "s": 303.158,
+   "e": 303.728
+  },
+  {
+   "w": "Either",
+   "s": 304.087,
+   "e": 304.335
+  },
+  {
+   "w": "way",
+   "s": 304.347,
+   "e": 304.681
+  },
+  {
+   "w": "cramps",
+   "s": 304.706,
+   "e": 305.164
+  },
+  {
+   "w": "doubled",
+   "s": 305.176,
+   "e": 305.498
+  },
+  {
+   "w": "him",
+   "s": 305.51,
+   "e": 305.684
+  },
+  {
+   "w": "over",
+   "s": 305.696,
+   "e": 306.141
+  },
+  {
+   "w": "So",
+   "s": 306.5,
+   "e": 306.673
+  },
+  {
+   "w": "he",
+   "s": 306.686,
+   "e": 306.834
+  },
+  {
+   "w": "lay",
+   "s": 306.847,
+   "e": 307.045
+  },
+  {
+   "w": "down",
+   "s": 307.057,
+   "e": 307.366
+  },
+  {
+   "w": "beside",
+   "s": 307.379,
+   "e": 307.725
+  },
+  {
+   "w": "the",
+   "s": 307.738,
+   "e": 307.787
+  },
+  {
+   "w": "road",
+   "s": 307.8,
+   "e": 308.245
+  },
+  {
+   "w": "and",
+   "s": 308.258,
+   "e": 308.443
+  },
+  {
+   "w": "went",
+   "s": 308.456,
+   "e": 308.666
+  },
+  {
+   "w": "to",
+   "s": 308.678,
+   "e": 308.753
+  },
+  {
+   "w": "sleep",
+   "s": 308.765,
+   "e": 309.285
+  },
+  {
+   "w": "When",
+   "s": 309.696,
+   "e": 309.795
+  },
+  {
+   "w": "he",
+   "s": 309.807,
+   "e": 309.919
+  },
+  {
+   "w": "woke",
+   "s": 309.931,
+   "e": 310.204
+  },
+  {
+   "w": "up",
+   "s": 310.216,
+   "e": 310.463
+  },
+  {
+   "w": "he",
+   "s": 310.476,
+   "e": 310.661
+  },
+  {
+   "w": "got",
+   "s": 310.674,
+   "e": 310.884
+  },
+  {
+   "w": "back",
+   "s": 310.897,
+   "e": 311.157
+  },
+  {
+   "w": "on",
+   "s": 311.169,
+   "e": 311.243
+  },
+  {
+   "w": "the",
+   "s": 311.256,
+   "e": 311.317
+  },
+  {
+   "w": "course",
+   "s": 311.33,
+   "e": 311.825
+  },
+  {
+   "w": "And",
+   "s": 312.184,
+   "e": 312.295
+  },
+  {
+   "w": "he",
+   "s": 312.308,
+   "e": 312.481
+  },
+  {
+   "w": "ran",
+   "s": 312.493,
+   "e": 312.852
+  },
+  {
+   "w": "to",
+   "s": 312.865,
+   "e": 313.001
+  },
+  {
+   "w": "the",
+   "s": 313.013,
+   "e": 313.124
+  },
+  {
+   "w": "finish",
+   "s": 313.137,
+   "e": 313.681
+  },
+  {
+   "w": "He",
+   "s": 314.065,
+   "e": 314.139
+  },
+  {
+   "w": "came",
+   "s": 314.152,
+   "e": 314.411
+  },
+  {
+   "w": "fourth",
+   "s": 314.424,
+   "e": 314.907
+  },
+  {
+   "w": "One",
+   "s": 315.315,
+   "e": 315.463
+  },
+  {
+   "w": "of",
+   "s": 315.476,
+   "e": 315.55
+  },
+  {
+   "w": "the",
+   "s": 315.562,
+   "e": 315.661
+  },
+  {
+   "w": "winner's",
+   "s": 315.674,
+   "e": 316.045
+  },
+  {
+   "w": "own",
+   "s": 316.057,
+   "e": 316.28
+  },
+  {
+   "w": "handlers",
+   "s": 316.293,
+   "e": 316.788
+  },
+  {
+   "w": "wrote",
+   "s": 316.8,
+   "e": 317.159
+  },
+  {
+   "w": "that",
+   "s": 317.184,
+   "e": 317.394
+  },
+  {
+   "w": "if",
+   "s": 317.407,
+   "e": 317.543
+  },
+  {
+   "w": "Carvajal",
+   "s": 317.555,
+   "e": 318.124
+  },
+  {
+   "w": "had",
+   "s": 318.137,
+   "e": 318.26
+  },
+  {
+   "w": "had",
+   "s": 318.273,
+   "e": 318.533
+  },
+  {
+   "w": "anyone",
+   "s": 318.545,
+   "e": 318.916
+  },
+  {
+   "w": "looking",
+   "s": 318.929,
+   "e": 319.213
+  },
+  {
+   "w": "after",
+   "s": 319.226,
+   "e": 319.51
+  },
+  {
+   "w": "him",
+   "s": 319.523,
+   "e": 319.808
+  },
+  {
+   "w": "he",
+   "s": 319.832,
+   "e": 320.402
+  },
+  {
+   "w": "would",
+   "s": 320.414,
+   "e": 320.538
+  },
+  {
+   "w": "have",
+   "s": 320.55,
+   "e": 320.723
+  },
+  {
+   "w": "won",
+   "s": 320.736,
+   "e": 320.934
+  },
+  {
+   "w": "the",
+   "s": 320.946,
+   "e": 321.02
+  },
+  {
+   "w": "race",
+   "s": 321.033,
+   "e": 321.528
+  },
+  {
+   "w": "Carvajal",
+   "s": 321.988,
+   "e": 322.558
+  },
+  {
+   "w": "lost",
+   "s": 322.57,
+   "e": 322.941
+  },
+  {
+   "w": "his",
+   "s": 322.954,
+   "e": 323.115
+  },
+  {
+   "w": "time",
+   "s": 323.127,
+   "e": 323.511
+  },
+  {
+   "w": "to",
+   "s": 323.523,
+   "e": 323.672
+  },
+  {
+   "w": "an",
+   "s": 323.684,
+   "e": 323.783
+  },
+  {
+   "w": "orchard",
+   "s": 323.795,
+   "e": 324.365
+  },
+  {
+   "w": "Further",
+   "s": 324.761,
+   "e": 325.033
+  },
+  {
+   "w": "back",
+   "s": 325.045,
+   "e": 325.454
+  },
+  {
+   "w": "another",
+   "s": 325.949,
+   "e": 326.308
+  },
+  {
+   "w": "runner",
+   "s": 326.32,
+   "e": 326.617
+  },
+  {
+   "w": "was",
+   "s": 326.629,
+   "e": 326.766
+  },
+  {
+   "w": "about",
+   "s": 326.778,
+   "e": 327.05
+  },
+  {
+   "w": "to",
+   "s": 327.063,
+   "e": 327.162
+  },
+  {
+   "w": "lose",
+   "s": 327.174,
+   "e": 327.558
+  },
+  {
+   "w": "his",
+   "s": 327.57,
+   "e": 327.818
+  },
+  {
+   "w": "to",
+   "s": 327.83,
+   "e": 327.954
+  },
+  {
+   "w": "a",
+   "s": 327.966,
+   "e": 328.028
+  },
+  {
+   "w": "dog",
+   "s": 328.04,
+   "e": 328.474
+  },
+  {
+   "w": "Len",
+   "s": 329.529,
+   "e": 329.801
+  },
+  {
+   "w": "Taunyane",
+   "s": 329.814,
+   "e": 330.433
+  },
+  {
+   "w": "and",
+   "s": 330.445,
+   "e": 330.618
+  },
+  {
+   "w": "Jan",
+   "s": 330.631,
+   "e": 330.903
+  },
+  {
+   "w": "Mashiani",
+   "s": 330.915,
+   "e": 331.596
+  },
+  {
+   "w": "were",
+   "s": 331.608,
+   "e": 331.769
+  },
+  {
+   "w": "Tswana",
+   "s": 331.782,
+   "e": 332.178
+  },
+  {
+   "w": "men",
+   "s": 332.19,
+   "e": 332.512
+  },
+  {
+   "w": "from",
+   "s": 332.524,
+   "e": 332.697
+  },
+  {
+   "w": "South",
+   "s": 332.71,
+   "e": 333.044
+  },
+  {
+   "w": "Africa",
+   "s": 333.056,
+   "e": 333.576
+  },
+  {
+   "w": "They",
+   "s": 333.96,
+   "e": 334.071
+  },
+  {
+   "w": "were",
+   "s": 334.084,
+   "e": 334.183
+  },
+  {
+   "w": "said",
+   "s": 334.195,
+   "e": 334.48
+  },
+  {
+   "w": "to",
+   "s": 334.492,
+   "e": 334.579
+  },
+  {
+   "w": "have",
+   "s": 334.591,
+   "e": 334.814
+  },
+  {
+   "w": "carried",
+   "s": 334.826,
+   "e": 335.185
+  },
+  {
+   "w": "dispatches",
+   "s": 335.197,
+   "e": 335.841
+  },
+  {
+   "w": "on",
+   "s": 335.853,
+   "e": 336.039
+  },
+  {
+   "w": "foot",
+   "s": 336.051,
+   "e": 336.386
+  },
+  {
+   "w": "in",
+   "s": 336.398,
+   "e": 336.534
+  },
+  {
+   "w": "the",
+   "s": 336.546,
+   "e": 336.633
+  },
+  {
+   "w": "Boer",
+   "s": 336.645,
+   "e": 336.893
+  },
+  {
+   "w": "War",
+   "s": 336.905,
+   "e": 337.289
+  },
+  {
+   "w": "They",
+   "s": 337.673,
+   "e": 337.784
+  },
+  {
+   "w": "had",
+   "s": 337.796,
+   "e": 337.957
+  },
+  {
+   "w": "not",
+   "s": 337.97,
+   "e": 338.242
+  },
+  {
+   "w": "come",
+   "s": 338.254,
+   "e": 338.502
+  },
+  {
+   "w": "to",
+   "s": 338.514,
+   "e": 338.65
+  },
+  {
+   "w": "America",
+   "s": 338.663,
+   "e": 339.22
+  },
+  {
+   "w": "for",
+   "s": 339.232,
+   "e": 339.418
+  },
+  {
+   "w": "the",
+   "s": 339.43,
+   "e": 339.504
+  },
+  {
+   "w": "Olympics",
+   "s": 339.517,
+   "e": 340.185
+  },
+  {
+   "w": "They",
+   "s": 340.593,
+   "e": 340.73
+  },
+  {
+   "w": "were",
+   "s": 340.742,
+   "e": 340.903
+  },
+  {
+   "w": "working",
+   "s": 340.915,
+   "e": 341.336
+  },
+  {
+   "w": "at",
+   "s": 341.348,
+   "e": 341.447
+  },
+  {
+   "w": "the",
+   "s": 341.46,
+   "e": 341.546
+  },
+  {
+   "w": "fair",
+   "s": 341.559,
+   "e": 342.017
+  },
+  {
+   "w": "in",
+   "s": 342.041,
+   "e": 342.178
+  },
+  {
+   "w": "its",
+   "s": 342.19,
+   "e": 342.363
+  },
+  {
+   "w": "Boer",
+   "s": 342.376,
+   "e": 342.636
+  },
+  {
+   "w": "War",
+   "s": 342.648,
+   "e": 342.858
+  },
+  {
+   "w": "show",
+   "s": 342.871,
+   "e": 343.267
+  },
+  {
+   "w": "Then",
+   "s": 343.65,
+   "e": 343.886
+  },
+  {
+   "w": "they",
+   "s": 343.898,
+   "e": 344.133
+  },
+  {
+   "w": "entered",
+   "s": 344.145,
+   "e": 344.554
+  },
+  {
+   "w": "the",
+   "s": 344.566,
+   "e": 344.64
+  },
+  {
+   "w": "marathon",
+   "s": 344.653,
+   "e": 345.321
+  },
+  {
+   "w": "When",
+   "s": 345.705,
+   "e": 345.816
+  },
+  {
+   "w": "they",
+   "s": 345.829,
+   "e": 345.928
+  },
+  {
+   "w": "stepped",
+   "s": 345.94,
+   "e": 346.336
+  },
+  {
+   "w": "onto",
+   "s": 346.348,
+   "e": 346.633
+  },
+  {
+   "w": "the",
+   "s": 346.645,
+   "e": 346.732
+  },
+  {
+   "w": "track",
+   "s": 346.744,
+   "e": 347.277
+  },
+  {
+   "w": "they",
+   "s": 347.574,
+   "e": 347.759
+  },
+  {
+   "w": "became",
+   "s": 347.772,
+   "e": 348.168
+  },
+  {
+   "w": "the",
+   "s": 348.18,
+   "e": 348.267
+  },
+  {
+   "w": "first",
+   "s": 348.279,
+   "e": 348.65
+  },
+  {
+   "w": "Black",
+   "s": 348.663,
+   "e": 348.947
+  },
+  {
+   "w": "Africans",
+   "s": 348.96,
+   "e": 349.529
+  },
+  {
+   "w": "to",
+   "s": 349.541,
+   "e": 349.665
+  },
+  {
+   "w": "compete",
+   "s": 349.678,
+   "e": 350.16
+  },
+  {
+   "w": "in",
+   "s": 350.173,
+   "e": 350.309
+  },
+  {
+   "w": "the",
+   "s": 350.321,
+   "e": 350.383
+  },
+  {
+   "w": "Olympic",
+   "s": 350.395,
+   "e": 350.767
+  },
+  {
+   "w": "Games",
+   "s": 350.779,
+   "e": 351.249
+  },
+  {
+   "w": "Taunyane",
+   "s": 351.732,
+   "e": 352.301
+  },
+  {
+   "w": "ran",
+   "s": 352.314,
+   "e": 352.635
+  },
+  {
+   "w": "the",
+   "s": 352.648,
+   "e": 352.734
+  },
+  {
+   "w": "course",
+   "s": 352.747,
+   "e": 353.068
+  },
+  {
+   "w": "barefoot",
+   "s": 353.081,
+   "e": 353.65
+  },
+  {
+   "w": "Men",
+   "s": 354.046,
+   "e": 354.442
+  },
+  {
+   "w": "with",
+   "s": 354.455,
+   "e": 354.628
+  },
+  {
+   "w": "years",
+   "s": 354.64,
+   "e": 355.049
+  },
+  {
+   "w": "of",
+   "s": 355.061,
+   "e": 355.21
+  },
+  {
+   "w": "racing",
+   "s": 355.222,
+   "e": 355.618
+  },
+  {
+   "w": "behind",
+   "s": 355.63,
+   "e": 356.014
+  },
+  {
+   "w": "them",
+   "s": 356.026,
+   "e": 356.224
+  },
+  {
+   "w": "were",
+   "s": 356.237,
+   "e": 356.373
+  },
+  {
+   "w": "dropping",
+   "s": 356.385,
+   "e": 356.843
+  },
+  {
+   "w": "out",
+   "s": 356.856,
+   "e": 357.016
+  },
+  {
+   "w": "around",
+   "s": 357.029,
+   "e": 357.375
+  },
+  {
+   "w": "him",
+   "s": 357.388,
+   "e": 357.672
+  },
+  {
+   "w": "He",
+   "s": 358.056,
+   "e": 358.13
+  },
+  {
+   "w": "kept",
+   "s": 358.143,
+   "e": 358.415
+  },
+  {
+   "w": "a",
+   "s": 358.427,
+   "e": 358.477
+  },
+  {
+   "w": "steady",
+   "s": 358.489,
+   "e": 358.861
+  },
+  {
+   "w": "pace",
+   "s": 358.873,
+   "e": 359.269
+  },
+  {
+   "w": "through",
+   "s": 359.281,
+   "e": 359.467
+  },
+  {
+   "w": "the",
+   "s": 359.479,
+   "e": 359.591
+  },
+  {
+   "w": "dust",
+   "s": 359.603,
+   "e": 360.098
+  },
+  {
+   "w": "Then",
+   "s": 360.532,
+   "e": 360.706
+  },
+  {
+   "w": "a",
+   "s": 360.718,
+   "e": 360.829
+  },
+  {
+   "w": "dog",
+   "s": 360.842,
+   "e": 361.201
+  },
+  {
+   "w": "came",
+   "s": 361.213,
+   "e": 361.461
+  },
+  {
+   "w": "after",
+   "s": 361.473,
+   "e": 361.807
+  },
+  {
+   "w": "him",
+   "s": 361.819,
+   "e": 362.166
+  },
+  {
+   "w": "It",
+   "s": 362.562,
+   "e": 362.636
+  },
+  {
+   "w": "chased",
+   "s": 362.649,
+   "e": 362.995
+  },
+  {
+   "w": "him",
+   "s": 363.008,
+   "e": 363.131
+  },
+  {
+   "w": "off",
+   "s": 363.144,
+   "e": 363.354
+  },
+  {
+   "w": "the",
+   "s": 363.367,
+   "e": 363.466
+  },
+  {
+   "w": "road",
+   "s": 363.478,
+   "e": 363.874
+  },
+  {
+   "w": "and",
+   "s": 363.886,
+   "e": 364.01
+  },
+  {
+   "w": "across",
+   "s": 364.022,
+   "e": 364.406
+  },
+  {
+   "w": "a",
+   "s": 364.419,
+   "e": 364.468
+  },
+  {
+   "w": "stubble",
+   "s": 364.48,
+   "e": 364.852
+  },
+  {
+   "w": "field",
+   "s": 364.864,
+   "e": 365.31
+  },
+  {
+   "w": "for",
+   "s": 365.829,
+   "e": 366.04
+  },
+  {
+   "w": "almost",
+   "s": 366.052,
+   "e": 366.399
+  },
+  {
+   "w": "a",
+   "s": 366.411,
+   "e": 366.448
+  },
+  {
+   "w": "mile",
+   "s": 366.461,
+   "e": 366.931
+  },
+  {
+   "w": "Later",
+   "s": 367.327,
+   "e": 367.624
+  },
+  {
+   "w": "tellings",
+   "s": 367.636,
+   "e": 368.131
+  },
+  {
+   "w": "turned",
+   "s": 368.144,
+   "e": 368.428
+  },
+  {
+   "w": "it",
+   "s": 368.441,
+   "e": 368.602
+  },
+  {
+   "w": "into",
+   "s": 368.614,
+   "e": 368.936
+  },
+  {
+   "w": "a",
+   "s": 368.948,
+   "e": 369.01
+  },
+  {
+   "w": "pack",
+   "s": 369.022,
+   "e": 369.32
+  },
+  {
+   "w": "of",
+   "s": 369.332,
+   "e": 369.443
+  },
+  {
+   "w": "wild",
+   "s": 369.456,
+   "e": 369.777
+  },
+  {
+   "w": "dogs",
+   "s": 369.79,
+   "e": 370.285
+  },
+  {
+   "w": "The",
+   "s": 370.656,
+   "e": 370.718
+  },
+  {
+   "w": "official",
+   "s": 370.73,
+   "e": 371.164
+  },
+  {
+   "w": "account",
+   "s": 371.176,
+   "e": 371.597
+  },
+  {
+   "w": "says",
+   "s": 371.609,
+   "e": 371.906
+  },
+  {
+   "w": "a",
+   "s": 371.919,
+   "e": 372.005
+  },
+  {
+   "w": "dog",
+   "s": 372.018,
+   "e": 372.513
+  },
+  {
+   "w": "A St. Louis",
+   "s": 372.871,
+   "e": 373.664
+  },
+  {
+   "w": "newspaper",
+   "s": 373.676,
+   "e": 374.307
+  },
+  {
+   "w": "called",
+   "s": 374.319,
+   "e": 374.592
+  },
+  {
+   "w": "it",
+   "s": 374.604,
+   "e": 374.691
+  },
+  {
+   "w": "a",
+   "s": 374.703,
+   "e": 374.79
+  },
+  {
+   "w": "plain",
+   "s": 374.802,
+   "e": 375.173
+  },
+  {
+   "w": "yellow",
+   "s": 375.186,
+   "e": 375.495
+  },
+  {
+   "w": "cur",
+   "s": 375.508,
+   "e": 375.928
+  },
+  {
+   "w": "It",
+   "s": 376.3,
+   "e": 376.337
+  },
+  {
+   "w": "cost",
+   "s": 376.349,
+   "e": 376.671
+  },
+  {
+   "w": "him",
+   "s": 376.683,
+   "e": 376.881
+  },
+  {
+   "w": "six",
+   "s": 376.894,
+   "e": 377.203
+  },
+  {
+   "w": "or",
+   "s": 377.216,
+   "e": 377.29
+  },
+  {
+   "w": "seven",
+   "s": 377.302,
+   "e": 377.649
+  },
+  {
+   "w": "minutes",
+   "s": 377.661,
+   "e": 378.181
+  },
+  {
+   "w": "He",
+   "s": 378.622,
+   "e": 378.709
+  },
+  {
+   "w": "found",
+   "s": 378.721,
+   "e": 378.994
+  },
+  {
+   "w": "his",
+   "s": 379.006,
+   "e": 379.13
+  },
+  {
+   "w": "way",
+   "s": 379.142,
+   "e": 379.353
+  },
+  {
+   "w": "back",
+   "s": 379.365,
+   "e": 379.613
+  },
+  {
+   "w": "to",
+   "s": 379.625,
+   "e": 379.724
+  },
+  {
+   "w": "the",
+   "s": 379.736,
+   "e": 379.823
+  },
+  {
+   "w": "course",
+   "s": 379.835,
+   "e": 380.256
+  },
+  {
+   "w": "and",
+   "s": 380.281,
+   "e": 380.442
+  },
+  {
+   "w": "kept",
+   "s": 380.454,
+   "e": 380.714
+  },
+  {
+   "w": "going",
+   "s": 380.726,
+   "e": 381.172
+  },
+  {
+   "w": "He",
+   "s": 381.556,
+   "e": 381.642
+  },
+  {
+   "w": "finished",
+   "s": 381.655,
+   "e": 382.075
+  },
+  {
+   "w": "ninth",
+   "s": 382.088,
+   "e": 382.595
+  },
+  {
+   "w": "Mashiani",
+   "s": 382.967,
+   "e": 383.561
+  },
+  {
+   "w": "finished",
+   "s": 383.573,
+   "e": 383.981
+  },
+  {
+   "w": "twelfth",
+   "s": 383.994,
+   "e": 384.526
+  },
+  {
+   "w": "The",
+   "s": 384.91,
+   "e": 384.959
+  },
+  {
+   "w": "official",
+   "s": 384.971,
+   "e": 385.355
+  },
+  {
+   "w": "account",
+   "s": 385.367,
+   "e": 385.764
+  },
+  {
+   "w": "says",
+   "s": 385.776,
+   "e": 386.048
+  },
+  {
+   "w": "Taunyane",
+   "s": 386.061,
+   "e": 386.642
+  },
+  {
+   "w": "ran",
+   "s": 386.655,
+   "e": 386.964
+  },
+  {
+   "w": "very",
+   "s": 386.976,
+   "e": 387.236
+  },
+  {
+   "w": "well",
+   "s": 387.249,
+   "e": 387.645
+  },
+  {
+   "w": "Back",
+   "s": 388.095,
+   "e": 388.33
+  },
+  {
+   "w": "at",
+   "s": 388.343,
+   "e": 388.417
+  },
+  {
+   "w": "the",
+   "s": 388.429,
+   "e": 388.504
+  },
+  {
+   "w": "stadium",
+   "s": 388.516,
+   "e": 389.16
+  },
+  {
+   "w": "the",
+   "s": 389.382,
+   "e": 389.494
+  },
+  {
+   "w": "crowd",
+   "s": 389.506,
+   "e": 389.915
+  },
+  {
+   "w": "was",
+   "s": 389.927,
+   "e": 390.075
+  },
+  {
+   "w": "already",
+   "s": 390.088,
+   "e": 390.521
+  },
+  {
+   "w": "on",
+   "s": 390.533,
+   "e": 390.669
+  },
+  {
+   "w": "its",
+   "s": 390.682,
+   "e": 390.867
+  },
+  {
+   "w": "feet",
+   "s": 390.88,
+   "e": 391.264
+  },
+  {
+   "w": "A",
+   "s": 391.635,
+   "e": 391.697
+  },
+  {
+   "w": "runner",
+   "s": 391.709,
+   "e": 392.105
+  },
+  {
+   "w": "had",
+   "s": 392.117,
+   "e": 392.303
+  },
+  {
+   "w": "just",
+   "s": 392.315,
+   "e": 392.563
+  },
+  {
+   "w": "come",
+   "s": 392.575,
+   "e": 392.835
+  },
+  {
+   "w": "through",
+   "s": 392.848,
+   "e": 393.07
+  },
+  {
+   "w": "the",
+   "s": 393.083,
+   "e": 393.169
+  },
+  {
+   "w": "gates",
+   "s": 393.182,
+   "e": 393.603
+  },
+  {
+   "w": "in",
+   "s": 393.615,
+   "e": 393.763
+  },
+  {
+   "w": "first",
+   "s": 393.776,
+   "e": 394.085
+  },
+  {
+   "w": "place",
+   "s": 394.098,
+   "e": 394.568
+  },
+  {
+   "w": "He",
+   "s": 394.952,
+   "e": 395.038
+  },
+  {
+   "w": "looked",
+   "s": 395.051,
+   "e": 395.372
+  },
+  {
+   "w": "remarkably",
+   "s": 395.385,
+   "e": 396.028
+  },
+  {
+   "w": "fresh",
+   "s": 396.041,
+   "e": 396.561
+  },
+  {
+   "w": "The",
+   "s": 397.613,
+   "e": 397.675
+  },
+  {
+   "w": "runner",
+   "s": 397.687,
+   "e": 398.046
+  },
+  {
+   "w": "was",
+   "s": 398.058,
+   "e": 398.244
+  },
+  {
+   "w": "Fred",
+   "s": 398.256,
+   "e": 398.553
+  },
+  {
+   "w": "Lorz",
+   "s": 398.566,
+   "e": 399.073
+  },
+  {
+   "w": "twenty",
+   "s": 399.358,
+   "e": 399.63
+  },
+  {
+   "w": "years",
+   "s": 399.642,
+   "e": 399.89
+  },
+  {
+   "w": "old",
+   "s": 399.902,
+   "e": 400.286
+  },
+  {
+   "w": "a",
+   "s": 400.731,
+   "e": 400.855
+  },
+  {
+   "w": "bricklayer",
+   "s": 400.868,
+   "e": 401.387
+  },
+  {
+   "w": "from",
+   "s": 401.4,
+   "e": 401.61
+  },
+  {
+   "w": "New",
+   "s": 401.623,
+   "e": 401.734
+  },
+  {
+   "w": "York",
+   "s": 401.746,
+   "e": 402.217
+  },
+  {
+   "w": "He",
+   "s": 402.588,
+   "e": 402.662
+  },
+  {
+   "w": "trained",
+   "s": 402.675,
+   "e": 403.108
+  },
+  {
+   "w": "at",
+   "s": 403.12,
+   "e": 403.244
+  },
+  {
+   "w": "night",
+   "s": 403.256,
+   "e": 403.64
+  },
+  {
+   "w": "after",
+   "s": 403.665,
+   "e": 404.011
+  },
+  {
+   "w": "a",
+   "s": 404.024,
+   "e": 404.073
+  },
+  {
+   "w": "day's",
+   "s": 404.085,
+   "e": 404.358
+  },
+  {
+   "w": "work",
+   "s": 404.37,
+   "e": 404.828
+  },
+  {
+   "w": "He",
+   "s": 405.199,
+   "e": 405.286
+  },
+  {
+   "w": "had",
+   "s": 405.298,
+   "e": 405.41
+  },
+  {
+   "w": "been",
+   "s": 405.422,
+   "e": 405.571
+  },
+  {
+   "w": "out",
+   "s": 405.583,
+   "e": 405.843
+  },
+  {
+   "w": "for",
+   "s": 405.855,
+   "e": 405.991
+  },
+  {
+   "w": "a",
+   "s": 406.004,
+   "e": 406.053
+  },
+  {
+   "w": "little",
+   "s": 406.066,
+   "e": 406.35
+  },
+  {
+   "w": "over",
+   "s": 406.363,
+   "e": 406.585
+  },
+  {
+   "w": "three",
+   "s": 406.598,
+   "e": 406.895
+  },
+  {
+   "w": "hours",
+   "s": 406.907,
+   "e": 407.34
+  },
+  {
+   "w": "and",
+   "s": 407.365,
+   "e": 407.514
+  },
+  {
+   "w": "the",
+   "s": 407.526,
+   "e": 407.588
+  },
+  {
+   "w": "crowd",
+   "s": 407.6,
+   "e": 407.972
+  },
+  {
+   "w": "roared",
+   "s": 407.984,
+   "e": 408.429
+  },
+  {
+   "w": "In",
+   "s": 408.826,
+   "e": 408.925
+  },
+  {
+   "w": "the",
+   "s": 408.937,
+   "e": 409.011
+  },
+  {
+   "w": "version",
+   "s": 409.024,
+   "e": 409.42
+  },
+  {
+   "w": "told",
+   "s": 409.432,
+   "e": 409.816
+  },
+  {
+   "w": "ever",
+   "s": 409.84,
+   "e": 410.076
+  },
+  {
+   "w": "since",
+   "s": 410.088,
+   "e": 410.608
+  },
+  {
+   "w": "Alice",
+   "s": 411.078,
+   "e": 411.474
+  },
+  {
+   "w": "Roosevelt",
+   "s": 411.486,
+   "e": 412.142
+  },
+  {
+   "w": "the",
+   "s": 412.353,
+   "e": 412.477
+  },
+  {
+   "w": "President's",
+   "s": 412.489,
+   "e": 413.009
+  },
+  {
+   "w": "daughter",
+   "s": 413.021,
+   "e": 413.491
+  },
+  {
+   "w": "was",
+   "s": 413.85,
+   "e": 414.048
+  },
+  {
+   "w": "about",
+   "s": 414.061,
+   "e": 414.345
+  },
+  {
+   "w": "to",
+   "s": 414.358,
+   "e": 414.432
+  },
+  {
+   "w": "crown",
+   "s": 414.444,
+   "e": 414.791
+  },
+  {
+   "w": "him",
+   "s": 414.803,
+   "e": 415.063
+  },
+  {
+   "w": "with",
+   "s": 415.076,
+   "e": 415.199
+  },
+  {
+   "w": "the",
+   "s": 415.212,
+   "e": 415.311
+  },
+  {
+   "w": "winner's",
+   "s": 415.323,
+   "e": 415.694
+  },
+  {
+   "w": "wreath",
+   "s": 415.707,
+   "e": 416.115
+  },
+  {
+   "w": "Then",
+   "s": 416.511,
+   "e": 416.684
+  },
+  {
+   "w": "someone",
+   "s": 416.697,
+   "e": 417.031
+  },
+  {
+   "w": "called",
+   "s": 417.043,
+   "e": 417.328
+  },
+  {
+   "w": "a",
+   "s": 417.34,
+   "e": 417.378
+  },
+  {
+   "w": "halt",
+   "s": 417.39,
+   "e": 417.947
+  },
+  {
+   "w": "Officials",
+   "s": 418.306,
+   "e": 418.789
+  },
+  {
+   "w": "following",
+   "s": 418.801,
+   "e": 419.259
+  },
+  {
+   "w": "the",
+   "s": 419.271,
+   "e": 419.346
+  },
+  {
+   "w": "race",
+   "s": 419.358,
+   "e": 419.717
+  },
+  {
+   "w": "had",
+   "s": 419.729,
+   "e": 419.94
+  },
+  {
+   "w": "seen",
+   "s": 419.952,
+   "e": 420.286
+  },
+  {
+   "w": "Lorz",
+   "s": 420.299,
+   "e": 420.62
+  },
+  {
+   "w": "out",
+   "s": 420.633,
+   "e": 420.893
+  },
+  {
+   "w": "on",
+   "s": 420.917,
+   "e": 421.053
+  },
+  {
+   "w": "the",
+   "s": 421.066,
+   "e": 421.14
+  },
+  {
+   "w": "road",
+   "s": 421.153,
+   "e": 421.61
+  },
+  {
+   "w": "He",
+   "s": 421.994,
+   "e": 422.068
+  },
+  {
+   "w": "had",
+   "s": 422.08,
+   "e": 422.204
+  },
+  {
+   "w": "not",
+   "s": 422.217,
+   "e": 422.489
+  },
+  {
+   "w": "been",
+   "s": 422.501,
+   "e": 422.687
+  },
+  {
+   "w": "running",
+   "s": 422.699,
+   "e": 423.17
+  },
+  {
+   "w": "Around",
+   "s": 423.609,
+   "e": 423.918
+  },
+  {
+   "w": "mile",
+   "s": 423.93,
+   "e": 424.19
+  },
+  {
+   "w": "nine",
+   "s": 424.203,
+   "e": 424.636
+  },
+  {
+   "w": "Lorz",
+   "s": 425.081,
+   "e": 425.453
+  },
+  {
+   "w": "had",
+   "s": 425.465,
+   "e": 425.601
+  },
+  {
+   "w": "gone",
+   "s": 425.614,
+   "e": 425.824
+  },
+  {
+   "w": "down",
+   "s": 425.836,
+   "e": 426.072
+  },
+  {
+   "w": "with",
+   "s": 426.084,
+   "e": 426.208
+  },
+  {
+   "w": "cramps",
+   "s": 426.22,
+   "e": 426.69
+  },
+  {
+   "w": "and",
+   "s": 426.703,
+   "e": 426.839
+  },
+  {
+   "w": "dropped",
+   "s": 426.851,
+   "e": 427.21
+  },
+  {
+   "w": "out",
+   "s": 427.223,
+   "e": 427.544
+  },
+  {
+   "w": "Then",
+   "s": 427.916,
+   "e": 428.064
+  },
+  {
+   "w": "he",
+   "s": 428.077,
+   "e": 428.225
+  },
+  {
+   "w": "got",
+   "s": 428.237,
+   "e": 428.485
+  },
+  {
+   "w": "into",
+   "s": 428.497,
+   "e": 428.807
+  },
+  {
+   "w": "a",
+   "s": 428.819,
+   "e": 428.893
+  },
+  {
+   "w": "car",
+   "s": 428.906,
+   "e": 429.376
+  },
+  {
+   "w": "He",
+   "s": 429.747,
+   "e": 429.822
+  },
+  {
+   "w": "rode",
+   "s": 429.834,
+   "e": 430.205
+  },
+  {
+   "w": "for",
+   "s": 430.218,
+   "e": 430.44
+  },
+  {
+   "w": "eleven",
+   "s": 430.453,
+   "e": 430.824
+  },
+  {
+   "w": "miles",
+   "s": 430.836,
+   "e": 431.369
+  },
+  {
+   "w": "He",
+   "s": 431.752,
+   "e": 431.864
+  },
+  {
+   "w": "waved",
+   "s": 431.876,
+   "e": 432.371
+  },
+  {
+   "w": "to",
+   "s": 432.383,
+   "e": 432.495
+  },
+  {
+   "w": "the",
+   "s": 432.507,
+   "e": 432.594
+  },
+  {
+   "w": "runners",
+   "s": 432.606,
+   "e": 433.114
+  },
+  {
+   "w": "as",
+   "s": 433.126,
+   "e": 433.287
+  },
+  {
+   "w": "he",
+   "s": 433.299,
+   "e": 433.398
+  },
+  {
+   "w": "passed",
+   "s": 433.411,
+   "e": 433.794
+  },
+  {
+   "w": "them",
+   "s": 433.807,
+   "e": 434.091
+  },
+  {
+   "w": "Then",
+   "s": 434.463,
+   "e": 434.673
+  },
+  {
+   "w": "the",
+   "s": 434.685,
+   "e": 434.772
+  },
+  {
+   "w": "car",
+   "s": 434.784,
+   "e": 435.106
+  },
+  {
+   "w": "broke",
+   "s": 435.119,
+   "e": 435.379
+  },
+  {
+   "w": "down",
+   "s": 435.391,
+   "e": 435.812
+  },
+  {
+   "w": "So",
+   "s": 436.171,
+   "e": 436.319
+  },
+  {
+   "w": "Lorz",
+   "s": 436.332,
+   "e": 436.654
+  },
+  {
+   "w": "got",
+   "s": 436.666,
+   "e": 436.864
+  },
+  {
+   "w": "out",
+   "s": 436.876,
+   "e": 437.173
+  },
+  {
+   "w": "and",
+   "s": 437.198,
+   "e": 437.396
+  },
+  {
+   "w": "ran",
+   "s": 437.408,
+   "e": 437.681
+  },
+  {
+   "w": "the",
+   "s": 437.693,
+   "e": 437.767
+  },
+  {
+   "w": "last",
+   "s": 437.78,
+   "e": 438.102
+  },
+  {
+   "w": "five",
+   "s": 438.114,
+   "e": 438.349
+  },
+  {
+   "w": "miles",
+   "s": 438.361,
+   "e": 438.77
+  },
+  {
+   "w": "to",
+   "s": 438.782,
+   "e": 438.894
+  },
+  {
+   "w": "the",
+   "s": 438.906,
+   "e": 438.98
+  },
+  {
+   "w": "stadium",
+   "s": 438.993,
+   "e": 439.562
+  },
+  {
+   "w": "He",
+   "s": 439.933,
+   "e": 440.02
+  },
+  {
+   "w": "came",
+   "s": 440.032,
+   "e": 440.329
+  },
+  {
+   "w": "through",
+   "s": 440.341,
+   "e": 440.527
+  },
+  {
+   "w": "the",
+   "s": 440.539,
+   "e": 440.626
+  },
+  {
+   "w": "gates",
+   "s": 440.638,
+   "e": 440.96
+  },
+  {
+   "w": "first",
+   "s": 440.973,
+   "e": 441.529
+  },
+  {
+   "w": "and",
+   "s": 441.913,
+   "e": 442.124
+  },
+  {
+   "w": "thousands",
+   "s": 442.136,
+   "e": 442.606
+  },
+  {
+   "w": "of",
+   "s": 442.619,
+   "e": 442.693
+  },
+  {
+   "w": "people",
+   "s": 442.705,
+   "e": 442.99
+  },
+  {
+   "w": "cheered",
+   "s": 443.002,
+   "e": 443.522
+  },
+  {
+   "w": "Lorz",
+   "s": 443.918,
+   "e": 444.314
+  },
+  {
+   "w": "went",
+   "s": 444.327,
+   "e": 444.574
+  },
+  {
+   "w": "along",
+   "s": 444.586,
+   "e": 444.995
+  },
+  {
+   "w": "with",
+   "s": 445.007,
+   "e": 445.18
+  },
+  {
+   "w": "it",
+   "s": 445.193,
+   "e": 445.465
+  },
+  {
+   "w": "Afterwards",
+   "s": 445.894,
+   "e": 446.525
+  },
+  {
+   "w": "he",
+   "s": 446.55,
+   "e": 446.698
+  },
+  {
+   "w": "said",
+   "s": 446.71,
+   "e": 446.933
+  },
+  {
+   "w": "it",
+   "s": 446.946,
+   "e": 447.045
+  },
+  {
+   "w": "was",
+   "s": 447.057,
+   "e": 447.205
+  },
+  {
+   "w": "a",
+   "s": 447.218,
+   "e": 447.28
+  },
+  {
+   "w": "joke",
+   "s": 447.292,
+   "e": 447.824
+  },
+  {
+   "w": "The",
+   "s": 448.195,
+   "e": 448.27
+  },
+  {
+   "w": "Amateur",
+   "s": 448.282,
+   "e": 448.839
+  },
+  {
+   "w": "Athletic",
+   "s": 448.851,
+   "e": 449.334
+  },
+  {
+   "w": "Union",
+   "s": 449.346,
+   "e": 449.767
+  },
+  {
+   "w": "banned",
+   "s": 449.78,
+   "e": 450.052
+  },
+  {
+   "w": "him",
+   "s": 450.064,
+   "e": 450.275
+  },
+  {
+   "w": "for",
+   "s": 450.287,
+   "e": 450.46
+  },
+  {
+   "w": "life",
+   "s": 450.473,
+   "e": 450.955
+  },
+  {
+   "w": "Within",
+   "s": 451.339,
+   "e": 451.624
+  },
+  {
+   "w": "six",
+   "s": 451.636,
+   "e": 451.945
+  },
+  {
+   "w": "months",
+   "s": 451.958,
+   "e": 452.379
+  },
+  {
+   "w": "the",
+   "s": 452.403,
+   "e": 452.552
+  },
+  {
+   "w": "ban",
+   "s": 452.564,
+   "e": 452.861
+  },
+  {
+   "w": "was",
+   "s": 452.874,
+   "e": 453.072
+  },
+  {
+   "w": "lifted",
+   "s": 453.084,
+   "e": 453.629
+  },
+  {
+   "w": "And",
+   "s": 453.988,
+   "e": 454.149
+  },
+  {
+   "w": "in",
+   "s": 454.161,
+   "e": 454.297
+  },
+  {
+   "w": "the",
+   "s": 454.31,
+   "e": 454.384
+  },
+  {
+   "w": "spring",
+   "s": 454.396,
+   "e": 454.792
+  },
+  {
+   "w": "of",
+   "s": 454.805,
+   "e": 454.916
+  },
+  {
+   "w": "1905",
+   "s": 454.928,
+   "e": 455.931
+  },
+  {
+   "w": "Fred",
+   "s": 456.339,
+   "e": 456.686
+  },
+  {
+   "w": "Lorz",
+   "s": 456.698,
+   "e": 457.082
+  },
+  {
+   "w": "won",
+   "s": 457.094,
+   "e": 457.391
+  },
+  {
+   "w": "the",
+   "s": 457.404,
+   "e": 457.49
+  },
+  {
+   "w": "Boston",
+   "s": 457.503,
+   "e": 457.911
+  },
+  {
+   "w": "Marathon",
+   "s": 457.923,
+   "e": 458.505
+  },
+  {
+   "w": "He",
+   "s": 458.901,
+   "e": 458.975
+  },
+  {
+   "w": "ran",
+   "s": 458.988,
+   "e": 459.297
+  },
+  {
+   "w": "all",
+   "s": 459.309,
+   "e": 459.569
+  },
+  {
+   "w": "of",
+   "s": 459.582,
+   "e": 459.693
+  },
+  {
+   "w": "it",
+   "s": 459.705,
+   "e": 459.953
+  },
+  {
+   "w": "St. Louis",
+   "s": 460.395,
+   "e": 461.002
+  },
+  {
+   "w": "now",
+   "s": 461.014,
+   "e": 461.261
+  },
+  {
+   "w": "had",
+   "s": 461.274,
+   "e": 461.41
+  },
+  {
+   "w": "a",
+   "s": 461.422,
+   "e": 461.472
+  },
+  {
+   "w": "finish",
+   "s": 461.484,
+   "e": 461.818
+  },
+  {
+   "w": "line",
+   "s": 461.831,
+   "e": 462.264
+  },
+  {
+   "w": "a",
+   "s": 462.672,
+   "e": 462.771
+  },
+  {
+   "w": "crowd",
+   "s": 462.784,
+   "e": 463.316
+  },
+  {
+   "w": "and",
+   "s": 463.65,
+   "e": 463.836
+  },
+  {
+   "w": "no",
+   "s": 463.848,
+   "e": 464.046
+  },
+  {
+   "w": "winner",
+   "s": 464.058,
+   "e": 464.455
+  },
+  {
+   "w": "The",
+   "s": 464.838,
+   "e": 464.9
+  },
+  {
+   "w": "real",
+   "s": 464.912,
+   "e": 465.185
+  },
+  {
+   "w": "leader",
+   "s": 465.197,
+   "e": 465.544
+  },
+  {
+   "w": "was",
+   "s": 465.556,
+   "e": 465.692
+  },
+  {
+   "w": "still",
+   "s": 465.705,
+   "e": 466.039
+  },
+  {
+   "w": "out",
+   "s": 466.051,
+   "e": 466.323
+  },
+  {
+   "w": "on",
+   "s": 466.348,
+   "e": 466.484
+  },
+  {
+   "w": "the",
+   "s": 466.497,
+   "e": 466.558
+  },
+  {
+   "w": "road",
+   "s": 466.571,
+   "e": 467.054
+  },
+  {
+   "w": "He",
+   "s": 467.45,
+   "e": 467.598
+  },
+  {
+   "w": "was",
+   "s": 467.61,
+   "e": 467.808
+  },
+  {
+   "w": "in",
+   "s": 467.821,
+   "e": 467.932
+  },
+  {
+   "w": "no",
+   "s": 467.945,
+   "e": 468.143
+  },
+  {
+   "w": "state",
+   "s": 468.155,
+   "e": 468.551
+  },
+  {
+   "w": "to",
+   "s": 468.563,
+   "e": 468.675
+  },
+  {
+   "w": "know",
+   "s": 468.687,
+   "e": 468.959
+  },
+  {
+   "w": "he",
+   "s": 468.972,
+   "e": 469.12
+  },
+  {
+   "w": "was",
+   "s": 469.133,
+   "e": 469.331
+  },
+  {
+   "w": "leading",
+   "s": 469.343,
+   "e": 469.789
+  },
+  {
+   "w": "His",
+   "s": 470.827,
+   "e": 470.975
+  },
+  {
+   "w": "name",
+   "s": 470.988,
+   "e": 471.334
+  },
+  {
+   "w": "was",
+   "s": 471.347,
+   "e": 471.532
+  },
+  {
+   "w": "Thomas",
+   "s": 471.545,
+   "e": 471.941
+  },
+  {
+   "w": "Hicks",
+   "s": 471.953,
+   "e": 472.411
+  },
+  {
+   "w": "He",
+   "s": 472.819,
+   "e": 472.956
+  },
+  {
+   "w": "was",
+   "s": 472.968,
+   "e": 473.154
+  },
+  {
+   "w": "born",
+   "s": 473.166,
+   "e": 473.488
+  },
+  {
+   "w": "in",
+   "s": 473.5,
+   "e": 473.624
+  },
+  {
+   "w": "England",
+   "s": 473.636,
+   "e": 474.181
+  },
+  {
+   "w": "and",
+   "s": 474.206,
+   "e": 474.354
+  },
+  {
+   "w": "he",
+   "s": 474.366,
+   "e": 474.503
+  },
+  {
+   "w": "was",
+   "s": 474.515,
+   "e": 474.701
+  },
+  {
+   "w": "running",
+   "s": 474.713,
+   "e": 475.072
+  },
+  {
+   "w": "for",
+   "s": 475.084,
+   "e": 475.245
+  },
+  {
+   "w": "the",
+   "s": 475.258,
+   "e": 475.307
+  },
+  {
+   "w": "United",
+   "s": 475.319,
+   "e": 475.654
+  },
+  {
+   "w": "States",
+   "s": 475.666,
+   "e": 476.198
+  },
+  {
+   "w": "Two",
+   "s": 476.594,
+   "e": 476.743
+  },
+  {
+   "w": "handlers",
+   "s": 476.755,
+   "e": 477.238
+  },
+  {
+   "w": "were",
+   "s": 477.25,
+   "e": 477.423
+  },
+  {
+   "w": "with",
+   "s": 477.436,
+   "e": 477.609
+  },
+  {
+   "w": "him",
+   "s": 477.621,
+   "e": 478.042
+  },
+  {
+   "w": "Charles",
+   "s": 478.389,
+   "e": 478.81
+  },
+  {
+   "w": "Lucas",
+   "s": 478.822,
+   "e": 479.305
+  },
+  {
+   "w": "and",
+   "s": 479.317,
+   "e": 479.453
+  },
+  {
+   "w": "Hugh",
+   "s": 479.465,
+   "e": 479.663
+  },
+  {
+   "w": "McGrath",
+   "s": 479.676,
+   "e": 480.307
+  },
+  {
+   "w": "He",
+   "s": 480.678,
+   "e": 480.802
+  },
+  {
+   "w": "begged",
+   "s": 480.814,
+   "e": 481.112
+  },
+  {
+   "w": "them",
+   "s": 481.124,
+   "e": 481.322
+  },
+  {
+   "w": "for",
+   "s": 481.334,
+   "e": 481.532
+  },
+  {
+   "w": "water",
+   "s": 481.545,
+   "e": 482.027
+  },
+  {
+   "w": "They",
+   "s": 482.399,
+   "e": 482.522
+  },
+  {
+   "w": "refused",
+   "s": 482.535,
+   "e": 483.265
+  },
+  {
+   "w": "They",
+   "s": 483.636,
+   "e": 483.723
+  },
+  {
+   "w": "sponged",
+   "s": 483.735,
+   "e": 484.267
+  },
+  {
+   "w": "out",
+   "s": 484.28,
+   "e": 484.404
+  },
+  {
+   "w": "his",
+   "s": 484.416,
+   "e": 484.564
+  },
+  {
+   "w": "mouth",
+   "s": 484.577,
+   "e": 484.961
+  },
+  {
+   "w": "with",
+   "s": 484.973,
+   "e": 485.109
+  },
+  {
+   "w": "warm",
+   "s": 485.121,
+   "e": 485.456
+  },
+  {
+   "w": "water",
+   "s": 485.468,
+   "e": 485.963
+  },
+  {
+   "w": "and",
+   "s": 486.285,
+   "e": 486.458
+  },
+  {
+   "w": "that",
+   "s": 486.47,
+   "e": 486.644
+  },
+  {
+   "w": "was",
+   "s": 486.656,
+   "e": 486.805
+  },
+  {
+   "w": "all",
+   "s": 486.817,
+   "e": 487.201
+  },
+  {
+   "w": "Seven",
+   "s": 487.649,
+   "e": 487.995
+  },
+  {
+   "w": "miles",
+   "s": 488.008,
+   "e": 488.453
+  },
+  {
+   "w": "from",
+   "s": 488.466,
+   "e": 488.639
+  },
+  {
+   "w": "the",
+   "s": 488.651,
+   "e": 488.738
+  },
+  {
+   "w": "finish",
+   "s": 488.75,
+   "e": 489.233
+  },
+  {
+   "w": "he",
+   "s": 489.245,
+   "e": 489.431
+  },
+  {
+   "w": "was",
+   "s": 489.443,
+   "e": 489.641
+  },
+  {
+   "w": "fading",
+   "s": 489.654,
+   "e": 490.161
+  },
+  {
+   "w": "His",
+   "s": 490.57,
+   "e": 490.731
+  },
+  {
+   "w": "handlers",
+   "s": 490.743,
+   "e": 491.287
+  },
+  {
+   "w": "had",
+   "s": 491.3,
+   "e": 491.523
+  },
+  {
+   "w": "something",
+   "s": 491.535,
+   "e": 491.968
+  },
+  {
+   "w": "for",
+   "s": 491.981,
+   "e": 492.141
+  },
+  {
+   "w": "that",
+   "s": 492.154,
+   "e": 492.537
+  },
+  {
+   "w": "Strychnine",
+   "s": 492.897,
+   "e": 493.528
+  },
+  {
+   "w": "It",
+   "s": 493.887,
+   "e": 494.011
+  },
+  {
+   "w": "was",
+   "s": 494.023,
+   "e": 494.159
+  },
+  {
+   "w": "sold",
+   "s": 494.172,
+   "e": 494.605
+  },
+  {
+   "w": "as",
+   "s": 494.617,
+   "e": 494.79
+  },
+  {
+   "w": "rat",
+   "s": 494.803,
+   "e": 495.05
+  },
+  {
+   "w": "poison",
+   "s": 495.063,
+   "e": 495.62
+  },
+  {
+   "w": "In 1904",
+   "s": 496.015,
+   "e": 497.104
+  },
+  {
+   "w": "doctors",
+   "s": 497.438,
+   "e": 497.909
+  },
+  {
+   "w": "also",
+   "s": 497.921,
+   "e": 498.243
+  },
+  {
+   "w": "prescribed",
+   "s": 498.255,
+   "e": 498.812
+  },
+  {
+   "w": "it",
+   "s": 498.825,
+   "e": 498.948
+  },
+  {
+   "w": "in",
+   "s": 498.961,
+   "e": 499.109
+  },
+  {
+   "w": "tiny",
+   "s": 499.122,
+   "e": 499.443
+  },
+  {
+   "w": "doses",
+   "s": 499.456,
+   "e": 499.914
+  },
+  {
+   "w": "as",
+   "s": 499.926,
+   "e": 500.075
+  },
+  {
+   "w": "a",
+   "s": 500.087,
+   "e": 500.149
+  },
+  {
+   "w": "tonic",
+   "s": 500.161,
+   "e": 500.731
+  },
+  {
+   "w": "because",
+   "s": 500.904,
+   "e": 501.164
+  },
+  {
+   "w": "it",
+   "s": 501.176,
+   "e": 501.275
+  },
+  {
+   "w": "fires",
+   "s": 501.287,
+   "e": 501.696
+  },
+  {
+   "w": "up",
+   "s": 501.708,
+   "e": 501.844
+  },
+  {
+   "w": "the",
+   "s": 501.857,
+   "e": 501.931
+  },
+  {
+   "w": "nervous",
+   "s": 501.943,
+   "e": 502.253
+  },
+  {
+   "w": "system",
+   "s": 502.265,
+   "e": 502.735
+  },
+  {
+   "w": "In",
+   "s": 503.132,
+   "e": 503.268
+  },
+  {
+   "w": "large",
+   "s": 503.28,
+   "e": 503.676
+  },
+  {
+   "w": "doses",
+   "s": 503.688,
+   "e": 504.097
+  },
+  {
+   "w": "it",
+   "s": 504.109,
+   "e": 504.245
+  },
+  {
+   "w": "kills",
+   "s": 504.258,
+   "e": 504.74
+  },
+  {
+   "w": "by",
+   "s": 504.765,
+   "e": 504.963
+  },
+  {
+   "w": "convulsion",
+   "s": 504.976,
+   "e": 505.681
+  },
+  {
+   "w": "Lucas",
+   "s": 506.077,
+   "e": 506.56
+  },
+  {
+   "w": "gave",
+   "s": 506.572,
+   "e": 506.783
+  },
+  {
+   "w": "him",
+   "s": 506.795,
+   "e": 507.018
+  },
+  {
+   "w": "one",
+   "s": 507.03,
+   "e": 507.29
+  },
+  {
+   "w": "sixtieth",
+   "s": 507.302,
+   "e": 507.909
+  },
+  {
+   "w": "of",
+   "s": 507.921,
+   "e": 508.008
+  },
+  {
+   "w": "a",
+   "s": 508.02,
+   "e": 508.082
+  },
+  {
+   "w": "grain",
+   "s": 508.094,
+   "e": 508.651
+  },
+  {
+   "w": "with",
+   "s": 508.874,
+   "e": 509.072
+  },
+  {
+   "w": "the",
+   "s": 509.085,
+   "e": 509.196
+  },
+  {
+   "w": "white",
+   "s": 509.208,
+   "e": 509.53
+  },
+  {
+   "w": "of",
+   "s": 509.542,
+   "e": 509.641
+  },
+  {
+   "w": "an",
+   "s": 509.654,
+   "e": 509.765
+  },
+  {
+   "w": "egg",
+   "s": 509.778,
+   "e": 510.161
+  },
+  {
+   "w": "For",
+   "s": 510.599,
+   "e": 510.71
+  },
+  {
+   "w": "a",
+   "s": 510.722,
+   "e": 510.797
+  },
+  {
+   "w": "while",
+   "s": 510.809,
+   "e": 511.168
+  },
+  {
+   "w": "it",
+   "s": 511.18,
+   "e": 511.316
+  },
+  {
+   "w": "worked",
+   "s": 511.329,
+   "e": 511.799
+  },
+  {
+   "w": "Then",
+   "s": 512.183,
+   "e": 512.356
+  },
+  {
+   "w": "he",
+   "s": 512.368,
+   "e": 512.529
+  },
+  {
+   "w": "faded",
+   "s": 512.542,
+   "e": 512.913
+  },
+  {
+   "w": "again",
+   "s": 512.925,
+   "e": 513.408
+  },
+  {
+   "w": "Four",
+   "s": 513.804,
+   "e": 513.94
+  },
+  {
+   "w": "miles",
+   "s": 513.953,
+   "e": 514.336
+  },
+  {
+   "w": "out",
+   "s": 514.349,
+   "e": 514.608
+  },
+  {
+   "w": "a",
+   "s": 515.153,
+   "e": 515.203
+  },
+  {
+   "w": "fresh-looking",
+   "s": 515.215,
+   "e": 515.858
+  },
+  {
+   "w": "runner",
+   "s": 515.871,
+   "e": 516.118
+  },
+  {
+   "w": "trotted",
+   "s": 516.131,
+   "e": 516.539
+  },
+  {
+   "w": "past",
+   "s": 516.552,
+   "e": 516.898
+  },
+  {
+   "w": "him",
+   "s": 516.91,
+   "e": 517.146
+  },
+  {
+   "w": "It",
+   "s": 517.505,
+   "e": 517.629
+  },
+  {
+   "w": "was",
+   "s": 517.641,
+   "e": 517.814
+  },
+  {
+   "w": "Lorz",
+   "s": 517.827,
+   "e": 518.322
+  },
+  {
+   "w": "out",
+   "s": 518.334,
+   "e": 518.495
+  },
+  {
+   "w": "of",
+   "s": 518.507,
+   "e": 518.569
+  },
+  {
+   "w": "his",
+   "s": 518.582,
+   "e": 518.743
+  },
+  {
+   "w": "car",
+   "s": 518.755,
+   "e": 519.213
+  },
+  {
+   "w": "His",
+   "s": 519.596,
+   "e": 519.72
+  },
+  {
+   "w": "handlers",
+   "s": 519.732,
+   "e": 520.215
+  },
+  {
+   "w": "told",
+   "s": 520.227,
+   "e": 520.462
+  },
+  {
+   "w": "him",
+   "s": 520.475,
+   "e": 520.636
+  },
+  {
+   "w": "Lorz",
+   "s": 520.648,
+   "e": 521.069
+  },
+  {
+   "w": "was",
+   "s": 521.081,
+   "e": 521.341
+  },
+  {
+   "w": "out",
+   "s": 521.354,
+   "e": 521.527
+  },
+  {
+   "w": "of",
+   "s": 521.539,
+   "e": 521.613
+  },
+  {
+   "w": "the",
+   "s": 521.626,
+   "e": 521.7
+  },
+  {
+   "w": "race",
+   "s": 521.712,
+   "e": 522.207
+  },
+  {
+   "w": "Hicks",
+   "s": 522.591,
+   "e": 522.839
+  },
+  {
+   "w": "kept",
+   "s": 522.851,
+   "e": 523.136
+  },
+  {
+   "w": "going",
+   "s": 523.148,
+   "e": 523.606
+  },
+  {
+   "w": "A",
+   "s": 524.002,
+   "e": 524.076
+  },
+  {
+   "w": "little",
+   "s": 524.089,
+   "e": 524.324
+  },
+  {
+   "w": "further",
+   "s": 524.336,
+   "e": 524.72
+  },
+  {
+   "w": "on",
+   "s": 524.732,
+   "e": 525.029
+  },
+  {
+   "w": "he",
+   "s": 525.054,
+   "e": 525.302
+  },
+  {
+   "w": "asked",
+   "s": 525.314,
+   "e": 525.623
+  },
+  {
+   "w": "to",
+   "s": 525.636,
+   "e": 525.722
+  },
+  {
+   "w": "lie",
+   "s": 525.735,
+   "e": 525.97
+  },
+  {
+   "w": "down",
+   "s": 525.982,
+   "e": 526.329
+  },
+  {
+   "w": "and",
+   "s": 526.341,
+   "e": 526.49
+  },
+  {
+   "w": "rest",
+   "s": 526.502,
+   "e": 526.985
+  },
+  {
+   "w": "They",
+   "s": 527.356,
+   "e": 527.443
+  },
+  {
+   "w": "kept",
+   "s": 527.455,
+   "e": 527.69
+  },
+  {
+   "w": "him",
+   "s": 527.703,
+   "e": 527.863
+  },
+  {
+   "w": "moving",
+   "s": 527.876,
+   "e": 528.408
+  },
+  {
+   "w": "At",
+   "s": 528.858,
+   "e": 528.957
+  },
+  {
+   "w": "the",
+   "s": 528.97,
+   "e": 529.044
+  },
+  {
+   "w": "twenty-mile",
+   "s": 529.056,
+   "e": 529.601
+  },
+  {
+   "w": "post",
+   "s": 529.613,
+   "e": 530.096
+  },
+  {
+   "w": "they",
+   "s": 530.121,
+   "e": 530.269
+  },
+  {
+   "w": "gave",
+   "s": 530.282,
+   "e": 530.492
+  },
+  {
+   "w": "him",
+   "s": 530.504,
+   "e": 530.69
+  },
+  {
+   "w": "a",
+   "s": 530.703,
+   "e": 530.764
+  },
+  {
+   "w": "second",
+   "s": 530.777,
+   "e": 531.185
+  },
+  {
+   "w": "dose",
+   "s": 531.198,
+   "e": 531.643
+  },
+  {
+   "w": "This",
+   "s": 532.039,
+   "e": 532.188
+  },
+  {
+   "w": "time",
+   "s": 532.2,
+   "e": 532.559
+  },
+  {
+   "w": "with",
+   "s": 532.571,
+   "e": 532.732
+  },
+  {
+   "w": "two",
+   "s": 532.745,
+   "e": 532.905
+  },
+  {
+   "w": "more",
+   "s": 532.918,
+   "e": 533.165
+  },
+  {
+   "w": "eggs",
+   "s": 533.178,
+   "e": 533.611
+  },
+  {
+   "w": "and",
+   "s": 533.957,
+   "e": 534.143
+  },
+  {
+   "w": "a",
+   "s": 534.155,
+   "e": 534.205
+  },
+  {
+   "w": "sip",
+   "s": 534.217,
+   "e": 534.502
+  },
+  {
+   "w": "of",
+   "s": 534.514,
+   "e": 534.601
+  },
+  {
+   "w": "French",
+   "s": 534.613,
+   "e": 534.96
+  },
+  {
+   "w": "brandy",
+   "s": 534.972,
+   "e": 535.455
+  },
+  {
+   "w": "Then",
+   "s": 535.851,
+   "e": 536.099
+  },
+  {
+   "w": "they",
+   "s": 536.111,
+   "e": 536.272
+  },
+  {
+   "w": "bathed",
+   "s": 536.284,
+   "e": 536.618
+  },
+  {
+   "w": "him",
+   "s": 536.631,
+   "e": 536.816
+  },
+  {
+   "w": "in",
+   "s": 536.829,
+   "e": 536.965
+  },
+  {
+   "w": "water",
+   "s": 536.977,
+   "e": 537.398
+  },
+  {
+   "w": "they",
+   "s": 537.41,
+   "e": 537.534
+  },
+  {
+   "w": "had",
+   "s": 537.547,
+   "e": 537.695
+  },
+  {
+   "w": "kept",
+   "s": 537.707,
+   "e": 537.992
+  },
+  {
+   "w": "warm",
+   "s": 538.004,
+   "e": 538.425
+  },
+  {
+   "w": "on",
+   "s": 538.45,
+   "e": 538.586
+  },
+  {
+   "w": "the",
+   "s": 538.599,
+   "e": 538.698
+  },
+  {
+   "w": "boiler",
+   "s": 538.71,
+   "e": 539.193
+  },
+  {
+   "w": "of",
+   "s": 539.205,
+   "e": 539.279
+  },
+  {
+   "w": "a",
+   "s": 539.292,
+   "e": 539.341
+  },
+  {
+   "w": "steam",
+   "s": 539.353,
+   "e": 539.675
+  },
+  {
+   "w": "car",
+   "s": 539.688,
+   "e": 540.084
+  },
+  {
+   "w": "By",
+   "s": 540.531,
+   "e": 540.63
+  },
+  {
+   "w": "now",
+   "s": 540.642,
+   "e": 540.939
+  },
+  {
+   "w": "his",
+   "s": 540.952,
+   "e": 541.15
+  },
+  {
+   "w": "face",
+   "s": 541.162,
+   "e": 541.496
+  },
+  {
+   "w": "was",
+   "s": 541.509,
+   "e": 541.682
+  },
+  {
+   "w": "ashen",
+   "s": 541.694,
+   "e": 542.227
+  },
+  {
+   "w": "He",
+   "s": 542.61,
+   "e": 542.722
+  },
+  {
+   "w": "believed",
+   "s": 542.734,
+   "e": 543.229
+  },
+  {
+   "w": "the",
+   "s": 543.241,
+   "e": 543.328
+  },
+  {
+   "w": "finish",
+   "s": 543.34,
+   "e": 543.675
+  },
+  {
+   "w": "line",
+   "s": 543.687,
+   "e": 544.058
+  },
+  {
+   "w": "was",
+   "s": 544.071,
+   "e": 544.244
+  },
+  {
+   "w": "still",
+   "s": 544.256,
+   "e": 544.578
+  },
+  {
+   "w": "twenty",
+   "s": 544.59,
+   "e": 544.887
+  },
+  {
+   "w": "miles",
+   "s": 544.9,
+   "e": 545.246
+  },
+  {
+   "w": "away",
+   "s": 545.259,
+   "e": 545.692
+  },
+  {
+   "w": "He",
+   "s": 546.076,
+   "e": 546.15
+  },
+  {
+   "w": "kept",
+   "s": 546.162,
+   "e": 546.459
+  },
+  {
+   "w": "asking",
+   "s": 546.472,
+   "e": 546.905
+  },
+  {
+   "w": "for",
+   "s": 546.917,
+   "e": 547.053
+  },
+  {
+   "w": "something",
+   "s": 547.066,
+   "e": 547.449
+  },
+  {
+   "w": "to",
+   "s": 547.462,
+   "e": 547.573
+  },
+  {
+   "w": "eat",
+   "s": 547.585,
+   "e": 548.006
+  },
+  {
+   "w": "He",
+   "s": 548.482,
+   "e": 548.606
+  },
+  {
+   "w": "reached",
+   "s": 548.618,
+   "e": 548.928
+  },
+  {
+   "w": "the",
+   "s": 548.94,
+   "e": 549.014
+  },
+  {
+   "w": "stadium",
+   "s": 549.027,
+   "e": 549.497
+  },
+  {
+   "w": "after",
+   "s": 549.509,
+   "e": 549.819
+  },
+  {
+   "w": "three",
+   "s": 549.831,
+   "e": 550.153
+  },
+  {
+   "w": "hours",
+   "s": 550.165,
+   "e": 550.623
+  },
+  {
+   "w": "twenty-eight",
+   "s": 551.156,
+   "e": 551.589
+  },
+  {
+   "w": "minutes",
+   "s": 551.601,
+   "e": 551.997
+  },
+  {
+   "w": "and",
+   "s": 552.009,
+   "e": 552.17
+  },
+  {
+   "w": "fifty-three",
+   "s": 552.183,
+   "e": 552.74
+  },
+  {
+   "w": "seconds",
+   "s": 552.752,
+   "e": 553.309
+  },
+  {
+   "w": "By",
+   "s": 553.73,
+   "e": 553.854
+  },
+  {
+   "w": "most",
+   "s": 553.866,
+   "e": 554.151
+  },
+  {
+   "w": "accounts",
+   "s": 554.163,
+   "e": 554.745
+  },
+  {
+   "w": "his",
+   "s": 554.757,
+   "e": 555.165
+  },
+  {
+   "w": "handlers",
+   "s": 555.178,
+   "e": 555.66
+  },
+  {
+   "w": "were",
+   "s": 555.673,
+   "e": 555.772
+  },
+  {
+   "w": "holding",
+   "s": 555.784,
+   "e": 556.118
+  },
+  {
+   "w": "him",
+   "s": 556.131,
+   "e": 556.292
+  },
+  {
+   "w": "up",
+   "s": 556.304,
+   "e": 556.502
+  },
+  {
+   "w": "as",
+   "s": 556.514,
+   "e": 556.613
+  },
+  {
+   "w": "he",
+   "s": 556.626,
+   "e": 556.725
+  },
+  {
+   "w": "crossed",
+   "s": 556.737,
+   "e": 557.108
+  },
+  {
+   "w": "the",
+   "s": 557.121,
+   "e": 557.195
+  },
+  {
+   "w": "line",
+   "s": 557.207,
+   "e": 557.678
+  },
+  {
+   "w": "his",
+   "s": 557.851,
+   "e": 558.519
+  },
+  {
+   "w": "feet",
+   "s": 558.532,
+   "e": 558.829
+  },
+  {
+   "w": "still",
+   "s": 558.841,
+   "e": 559.151
+  },
+  {
+   "w": "shuffling",
+   "s": 559.163,
+   "e": 559.683
+  },
+  {
+   "w": "beneath",
+   "s": 559.695,
+   "e": 559.992
+  },
+  {
+   "w": "him",
+   "s": 560.005,
+   "e": 560.302
+  },
+  {
+   "w": "Lucas",
+   "s": 560.698,
+   "e": 561.242
+  },
+  {
+   "w": "the",
+   "s": 561.267,
+   "e": 561.378
+  },
+  {
+   "w": "handler",
+   "s": 561.391,
+   "e": 561.787
+  },
+  {
+   "w": "who",
+   "s": 561.799,
+   "e": 561.972
+  },
+  {
+   "w": "wrote",
+   "s": 561.985,
+   "e": 562.183
+  },
+  {
+   "w": "it",
+   "s": 562.195,
+   "e": 562.269
+  },
+  {
+   "w": "all",
+   "s": 562.282,
+   "e": 562.455
+  },
+  {
+   "w": "down",
+   "s": 562.467,
+   "e": 562.938
+  },
+  {
+   "w": "insists",
+   "s": 563.173,
+   "e": 563.693
+  },
+  {
+   "w": "that",
+   "s": 563.705,
+   "e": 563.854
+  },
+  {
+   "w": "Hicks",
+   "s": 563.866,
+   "e": 564.188
+  },
+  {
+   "w": "broke",
+   "s": 564.2,
+   "e": 564.472
+  },
+  {
+   "w": "the",
+   "s": 564.485,
+   "e": 564.559
+  },
+  {
+   "w": "tape",
+   "s": 564.571,
+   "e": 564.807
+  },
+  {
+   "w": "himself",
+   "s": 564.819,
+   "e": 565.388
+  },
+  {
+   "w": "No",
+   "s": 565.772,
+   "e": 565.995
+  },
+  {
+   "w": "Olympic",
+   "s": 566.007,
+   "e": 566.428
+  },
+  {
+   "w": "marathon",
+   "s": 566.44,
+   "e": 566.997
+  },
+  {
+   "w": "has",
+   "s": 567.009,
+   "e": 567.269
+  },
+  {
+   "w": "ever",
+   "s": 567.294,
+   "e": 567.566
+  },
+  {
+   "w": "been",
+   "s": 567.579,
+   "e": 567.789
+  },
+  {
+   "w": "won",
+   "s": 567.802,
+   "e": 568.037
+  },
+  {
+   "w": "more",
+   "s": 568.049,
+   "e": 568.272
+  },
+  {
+   "w": "slowly",
+   "s": 568.284,
+   "e": 568.878
+  },
+  {
+   "w": "Four",
+   "s": 569.33,
+   "e": 569.429
+  },
+  {
+   "w": "doctors",
+   "s": 569.442,
+   "e": 569.962
+  },
+  {
+   "w": "examined",
+   "s": 569.974,
+   "e": 570.531
+  },
+  {
+   "w": "him",
+   "s": 570.543,
+   "e": 570.902
+  },
+  {
+   "w": "It",
+   "s": 571.262,
+   "e": 571.398
+  },
+  {
+   "w": "was",
+   "s": 571.41,
+   "e": 571.546
+  },
+  {
+   "w": "an",
+   "s": 571.559,
+   "e": 571.682
+  },
+  {
+   "w": "hour",
+   "s": 571.695,
+   "e": 572.054
+  },
+  {
+   "w": "before",
+   "s": 572.066,
+   "e": 572.462
+  },
+  {
+   "w": "he",
+   "s": 572.474,
+   "e": 572.611
+  },
+  {
+   "w": "could",
+   "s": 572.623,
+   "e": 572.809
+  },
+  {
+   "w": "leave",
+   "s": 572.821,
+   "e": 573.081
+  },
+  {
+   "w": "the",
+   "s": 573.093,
+   "e": 573.167
+  },
+  {
+   "w": "grounds",
+   "s": 573.18,
+   "e": 573.786
+  },
+  {
+   "w": "He",
+   "s": 574.169,
+   "e": 574.244
+  },
+  {
+   "w": "left",
+   "s": 574.256,
+   "e": 574.59
+  },
+  {
+   "w": "by",
+   "s": 574.603,
+   "e": 574.751
+  },
+  {
+   "w": "streetcar",
+   "s": 574.764,
+   "e": 575.481
+  },
+  {
+   "w": "asleep",
+   "s": 575.976,
+   "e": 576.533
+  },
+  {
+   "w": "He",
+   "s": 576.905,
+   "e": 576.979
+  },
+  {
+   "w": "had",
+   "s": 576.991,
+   "e": 577.127
+  },
+  {
+   "w": "lost",
+   "s": 577.14,
+   "e": 577.486
+  },
+  {
+   "w": "eight",
+   "s": 577.511,
+   "e": 577.734
+  },
+  {
+   "w": "pounds",
+   "s": 577.746,
+   "e": 578.179
+  },
+  {
+   "w": "in",
+   "s": 578.192,
+   "e": 578.365
+  },
+  {
+   "w": "one",
+   "s": 578.377,
+   "e": 578.563
+  },
+  {
+   "w": "afternoon",
+   "s": 578.575,
+   "e": 579.244
+  },
+  {
+   "w": "He",
+   "s": 579.627,
+   "e": 579.689
+  },
+  {
+   "w": "said",
+   "s": 579.702,
+   "e": 579.949
+  },
+  {
+   "w": "he",
+   "s": 579.962,
+   "e": 580.098
+  },
+  {
+   "w": "was",
+   "s": 580.11,
+   "e": 580.308
+  },
+  {
+   "w": "finished",
+   "s": 580.32,
+   "e": 580.791
+  },
+  {
+   "w": "with",
+   "s": 580.803,
+   "e": 581.014
+  },
+  {
+   "w": "running",
+   "s": 581.026,
+   "e": 581.496
+  },
+  {
+   "w": "The",
+   "s": 581.88,
+   "e": 581.942
+  },
+  {
+   "w": "next",
+   "s": 581.954,
+   "e": 582.214
+  },
+  {
+   "w": "spring",
+   "s": 582.226,
+   "e": 582.66
+  },
+  {
+   "w": "he",
+   "s": 582.684,
+   "e": 582.845
+  },
+  {
+   "w": "was",
+   "s": 582.858,
+   "e": 583.043
+  },
+  {
+   "w": "back",
+   "s": 583.056,
+   "e": 583.377
+  },
+  {
+   "w": "at",
+   "s": 583.39,
+   "e": 583.489
+  },
+  {
+   "w": "the",
+   "s": 583.501,
+   "e": 583.588
+  },
+  {
+   "w": "Boston",
+   "s": 583.6,
+   "e": 584.009
+  },
+  {
+   "w": "Marathon",
+   "s": 584.021,
+   "e": 584.615
+  },
+  {
+   "w": "Afterwards",
+   "s": 585.066,
+   "e": 585.796
+  },
+  {
+   "w": "Sullivan",
+   "s": 586.118,
+   "e": 586.613
+  },
+  {
+   "w": "is",
+   "s": 586.626,
+   "e": 586.787
+  },
+  {
+   "w": "quoted",
+   "s": 586.799,
+   "e": 587.294
+  },
+  {
+   "w": "calling",
+   "s": 587.306,
+   "e": 587.727
+  },
+  {
+   "w": "the",
+   "s": 587.74,
+   "e": 587.814
+  },
+  {
+   "w": "marathon",
+   "s": 587.826,
+   "e": 588.358
+  },
+  {
+   "w": "indefensible",
+   "s": 588.371,
+   "e": 589.212
+  },
+  {
+   "w": "It",
+   "s": 589.572,
+   "e": 589.683
+  },
+  {
+   "w": "stayed",
+   "s": 589.695,
+   "e": 590.116
+  },
+  {
+   "w": "in",
+   "s": 590.129,
+   "e": 590.289
+  },
+  {
+   "w": "the",
+   "s": 590.302,
+   "e": 590.376
+  },
+  {
+   "w": "Olympics",
+   "s": 590.389,
+   "e": 590.995
+  },
+  {
+   "w": "anyway",
+   "s": 591.02,
+   "e": 591.589
+  },
+  {
+   "w": "Four",
+   "s": 591.985,
+   "e": 592.108
+  },
+  {
+   "w": "years",
+   "s": 592.121,
+   "e": 592.43
+  },
+  {
+   "w": "later",
+   "s": 592.442,
+   "e": 592.913
+  },
+  {
+   "w": "in",
+   "s": 593.197,
+   "e": 593.408
+  },
+  {
+   "w": "London",
+   "s": 593.42,
+   "e": 593.94
+  },
+  {
+   "w": "the",
+   "s": 594.188,
+   "e": 594.287
+  },
+  {
+   "w": "runners",
+   "s": 594.299,
+   "e": 594.683
+  },
+  {
+   "w": "set",
+   "s": 594.695,
+   "e": 594.905
+  },
+  {
+   "w": "off",
+   "s": 594.918,
+   "e": 595.19
+  },
+  {
+   "w": "in",
+   "s": 595.202,
+   "e": 595.339
+  },
+  {
+   "w": "afternoon",
+   "s": 595.351,
+   "e": 595.858
+  },
+  {
+   "w": "heat",
+   "s": 595.871,
+   "e": 596.106
+  },
+  {
+   "w": "again",
+   "s": 596.118,
+   "e": 596.539
+  },
+  {
+   "w": "And",
+   "s": 596.935,
+   "e": 597.046
+  },
+  {
+   "w": "stimulants",
+   "s": 597.059,
+   "e": 597.764
+  },
+  {
+   "w": "were",
+   "s": 597.777,
+   "e": 597.962
+  },
+  {
+   "w": "handed",
+   "s": 597.975,
+   "e": 598.383
+  },
+  {
+   "w": "out",
+   "s": 598.395,
+   "e": 598.593
+  },
+  {
+   "w": "again",
+   "s": 598.606,
+   "e": 599.089
+  },
+  {
+   "w": "Lucas",
+   "s": 599.485,
+   "e": 599.843
+  },
+  {
+   "w": "drew",
+   "s": 599.856,
+   "e": 600.227
+  },
+  {
+   "w": "his",
+   "s": 600.24,
+   "e": 600.487
+  },
+  {
+   "w": "own",
+   "s": 600.499,
+   "e": 600.747
+  },
+  {
+   "w": "lesson",
+   "s": 600.759,
+   "e": 601.18
+  },
+  {
+   "w": "from St. Louis",
+   "s": 601.192,
+   "e": 602.232
+  },
+  {
+   "w": "He",
+   "s": 602.628,
+   "e": 602.739
+  },
+  {
+   "w": "wrote",
+   "s": 602.752,
+   "e": 603.148
+  },
+  {
+   "w": "that",
+   "s": 603.16,
+   "e": 603.309
+  },
+  {
+   "w": "the",
+   "s": 603.321,
+   "e": 603.395
+  },
+  {
+   "w": "race",
+   "s": 603.408,
+   "e": 603.717
+  },
+  {
+   "w": "had",
+   "s": 603.73,
+   "e": 603.878
+  },
+  {
+   "w": "shown",
+   "s": 603.89,
+   "e": 604.2
+  },
+  {
+   "w": "drugs",
+   "s": 604.212,
+   "e": 604.584
+  },
+  {
+   "w": "are",
+   "s": 604.596,
+   "e": 604.831
+  },
+  {
+   "w": "of",
+   "s": 604.843,
+   "e": 604.942
+  },
+  {
+   "w": "much",
+   "s": 604.955,
+   "e": 605.215
+  },
+  {
+   "w": "benefit",
+   "s": 605.227,
+   "e": 605.66
+  },
+  {
+   "w": "to",
+   "s": 605.673,
+   "e": 605.784
+  },
+  {
+   "w": "athletes",
+   "s": 605.796,
+   "e": 606.304
+  },
+  {
+   "w": "on",
+   "s": 606.316,
+   "e": 606.428
+  },
+  {
+   "w": "the",
+   "s": 606.44,
+   "e": 606.502
+  },
+  {
+   "w": "road",
+   "s": 606.514,
+   "e": 606.947
+  },
+  {
+   "w": "Athletics",
+   "s": 607.306,
+   "e": 607.901
+  },
+  {
+   "w": "did",
+   "s": 607.913,
+   "e": 608.086
+  },
+  {
+   "w": "not",
+   "s": 608.099,
+   "e": 608.371
+  },
+  {
+   "w": "ban",
+   "s": 608.383,
+   "e": 608.618
+  },
+  {
+   "w": "doping",
+   "s": 608.631,
+   "e": 609.113
+  },
+  {
+   "w": "until 1928",
+   "s": 609.126,
+   "e": 610.599
+  },
+  {
+   "w": "So",
+   "s": 611.034,
+   "e": 611.182
+  },
+  {
+   "w": "Thomas",
+   "s": 611.195,
+   "e": 611.566
+  },
+  {
+   "w": "Hicks",
+   "s": 611.579,
+   "e": 611.925
+  },
+  {
+   "w": "is",
+   "s": 611.95,
+   "e": 612.086
+  },
+  {
+   "w": "still",
+   "s": 612.098,
+   "e": 612.445
+  },
+  {
+   "w": "the",
+   "s": 612.457,
+   "e": 612.556
+  },
+  {
+   "w": "1904",
+   "s": 612.569,
+   "e": 613.46
+  },
+  {
+   "w": "Olympic",
+   "s": 613.484,
+   "e": 613.967
+  },
+  {
+   "w": "marathon",
+   "s": 613.98,
+   "e": 614.413
+  },
+  {
+   "w": "champion",
+   "s": 614.425,
+   "e": 615.019
+  },
+  {
+   "w": "He",
+   "s": 615.403,
+   "e": 615.477
+  },
+  {
+   "w": "was",
+   "s": 615.489,
+   "e": 615.638
+  },
+  {
+   "w": "given",
+   "s": 615.65,
+   "e": 615.984
+  },
+  {
+   "w": "rat",
+   "s": 615.997,
+   "e": 616.269
+  },
+  {
+   "w": "poison",
+   "s": 616.281,
+   "e": 616.69
+  },
+  {
+   "w": "twice",
+   "s": 616.702,
+   "e": 617.259
+  },
+  {
+   "w": "And",
+   "s": 617.618,
+   "e": 617.754
+  },
+  {
+   "w": "no",
+   "s": 617.767,
+   "e": 617.94
+  },
+  {
+   "w": "one",
+   "s": 617.952,
+   "e": 618.101
+  },
+  {
+   "w": "has",
+   "s": 618.113,
+   "e": 618.373
+  },
+  {
+   "w": "ever",
+   "s": 618.385,
+   "e": 618.645
+  },
+  {
+   "w": "won",
+   "s": 618.658,
+   "e": 618.918
+  },
+  {
+   "w": "the",
+   "s": 618.93,
+   "e": 619.004
+  },
+  {
+   "w": "race",
+   "s": 619.017,
+   "e": 619.363
+  },
+  {
+   "w": "more",
+   "s": 619.376,
+   "e": 619.574
+  },
+  {
+   "w": "slowly",
+   "s": 619.586,
+   "e": 620.18
+  },
+  {
+   "w": "Every",
+   "s": 620.643,
+   "e": 620.878
+  },
+  {
+   "w": "source",
+   "s": 620.89,
+   "e": 621.311
+  },
+  {
+   "w": "for",
+   "s": 621.323,
+   "e": 621.472
+  },
+  {
+   "w": "this",
+   "s": 621.484,
+   "e": 621.62
+  },
+  {
+   "w": "story",
+   "s": 621.633,
+   "e": 622.152
+  },
+  {
+   "w": "is",
+   "s": 622.165,
+   "e": 622.388
+  },
+  {
+   "w": "in",
+   "s": 622.4,
+   "e": 622.598
+  },
+  {
+   "w": "the",
+   "s": 622.61,
+   "e": 622.697
+  },
+  {
+   "w": "description",
+   "s": 622.709,
+   "e": 623.402
+  },
+  {
+   "w": "More",
+   "s": 623.786,
+   "e": 624.021
+  },
+  {
+   "w": "true",
+   "s": 624.034,
+   "e": 624.281
+  },
+  {
+   "w": "stories",
+   "s": 624.294,
+   "e": 624.764
+  },
+  {
+   "w": "from",
+   "s": 624.776,
+   "e": 624.949
+  },
+  {
+   "w": "Unburied",
+   "s": 624.962,
+   "e": 625.531
+  },
+  {
+   "w": "are",
+   "s": 625.544,
+   "e": 625.717
+  },
+  {
+   "w": "on",
+   "s": 625.729,
+   "e": 625.865
+  },
+  {
+   "w": "screen",
+   "s": 625.878,
+   "e": 626.298
+  },
+  {
+   "w": "now",
+   "s": 626.311,
+   "e": 626.695
+  }
+ ]
+}

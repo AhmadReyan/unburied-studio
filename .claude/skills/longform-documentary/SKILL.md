@@ -5,6 +5,9 @@ description: Produce a 10-15 minute 16:9 (1920x1080, 30 fps) Unburied YouTube hi
 
 # Unburied 16:9 Long-Form Documentary Skill (LF02 v4 Method)
 
+> **LF03 is the newer quality floor.** For a film with real Blender 3D, start from `.claude/skills/blender-longform-3d/SKILL.md`; where the two differ, that file wins.
+> Sound rule for both: no creaks, no quill or pen scratching (quill cards are silent), no synthetic fire crackle.
+
 Use this procedure whenever producing a 10–15 minute 16:9 YouTube documentary in `studio/longform/lfNN-<topic>-<producer>/`.
 
 ## 1. Historical Fact Verification & Script Structure

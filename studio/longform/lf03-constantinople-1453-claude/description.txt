@@ -1,0 +1,54 @@
+On 22 April 1453, warships went over a hill. Five weeks later the Roman Empire was gone.
+
+Sultan Mehmed II was twenty-one. The walls of Constantinople were a thousand years old, and a chain closed the harbour. This is how he took the city: a gun one side could not pay for, a hill that became a road, and a number so frightening that the emperor kept it secret.
+
+CHAPTERS
+0:00 Ships on Dry Land
+0:52 The City and the Sultan
+2:18 The Gun
+4:23 The Chain and the Hill
+6:26 Nobody Is Coming
+8:15 The Last Night
+10:05 What a City
+
+WHERE THE SOURCES DISAGREE
+All dates are Julian, as the witnesses wrote them. These points are disputed, and the film says so:
+- The size of the Ottoman army: witnesses wrote 160,000 to 400,000. Many modern estimates run from about 60,000 to 100,000, some higher
+- The size of the garrison
+- The length of the great gun
+- The route and distance of the haul over the hill
+- How Giustiniani was wounded, or whether he was
+- The Kerkoporta, the "little gate left open": one writer only
+- How the last emperor died: nobody who described it saw it
+- The number of people taken captive
+
+SHOWN LARGER OR SIMPLIFIED
+The harbour, the hill and the chain are not to scale: the hill and the water are narrower than in life, and the chain is drawn larger so that it can be seen. The city, the ships and the size of the crowds are staging, not a survey or a count.
+
+SOURCES
+- Nicolò Barbaro, Diary of the Siege, trans. J. Melville-Jones: https://deremilitari.org/?p=2848
+- Kritoboulos (Kritovoulos), trans. C. T. Riggs: https://deremilitari.org/2016/08/the-siege-of-constantinople-in-1453-according-to-kritovoulos/
+- Doukas, trans. H. J. Magoulias: https://archive.org/details/doukas_decline_fall_byzantium_to_ottoman_turks
+- George Sphrantzes, trans. M. Philippides: https://deremilitari.org/2016/08/the-siege-of-constantinople-in-1453-according-to-george-sphrantzes/
+- A. Pertusi, La caduta di Costantinopoli I: https://archive.org/details/pertusi-la-caduta-di-costantinopoli-i
+- E. Pears, The Destruction of the Greek Empire: https://archive.org/details/destructionofgr00pearuoft
+- A. van Millingen, Byzantine Constantinople: https://archive.org/details/byzantineconstan00vanm
+- S. Yerasimos on the repopulation: https://journals.openedition.org/remmm/2822
+- Eclipse of 22 May 1453: https://eclipsewise.com/lunar/LEprime/1401-1500/LE1453May22Pprime.html
+Quotations come from these translations. The words of Mehmed and Constantine were written down by historians who were not in the room.
+
+MUSIC
+"Curse of the Scarab", "Echoes of Time", "Lost Frontier", "Intrepid", "Crusade", "Desert City", "Private Reflection", "The Descent", "Lightless Dawn", "Ossuary 6 - Air", "Crypto", "Ancient Rite", "Clash Defiant", "Teller of the Tales" by Kevin MacLeod (incompetech.com). Licensed under Creative Commons: By Attribution 4.0. https://creativecommons.org/licenses/by/4.0/ (edited and mixed)
+
+PICTURES
+Via Wikimedia Commons, cropped and colour-graded:
+- Fausto Zonaro, 1908. Photo: Sefer azeri, CC BY-SA 4.0 (cropped and colour-graded) https://creativecommons.org/licenses/by-sa/4.0
+Public domain: Attributed to Gentile Bellini, The Sultan Mehmet II, 1480, National Gallery, London; Accession of Mehmed II, Hunername, 1584, Topkapi Palace Museum H.1523; Illustrated Chronicle of Ivan the Terrible, vol. 14, 1568-1576; Louis Haghe after Gaspare Fossati, Aya Sofia, 1852, British Museum 1889,0603.107; Theophilos Chatzimichael, 1928.
+The Varna battle picture is an AI-generated illustration from our previous film.
+
+MAP DATA
+Terrain Tiles (Mapzen / AWS Open Data): SRTM and GMTED2010 (USGS), ETOPO1 (NOAA).
+EU-DEM: produced using Copernicus data and information funded by the European Union.
+Wall line and gates: © OpenStreetMap contributors, Open Database License (ODbL): https://www.openstreetmap.org/copyright
+
+Animated in 3D with an AI narrator.

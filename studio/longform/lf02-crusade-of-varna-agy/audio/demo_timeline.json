@@ -1,0 +1,73 @@
+{
+  "duration_s": 75.132,
+  "total_frames": 2254,
+  "fps": 30,
+  "beats": [
+    {
+      "id": 1,
+      "title": "Beat 1 \u2014 The Broken Treaty (0:00 \u2013 0:09)",
+      "start_s": 0.0,
+      "end_s": 15.556,
+      "start_frame": 0,
+      "end_frame": 467,
+      "speech_s": 0.35
+    },
+    {
+      "id": 2,
+      "title": "Beat 2 \u2014 The Trap at the Straits (0:09 \u2013 0:18)",
+      "start_s": 15.556,
+      "end_s": 26.63,
+      "start_frame": 467,
+      "end_frame": 799,
+      "speech_s": 15.676
+    },
+    {
+      "id": 3,
+      "title": "Beat 3 \u2014 One Gold Coin Per Soldier (0:18 \u2013 0:27)",
+      "start_s": 26.63,
+      "end_s": 41.479,
+      "start_frame": 799,
+      "end_frame": 1244,
+      "speech_s": 26.75
+    },
+    {
+      "id": 4,
+      "title": "Beat 4 \u2014 The Armies at Varna (0:27 \u2013 0:34)",
+      "start_s": 41.479,
+      "end_s": 53.368,
+      "start_frame": 1244,
+      "end_frame": 1601,
+      "speech_s": 41.599
+    },
+    {
+      "id": 5,
+      "title": "Beat 5 \u2014 The Fatal Charge (0:34 \u2013 0:46)",
+      "start_s": 53.368,
+      "end_s": 75.132,
+      "start_frame": 1601,
+      "end_frame": 2254,
+      "speech_s": 53.488
+    }
+  ],
+  "triggers": {
+    "tear_treaty_s": 4.5,
+    "seal_strait_s": 20.055999999999997,
+    "gold_ducat_s": 31.63,
+    "spear_s": 51.868,
+    "flanks_s": 54.868,
+    "charge_s": 59.368,
+    "unhorsed_s": 61.868,
+    "title_card_s": 72.532
+  },
+  "triggers_frames": {
+    "tear_treaty_s": 135,
+    "seal_strait_s": 602,
+    "gold_ducat_s": 949,
+    "spear_s": 1556,
+    "flanks_s": 1646,
+    "charge_s": 1781,
+    "unhorsed_s": 1856,
+    "title_card_s": 2176
+  },
+  "words": []
+}
