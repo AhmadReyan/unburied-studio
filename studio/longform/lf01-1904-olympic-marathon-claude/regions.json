@@ -1,0 +1,2068 @@
+{
+ "s01": {
+  "summary": "Sweating, wide-eyed runners in white singlets line up on the red dirt track at Francis Field, a packed wooden grandstand on the left, white World's Fair domes and a blazing sun on the right.",
+  "defects": [
+   "The three front-left runners are the same character drawings reused in s07 (avoid cutting s01 runners_left_trio directly against s07 athletes)",
+   "Only ~13 runners drawn, not thirty-two; most faces are near-identical clones",
+   "Far-right bleacher crowd (x1130-1900, y410-520) is a blobby texture, do not punch in"
+  ],
+  "regions": [
+   {
+    "id": "full",
+    "box": [
+     0,
+     0,
+     1920,
+     1080
+    ],
+    "shows": "whole scene"
+   },
+   {
+    "id": "runners_left_trio",
+    "box": [
+     16,
+     380,
+     896,
+     504
+    ],
+    "shows": "three front runners, sweating, hand on forehead, terrified eyes"
+   },
+   {
+    "id": "runners_right_group",
+    "box": [
+     912,
+     350,
+     960,
+     540
+    ],
+    "shows": "right half of the line-up, runners fanning themselves and wiping brows"
+   },
+   {
+    "id": "grandstand_crowd",
+    "box": [
+     120,
+     0,
+     800,
+     450
+    ],
+    "shows": "packed wooden grandstand, Edwardian spectators in boaters with paper fans"
+   },
+   {
+    "id": "domes_and_sun",
+    "box": [
+     960,
+     0,
+     800,
+     450
+    ],
+    "shows": "blazing sun over the white World's Fair palace domes"
+   }
+  ]
+ },
+ "s02": {
+  "summary": "Wide view of a winding red-clay country road over rolling hills: brass motorcars and horse carriages throw up dust behind a file of sweating runners, with one tiny stone well far off under the sun.",
+  "defects": [
+   "Front runners are clones of the s01 faces",
+   "Passengers in the lower motorcar (x480-600, y610-670) are small and mushy; fine at 800 px wide, do not go tighter",
+   "Well is tiny (about 70 px wide) so it only reads together with the sun and empty hills"
+  ],
+  "regions": [
+   {
+    "id": "full",
+    "box": [
+     0,
+     0,
+     1920,
+     1080
+    ],
+    "shows": "whole scene"
+   },
+   {
+    "id": "runners_front",
+    "box": [
+     900,
+     520,
+     960,
+     540
+    ],
+    "shows": "file of worried runners trudging on the dirt road, hands to their heads"
+   },
+   {
+    "id": "motorcar_dust",
+    "box": [
+     100,
+     430,
+     800,
+     450
+    ],
+    "shows": "two brass motorcars charging down the clay road in a big dust cloud, runners just ahead"
+   },
+   {
+    "id": "horse_carriages",
+    "box": [
+     520,
+     170,
+     800,
+     450
+    ],
+    "shows": "two horse-drawn carriages on the winding road over the hills"
+   },
+   {
+    "id": "sun_and_well",
+    "box": [
+     1120,
+     40,
+     800,
+     450
+    ],
+    "shows": "the one small stone well alone on an empty hillside under the sun"
+   },
+   {
+    "id": "hills_fence",
+    "box": [
+     0,
+     70,
+     896,
+     504
+    ],
+    "shows": "rolling hills, trees, split-rail fence and the road cutting through"
+   }
+  ]
+ },
+ "s03": {
+  "summary": "Montage on one dirt road: a dizzy runner coughing dust, Carvajal in a beret napping under an apple tree, a barefoot runner fleeing two snarling dogs, and a smug moustached man waving from a brass motorcar.",
+  "defects": [
+   "No real art defects; the napper cannot be isolated at 800 px without the cougher or the barefoot runner in frame",
+   "apple_tree crop has the cougher's hair tuft and dizzy swirl at the bottom-left edge",
+   "Car in runner_dogs is cut in half at the right edge"
+  ],
+  "regions": [
+   {
+    "id": "full",
+    "box": [
+     0,
+     0,
+     1920,
+     1080
+    ],
+    "shows": "whole scene"
+   },
+   {
+    "id": "cougher_and_napper",
+    "box": [
+     0,
+     340,
+     960,
+     540
+    ],
+    "shows": "exhausted runner bent over coughing a dust puff, Carvajal asleep against the tree with apple cores"
+   },
+   {
+    "id": "apple_tree",
+    "box": [
+     220,
+     0,
+     800,
+     450
+    ],
+    "shows": "apple tree heavy with red apples"
+   },
+   {
+    "id": "runner_dogs",
+    "box": [
+     600,
+     355,
+     992,
+     558
+    ],
+    "shows": "barefoot runner in a white tunic sprinting from two snarling dogs, Carvajal napping behind"
+   },
+   {
+    "id": "lorz_car",
+    "box": [
+     1024,
+     300,
+     896,
+     504
+    ],
+    "shows": "smug moustached man in a black singlet waving from the back seat of a chauffeured brass motorcar, runner and dogs in front"
+   }
+  ]
+ },
+ "s04": {
+  "summary": "Golden-hour stadium: five filthy, spent runners slumped on a bench at lower left, a white finish tape sagging across the empty track, sparse spectators in the stands and fair domes behind.",
+  "defects": [
+   "Spectators are smiling/chatting rather than stunned",
+   "Right-hand bleachers are completely empty",
+   "No art glitches found"
+  ],
+  "regions": [
+   {
+    "id": "full",
+    "box": [
+     0,
+     0,
+     1920,
+     1080
+    ],
+    "shows": "whole scene"
+   },
+   {
+    "id": "bench_runners",
+    "box": [
+     0,
+     470,
+     960,
+     540
+    ],
+    "shows": "five dust-caked runners slumped on a wooden bench, heads in hands"
+   },
+   {
+    "id": "finish_tape",
+    "box": [
+     740,
+     380,
+     1120,
+     630
+    ],
+    "shows": "white finish tape sagging between two posts over the empty track"
+   },
+   {
+    "id": "spectators",
+    "box": [
+     0,
+     190,
+     960,
+     540
+    ],
+    "shows": "Edwardian spectators in boaters on the benches above the exhausted runners"
+   },
+   {
+    "id": "domes_empty_stands",
+    "box": [
+     1000,
+     20,
+     896,
+     504
+    ],
+    "shows": "fair palace domes in orange dusk over empty bleachers"
+   }
+  ]
+ },
+ "s05": {
+  "summary": "Panelled committee room: a furious top-hatted businessman slams a rolled plan of a domed palace on the table while two tuxedoed officials recoil, one throwing his hands up with his monocle flying, coffee spilling.",
+  "defects": [
+   "No Chicago sign as the prompt asked (nothing to cut to for 'Chicago')",
+   "Loose papers carry grey pseudo-text lines (x200-760, y890-1080 and flying sheets at x1040-1180, y410-540 / x1700-1860, y490-610); never punch in on a sheet",
+   "Blueprint is a drawing only, no lettering, safe",
+   "two_officials: eyes sit a little below the upper third because the raised hands need the headroom"
+  ],
+  "regions": [
+   {
+    "id": "full",
+    "box": [
+     0,
+     0,
+     1920,
+     1080
+    ],
+    "shows": "whole scene"
+   },
+   {
+    "id": "two_officials",
+    "box": [
+     100,
+     190,
+     960,
+     540
+    ],
+    "shows": "two IOC officials in tuxedos recoiling in panic, one with arms thrown up"
+   },
+   {
+    "id": "businessman",
+    "box": [
+     1010,
+     70,
+     896,
+     504
+    ],
+    "shows": "furious St. Louis businessman in top hat and waistcoat, shouting"
+   },
+   {
+    "id": "blueprint",
+    "box": [
+     700,
+     522,
+     992,
+     558
+    ],
+    "shows": "hands slammed on an unrolled plan of a domed exposition palace, coffee cup tipping"
+   },
+   {
+    "id": "monocle_official",
+    "box": [
+     415,
+     170,
+     800,
+     450
+    ],
+    "shows": "official with monocle flying, mouth open, both hands in the air"
+   }
+  ]
+ },
+ "s06": {
+  "summary": "Bird's-eye view of the 1904 World's Fair: ivory palaces, a big Ferris wheel, lagoons with fountains and gondolas, crowds with parasols, and a small athletics stadium squeezed into the bottom-right corner.",
+  "defects": [
+   "Crowd figures are tiny blobs; keep every crop at 800 px or wider",
+   "No text or glitches found"
+  ],
+  "regions": [
+   {
+    "id": "full",
+    "box": [
+     0,
+     0,
+     1920,
+     1080
+    ],
+    "shows": "whole scene"
+   },
+   {
+    "id": "ferris_wheel",
+    "box": [
+     220,
+     60,
+     800,
+     450
+    ],
+    "shows": "giant Ferris wheel above the fair rooftops"
+   },
+   {
+    "id": "grand_palace",
+    "box": [
+     0,
+     200,
+     960,
+     540
+    ],
+    "shows": "the main colonnaded exposition palace with flags and carriages"
+   },
+   {
+    "id": "lagoon_fountains",
+    "box": [
+     760,
+     330,
+     960,
+     540
+    ],
+    "shows": "lagoon with cascades, fountains, gondolas and strolling crowds"
+   },
+   {
+    "id": "stadium_corner",
+    "box": [
+     1120,
+     630,
+     800,
+     450
+    ],
+    "shows": "the small running track and grandstand tucked in the corner of the fairground"
+   },
+   {
+    "id": "domes_sun",
+    "box": [
+     1120,
+     40,
+     800,
+     450
+    ],
+    "shows": "sun over distant domes and the far palace"
+   }
+  ]
+ },
+ "s07": {
+  "summary": "Stormy quayside: a huddle of anxious runners in singlets stares at a sly man in a bowler hat holding out a sack of gold coins, with a three-funnel steamship smoking behind him.",
+  "defects": [
+   "Front three runners are the identical drawings from s01",
+   "Not what the prompt asked (no map, no head-shaking Europeans): reads as 'the fare costs a sack of gold'",
+   "Small flag on the ship's stern (x1025-1050, y445-470) is a vague blob; fine at these sizes",
+   "steamship crop keeps the bowler man's head at the bottom edge (cut at the shoulders, unavoidable)"
+  ],
+  "regions": [
+   {
+    "id": "full",
+    "box": [
+     0,
+     0,
+     1920,
+     1080
+    ],
+    "shows": "whole scene"
+   },
+   {
+    "id": "athletes",
+    "box": [
+     0,
+     360,
+     960,
+     540
+    ],
+    "shows": "anxious athletes crowded on the pier, sweating, hands on heads"
+   },
+   {
+    "id": "man_gold_bag",
+    "box": [
+     870,
+     300,
+     960,
+     540
+    ],
+    "shows": "sly man in bowler hat offering a sack overflowing with gold coins, ship behind"
+   },
+   {
+    "id": "steamship",
+    "box": [
+     896,
+     0,
+     1024,
+     576
+    ],
+    "shows": "black three-funnel ocean liner pouring smoke over rough water"
+   },
+   {
+    "id": "standoff",
+    "box": [
+     130,
+     330,
+     1280,
+     720
+    ],
+    "shows": "athletes on the left facing the man with the gold on the right"
+   }
+  ]
+ },
+ "s08": {
+  "summary": "Six mismatched entrants in a row on the track: a scowling veteran stretching, a puzzled dark-haired runner scratching his head, a flexing moustached man in black, tiny beaming Carvajal in beret, shirt and long trousers, and two calm barefoot young African runners in white tunics.",
+  "defects": [
+   "Clean image, no glitches; best character sheet in the set",
+   "The man in black is the same design as the car passenger in s03, so he reads as Lorz the bricklayer",
+   "Figures stand close: single-face crops at 800 px are impossible, pairs only",
+   "In carvajal_and_africans Carvajal's eyes sit low in the box (he is short); the two Africans' eyes are on the upper third"
+  ],
+  "regions": [
+   {
+    "id": "full",
+    "box": [
+     0,
+     0,
+     1920,
+     1080
+    ],
+    "shows": "whole scene"
+   },
+   {
+    "id": "veteran_and_greek",
+    "box": [
+     0,
+     190,
+     800,
+     450
+    ],
+    "shows": "grim Boston veteran stretching beside a bewildered runner scratching his head"
+   },
+   {
+    "id": "greek_and_bricklayer",
+    "box": [
+     330,
+     120,
+     800,
+     450
+    ],
+    "shows": "confused Greek runner and the grinning, flexing bricklayer in black"
+   },
+   {
+    "id": "bricklayer_carvajal",
+    "box": [
+     760,
+     165,
+     864,
+     486
+    ],
+    "shows": "flexing bricklayer, beaming little Carvajal in his beret, and one African runner"
+   },
+   {
+    "id": "carvajal_and_africans",
+    "box": [
+     1100,
+     190,
+     816,
+     459
+    ],
+    "shows": "Carvajal grinning beside the two calm Tswana runners"
+   },
+   {
+    "id": "shoes_vs_barefoot",
+    "box": [
+     1120,
+     600,
+     800,
+     450
+    ],
+    "shows": "Carvajal's long wool trousers and leather shoes next to two pairs of bare feet on the track"
+   }
+  ]
+ },
+ "s09": {
+  "summary": "Low-angle portrait of James E. Sullivan in bowler hat, round glasses, big moustache and dark three-piece suit, holding a brass stopwatch and a blank clipboard on the track, heat shimmering around him.",
+  "defects": [
+   "Upper grandstand rows (x0-700, y290-430) are flat grey silhouettes, lower row is drawn; do not go tighter than 800 px there",
+   "Heat is drawn as orange flame-like wisps beside him (x430-560 and x1090-1200); they read as fire in a tight crop",
+   "Clipboard is blank (good, no text)",
+   "grandstand crop has a sliver of his hat brim and shoulder on the right edge",
+   "sullivan_face: eyes at about 40% of the box height because of the tall bowler"
+  ],
+  "regions": [
+   {
+    "id": "full",
+    "box": [
+     0,
+     0,
+     1920,
+     1080
+    ],
+    "shows": "whole scene"
+   },
+   {
+    "id": "sullivan_face",
+    "box": [
+     470,
+     70,
+     960,
+     540
+    ],
+    "shows": "Sullivan's smug face: bowler, round glasses, huge moustache"
+   },
+   {
+    "id": "stopwatch_clipboard",
+    "box": [
+     640,
+     560,
+     896,
+     504
+    ],
+    "shows": "brass stopwatch in one hand, clipboard in the other"
+   },
+   {
+    "id": "grandstand",
+    "box": [
+     0,
+     150,
+     800,
+     450
+    ],
+    "shows": "covered wooden grandstand with seated spectators"
+   },
+   {
+    "id": "domes_sun",
+    "box": [
+     1120,
+     0,
+     800,
+     450
+    ],
+    "shows": "hazy sun and dark clouds over the fair domes"
+   }
+  ]
+ },
+ "s10": {
+  "summary": "Wood-panelled study: Sullivan, smug, tips a glass of water into a potted fern beside a chalkboard showing a sweating stick-figure runner under a sun and a water jug crossed out in red.",
+  "defects": [
+   "Clean; chalkboard has drawings only, no lettering",
+   "Small framed portrait on the wall (x790-905, y215-390) is a generic face; not worth a cut",
+   "Sullivan here has no hat and a slightly different face from s09 (same glasses and moustache, reads as the same man)"
+  ],
+  "regions": [
+   {
+    "id": "full",
+    "box": [
+     0,
+     0,
+     1920,
+     1080
+    ],
+    "shows": "whole scene"
+   },
+   {
+    "id": "chalk_drawing",
+    "box": [
+     150,
+     320,
+     800,
+     450
+    ],
+    "shows": "chalk stick-figure runner sweating under a sun, water jug crossed out in red"
+   },
+   {
+    "id": "sullivan_pouring",
+    "box": [
+     680,
+     110,
+     960,
+     540
+    ],
+    "shows": "Sullivan's self-satisfied face as he tips the glass out"
+   },
+   {
+    "id": "water_into_plant",
+    "box": [
+     1120,
+     460,
+     800,
+     450
+    ],
+    "shows": "the water stream splashing into a potted fern"
+   },
+   {
+    "id": "sullivan_and_board",
+    "box": [
+     250,
+     130,
+     1344,
+     756
+    ],
+    "shows": "Sullivan standing proudly between his chalkboard and the pouring glass"
+   }
+  ]
+ },
+ "s11": {
+  "summary": "Orange midday heat: a stone well with a wooden bucket in the left foreground, and a line of runners with tongues hanging out staggering and crawling down a dusty hill road toward it.",
+  "defects": [
+   "No milepost as the prompt asked",
+   "Distant runners at the top of the hill (x1640-1830, y300-420) are small and rough; crops that cut the hill at y~400 leave headless bodies, so no separate crawler close-up was made",
+   "Well base and the first runner cannot both be whole below 1088 px wide"
+  ],
+  "regions": [
+   {
+    "id": "full",
+    "box": [
+     0,
+     0,
+     1920,
+     1080
+    ],
+    "shows": "whole scene"
+   },
+   {
+    "id": "well_bucket",
+    "box": [
+     130,
+     290,
+     800,
+     450
+    ],
+    "shows": "rustic stone well, rope and wooden bucket"
+   },
+   {
+    "id": "tongue_runners",
+    "box": [
+     810,
+     400,
+     960,
+     540
+    ],
+    "shows": "runners with tongues out and glassy eyes, one clutching his stomach, two on hands and knees"
+   },
+   {
+    "id": "sun_heat",
+    "box": [
+     560,
+     0,
+     800,
+     450
+    ],
+    "shows": "huge sun in an orange sky with heat wisps over the well beam"
+   },
+   {
+    "id": "well_and_first_runner",
+    "box": [
+     60,
+     280,
+     1088,
+     612
+    ],
+    "shows": "the well with the first parched runner staggering up to it"
+   }
+  ]
+ },
+ "s12": {
+  "summary": "Two open brass motorcars crammed with shouting men in boaters, notepads and a doctor's bag roar along a dirt road, burying three red-faced, coughing runners in a wall of dust.",
+  "defects": [
+   "Notepads are blank (no text)",
+   "Second car's occupants (x930-1250, y320-470) are small and half lost in dust; keep 800 px or wider",
+   "lead_car crop has a headless runner's arm and leg at its right edge (x1180-1280)",
+   "Runners' skin is drawn blotchy red (dust/sunburn), intended"
+  ],
+  "regions": [
+   {
+    "id": "full",
+    "box": [
+     0,
+     0,
+     1920,
+     1080
+    ],
+    "shows": "whole scene"
+   },
+   {
+    "id": "lead_car",
+    "box": [
+     0,
+     215,
+     1280,
+     720
+    ],
+    "shows": "big brass touring car overloaded with officials, second car in dust behind"
+   },
+   {
+    "id": "journalists",
+    "box": [
+     130,
+     170,
+     800,
+     450
+    ],
+    "shows": "moustached men in boaters shouting and waving notepads, one with a doctor's bag"
+   },
+   {
+    "id": "second_car_dust",
+    "box": [
+     870,
+     200,
+     800,
+     450
+    ],
+    "shows": "second motorcar bursting out of a towering dust cloud right behind the runners"
+   },
+   {
+    "id": "coughing_runners",
+    "box": [
+     1120,
+     390,
+     800,
+     450
+    ],
+    "shows": "three filthy runners coughing and crying, one with his hand raised"
+   }
+  ]
+ },
+ "s13": {
+  "summary": "Just outside the stadium fence, John Lordon stands doubled over clutching his stomach, face bright green and eyes spiralling, while the rest of the pack runs past into the dust.",
+  "defects": [
+   "He stands in front of the split-rail fence rather than leaning over it",
+   "Runners at far right (x1680-1900, y380-500) dissolve into dusty grey silhouettes; keep them at the edge",
+   "lordon_stadium_fence crop is tight on his hands at the bottom edge"
+  ],
+  "regions": [
+   {
+    "id": "full",
+    "box": [
+     0,
+     0,
+     1920,
+     1080
+    ],
+    "shows": "whole scene"
+   },
+   {
+    "id": "lordon_face",
+    "box": [
+     130,
+     100,
+     960,
+     540
+    ],
+    "shows": "Lordon's sick green face with spiral eyes, clutching his stomach"
+   },
+   {
+    "id": "passing_runners",
+    "box": [
+     1000,
+     200,
+     896,
+     504
+    ],
+    "shows": "the pack running past, glancing sideways in alarm"
+   },
+   {
+    "id": "lordon_stadium_fence",
+    "box": [
+     0,
+     0,
+     1088,
+     612
+    ],
+    "shows": "Lordon with the stadium fence and bleachers right behind him"
+   },
+   {
+    "id": "lordon_and_pack",
+    "box": [
+     370,
+     90,
+     1344,
+     756
+    ],
+    "shows": "Lordon doubled over on the left as the others stream by"
+   }
+  ]
+ },
+ "s14": {
+  "summary": "William Garcia lies face-down and unconscious in the ochre dirt at lower right while two alarmed doctors in white coats and bowler hats run from a parked brass motorcar with black medical bags.",
+  "defects": [
+   "Garcia's shoe soles (x770-980, y880-950) have scribbled lace/tread marks; garcia_wide keeps them small at the left edge, garcia_face excludes them",
+   "garcia_wide shows the doctors only as running legs and bags",
+   "Car is empty (driver has got out), fine"
+  ],
+  "regions": [
+   {
+    "id": "full",
+    "box": [
+     0,
+     0,
+     1920,
+     1080
+    ],
+    "shows": "whole scene"
+   },
+   {
+    "id": "doctors",
+    "box": [
+     760,
+     180,
+     800,
+     450
+    ],
+    "shows": "two frightened doctors in white coats and bowlers sprinting with medical bags"
+   },
+   {
+    "id": "garcia_wide",
+    "box": [
+     750,
+     468,
+     1088,
+     612
+    ],
+    "shows": "Garcia sprawled full-length in the dust, doctors' feet arriving"
+   },
+   {
+    "id": "garcia_face",
+    "box": [
+     1100,
+     620,
+     800,
+     450
+    ],
+    "shows": "Garcia's unconscious face and limp arm in the dirt"
+   },
+   {
+    "id": "motorcar",
+    "box": [
+     20,
+     258,
+     800,
+     450
+    ],
+    "shows": "empty brass touring car stopped on the road in settling dust"
+   }
+  ]
+ },
+ "s15": {
+  "summary": "Three beaten runners sit slumped in a dry roadside ditch, two raising a weak hand, the middle one older with a moustache (Sam Mellor), as a two-horse wooden wagon comes down the dusty lane.",
+  "defects": [
+   "Clean; hands are correctly drawn",
+   "Figures overlap: the left runner cannot be isolated at 800 px without clipping a neighbour's face",
+   "mellor_and_runner crop has the left runner's raised forearm entering at the left edge"
+  ],
+  "regions": [
+   {
+    "id": "full",
+    "box": [
+     0,
+     0,
+     1920,
+     1080
+    ],
+    "shows": "whole scene"
+   },
+   {
+    "id": "trio",
+    "box": [
+     130,
+     330,
+     960,
+     540
+    ],
+    "shows": "three exhausted runners slumped in the grass, drooping eyes, waving weakly"
+   },
+   {
+    "id": "mellor_and_runner",
+    "box": [
+     400,
+     320,
+     800,
+     450
+    ],
+    "shows": "moustached Sam Mellor, hollow-eyed, beside a younger runner with his hand up"
+   },
+   {
+    "id": "ambulance_wagon",
+    "box": [
+     1100,
+     195,
+     800,
+     450
+    ],
+    "shows": "driver in a bowler on a two-horse wooden wagon raising dust"
+   }
+  ]
+ },
+ "s16": {
+  "summary": "Sunny Havana plaza: little Carvajal in beret, white shirt and brown trousers jogs past a stone fountain holding out a straw hat as silver coins fly in from a clapping, cheering crowd.",
+  "defects": [
+   "Clean; coins are plain discs",
+   "Women's dresses look closer to the 1940s than 1904 (minor)",
+   "Right-hand crowd cannot be cropped at 800 px without cutting Carvajal's face, so no region for it",
+   "left_crowd crop has the brim of his hat entering at the right edge",
+   "carvajal_and_crowd clips the toe of his front shoe at the bottom edge"
+  ],
+  "regions": [
+   {
+    "id": "full",
+    "box": [
+     0,
+     0,
+     1920,
+     1080
+    ],
+    "shows": "whole scene"
+   },
+   {
+    "id": "carvajal",
+    "box": [
+     620,
+     250,
+     960,
+     540
+    ],
+    "shows": "Carvajal's beaming face, hat held out with coins dropping in, fountain behind"
+   },
+   {
+    "id": "left_crowd",
+    "box": [
+     0,
+     330,
+     800,
+     450
+    ],
+    "shows": "clapping, laughing townspeople in guayaberas and straw hats, coins in the air"
+   },
+   {
+    "id": "plaza_top",
+    "box": [
+     200,
+     0,
+     800,
+     450
+    ],
+    "shows": "colonial balconies, shutters and palm trees of the plaza"
+   },
+   {
+    "id": "carvajal_and_crowd",
+    "box": [
+     80,
+     180,
+     1344,
+     756
+    ],
+    "shows": "Carvajal running his lap round the fountain with the left-hand crowd cheering"
+   }
+  ]
+ },
+ "s17": {
+  "summary": "Lantern-lit dockside tavern: Carvajal stands with both trouser pockets turned out and a horrified face while two grinning gamblers in bowler hats rake a pile of silver coins across the table past a pair of dice.",
+  "defects": [
+   "Clean; dice pips and hands are correct",
+   "carvajal_empty_pockets crop clips the nearer gambler's hand at its right edge (x1030-1120, y590-700); unavoidable if beret, pockets and dice are all kept",
+   "gamblers crop ends at y768, just above the front gambler's fingertips",
+   "His beret is very large, so in carvajal_face his eyes sit a little below the upper third"
+  ],
+  "regions": [
+   {
+    "id": "full",
+    "box": [
+     0,
+     0,
+     1920,
+     1080
+    ],
+    "shows": "whole scene"
+   },
+   {
+    "id": "carvajal_face",
+    "box": [
+     130,
+     135,
+     800,
+     450
+    ],
+    "shows": "Carvajal's shocked face under the big beret, lantern glow"
+   },
+   {
+    "id": "carvajal_empty_pockets",
+    "box": [
+     0,
+     130,
+     1120,
+     630
+    ],
+    "shows": "Carvajal with both pockets pulled out empty, dice on the table"
+   },
+   {
+    "id": "dice_and_coins",
+    "box": [
+     790,
+     520,
+     960,
+     540
+    ],
+    "shows": "two dice and a spread of silver coins being raked in by four hands"
+   },
+   {
+    "id": "gamblers",
+    "box": [
+     768,
+     120,
+     1152,
+     648
+    ],
+    "shows": "two grinning riverboat gamblers in bowlers scooping up the coins"
+   }
+  ]
+ },
+ "s18": {
+  "summary": "Carvajal in beret, white shirt and full-length trousers walks a country dirt road giving a thumbs-up to a two-horse wagon, with a city skyline on the horizon.",
+  "defects": [
+   "Distant skyline (approx x1150-1420, y320-400) reads as modern skyscrapers, anachronistic for 1904; keep it small, do not punch in on it alone",
+   "Carvajal walks toward frame-left while the wagon and the city are behind him to the right (he is walking away from St. Louis)"
+  ],
+  "regions": [
+   {
+    "id": "full",
+    "box": [
+     0,
+     0,
+     1920,
+     1080
+    ],
+    "shows": "whole scene: walker, wagon, road to the city"
+   },
+   {
+    "id": "carvajal_thumb",
+    "box": [
+     190,
+     330,
+     960,
+     540
+    ],
+    "shows": "Carvajal waist-up, big grin, thumb out"
+   },
+   {
+    "id": "carvajal_walk",
+    "box": [
+     20,
+     380,
+     1138,
+     640
+    ],
+    "shows": "Carvajal full figure striding along the fence"
+   },
+   {
+    "id": "legs_shoes",
+    "box": [
+     290,
+     620,
+     800,
+     450
+    ],
+    "shows": "his long brown trousers and leather shoes mid-stride (headless insert)"
+   },
+   {
+    "id": "wagon",
+    "box": [
+     1000,
+     420,
+     800,
+     450
+    ],
+    "shows": "farmer driving a two-horse wagon, dust behind the wheels"
+   },
+   {
+    "id": "wagon_and_city",
+    "box": [
+     915,
+     270,
+     1005,
+     565
+    ],
+    "shows": "wagon on the winding road with the city on the horizon"
+   }
+  ]
+ },
+ "s19": {
+  "summary": "At the Francis Field start, a kneeling muscular athlete (Sheridan) cuts Carvajal's trouser leg at the knee with a pocketknife while runners and the grandstand crowd look on.",
+  "defects": [
+   "Only one trouser leg is cut so far (the other is still full length) - correct for the moment but do not hold on it once narration says 'shorts'",
+   "Carvajal's sleeves are rolled here, long in s18 (minor continuity)",
+   "A grandstand-only crop is not possible at 800 px without cutting Sheridan's head"
+  ],
+  "regions": [
+   {
+    "id": "full",
+    "box": [
+     0,
+     0,
+     1920,
+     1080
+    ],
+    "shows": "whole starting-line scene"
+   },
+   {
+    "id": "sheridan",
+    "box": [
+     120,
+     110,
+     960,
+     540
+    ],
+    "shows": "Sheridan's face looking down, amused runners and crowd behind"
+   },
+   {
+    "id": "two_shot",
+    "box": [
+     500,
+     90,
+     1100,
+     619
+    ],
+    "shows": "Sheridan and beaming Carvajal together"
+   },
+   {
+    "id": "knife_cut",
+    "box": [
+     560,
+     500,
+     1000,
+     562
+    ],
+    "shows": "knife at the knee, ragged cut edge, cut cloth on the track, street shoes"
+   },
+   {
+    "id": "carvajal_and_runners",
+    "box": [
+     1030,
+     100,
+     890,
+     500
+    ],
+    "shows": "Carvajal grinning with three amused runners in singlets, World's Fair domes behind"
+   }
+  ]
+ },
+ "s20": {
+  "summary": "Carvajal in cut-off trousers jogs beside an open brass motorcar and snatches a peach from a shocked monocled gentleman while a goggled chauffeur drives.",
+  "defects": [
+   "Car is a Model-T-style tourer (later than 1904) and is brown here but maroon in s29 and black in s30",
+   "One peach floats in mid-air between hand and bag (reads as tumbling; fine at speed)"
+  ],
+  "regions": [
+   {
+    "id": "full",
+    "box": [
+     0,
+     0,
+     1920,
+     1080
+    ],
+    "shows": "whole scene: runner, car, dust"
+   },
+   {
+    "id": "peach_grab",
+    "box": [
+     480,
+     140,
+     1000,
+     562
+    ],
+    "shows": "Carvajal's hand on the peach, gentleman throwing up his hands, chauffeur"
+   },
+   {
+    "id": "carvajal",
+    "box": [
+     75,
+     240,
+     800,
+     450
+    ],
+    "shows": "Carvajal's cheerful face and shoulders, empty road behind"
+   },
+   {
+    "id": "gent_and_driver",
+    "box": [
+     840,
+     120,
+     800,
+     450
+    ],
+    "shows": "outraged gentleman with bag of peaches and the goggled driver"
+   },
+   {
+    "id": "car_front",
+    "box": [
+     960,
+     520,
+     960,
+     540
+    ],
+    "shows": "brass radiator, lamps and spoked wheels on the dirt road"
+   },
+   {
+    "id": "legs_dust",
+    "box": [
+     150,
+     520,
+     960,
+     540
+    ],
+    "shows": "cut-off trousers, street shoes and dust puffs (headless insert)"
+   }
+  ]
+ },
+ "s21": {
+  "summary": "Carvajal asleep on his back under an apple tree with bitten apples around him while exhausted runners pass on the road behind the fence.",
+  "defects": [
+   "Carvajal is off-model: pale skin, flat cap instead of beret, different face from s18-s22",
+   "Apples are fresh green, only lightly bruised (script says half-rotten)",
+   "apple_tree crop clips four tiny background runners at its bottom edge (x900-1000)",
+   "No clean 800 px crop of the bitten apples alone: every one cuts his face, shoes or a runner's foot"
+  ],
+  "regions": [
+   {
+    "id": "full",
+    "box": [
+     0,
+     0,
+     1920,
+     1080
+    ],
+    "shows": "whole orchard scene"
+   },
+   {
+    "id": "sleeping",
+    "box": [
+     60,
+     480,
+     1000,
+     562
+    ],
+    "shows": "sleeping face, hands on stomach, three bitten apples in the grass"
+   },
+   {
+    "id": "apple_tree",
+    "box": [
+     200,
+     0,
+     800,
+     450
+    ],
+    "shows": "trunk and branches loaded with green apples"
+   },
+   {
+    "id": "runners",
+    "box": [
+     900,
+     270,
+     800,
+     450
+    ],
+    "shows": "five weary runners on the dusty road behind the fence"
+   }
+  ]
+ },
+ "s22": {
+  "summary": "Carvajal jogs across the finish on the cinder track waving his beret to a cheering grandstand while three filthy exhausted runners sag behind him.",
+  "defects": [
+   "Crowd crops always cut a few heads in the upper tier (rows overlap)",
+   "Track lines form an odd crossing grid at the finish (x400-1200, y790-950)"
+  ],
+  "regions": [
+   {
+    "id": "full",
+    "box": [
+     0,
+     0,
+     1920,
+     1080
+    ],
+    "shows": "whole finish scene"
+   },
+   {
+    "id": "carvajal",
+    "box": [
+     380,
+     230,
+     960,
+     540
+    ],
+    "shows": "Carvajal's beaming face, beret raised, one hunched runner behind"
+   },
+   {
+    "id": "tired_runners",
+    "box": [
+     1120,
+     400,
+     800,
+     450
+    ],
+    "shows": "three dust-caked runners bent double on the track"
+   },
+   {
+    "id": "cutoff_legs",
+    "box": [
+     560,
+     540,
+     960,
+     540
+    ],
+    "shows": "ragged cut-off trousers and street shoes crossing the white lines (headless insert)"
+   },
+   {
+    "id": "crowd",
+    "box": [
+     0,
+     355,
+     800,
+     450
+    ],
+    "shows": "front rows of applauding Edwardian spectators with boaters and a fan"
+   }
+  ]
+ },
+ "s23": {
+  "summary": "Two young barefoot runners in white belted tunics (Taunyane and Mashiani) walk onto the Francis Field track in front of the grandstand and World's Fair palaces under a low sun.",
+  "defects": [
+   "The two men are drawn almost identical and child-like",
+   "No race numbers on the tunics (prompt asked for numbered)",
+   "Both are barefoot (script only specifies Taunyane)",
+   "Single-face crops are impossible at 800 px: the heads are 255 px apart"
+  ],
+  "regions": [
+   {
+    "id": "full",
+    "box": [
+     0,
+     0,
+     1920,
+     1080
+    ],
+    "shows": "whole scene"
+   },
+   {
+    "id": "faces",
+    "box": [
+     630,
+     190,
+     800,
+     450
+    ],
+    "shows": "both calm faces and shoulders"
+   },
+   {
+    "id": "pair_medium",
+    "box": [
+     430,
+     170,
+     1200,
+     675
+    ],
+    "shows": "both men knee-up with crowd and palaces"
+   },
+   {
+    "id": "bare_feet",
+    "box": [
+     540,
+     540,
+     960,
+     540
+    ],
+    "shows": "bare feet walking on the cinder track (headless insert)"
+   },
+   {
+    "id": "crowd",
+    "box": [
+     0,
+     130,
+     800,
+     450
+    ],
+    "shows": "grandstand tiers of spectators"
+   }
+  ]
+ },
+ "s24": {
+  "summary": "Taunyane runs barefoot and composed on a red-clay road, ahead of two sweating, red-faced runners in boots who stare at him.",
+  "defects": [
+   "None found; hands and feet are clean"
+  ],
+  "regions": [
+   {
+    "id": "full",
+    "box": [
+     0,
+     0,
+     1920,
+     1080
+    ],
+    "shows": "whole scene"
+   },
+   {
+    "id": "taunyane",
+    "box": [
+     200,
+     40,
+     800,
+     450
+    ],
+    "shows": "Taunyane's calm face and shoulders against the sky"
+   },
+   {
+    "id": "gasping_runners",
+    "box": [
+     900,
+     170,
+     960,
+     540
+    ],
+    "shows": "two sweating, stunned runners clutching their sides"
+   },
+   {
+    "id": "bare_feet",
+    "box": [
+     250,
+     620,
+     800,
+     450
+    ],
+    "shows": "bare feet striding over red dirt and pebbles"
+   },
+   {
+    "id": "boots",
+    "box": [
+     960,
+     620,
+     800,
+     450
+    ],
+    "shows": "the other runners' leather boots kicking up dust"
+   }
+  ]
+ },
+ "s25": {
+  "summary": "Taunyane sprints barefoot past a cornfield fence, looking back in alarm at three snarling stray dogs chasing him down the dirt road.",
+  "defects": [
+   "He is running along the fence, not leaping it (prompt mismatch only)",
+   "Dog close-ups tighter than the three-dog group cut another dog"
+  ],
+  "regions": [
+   {
+    "id": "full",
+    "box": [
+     0,
+     0,
+     1920,
+     1080
+    ],
+    "shows": "whole chase"
+   },
+   {
+    "id": "dogs",
+    "box": [
+     60,
+     470,
+     960,
+     540
+    ],
+    "shows": "three snarling dogs at full gallop in dust"
+   },
+   {
+    "id": "taunyane",
+    "box": [
+     900,
+     60,
+     960,
+     540
+    ],
+    "shows": "Taunyane's startled face, fists pumping, corn behind"
+   },
+   {
+    "id": "bare_feet",
+    "box": [
+     930,
+     580,
+     800,
+     450
+    ],
+    "shows": "bare legs and feet in full stride along the fence"
+   },
+   {
+    "id": "empty_road",
+    "box": [
+     0,
+     80,
+     800,
+     450
+    ],
+    "shows": "empty road, fence, trees and sky behind the dogs"
+   }
+  ]
+ },
+ "s26": {
+  "summary": "Taunyane and Mashiani jog barefoot over the finish line at Francis Field, one waving, as the grandstand applauds under a setting sun.",
+  "defects": [
+   "Same two near-identical figures as s23",
+   "finish_feet crop cuts both men at the chest and the waving forearm (fists are whole)"
+  ],
+  "regions": [
+   {
+    "id": "full",
+    "box": [
+     0,
+     0,
+     1920,
+     1080
+    ],
+    "shows": "whole finish"
+   },
+   {
+    "id": "faces",
+    "box": [
+     700,
+     200,
+     800,
+     450
+    ],
+    "shows": "both smiling faces, one hand raised in a wave"
+   },
+   {
+    "id": "pair_medium",
+    "box": [
+     420,
+     170,
+     1244,
+     700
+    ],
+    "shows": "both runners knee-up with crowd and palaces"
+   },
+   {
+    "id": "finish_feet",
+    "box": [
+     560,
+     520,
+     960,
+     540
+    ],
+    "shows": "bare feet crossing the white finish line"
+   },
+   {
+    "id": "crowd",
+    "box": [
+     0,
+     150,
+     800,
+     450
+    ],
+    "shows": "applauding grandstand"
+   }
+  ]
+ },
+ "s27": {
+  "summary": "Spotless Fred Lorz in black kit strides onto the track with both arms raised as hats fly from the grandstand and a brass band plays on the infield.",
+  "defects": [
+   "Crowd crop cuts heads in the upper tier and is tight against Lorz's raised hand at its top-right corner",
+   "Lorz wears black singlet and shorts while all other runners wear white (consistent across s27-s30)"
+  ],
+  "regions": [
+   {
+    "id": "full",
+    "box": [
+     0,
+     0,
+     1920,
+     1080
+    ],
+    "shows": "whole scene"
+   },
+   {
+    "id": "lorz",
+    "box": [
+     470,
+     180,
+     960,
+     540
+    ],
+    "shows": "Lorz waist-up, arms high, smug moustache, hats in the air"
+   },
+   {
+    "id": "band",
+    "box": [
+     1120,
+     380,
+     800,
+     450
+    ],
+    "shows": "uniformed brass band with trumpets, tuba and bass drum"
+   },
+   {
+    "id": "crowd",
+    "box": [
+     0,
+     350,
+     800,
+     450
+    ],
+    "shows": "cheering front rows, woman with both arms up"
+   }
+  ]
+ },
+ "s28": {
+  "summary": "Lorz poses on a wooden podium wearing a laurel wreath beside Alice Roosevelt while a photographer fires a flash, and a red-faced man in a bowler vaults the railing pointing at him.",
+  "defects": [
+   "Wreath is round his neck rather than draped over his shoulders (close enough)",
+   "Photographer cannot be isolated at 800 px without Alice; angry man cannot be isolated without Lorz",
+   "lorz_alice crop clips a small background spectator's face at the bottom-left edge"
+  ],
+  "regions": [
+   {
+    "id": "full",
+    "box": [
+     0,
+     0,
+     1920,
+     1080
+    ],
+    "shows": "whole scene"
+   },
+   {
+    "id": "lorz_alice",
+    "box": [
+     610,
+     100,
+     830,
+     467
+    ],
+    "shows": "Lorz with wreath and Alice Roosevelt in feathered hat, accusing finger entering from the left"
+   },
+   {
+    "id": "alice_photographer",
+    "box": [
+     960,
+     130,
+     960,
+     540
+    ],
+    "shows": "Alice, the flash going off and the photographer at his bellows camera"
+   },
+   {
+    "id": "accusation",
+    "box": [
+     0,
+     130,
+     1000,
+     562
+    ],
+    "shows": "furious man leaping the rail and pointing at Lorz, shocked spectators"
+   }
+  ]
+ },
+ "s29": {
+  "summary": "Lorz lounges in the back of a maroon open motorcar waving at two coughing, dust-covered runners left in its cloud; a goggled driver is at the wheel.",
+  "defects": [
+   "Car is maroon here, black in s30, brown in s20",
+   "Lorz sits facing backwards with feet up; the car is a later Model-T-style tourer"
+  ],
+  "regions": [
+   {
+    "id": "full",
+    "box": [
+     0,
+     0,
+     1920,
+     1080
+    ],
+    "shows": "whole scene"
+   },
+   {
+    "id": "lorz_wave",
+    "box": [
+     700,
+     160,
+     800,
+     450
+    ],
+    "shows": "Lorz waving from the buttoned leather seat, driver beside him"
+   },
+   {
+    "id": "coughing_runners",
+    "box": [
+     60,
+     270,
+     800,
+     450
+    ],
+    "shows": "two filthy runners coughing inside a red dust cloud"
+   },
+   {
+    "id": "car_front",
+    "box": [
+     1000,
+     575,
+     880,
+     495
+    ],
+    "shows": "brass radiator, headlamps and red spoked wheels at speed"
+   }
+  ]
+ },
+ "s30": {
+  "summary": "The car stands broken down with steam pouring from its open bonnet and the driver scratching his head, while Lorz jogs off grinning toward two stern officials in bowlers, one wagging a finger.",
+  "defects": [
+   "Car is black/brown here but maroon in s29",
+   "steaming_radiator crop shows Lorz and the driver headless at its edges",
+   "Lorz's face cannot be excluded from an officials-only crop at 800 px, so it is included whole"
+  ],
+  "regions": [
+   {
+    "id": "full",
+    "box": [
+     0,
+     0,
+     1920,
+     1080
+    ],
+    "shows": "whole scene"
+   },
+   {
+    "id": "driver_steam",
+    "box": [
+     120,
+     170,
+     800,
+     450
+    ],
+    "shows": "driver pushing his cap back beside the steaming open bonnet"
+   },
+   {
+    "id": "steaming_radiator",
+    "box": [
+     150,
+     450,
+     960,
+     540
+    ],
+    "shows": "brass radiator, lamps and front wheels with steam rising"
+   },
+   {
+    "id": "lorz",
+    "box": [
+     600,
+     180,
+     800,
+     450
+    ],
+    "shows": "Lorz jogging with a cheeky grin, an accusing finger entering from the right"
+   },
+   {
+    "id": "officials",
+    "box": [
+     960,
+     170,
+     960,
+     540
+    ],
+    "shows": "Lorz facing two scowling officials, one pointing"
+   }
+  ]
+ },
+ "s31": {
+  "summary": "Grey-skinned Thomas Hicks sinks to one knee on a dusty road, hand out, pleading with two alarmed handlers in flat caps under a hazy sun.",
+  "defects": [
+   "Hicks's raised hand (approx x870-955, y520-610) may have one finger too many - keep it small, never centre on it",
+   "Hicks's eyes are wide and blank, not spirals",
+   "Handlers' outfits differ from s33 (one wears a waistcoat here)",
+   "No clean sun/sky or empty-road crop: every 800 px box in the top band cuts a head"
+  ],
+  "regions": [
+   {
+    "id": "full",
+    "box": [
+     0,
+     0,
+     1920,
+     1080
+    ],
+    "shows": "whole scene"
+   },
+   {
+    "id": "hicks_face",
+    "box": [
+     200,
+     280,
+     800,
+     450
+    ],
+    "shows": "Hicks's ashen sweating face and hollow eyes"
+   },
+   {
+    "id": "three_shot",
+    "box": [
+     440,
+     180,
+     1100,
+     619
+    ],
+    "shows": "Hicks kneeling and both handlers reaching toward him"
+   },
+   {
+    "id": "hicks_handler1",
+    "box": [
+     330,
+     200,
+     960,
+     540
+    ],
+    "shows": "Hicks and the nearer handler face to face"
+   },
+   {
+    "id": "handlers",
+    "box": [
+     860,
+     170,
+     960,
+     540
+    ],
+    "shows": "the two frantic handlers, hands out"
+   },
+   {
+    "id": "hicks_legs",
+    "box": [
+     200,
+     620,
+     800,
+     450
+    ],
+    "shows": "knee in the dirt, dust, filthy shorts and shoes (headless insert)"
+   }
+  ]
+ },
+ "s32": {
+  "summary": "Infographic card: title bar, subtitle, a 2x2 grid of panels (strychnine, raw egg whites, French brandy, car radiator bath) and a red result bar.",
+  "defects": [
+   "No misspellings or garbled lettering; all text is clean typeset",
+   "Layout limit: each panel is 830x280 px, so a 16:9 box at 800 px cannot isolate one. Panel boxes clip about 35 px of blank panel on the right; the top two show the heading of the panel below, the bottom two show a sliver of the panel above and of the red bar. Use highlight_rects to dim or mask the rest",
+   "Title bar and result bar are 1600-1710 px wide: no punch-in possible, use the full frame with highlight_rects",
+   "Egg icon is a fried egg with yolk although the text says egg whites",
+   "Card says 'between Mile 17 and Mile 20' and 'completely legal in 1904'; the second phrase is not in the narration"
+  ],
+  "regions": [
+   {
+    "id": "full",
+    "box": [
+     0,
+     0,
+     1920,
+     1080
+    ],
+    "shows": "whole card"
+   },
+   {
+    "id": "panel_strychnine",
+    "box": [
+     100,
+     236,
+     800,
+     450
+    ],
+    "shows": "panel 1: 1/60 grain strychnine, rat poison"
+   },
+   {
+    "id": "panel_egg",
+    "box": [
+     980,
+     236,
+     800,
+     450
+    ],
+    "shows": "panel 2: raw egg whites"
+   },
+   {
+    "id": "panel_brandy",
+    "box": [
+     100,
+     452,
+     800,
+     450
+    ],
+    "shows": "panel 3: French brandy"
+   },
+   {
+    "id": "panel_radiator",
+    "box": [
+     980,
+     452,
+     800,
+     450
+    ],
+    "shows": "panel 4: car radiator bath"
+   }
+  ]
+ },
+ "s33": {
+  "summary": "Glassy-eyed Hicks is carried under both arms by two straining handlers through a torn finish tape at Francis Field, flanked by two astonished judges holding pocket watches, at sunset.",
+  "defects": [
+   "Judges cannot be isolated at 800 px: each judge crop includes the nearer handler's whole face",
+   "No clean crowd or sunset-palace crop: any 800 px box in the top band cuts heads at y400-450",
+   "The tape is drawn already torn in two in front of the group",
+   "Hicks's feet touch the ground rather than dangling"
+  ],
+  "regions": [
+   {
+    "id": "full",
+    "box": [
+     0,
+     0,
+     1920,
+     1080
+    ],
+    "shows": "whole finish scene"
+   },
+   {
+    "id": "trio",
+    "box": [
+     560,
+     300,
+     800,
+     450
+    ],
+    "shows": "Hicks's slack grey face between the two gritted-teeth handlers"
+   },
+   {
+    "id": "finish_group",
+    "box": [
+     380,
+     316,
+     1180,
+     664
+    ],
+    "shows": "the three men, both tape posts and the torn tape"
+   },
+   {
+    "id": "legs",
+    "box": [
+     540,
+     600,
+     853,
+     480
+    ],
+    "shows": "Hicks's thin legs and shoes between the handlers' boots, tape above (headless insert)"
+   },
+   {
+    "id": "judge_left",
+    "box": [
+     0,
+     290,
+     896,
+     504
+    ],
+    "shows": "left judge gaping at his pocket watch, crowd behind, handler at the edge"
+   },
+   {
+    "id": "judge_right",
+    "box": [
+     1035,
+     290,
+     885,
+     498
+    ],
+    "shows": "right judge with stopwatch, sunset palaces behind, handler at the edge"
+   }
+  ]
+ },
+ "s34": {
+  "summary": "Infographic card: title, subtitle, two column headers (1904 St. Louis vs 1908 London & modern era), five comparison rows joined by arrows, and a navy footer bar.",
+  "defects": [
+   "No misspellings or garbled lettering; all text is clean typeset",
+   "Layout limit: each row is 1730x95 px, so no 16:9 punch-in can isolate a row. Step through rows on the full frame or on a column region using highlight_rects (row rect plus left_cell / right_cell)",
+   "A column with its header and all five rows does not fit a 16:9 box without cutting the other column: col_* shows rows 1-5 without header, col_*_header shows header plus rows 1-4",
+   "Title and footer bars span the full width: full frame only"
+  ],
+  "regions": [
+   {
+    "id": "full",
+    "box": [
+     0,
+     0,
+     1920,
+     1080
+    ],
+    "shows": "whole card"
+   },
+   {
+    "id": "col_1904_header",
+    "box": [
+     75,
+     232,
+     923,
+     519
+    ],
+    "shows": "red 1904 header with rows 1-4 (distance, hydration, traffic, doping) and the arrows"
+   },
+   {
+    "id": "col_1904",
+    "box": [
+     30,
+     316,
+     964,
+     542
+    ],
+    "shows": "all five 1904 rows with the arrows, no header"
+   },
+   {
+    "id": "col_modern_header",
+    "box": [
+     926,
+     232,
+     923,
+     519
+    ],
+    "shows": "teal modern header with rows 1-4 and the arrows"
+   },
+   {
+    "id": "col_modern",
+    "box": [
+     926,
+     316,
+     964,
+     542
+    ],
+    "shows": "all five modern rows with the arrows, no header"
+   }
+  ]
+ }
+}

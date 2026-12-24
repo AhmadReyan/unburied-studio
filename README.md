@@ -16,8 +16,13 @@ Unburied Studio combines a **Remotion 3D-projected miniature-army & multi-canvas
 
 | Episode | Title | Pipeline | Status / Link | Metrics |
 |---|---|---|---|---|
+| **LF03 (v2)** | *They Sailed Warships Over a Hill: The Fall of Constantinople, 1453* | **Half real Blender 3D (105 shots: ships, walls, guns, crowds) + relief maps, portraits and quote cards in Remotion + 5 voices on one frame-locked timeline** | [YouTube](https://www.youtube.com/watch?v=RGWW_xO-GeI) (private until release) | `11:58`, `17.2 Mbps`, `-14.1 LUFS`, `$0` |
 | **LF02 (v4)** | *How a 12-Year-Old Sultan Crushed the Last Great Crusade* (Varna, 1444) | **3D Miniature-Armies Remotion Engine + Multi-Canvas Overlays (Blueprints, Stamps, Quill Quotes, Telestrator) + 26 Museum Plates + 4 Character Voices + Faction-Adaptive Cinema BGM** | [YouTube](https://www.youtube.com/watch?v=7iXoB3SbkAo) | `13:16`, `9.77 Mbps`, `-14.1 LUFS`, `0.0–2.1%` drops, `$0` |
 | **LF01 (v3)** | *The Olympic Marathon Where a Runner Was Given Rat Poison* (1904) | **4K Supersampled Ken Burns + 79 Smooth Camera Glides + Animated Stat Cards + Word-Locked Narration** | [YouTube](https://www.youtube.com/watch?v=rF1WAmafOu0) | `10:43`, `-14.1 LUFS`, `0.0%` drops, `$0` |
+
+<p align="center">
+  <img src="examples/lf03_constantinople_showcase.jpg" alt="LF03 Constantinople 1453: Blender 3D ships, walls, great gun, night assault, relief map and quote card" width="100%" />
+</p>
 
 <p align="center">
   <img src="examples/lf02_varna_showcase.jpg" alt="LF02 v4 Crusade of Varna animation showcase: stamps, cyan blueprints, quill-pen character quotes, telestrator overlays & 202-unit 3D battle" width="100%" />
@@ -84,6 +89,7 @@ flowchart LR
 
 | Pipeline | Core Builder | Best For | Cost |
 |---|---|---|---|
+| **Half-3D Long-Form (LF03)** | `studio/longform/lf03-constantinople-1453-claude/` (`blender/`, `render_3d.py`, `render_full.py`, `build_mix.py`) + `studio/remotion/src/constantinople/` | 10–15 min history films with real 3D ships, walls, guns and crowds ([skill](.claude/skills/blender-longform-3d/SKILL.md)) | `$0` local |
 | **16:9 Long-Form Documentary (v4)** | `studio/remotion/src/varna/` + `build_varna_v4_audio.py` + `render_varna_full.py` | 10–15 min YouTube history/war documentaries: 3D miniature armies (zero placards), cyan blueprints, slammed stamps, feather-quill character quotes, museum plates & faction-adaptive orchestral BGM | `$0` local |
 | **Cel-Shorts v1** | `studio/scripts/build_cel_scene.py` | Fast-cut painted cartoon true stories (1.5–2.2s shots, locked pose swaps) | `$0` local |
 | **Cel-Shorts + HappyWan** | `studio/scripts/generate_happywan.py` | Smooth 1080p character & action animation via `fal.ai` (`alibaba/happy-wan/image-to-video`, `480p=$0.025/s`, `720p=$0.05/s`, `1080p=$0.10/s`) | `$1–$11`/ep |
@@ -184,7 +190,7 @@ unburied-studio/
     ├── scripts/                     # Voice, multi-voice BGM, depth/normal, Blender, HappyWan, gates, publish
     ├── sets/ & props/               # Procedural 3D Blender sets & lofted hero prop builders
     ├── remotion/                    # React/Remotion 1920x1080 documentary engine (src/varna/) & 1080x1920 Shorts compositor
-    ├── longform/                    # 16:9 YouTube documentary episodes (LF01, LF02+)
+    ├── longform/                    # 16:9 YouTube documentary episodes (LF01, LF02, LF03)
     └── episodes/                    # 9:16 Reels/Shorts episodes, scripts, verified sources & storyboards
 ```
 

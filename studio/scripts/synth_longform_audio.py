@@ -139,6 +139,9 @@ def build_chapter_music(buf: np.ndarray, start_s: float, end_s: float, mood: str
 def main() -> int:
     ap = argparse.ArgumentParser()
     ap.add_argument("episode", type=Path)
+    ap.add_argument("--bed-db", type=float, default=-18.5, help="music level relative to speech RMS before ducking")
+    ap.add_argument("--duck", type=float, default=0.48, help="bed gain under speech (linear)")
+    ap.add_argument("--ceiling-db", type=float, default=-14.0, help="max bed level under speech, relative to voice")
     args = ap.parse_args()
     ep = args.episode.resolve()
 
@@ -188,7 +191,7 @@ def main() -> int:
     # Target music ~ -18.5 dB under speech, SFX ~ -16.5 dB
     mus_rms = float(np.sqrt(np.mean(music ** 2))) + 1e-9
     sfx_rms = float(np.sqrt(np.mean(sfx ** 2))) + 1e-9
-    music_bal = music * (voice_rms * 10 ** (-18.5 / 20.0) / mus_rms)
+    music_bal = music * (voice_rms * 10 ** (args.bed_db / 20.0) / mus_rms)
     sfx_bal = sfx * (voice_rms * 10 ** (-16.5 / 20.0) / sfx_rms)
 
     bed = music_bal + sfx_bal
@@ -204,13 +207,13 @@ def main() -> int:
     ])
 
     # Duck -6.5 dB under speech, lift gently during chapter cards & pauses
-    duck = moving_avg(np.where(speech_mask, 0.48, 1.15), int(0.18 * SR))
+    duck = moving_avg(np.where(speech_mask, args.duck, 1.15), int(0.18 * SR))
     bed_final = bed_eq * duck[:, None]
 
     # Rolling 0.4s safety ceiling on bed during speech (max -14 dB below voice)
     b_mono = 0.5 * (bed_final[:, 0] + bed_final[:, 1])
     b_rms_env = np.sqrt(np.maximum(0.0, moving_avg(b_mono ** 2, int(0.4 * SR))) + 1e-12)
-    max_bed_rms = np.where(speech_mask, voice_rms * 10 ** (-14.0 / 20.0), voice_rms * 10 ** (-9.0 / 20.0))
+    max_bed_rms = np.where(speech_mask, voice_rms * 10 ** (args.ceiling_db / 20.0), voice_rms * 10 ** (-9.0 / 20.0))
     trim = moving_avg(np.minimum(1.0, max_bed_rms / b_rms_env), int(0.10 * SR))
     bed_final = bed_final * trim[:, None]
 

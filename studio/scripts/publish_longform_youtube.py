@@ -1,10 +1,10 @@
 """Upload an approved 16:9 long-form YouTube documentary (YouTube Data API v3, videos.insert + thumbnails.set + captions.insert).
 
 Usage:
-  studio\\.venv\\Scripts\\python.exe studio\\scripts\\publish_longform_youtube.py <episode_dir> [--privacy private|public|unlisted] [--dry-run]
+  studio\\.venv\\Scripts\\python.exe studio\\scripts\\publish_longform_youtube.py <episode_dir> [--privacy private|public|unlisted] [--video out/episode_v2.mp4] [--dry-run]
 
 Reads:
-  <ep>/out/episode.mp4   (1920x1080, yuv420p, tv, bt709)
+  <ep>/<final.file in episode.json>, else <ep>/out/episode.mp4   (1920x1080, yuv420p, tv, bt709)
   <ep>/episode.json      (title, tags)
   <ep>/description.txt   (description with 0:00 YouTube chapters & sources)
   <ep>/thumbnail.png     (auto-compressed to <1.8 MB JPEG for thumbnails.set)
@@ -105,17 +105,19 @@ def main() -> int:
     ap.add_argument("episode", type=Path)
     ap.add_argument("--privacy", default="private", choices=["private", "public", "unlisted"])
     ap.add_argument("--title", default=None)
+    ap.add_argument("--video", default=None, help="video path relative to the episode folder (default: final.file in episode.json, else out/episode.mp4)")
     ap.add_argument("--dry-run", action="store_true")
     args = ap.parse_args()
     if hasattr(sys.stdout, "reconfigure"):
         sys.stdout.reconfigure(encoding="utf-8", errors="replace")
 
     ep = args.episode.resolve()
-    video = ep / "out" / "episode.mp4"
+    meta = json.loads((ep / "episode.json").read_text(encoding="utf-8")) if (ep / "episode.json").exists() else {}
+    # The approved cut may be a later version than out/episode.mp4 (LF03: episode_v2.mp4).
+    video = ep / (args.video or (meta.get("final") or {}).get("file") or "out/episode.mp4")
     if not video.exists():
         raise SystemExit(f"missing {video}")
 
-    meta = json.loads((ep / "episode.json").read_text(encoding="utf-8")) if (ep / "episode.json").exists() else {}
     title = (args.title or meta.get("title") or ep.name)[:100]
     desc_path = ep / "description.txt"
     description = desc_path.read_text(encoding="utf-8").strip()[:5000] if desc_path.exists() else title

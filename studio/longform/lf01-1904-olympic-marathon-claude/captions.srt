@@ -1,0 +1,663 @@
+1
+00:00:00,233 --> 00:00:06,671
+The man who won the 1904 Olympic marathon was given strychnine twice during the race, by his own handlers.
+
+2
+00:00:06,780 --> 00:00:08,701
+Strychnine is rat poison.
+
+3
+00:00:08,834 --> 00:00:12,822
+He reached the finish hallucinating, and barely able to stand.
+
+4
+00:00:12,931 --> 00:00:15,817
+And he was not the first runner across the line.
+
+5
+00:00:15,963 --> 00:00:19,542
+That man had covered eleven miles of the course in a car.
+
+6
+00:00:19,688 --> 00:00:23,168
+Thirty-two runners started that afternoon in St. Louis.
+
+7
+00:00:23,302 --> 00:00:24,579
+Fourteen finished.
+
+8
+00:00:24,722 --> 00:00:27,818
+It was the thirtieth of August, 1904.
+
+9
+00:00:27,939 --> 00:00:29,847
+Ninety degrees in the shade.
+
+10
+00:00:29,969 --> 00:00:34,835
+The course was forty kilometres of dirt road, just under twenty-five miles.
+
+11
+00:00:34,944 --> 00:00:36,581
+It climbed seven hills,
+
+12
+00:00:36,615 --> 00:00:41,048
+on open roads shared with horses, carriages and early motorcars.
+
+13
+00:00:41,249 --> 00:00:45,682
+Over the next three and a half hours, one runner would nearly bleed to death.
+
+14
+00:00:45,791 --> 00:00:51,215
+Another would stop for fruit, fall asleep beside the road, and still finish fourth.
+
+15
+00:00:51,324 --> 00:00:53,987
+A third would be chased a mile off the course.
+
+16
+00:00:54,181 --> 00:00:55,978
+Some of this was bad luck.
+
+17
+00:00:56,123 --> 00:00:59,839
+Some of it, by one account, was the plan of the man in charge.
+
+18
+00:01:00,601 --> 00:01:06,482
+His name was James Edward Sullivan, and he was the chief organizer of the 1904 Games.
+
+19
+00:01:06,591 --> 00:01:10,504
+In 1904, sports medicine was mostly guesswork.
+
+20
+00:01:10,650 --> 00:01:15,999
+According to Smithsonian Magazine, Sullivan wanted to keep the runners' drinking to a minimum.
+
+21
+00:01:16,145 --> 00:01:19,687
+The aim was to test what dehydration does to an athlete.
+
+22
+00:01:19,797 --> 00:01:22,794
+It was a fashionable research question at the time.
+
+23
+00:01:23,010 --> 00:01:28,161
+The race started at three in the afternoon, in the worst heat of a Missouri summer day.
+
+24
+00:01:28,282 --> 00:01:33,062
+And along the whole course, the official account lists one place to get fresh water.
+
+25
+00:01:33,170 --> 00:01:35,413
+A roadside well, twelve miles in.
+
+26
+00:01:35,623 --> 00:01:40,019
+The judges, the doctors and the journalists followed the runners in motorcars.
+
+27
+00:01:40,152 --> 00:01:44,239
+The roads were unpaved. The wheels threw up clouds of dust,
+
+28
+00:01:44,422 --> 00:01:46,665
+and the runners behind had to breathe it.
+
+29
+00:01:46,870 --> 00:01:50,437
+The field was strange too, and that was the city's doing.
+
+30
+00:01:50,570 --> 00:01:54,187
+The 1904 Games had first been awarded to Chicago.
+
+31
+00:01:54,333 --> 00:01:57,578
+But St. Louis was hosting a World's Fair that summer.
+
+32
+00:01:57,724 --> 00:02:03,840
+It threatened to stage rival athletics championships of its own, unless the Olympics came to St. Louis.
+
+33
+00:02:03,962 --> 00:02:05,759
+The Olympic committee gave in.
+
+34
+00:02:05,962 --> 00:02:11,497
+So the Olympics were bolted onto the side of the fair, and they dragged on for nearly five months.
+
+35
+00:02:11,643 --> 00:02:16,534
+For a European athlete, getting to Missouri meant a steamship, and then a long train ride.
+
+36
+00:02:16,643 --> 00:02:18,378
+Most could not afford it.
+
+37
+00:02:18,524 --> 00:02:23,873
+Of roughly six hundred and fifty athletes at the Games, more than five hundred were American.
+
+38
+00:02:24,082 --> 00:02:26,745
+The marathon field was whoever turned up.
+
+39
+00:02:26,879 --> 00:02:29,579
+There were three winners of the Boston Marathon.
+
+40
+00:02:29,725 --> 00:02:35,124
+There were ten Greeks, already living in America. Not one of them had trained for the race.
+
+41
+00:02:35,270 --> 00:02:39,208
+There was a bricklayer from New York, and a mail carrier from Cuba.
+
+42
+00:02:39,366 --> 00:02:44,332
+And there were two men from South Africa, who had come to St. Louis to work at the fair.
+
+43
+00:02:44,494 --> 00:02:47,232
+At three minutes past three, they set off.
+
+44
+00:02:47,365 --> 00:02:50,325
+The first man was out of the race within a mile.
+
+45
+00:02:51,100 --> 00:02:55,892
+His name was John Lordon. He had won the Boston Marathon the year before.
+
+46
+00:02:56,038 --> 00:02:59,704
+Barely out of the stadium, he started vomiting, and gave up.
+
+47
+00:02:59,923 --> 00:03:03,577
+The dust did worse to William Garcia, of San Francisco.
+
+48
+00:03:03,723 --> 00:03:09,196
+Past the halfway mark, he was found lying by the roadside, bleeding from the stomach.
+
+49
+00:03:09,317 --> 00:03:15,854
+The explanation given at the time was dust. He had swallowed so much that it wore through his stomach lining.
+
+50
+00:03:16,012 --> 00:03:22,129
+One of the men following the race wrote that with another hour unaided, Garcia would have bled to death.
+
+51
+00:03:22,312 --> 00:03:27,018
+Sam Mellor was a former Boston champion too, and at halfway he was leading.
+
+52
+00:03:27,152 --> 00:03:30,904
+Then the cramps took him. He slowed to a walk, and quit.
+
+53
+00:03:31,062 --> 00:03:34,258
+More than half the field would never reach the stadium.
+
+54
+00:03:34,455 --> 00:03:37,365
+One man on that road was not suffering at all.
+
+55
+00:03:37,499 --> 00:03:41,165
+He was about five feet tall. He was wearing street shoes.
+
+56
+00:03:41,274 --> 00:03:43,653
+And he kept stopping to talk to the crowd.
+
+57
+00:03:44,411 --> 00:03:48,225
+He was Félix Carvajal, a former mail carrier from Cuba.
+
+58
+00:03:48,371 --> 00:03:51,975
+He wanted to run at the Olympics, and he had no money to get there.
+
+59
+00:03:52,084 --> 00:03:56,171
+So he raised the fare by staging running exhibitions across Cuba.
+
+60
+00:03:56,317 --> 00:03:59,747
+Once, it is said, he ran the entire length of the island.
+
+61
+00:03:59,969 --> 00:04:02,546
+The money got him as far as New Orleans.
+
+62
+00:04:02,680 --> 00:04:05,244
+There, reportedly, he found a dice game.
+
+63
+00:04:05,353 --> 00:04:06,865
+He lost every penny.
+
+64
+00:04:07,072 --> 00:04:09,983
+St. Louis was six hundred miles to the north.
+
+65
+00:04:10,117 --> 00:04:11,899
+He walked. And where he could,
+
+66
+00:04:11,899 --> 00:04:13,226
+he hitched a ride.
+
+67
+00:04:13,434 --> 00:04:16,456
+He turned up on race day wearing everything he had.
+
+68
+00:04:16,602 --> 00:04:19,600
+Heavy street shoes. Full-length trousers.
+
+69
+00:04:19,734 --> 00:04:22,372
+A long-sleeved shirt, and a beret.
+
+70
+00:04:22,608 --> 00:04:27,980
+The story goes that the American discus champion, Martin Sheridan, took pity on him,
+
+71
+00:04:27,980 --> 00:04:30,049
+and cut the trousers off at the knee.
+
+72
+00:04:30,183 --> 00:04:33,712
+The one eyewitness account says Carvajal cut them himself.
+
+73
+00:04:33,856 --> 00:04:39,985
+Either way, he ran in them. His pace was slow. One witness called it less than a dog-trot.
+
+74
+00:04:40,118 --> 00:04:45,331
+But he did not tire. He chatted to the spectators in broken English as he went.
+
+75
+00:04:45,440 --> 00:04:51,717
+At one point he came alongside a car, and saw the men inside eating peaches. He asked for one.
+
+76
+00:04:51,838 --> 00:04:52,819
+They said no.
+
+77
+00:04:52,940 --> 00:04:55,591
+Carvajal took two, and trotted off.
+
+78
+00:04:55,782 --> 00:05:00,277
+Then, the story goes, he stopped at an orchard, and filled up on apples.
+
+79
+00:05:00,423 --> 00:05:03,978
+Green apples in one telling. Rotten in another.
+
+80
+00:05:04,087 --> 00:05:06,391
+Either way, cramps doubled him over.
+
+81
+00:05:06,500 --> 00:05:09,535
+So he lay down beside the road, and went to sleep.
+
+82
+00:05:09,696 --> 00:05:12,075
+When he woke up, he got back on the course.
+
+83
+00:05:12,184 --> 00:05:13,931
+And he ran to the finish.
+
+84
+00:05:14,065 --> 00:05:15,157
+He came fourth.
+
+85
+00:05:15,315 --> 00:05:21,778
+One of the winner's own handlers wrote that if Carvajal had had anyone looking after him, he would have won the race.
+
+86
+00:05:21,988 --> 00:05:24,615
+Carvajal lost his time to an orchard.
+
+87
+00:05:24,761 --> 00:05:28,724
+Further back, another runner was about to lose his to a dog.
+
+88
+00:05:29,529 --> 00:05:33,826
+Len Taunyane and Jan Mashiani were Tswana men from South Africa.
+
+89
+00:05:33,960 --> 00:05:37,539
+They were said to have carried dispatches on foot in the Boer War.
+
+90
+00:05:37,673 --> 00:05:43,517
+They had not come to America for the Olympics. They were working at the fair, in its Boer War show.
+
+91
+00:05:43,650 --> 00:05:45,571
+Then they entered the marathon.
+
+92
+00:05:45,705 --> 00:05:51,499
+When they stepped onto the track, they became the first Black Africans to compete in the Olympic Games.
+
+93
+00:05:51,732 --> 00:05:53,900
+Taunyane ran the course barefoot.
+
+94
+00:05:54,046 --> 00:05:57,922
+Men with years of racing behind them were dropping out around him.
+
+95
+00:05:58,056 --> 00:06:00,348
+He kept a steady pace through the dust.
+
+96
+00:06:00,532 --> 00:06:02,416
+Then a dog came after him.
+
+97
+00:06:02,562 --> 00:06:07,181
+It chased him off the road and across a stubble field, for almost a mile.
+
+98
+00:06:07,327 --> 00:06:10,535
+Later tellings turned it into a pack of wild dogs.
+
+99
+00:06:10,656 --> 00:06:16,178
+The official account says a dog. A St. Louis newspaper called it a plain yellow cur.
+
+100
+00:06:16,300 --> 00:06:18,431
+It cost him six or seven minutes.
+
+101
+00:06:18,622 --> 00:06:21,422
+He found his way back to the course, and kept going.
+
+102
+00:06:21,556 --> 00:06:24,776
+He finished ninth. Mashiani finished twelfth.
+
+103
+00:06:24,910 --> 00:06:27,895
+The official account says Taunyane ran very well.
+
+104
+00:06:28,095 --> 00:06:31,514
+Back at the stadium, the crowd was already on its feet.
+
+105
+00:06:31,635 --> 00:06:34,818
+A runner had just come through the gates in first place.
+
+106
+00:06:34,952 --> 00:06:36,811
+He looked remarkably fresh.
+
+107
+00:06:37,613 --> 00:06:42,467
+The runner was Fred Lorz, twenty years old, a bricklayer from New York.
+
+108
+00:06:42,588 --> 00:06:45,078
+He trained at night, after a day's work.
+
+109
+00:06:45,199 --> 00:06:48,679
+He had been out for a little over three hours, and the crowd roared.
+
+110
+00:06:48,826 --> 00:06:53,741
+In the version told ever since, Alice Roosevelt, the President's daughter,
+
+111
+00:06:53,850 --> 00:06:56,365
+was about to crown him with the winner's wreath.
+
+112
+00:06:56,511 --> 00:06:58,197
+Then someone called a halt.
+
+113
+00:06:58,306 --> 00:07:03,420
+Officials following the race had seen Lorz out on the road. He had not been running.
+
+114
+00:07:03,609 --> 00:07:07,794
+Around mile nine, Lorz had gone down with cramps, and dropped out.
+
+115
+00:07:07,916 --> 00:07:09,626
+Then he got into a car.
+
+116
+00:07:09,747 --> 00:07:11,619
+He rode for eleven miles.
+
+117
+00:07:11,752 --> 00:07:14,341
+He waved to the runners as he passed them.
+
+118
+00:07:14,463 --> 00:07:16,062
+Then the car broke down.
+
+119
+00:07:16,171 --> 00:07:19,812
+So Lorz got out, and ran the last five miles to the stadium.
+
+120
+00:07:19,933 --> 00:07:23,772
+He came through the gates first, and thousands of people cheered.
+
+121
+00:07:23,918 --> 00:07:25,715
+Lorz went along with it.
+
+122
+00:07:25,894 --> 00:07:28,074
+Afterwards, he said it was a joke.
+
+123
+00:07:28,195 --> 00:07:31,205
+The Amateur Athletic Union banned him for life.
+
+124
+00:07:31,339 --> 00:07:33,879
+Within six months, the ban was lifted.
+
+125
+00:07:33,988 --> 00:07:40,203
+And in the spring of 1905, Fred Lorz won the Boston Marathon. He ran all of it.
+
+126
+00:07:40,395 --> 00:07:44,705
+St. Louis now had a finish line, a crowd, and no winner.
+
+127
+00:07:44,838 --> 00:07:50,039
+The real leader was still out on the road. He was in no state to know he was leading.
+
+128
+00:07:50,827 --> 00:07:56,448
+His name was Thomas Hicks. He was born in England, and he was running for the United States.
+
+129
+00:07:56,594 --> 00:08:00,557
+Two handlers were with him, Charles Lucas and Hugh McGrath.
+
+130
+00:08:00,678 --> 00:08:03,515
+He begged them for water. They refused.
+
+131
+00:08:03,636 --> 00:08:07,451
+They sponged out his mouth with warm water, and that was all.
+
+132
+00:08:07,649 --> 00:08:10,411
+Seven miles from the finish, he was fading.
+
+133
+00:08:10,570 --> 00:08:13,778
+His handlers had something for that. Strychnine.
+
+134
+00:08:13,887 --> 00:08:15,870
+It was sold as rat poison.
+
+135
+00:08:16,015 --> 00:08:20,904
+In 1904, doctors also prescribed it in tiny doses as a tonic,
+
+136
+00:08:20,904 --> 00:08:22,985
+because it fires up the nervous system.
+
+137
+00:08:23,132 --> 00:08:25,931
+In large doses it kills, by convulsion.
+
+138
+00:08:26,077 --> 00:08:30,411
+Lucas gave him one sixtieth of a grain, with the white of an egg.
+
+139
+00:08:30,599 --> 00:08:33,658
+For a while it worked. Then he faded again.
+
+140
+00:08:33,804 --> 00:08:39,463
+Four miles out, a fresh-looking runner trotted past him. It was Lorz, out of his car.
+
+141
+00:08:39,596 --> 00:08:43,856
+His handlers told him Lorz was out of the race. Hicks kept going.
+
+142
+00:08:44,002 --> 00:08:48,658
+A little further on, he asked to lie down and rest. They kept him moving.
+
+143
+00:08:48,858 --> 00:08:55,705
+At the twenty-mile post, they gave him a second dose. This time with two more eggs, and a sip of French brandy.
+
+144
+00:08:55,851 --> 00:09:00,334
+Then they bathed him in water they had kept warm on the boiler of a steam car.
+
+145
+00:09:00,531 --> 00:09:02,477
+By now his face was ashen.
+
+146
+00:09:02,610 --> 00:09:05,942
+He believed the finish line was still twenty miles away.
+
+147
+00:09:06,076 --> 00:09:08,256
+He kept asking for something to eat.
+
+148
+00:09:08,482 --> 00:09:13,559
+He reached the stadium after three hours, twenty-eight minutes and fifty-three seconds.
+
+149
+00:09:13,730 --> 00:09:17,851
+By most accounts, his handlers were holding him up as he crossed the line,
+
+150
+00:09:17,851 --> 00:09:20,552
+his feet still shuffling beneath him.
+
+151
+00:09:20,698 --> 00:09:25,638
+Lucas, the handler who wrote it all down, insists that Hicks broke the tape himself.
+
+152
+00:09:25,772 --> 00:09:29,128
+No Olympic marathon has ever been won more slowly.
+
+153
+00:09:29,330 --> 00:09:34,036
+Four doctors examined him. It was an hour before he could leave the grounds.
+
+154
+00:09:34,169 --> 00:09:36,783
+He left by streetcar, asleep.
+
+155
+00:09:36,905 --> 00:09:39,494
+He had lost eight pounds in one afternoon.
+
+156
+00:09:39,627 --> 00:09:44,865
+He said he was finished with running. The next spring, he was back at the Boston Marathon.
+
+157
+00:09:45,066 --> 00:09:49,462
+Afterwards, Sullivan is quoted calling the marathon indefensible.
+
+158
+00:09:49,572 --> 00:09:51,839
+It stayed in the Olympics anyway.
+
+159
+00:09:51,985 --> 00:09:59,339
+Four years later, in London, the runners set off in afternoon heat again. And stimulants were handed out again.
+
+160
+00:09:59,485 --> 00:10:02,482
+Lucas drew his own lesson from St. Louis.
+
+161
+00:10:02,628 --> 00:10:07,197
+He wrote that the race had shown drugs are of much benefit to athletes on the road.
+
+162
+00:10:07,306 --> 00:10:10,849
+Athletics did not ban doping until 1928.
+
+163
+00:10:11,034 --> 00:10:15,269
+So Thomas Hicks is still the 1904 Olympic marathon champion.
+
+164
+00:10:15,403 --> 00:10:17,509
+He was given rat poison twice.
+
+165
+00:10:17,618 --> 00:10:20,430
+And no one has ever won the race more slowly.
+
+166
+00:10:20,643 --> 00:10:26,945
+Every source for this story is in the description. More true stories from Unburied are on screen now.

@@ -1,0 +1,432 @@
+{
+ "attribution_required": false,
+ "note": "Everything not listed here is synthesised in build_mix.py.",
+ "files": [
+  {
+   "file": "studio/assets/sfx/cc0_sfx_100/door_close_03.ogg",
+   "source_url": "https://opengameart.org/sites/default/files/100-CC0-SFX_0.zip",
+   "author": "rubberduck",
+   "licence": "CC0 1.0 (as stated on the source page or in studio/scripts/fetch_assets.py)"
+  },
+  {
+   "file": "studio/assets/sfx/cc0_sfx_100/hit_01.ogg",
+   "source_url": "https://opengameart.org/sites/default/files/100-CC0-SFX_0.zip",
+   "author": "rubberduck",
+   "licence": "CC0 1.0 (as stated on the source page or in studio/scripts/fetch_assets.py)"
+  },
+  {
+   "file": "studio/assets/sfx/cc0_sfx_100/hit_03.ogg",
+   "source_url": "https://opengameart.org/sites/default/files/100-CC0-SFX_0.zip",
+   "author": "rubberduck",
+   "licence": "CC0 1.0 (as stated on the source page or in studio/scripts/fetch_assets.py)"
+  },
+  {
+   "file": "studio/assets/sfx/cc0_sfx_100/hit_04.ogg",
+   "source_url": "https://opengameart.org/sites/default/files/100-CC0-SFX_0.zip",
+   "author": "rubberduck",
+   "licence": "CC0 1.0 (as stated on the source page or in studio/scripts/fetch_assets.py)"
+  },
+  {
+   "file": "studio/assets/sfx/kenney_rpg/bookFlip1.ogg",
+   "source_url": "https://opengameart.org/sites/default/files/RPGsounds_Kenney.zip",
+   "author": "Kenney",
+   "licence": "CC0 1.0 (as stated on the source page or in studio/scripts/fetch_assets.py)"
+  },
+  {
+   "file": "studio/assets/sfx/kenney_rpg/bookFlip2.ogg",
+   "source_url": "https://opengameart.org/sites/default/files/RPGsounds_Kenney.zip",
+   "author": "Kenney",
+   "licence": "CC0 1.0 (as stated on the source page or in studio/scripts/fetch_assets.py)"
+  },
+  {
+   "file": "studio/assets/sfx/kenney_rpg/bookFlip3.ogg",
+   "source_url": "https://opengameart.org/sites/default/files/RPGsounds_Kenney.zip",
+   "author": "Kenney",
+   "licence": "CC0 1.0 (as stated on the source page or in studio/scripts/fetch_assets.py)"
+  },
+  {
+   "file": "studio/assets/sfx/kenney_rpg/bookPlace1.ogg",
+   "source_url": "https://opengameart.org/sites/default/files/RPGsounds_Kenney.zip",
+   "author": "Kenney",
+   "licence": "CC0 1.0 (as stated on the source page or in studio/scripts/fetch_assets.py)"
+  },
+  {
+   "file": "studio/assets/sfx/kenney_rpg/chop.ogg",
+   "source_url": "https://opengameart.org/sites/default/files/RPGsounds_Kenney.zip",
+   "author": "Kenney",
+   "licence": "CC0 1.0 (as stated on the source page or in studio/scripts/fetch_assets.py)"
+  },
+  {
+   "file": "studio/assets/sfx/kenney_rpg/cloth1.ogg",
+   "source_url": "https://opengameart.org/sites/default/files/RPGsounds_Kenney.zip",
+   "author": "Kenney",
+   "licence": "CC0 1.0 (as stated on the source page or in studio/scripts/fetch_assets.py)"
+  },
+  {
+   "file": "studio/assets/sfx/kenney_rpg/cloth2.ogg",
+   "source_url": "https://opengameart.org/sites/default/files/RPGsounds_Kenney.zip",
+   "author": "Kenney",
+   "licence": "CC0 1.0 (as stated on the source page or in studio/scripts/fetch_assets.py)"
+  },
+  {
+   "file": "studio/assets/sfx/kenney_rpg/cloth3.ogg",
+   "source_url": "https://opengameart.org/sites/default/files/RPGsounds_Kenney.zip",
+   "author": "Kenney",
+   "licence": "CC0 1.0 (as stated on the source page or in studio/scripts/fetch_assets.py)"
+  },
+  {
+   "file": "studio/assets/sfx/kenney_rpg/doorClose_4.ogg",
+   "source_url": "https://opengameart.org/sites/default/files/RPGsounds_Kenney.zip",
+   "author": "Kenney",
+   "licence": "CC0 1.0 (as stated on the source page or in studio/scripts/fetch_assets.py)"
+  },
+  {
+   "file": "studio/assets/sfx/kenney_rpg/dropLeather.ogg",
+   "source_url": "https://opengameart.org/sites/default/files/RPGsounds_Kenney.zip",
+   "author": "Kenney",
+   "licence": "CC0 1.0 (as stated on the source page or in studio/scripts/fetch_assets.py)"
+  },
+  {
+   "file": "studio/assets/sfx/kenney_rpg/footstep00.ogg",
+   "source_url": "https://opengameart.org/sites/default/files/RPGsounds_Kenney.zip",
+   "author": "Kenney",
+   "licence": "CC0 1.0 (as stated on the source page or in studio/scripts/fetch_assets.py)"
+  },
+  {
+   "file": "studio/assets/sfx/kenney_rpg/footstep01.ogg",
+   "source_url": "https://opengameart.org/sites/default/files/RPGsounds_Kenney.zip",
+   "author": "Kenney",
+   "licence": "CC0 1.0 (as stated on the source page or in studio/scripts/fetch_assets.py)"
+  },
+  {
+   "file": "studio/assets/sfx/kenney_rpg/footstep02.ogg",
+   "source_url": "https://opengameart.org/sites/default/files/RPGsounds_Kenney.zip",
+   "author": "Kenney",
+   "licence": "CC0 1.0 (as stated on the source page or in studio/scripts/fetch_assets.py)"
+  },
+  {
+   "file": "studio/assets/sfx/kenney_rpg/footstep03.ogg",
+   "source_url": "https://opengameart.org/sites/default/files/RPGsounds_Kenney.zip",
+   "author": "Kenney",
+   "licence": "CC0 1.0 (as stated on the source page or in studio/scripts/fetch_assets.py)"
+  },
+  {
+   "file": "studio/assets/sfx/kenney_rpg/footstep04.ogg",
+   "source_url": "https://opengameart.org/sites/default/files/RPGsounds_Kenney.zip",
+   "author": "Kenney",
+   "licence": "CC0 1.0 (as stated on the source page or in studio/scripts/fetch_assets.py)"
+  },
+  {
+   "file": "studio/assets/sfx/kenney_rpg/footstep05.ogg",
+   "source_url": "https://opengameart.org/sites/default/files/RPGsounds_Kenney.zip",
+   "author": "Kenney",
+   "licence": "CC0 1.0 (as stated on the source page or in studio/scripts/fetch_assets.py)"
+  },
+  {
+   "file": "studio/assets/sfx/kenney_rpg/footstep06.ogg",
+   "source_url": "https://opengameart.org/sites/default/files/RPGsounds_Kenney.zip",
+   "author": "Kenney",
+   "licence": "CC0 1.0 (as stated on the source page or in studio/scripts/fetch_assets.py)"
+  },
+  {
+   "file": "studio/assets/sfx/kenney_rpg/footstep07.ogg",
+   "source_url": "https://opengameart.org/sites/default/files/RPGsounds_Kenney.zip",
+   "author": "Kenney",
+   "licence": "CC0 1.0 (as stated on the source page or in studio/scripts/fetch_assets.py)"
+  },
+  {
+   "file": "studio/assets/sfx/kenney_rpg/footstep08.ogg",
+   "source_url": "https://opengameart.org/sites/default/files/RPGsounds_Kenney.zip",
+   "author": "Kenney",
+   "licence": "CC0 1.0 (as stated on the source page or in studio/scripts/fetch_assets.py)"
+  },
+  {
+   "file": "studio/assets/sfx/kenney_rpg/footstep09.ogg",
+   "source_url": "https://opengameart.org/sites/default/files/RPGsounds_Kenney.zip",
+   "author": "Kenney",
+   "licence": "CC0 1.0 (as stated on the source page or in studio/scripts/fetch_assets.py)"
+  },
+  {
+   "file": "studio/assets/sfx/kenney_rpg/handleCoins.ogg",
+   "source_url": "https://opengameart.org/sites/default/files/RPGsounds_Kenney.zip",
+   "author": "Kenney",
+   "licence": "CC0 1.0 (as stated on the source page or in studio/scripts/fetch_assets.py)"
+  },
+  {
+   "file": "studio/assets/sfx/kenney_rpg/handleCoins2.ogg",
+   "source_url": "https://opengameart.org/sites/default/files/RPGsounds_Kenney.zip",
+   "author": "Kenney",
+   "licence": "CC0 1.0 (as stated on the source page or in studio/scripts/fetch_assets.py)"
+  },
+  {
+   "file": "studio/assets/sfx/kenney_rpg/knifeSlice2.ogg",
+   "source_url": "https://opengameart.org/sites/default/files/RPGsounds_Kenney.zip",
+   "author": "Kenney",
+   "licence": "CC0 1.0 (as stated on the source page or in studio/scripts/fetch_assets.py)"
+  },
+  {
+   "file": "studio/assets/sfx/cc0_sfx_100/metal_02.ogg",
+   "source_url": "https://opengameart.org/sites/default/files/100-CC0-SFX_0.zip",
+   "author": "rubberduck",
+   "licence": "CC0 1.0 (as stated on the source page or in studio/scripts/fetch_assets.py)"
+  },
+  {
+   "file": "studio/assets/sfx/cc0_sfx_100/metal_05.ogg",
+   "source_url": "https://opengameart.org/sites/default/files/100-CC0-SFX_0.zip",
+   "author": "rubberduck",
+   "licence": "CC0 1.0 (as stated on the source page or in studio/scripts/fetch_assets.py)"
+  },
+  {
+   "file": "studio/assets/sfx/cc0_sfx_100/metal_06.ogg",
+   "source_url": "https://opengameart.org/sites/default/files/100-CC0-SFX_0.zip",
+   "author": "rubberduck",
+   "licence": "CC0 1.0 (as stated on the source page or in studio/scripts/fetch_assets.py)"
+  },
+  {
+   "file": "studio/assets/sfx/cc0_sfx_100/metal_08.ogg",
+   "source_url": "https://opengameart.org/sites/default/files/100-CC0-SFX_0.zip",
+   "author": "rubberduck",
+   "licence": "CC0 1.0 (as stated on the source page or in studio/scripts/fetch_assets.py)"
+  },
+  {
+   "file": "studio/assets/sfx/cc0_sfx_100/metal_11.ogg",
+   "source_url": "https://opengameart.org/sites/default/files/100-CC0-SFX_0.zip",
+   "author": "rubberduck",
+   "licence": "CC0 1.0 (as stated on the source page or in studio/scripts/fetch_assets.py)"
+  },
+  {
+   "file": "studio/assets/sfx/cc0_sfx_100/metal_12.ogg",
+   "source_url": "https://opengameart.org/sites/default/files/100-CC0-SFX_0.zip",
+   "author": "rubberduck",
+   "licence": "CC0 1.0 (as stated on the source page or in studio/scripts/fetch_assets.py)"
+  },
+  {
+   "file": "studio/assets/sfx/cc0_sfx_100/paper_02.ogg",
+   "source_url": "https://opengameart.org/sites/default/files/100-CC0-SFX_0.zip",
+   "author": "rubberduck",
+   "licence": "CC0 1.0 (as stated on the source page or in studio/scripts/fetch_assets.py)"
+  },
+  {
+   "file": "studio/assets/sfx/cc0_sfx_100/plop_01.ogg",
+   "source_url": "https://opengameart.org/sites/default/files/100-CC0-SFX_0.zip",
+   "author": "rubberduck",
+   "licence": "CC0 1.0 (as stated on the source page or in studio/scripts/fetch_assets.py)"
+  },
+  {
+   "file": "studio/assets/sfx/cc0_sfx_100/slam_02.ogg",
+   "source_url": "https://opengameart.org/sites/default/files/100-CC0-SFX_0.zip",
+   "author": "rubberduck",
+   "licence": "CC0 1.0 (as stated on the source page or in studio/scripts/fetch_assets.py)"
+  },
+  {
+   "file": "studio/assets/sfx/cc0_sfx_100/slam_04.ogg",
+   "source_url": "https://opengameart.org/sites/default/files/100-CC0-SFX_0.zip",
+   "author": "rubberduck",
+   "licence": "CC0 1.0 (as stated on the source page or in studio/scripts/fetch_assets.py)"
+  },
+  {
+   "file": "studio/assets/sfx/cc0_sfx_100/splash_01.ogg",
+   "source_url": "https://opengameart.org/sites/default/files/100-CC0-SFX_0.zip",
+   "author": "rubberduck",
+   "licence": "CC0 1.0 (as stated on the source page or in studio/scripts/fetch_assets.py)"
+  },
+  {
+   "file": "studio/assets/sfx/cc0_sfx_100/splash_02.ogg",
+   "source_url": "https://opengameart.org/sites/default/files/100-CC0-SFX_0.zip",
+   "author": "rubberduck",
+   "licence": "CC0 1.0 (as stated on the source page or in studio/scripts/fetch_assets.py)"
+  },
+  {
+   "file": "audio/sfx_src/bangs/bang_03.ogg",
+   "source_url": "https://opengameart.org/content/25-cc0-bang-firework-sfx",
+   "author": "rubberduck",
+   "licence": "CC0 1.0 (as stated on the source page or in studio/scripts/fetch_assets.py)"
+  },
+  {
+   "file": "audio/sfx_src/bangs/cannon_02.ogg",
+   "source_url": "https://opengameart.org/content/25-cc0-bang-firework-sfx",
+   "author": "rubberduck",
+   "licence": "CC0 1.0 (as stated on the source page or in studio/scripts/fetch_assets.py)"
+  },
+  {
+   "file": "audio/sfx_src/cannon_fire.ogg",
+   "source_url": "https://opengameart.org/content/battle-at-sea",
+   "author": "Thimras",
+   "licence": "CC0 1.0 (as stated on the source page or in studio/scripts/fetch_assets.py)"
+  },
+  {
+   "file": "audio/sfx_src/cannon_hit_ship.ogg",
+   "source_url": "https://opengameart.org/content/battle-at-sea",
+   "author": "Thimras",
+   "licence": "CC0 1.0 (as stated on the source page or in studio/scripts/fetch_assets.py)"
+  },
+  {
+   "file": "audio/sfx_src/cannon_hit_wall.ogg",
+   "source_url": "https://opengameart.org/content/battle-at-sea",
+   "author": "Thimras",
+   "licence": "CC0 1.0 (as stated on the source page or in studio/scripts/fetch_assets.py)"
+  },
+  {
+   "file": "audio/sfx_src/crowd_shouting.ogg",
+   "source_url": "https://opengameart.org/content/crowd-shoutingspeaking-ambience",
+   "author": "StarNinjas",
+   "licence": "CC0 1.0 (as stated on the source page or in studio/scripts/fetch_assets.py)"
+  },
+  {
+   "file": "audio/sfx_src/horse_trot.ogg",
+   "source_url": "https://opengameart.org/content/horse-trotting",
+   "author": "EZduzziteh",
+   "licence": "CC0 1.0 (as stated on the source page or in studio/scripts/fetch_assets.py)"
+  },
+  {
+   "file": "audio/sfx_src/river_waves.mp3",
+   "source_url": "https://opengameart.org/content/sea-and-river-wave-sounds",
+   "author": "RandomMind",
+   "licence": "CC0 1.0 (as stated on the source page or in studio/scripts/fetch_assets.py)"
+  },
+  {
+   "file": "audio/sfx_src/storm_arwen.mp3",
+   "source_url": "https://opengameart.org/content/storm-arwen-2022",
+   "author": "Tsorthan Grove",
+   "licence": "CC0 1.0 (as stated on the source page or in studio/scripts/fetch_assets.py)"
+  },
+  {
+   "file": "audio/sfx_src/wave_1.flac",
+   "source_url": "https://opengameart.org/content/beach-ocean-waves",
+   "author": "jasinski, submitted by qubodup",
+   "licence": "CC0 1.0 (as stated on the source page or in studio/scripts/fetch_assets.py)"
+  },
+  {
+   "file": "audio/sfx_src/wind1.wav",
+   "source_url": "https://opengameart.org/content/wind1",
+   "author": "Luke.RUSTLTD",
+   "licence": "CC0 1.0 (as stated on the source page or in studio/scripts/fetch_assets.py)"
+  },
+  {
+   "file": "audio/sfx_src/wind_real.wav",
+   "source_url": "https://opengameart.org/content/mild-wind-background-noise",
+   "author": "Bashar3A",
+   "licence": "CC0 1.0 (as stated on the source page or in studio/scripts/fetch_assets.py)"
+  },
+  {
+   "file": "studio/assets/sfx/cc0_sfx_100_v2/sfx100v2_air_01.ogg",
+   "source_url": "https://opengameart.org/sites/default/files/sfx_100_v2.zip",
+   "author": "rubberduck",
+   "licence": "CC0 1.0 (as stated on the source page or in studio/scripts/fetch_assets.py)"
+  },
+  {
+   "file": "studio/assets/sfx/cc0_sfx_100_v2/sfx100v2_hit_01.ogg",
+   "source_url": "https://opengameart.org/sites/default/files/sfx_100_v2.zip",
+   "author": "rubberduck",
+   "licence": "CC0 1.0 (as stated on the source page or in studio/scripts/fetch_assets.py)"
+  },
+  {
+   "file": "studio/assets/sfx/cc0_sfx_100_v2/sfx100v2_hit_02.ogg",
+   "source_url": "https://opengameart.org/sites/default/files/sfx_100_v2.zip",
+   "author": "rubberduck",
+   "licence": "CC0 1.0 (as stated on the source page or in studio/scripts/fetch_assets.py)"
+  },
+  {
+   "file": "studio/assets/sfx/cc0_sfx_100_v2/sfx100v2_loop_water_02.ogg",
+   "source_url": "https://opengameart.org/sites/default/files/sfx_100_v2.zip",
+   "author": "rubberduck",
+   "licence": "CC0 1.0 (as stated on the source page or in studio/scripts/fetch_assets.py)"
+  },
+  {
+   "file": "studio/assets/sfx/cc0_sfx_100_v2/sfx100v2_metal_01.ogg",
+   "source_url": "https://opengameart.org/sites/default/files/sfx_100_v2.zip",
+   "author": "rubberduck",
+   "licence": "CC0 1.0 (as stated on the source page or in studio/scripts/fetch_assets.py)"
+  },
+  {
+   "file": "studio/assets/sfx/cc0_sfx_100_v2/sfx100v2_metal_02.ogg",
+   "source_url": "https://opengameart.org/sites/default/files/sfx_100_v2.zip",
+   "author": "rubberduck",
+   "licence": "CC0 1.0 (as stated on the source page or in studio/scripts/fetch_assets.py)"
+  },
+  {
+   "file": "studio/assets/sfx/cc0_sfx_100_v2/sfx100v2_metal_03.ogg",
+   "source_url": "https://opengameart.org/sites/default/files/sfx_100_v2.zip",
+   "author": "rubberduck",
+   "licence": "CC0 1.0 (as stated on the source page or in studio/scripts/fetch_assets.py)"
+  },
+  {
+   "file": "studio/assets/sfx/cc0_sfx_100_v2/sfx100v2_metal_04.ogg",
+   "source_url": "https://opengameart.org/sites/default/files/sfx_100_v2.zip",
+   "author": "rubberduck",
+   "licence": "CC0 1.0 (as stated on the source page or in studio/scripts/fetch_assets.py)"
+  },
+  {
+   "file": "studio/assets/sfx/cc0_sfx_100_v2/sfx100v2_metal_05.ogg",
+   "source_url": "https://opengameart.org/sites/default/files/sfx_100_v2.zip",
+   "author": "rubberduck",
+   "licence": "CC0 1.0 (as stated on the source page or in studio/scripts/fetch_assets.py)"
+  },
+  {
+   "file": "studio/assets/sfx/cc0_sfx_100_v2/sfx100v2_metal_06.ogg",
+   "source_url": "https://opengameart.org/sites/default/files/sfx_100_v2.zip",
+   "author": "rubberduck",
+   "licence": "CC0 1.0 (as stated on the source page or in studio/scripts/fetch_assets.py)"
+  },
+  {
+   "file": "studio/assets/sfx/cc0_sfx_100_v2/sfx100v2_metal_hit_01.ogg",
+   "source_url": "https://opengameart.org/sites/default/files/sfx_100_v2.zip",
+   "author": "rubberduck",
+   "licence": "CC0 1.0 (as stated on the source page or in studio/scripts/fetch_assets.py)"
+  },
+  {
+   "file": "studio/assets/sfx/cc0_sfx_100_v2/sfx100v2_stones_01.ogg",
+   "source_url": "https://opengameart.org/sites/default/files/sfx_100_v2.zip",
+   "author": "rubberduck",
+   "licence": "CC0 1.0 (as stated on the source page or in studio/scripts/fetch_assets.py)"
+  },
+  {
+   "file": "studio/assets/sfx/cc0_sfx_100_v2/sfx100v2_stones_02.ogg",
+   "source_url": "https://opengameart.org/sites/default/files/sfx_100_v2.zip",
+   "author": "rubberduck",
+   "licence": "CC0 1.0 (as stated on the source page or in studio/scripts/fetch_assets.py)"
+  },
+  {
+   "file": "studio/assets/sfx/cc0_sfx_100_v2/sfx100v2_stones_03.ogg",
+   "source_url": "https://opengameart.org/sites/default/files/sfx_100_v2.zip",
+   "author": "rubberduck",
+   "licence": "CC0 1.0 (as stated on the source page or in studio/scripts/fetch_assets.py)"
+  },
+  {
+   "file": "studio/assets/sfx/cc0_sfx_100_v2/sfx100v2_wood_02.ogg",
+   "source_url": "https://opengameart.org/sites/default/files/sfx_100_v2.zip",
+   "author": "rubberduck",
+   "licence": "CC0 1.0 (as stated on the source page or in studio/scripts/fetch_assets.py)"
+  },
+  {
+   "file": "studio/assets/sfx/cc0_sfx_100_v2/sfx100v2_wood_03.ogg",
+   "source_url": "https://opengameart.org/sites/default/files/sfx_100_v2.zip",
+   "author": "rubberduck",
+   "licence": "CC0 1.0 (as stated on the source page or in studio/scripts/fetch_assets.py)"
+  },
+  {
+   "file": "studio/assets/sfx/cc0_sfx_100_v2/sfx100v2_wood_hit_01.ogg",
+   "source_url": "https://opengameart.org/sites/default/files/sfx_100_v2.zip",
+   "author": "rubberduck",
+   "licence": "CC0 1.0 (as stated on the source page or in studio/scripts/fetch_assets.py)"
+  },
+  {
+   "file": "studio/assets/sfx/cc0_sfx_100_v2/sfx100v2_wood_hit_02.ogg",
+   "source_url": "https://opengameart.org/sites/default/files/sfx_100_v2.zip",
+   "author": "rubberduck",
+   "licence": "CC0 1.0 (as stated on the source page or in studio/scripts/fetch_assets.py)"
+  },
+  {
+   "file": "studio/assets/sfx/cc0_sfx_100_v2/sfx100v2_wood_hit_03.ogg",
+   "source_url": "https://opengameart.org/sites/default/files/sfx_100_v2.zip",
+   "author": "rubberduck",
+   "licence": "CC0 1.0 (as stated on the source page or in studio/scripts/fetch_assets.py)"
+  },
+  {
+   "file": "studio/assets/sfx/cc0_sfx_100/wooden_01.ogg",
+   "source_url": "https://opengameart.org/sites/default/files/100-CC0-SFX_0.zip",
+   "author": "rubberduck",
+   "licence": "CC0 1.0 (as stated on the source page or in studio/scripts/fetch_assets.py)"
+  }
+ ]
+}
