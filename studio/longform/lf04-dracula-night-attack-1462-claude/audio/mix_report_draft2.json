@@ -1,0 +1,421 @@
+{
+ "file": "master_draft2.wav",
+ "draft": true,
+ "duration_s": 694.153,
+ "same_length": true,
+ "speech_over_bed_min_db_500ms": 12.0,
+ "at_s": 213.12,
+ "windows_checked": 4394,
+ "windows_below_11db": 0.0,
+ "five_worst": [
+  [
+   12.0,
+   213.12
+  ],
+  [
+   12.0,
+   12.48
+  ],
+  [
+   12.0,
+   291.36
+  ],
+  [
+   12.0,
+   320.64
+  ],
+  [
+   12.0,
+   579.72
+  ]
+ ],
+ "median_db": 17.5,
+ "speech_over_bed_min_db_2s": 15.100000381469727,
+ "integrated_lufs": -14.1,
+ "true_peak_dbtp": -1.7,
+ "lra": 2.3,
+ "samples_at_full_scale": 0,
+ "limiter_max_reduction_db": 1.7,
+ "limiter_active_pct": 4.48,
+ "joins_checked": 216,
+ "clicks_at_joins": [],
+ "full_stop": {
+  "s38 last second before the cut, bed dBFS": -14.4,
+  "s39 bed dBFS": -91.2,
+  "s51 bed dBFS": -45.9,
+  "typical bed dBFS (median row)": -35.2
+ },
+ "events_placed": 84,
+ "events_waiting": [
+  "s41: shield (s41c: one quiet shield movement, only if the coordinator confirms it) from notes_night.md"
+ ],
+ "used_sfx": [
+  "k/bookPlace1",
+  "k/cloth1",
+  "k/cloth2",
+  "k/cloth3",
+  "k/dropLeather",
+  "k/footstep00",
+  "k/footstep01",
+  "k/footstep02",
+  "k/footstep03",
+  "k/footstep04",
+  "k/footstep05",
+  "k/footstep06",
+  "k/footstep07",
+  "k/footstep08",
+  "k/footstep09",
+  "k/handleSmallLeather",
+  "slam_02",
+  "src/autumn_forest.mp3",
+  "src/bangs/bang_03.ogg",
+  "src/bangs/cannon_02.ogg",
+  "src/cannon_fire.ogg",
+  "src/crowd_chatter.mp3",
+  "src/crowd_shouting.ogg",
+  "src/gallop_01.ogg",
+  "src/gallop_02.ogg",
+  "src/night_forest.mp3",
+  "src/night_river_insects.mp3",
+  "src/park_wind.wav",
+  "src/river_flow.mp3",
+  "src/river_waves.mp3",
+  "src/storm_arwen.mp3",
+  "v2/stones_01",
+  "v2/stones_02",
+  "v2/stones_03",
+  "v2/wood_hit_01",
+  "v2/wood_hit_02",
+  "v2/wood_hit_03"
+ ],
+ "music": [
+  {
+   "track": "Drums of the Deep",
+   "in_s": 0.0,
+   "out_s": 31.5,
+   "from_s": 2.0,
+   "why": "ch 1: quiet dread, low drums under the black forest"
+  },
+  {
+   "track": "Stormfront",
+   "in_s": 31.2,
+   "out_s": 42.1,
+   "from_s": 22.0,
+   "why": "the riders come in; stops with the cut to black"
+  },
+  {
+   "track": "Bittersweet",
+   "in_s": 43.0,
+   "out_s": 61.7,
+   "from_s": 0.0,
+   "why": "BROTHERS theme: two boys and a father"
+  },
+  {
+   "track": "Dark Times",
+   "in_s": 61.1,
+   "out_s": 66.2,
+   "from_s": 100.0,
+   "why": "darkens as 'dragon' turns to 'devil' (frame from notes_cards.md)"
+  },
+  {
+   "track": "Bittersweet",
+   "in_s": 65.5,
+   "out_s": 80.2,
+   "from_s": 19.0,
+   "why": "the theme comes back as the sons are handed over"
+  },
+  {
+   "track": "Mystery Bazaar",
+   "in_s": 79.3,
+   "out_s": 90.9,
+   "from_s": 0.5,
+   "why": "the palace: what nobody knows"
+  },
+  {
+   "track": "Lost Time",
+   "in_s": 90.0,
+   "out_s": 103.5,
+   "from_s": 10.0,
+   "why": "LOSS theme: father and brother killed"
+  },
+  {
+   "track": "Angevin",
+   "in_s": 102.7,
+   "out_s": 121.8,
+   "from_s": 0.5,
+   "why": "THRONE theme: won, lost, won again"
+  },
+  {
+   "track": "Bittersweet",
+   "in_s": 120.9,
+   "out_s": 132.0,
+   "from_s": 100.0,
+   "why": "Radu stayed behind"
+  },
+  {
+   "track": "The Pyre",
+   "in_s": 131.1,
+   "out_s": 151.0,
+   "from_s": 0.5,
+   "why": "ch 3: the demand and the answer"
+  },
+  {
+   "track": "Lost Time",
+   "in_s": 150.1,
+   "out_s": 162.4,
+   "from_s": 34.0,
+   "why": "Hunyadi's son: the loss theme again"
+  },
+  {
+   "track": "Oppressive Gloom",
+   "in_s": 161.5,
+   "out_s": 191.9,
+   "from_s": 0.5,
+   "why": "the frozen river and Giurgiu"
+  },
+  {
+   "track": "Grim League",
+   "in_s": 191.1,
+   "out_s": 198.6,
+   "from_s": 40.3,
+   "why": "the far bank burns; gone before the letter"
+  },
+  {
+   "track": "Dark Times",
+   "in_s": 198.8,
+   "out_s": 218.7,
+   "from_s": 127.0,
+   "why": "the letter and the count: low strings, almost nothing"
+  },
+  {
+   "track": "Drums of the Deep",
+   "in_s": 224.9,
+   "out_s": 239.6,
+   "from_s": 50.0,
+   "why": "the sultan comes"
+  },
+  {
+   "track": "Tabuk",
+   "in_s": 253.7,
+   "out_s": 265.1,
+   "from_s": 81.0,
+   "why": "ch 4: the whole army comes over"
+  },
+  {
+   "track": "Heavy Heart",
+   "in_s": 264.2,
+   "out_s": 275.4,
+   "from_s": 40.0,
+   "why": "VILLAGERS theme: loading the cart"
+  },
+  {
+   "track": "Oppressive Gloom",
+   "in_s": 274.5,
+   "out_s": 290.6,
+   "from_s": 50.0,
+   "why": "nothing to eat, nothing to drink"
+  },
+  {
+   "track": "Heavy Heart",
+   "in_s": 289.7,
+   "out_s": 299.7,
+   "from_s": 72.0,
+   "why": "the burnt village"
+  },
+  {
+   "track": "The Escalation",
+   "in_s": 301.9,
+   "out_s": 307.7,
+   "from_s": 30.0,
+   "why": "fear in the dark: a low pulse"
+  },
+  {
+   "track": "Bittersweet",
+   "in_s": 306.9,
+   "out_s": 315.9,
+   "from_s": 60.0,
+   "why": "Radu has come home"
+  },
+  {
+   "track": "Mystery Bazaar",
+   "in_s": 315.0,
+   "out_s": 333.0,
+   "from_s": 12.0,
+   "why": "ch 5: spies and stories"
+  },
+  {
+   "track": "The Pyre",
+   "in_s": 332.1,
+   "out_s": 344.2,
+   "from_s": 66.0,
+   "why": "Vlad studies the tents"
+  },
+  {
+   "track": "Stormfront",
+   "in_s": 351.3,
+   "out_s": 365.9,
+   "from_s": 29.9,
+   "why": "torches, horns, panic"
+  },
+  {
+   "track": "Hitman",
+   "in_s": 365.6,
+   "out_s": 380.0,
+   "from_s": 50.3,
+   "why": "the attack at its fullest; cut dead"
+  },
+  {
+   "track": "Grim League",
+   "in_s": 385.3,
+   "out_s": 392.1,
+   "from_s": 2.0,
+   "why": "the camp wakes: slow drums"
+  },
+  {
+   "track": "Stormfront",
+   "in_s": 391.9,
+   "out_s": 413.3,
+   "from_s": 102.1,
+   "why": "the second try, and the line that does not break"
+  },
+  {
+   "track": "Lost Time",
+   "in_s": 412.5,
+   "out_s": 419.7,
+   "from_s": 94.0,
+   "why": "killing one another"
+  },
+  {
+   "track": "Oppressive Gloom",
+   "in_s": 431.0,
+   "out_s": 454.1,
+   "from_s": 102.0,
+   "why": "grey dawn, three witnesses"
+  },
+  {
+   "track": "Tabuk",
+   "in_s": 453.3,
+   "out_s": 462.3,
+   "from_s": 90.0,
+   "why": "the sultan is alive"
+  },
+  {
+   "track": "Heart of Nowhere",
+   "in_s": 461.4,
+   "out_s": 478.6,
+   "from_s": 0.5,
+   "why": "ch 6: the prisoner who would not tell"
+  },
+  {
+   "track": "Grim League",
+   "in_s": 477.7,
+   "out_s": 490.5,
+   "from_s": 72.0,
+   "why": "the march; dies away as the fog comes"
+  },
+  {
+   "track": "At Rest",
+   "in_s": 515.4,
+   "out_s": 524.3,
+   "from_s": 1.0,
+   "why": "the sultan before the field"
+  },
+  {
+   "track": "Drums of the Deep",
+   "in_s": 523.5,
+   "out_s": 546.6,
+   "from_s": 96.0,
+   "why": "the army turns for home"
+  },
+  {
+   "track": "Angevin",
+   "in_s": 545.7,
+   "out_s": 556.4,
+   "from_s": 150.0,
+   "why": "it looked as if Vlad had won"
+  },
+  {
+   "track": "Bittersweet",
+   "in_s": 556.9,
+   "out_s": 561.3,
+   "from_s": 60.0,
+   "why": "ch 7: he had left Radu"
+  },
+  {
+   "track": "Heavy Heart",
+   "in_s": 561.0,
+   "out_s": 581.8,
+   "from_s": 0.5,
+   "why": "families bought back; the offer and the threat"
+  },
+  {
+   "track": "The Pyre",
+   "in_s": 580.9,
+   "out_s": 597.6,
+   "from_s": 100.0,
+   "why": "district by district"
+  },
+  {
+   "track": "Lost Time",
+   "in_s": 596.7,
+   "out_s": 605.4,
+   "from_s": 184.0,
+   "why": "one more rider turns away"
+  },
+  {
+   "track": "Angevin",
+   "in_s": 604.5,
+   "out_s": 618.8,
+   "from_s": 40.0,
+   "why": "the two crowns"
+  },
+  {
+   "track": "Lost Time",
+   "in_s": 617.9,
+   "out_s": 632.0,
+   "from_s": 40.0,
+   "why": "Hunyadi's son; thins out at 'a forgery' (18924, notes_cards.md)"
+  },
+  {
+   "track": "Dark Times",
+   "in_s": 631.5,
+   "out_s": 637.3,
+   "from_s": 160.0,
+   "why": "Vlad's light goes down"
+  },
+  {
+   "track": "Immersed",
+   "in_s": 636.4,
+   "out_s": 646.5,
+   "from_s": 4.0,
+   "why": "prison, snow, an empty saddle"
+  },
+  {
+   "track": "Heart of Nowhere",
+   "in_s": 645.6,
+   "out_s": 662.3,
+   "from_s": 46.0,
+   "why": "four centuries later"
+  },
+  {
+   "track": "Bittersweet",
+   "in_s": 662.6,
+   "out_s": 694.2,
+   "from_s": 167.6,
+   "why": "the brother: lonely ending, on the track's own last notes"
+  }
+ ],
+ "audit_flags": [
+  "s10: effects repeat every 3.63 s (high, 0.60)"
+ ],
+ "gates": {
+  "speech>=11": true,
+  "lufs": true,
+  "tp": true,
+  "len": true,
+  "clip": true,
+  "no clicks": true,
+  "s39 stops": true,
+  "audit clean": false
+ }
+}

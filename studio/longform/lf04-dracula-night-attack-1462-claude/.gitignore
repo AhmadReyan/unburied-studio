@@ -1,0 +1,5 @@
+research/raw/
+models/
+audio/_chunks/
+*.wav
+out/

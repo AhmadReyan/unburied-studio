@@ -41,6 +41,41 @@ Read `longform-documentary` too: its script structure, museum plates and Remotio
 
 These carry LF03 settings (paths, row ids, shot groups). Copy them into the new episode folder and adapt; do not edit the LF03 copies.
 
+## Cinematic look (Reyan, 2026-12-27): use these in every new film, first in the hook
+Toolkit: `studio/longform/lf04-dracula-night-attack-1462-claude/blender/fx.py`. Working example: `blender/shots_hook.py` in the same folder (s00a-s00c). Copy both into the new episode.
+
+| Keyword | What it does | Call |
+|---|---|---|
+| **Procedural instancing** | many copies for the memory of one: lamps, cushions, sparks, tents, crowds | `fx.instances(c, name, source, points)`, `fx.embers(...)` |
+| **PBR textures** | real velvet, silk, linen, wool, leather, carpet (colour + roughness + relief) | `fx.pbr(name, texture, colour)`; on a moving hero `fx.dress(hero, body, head)` |
+| **Planar reflections** | people and lights mirrored in still water or polished metal | `fx.water()` + `fx.reflections()` |
+| **Emissive bloom** | lamps, flames and sparks really glow | `fx.glow(name, colour, strength)`; the bloom is in `fx.finish()` |
+| **Volumetric light** | light beams in smoky air | `a = fx.air(...)`, `fx.beam(...)` |
+| **Colour grading** | cool shadows, warm lights, soft dark corners | `fx.finish(bloom, lift, gamma, gain, saturation, vignette)`, last call of the shot |
+
+Learned while building it:
+- Textures: `studio/assets/textures/` (Poly Haven, CC0, 1K). Tint them; the texture only gives light and dark.
+- Do not use a light probe PLANE: in background renders of Blender 5.3 it gives black and blocks the working mirror. Screen reflections only show what is inside the frame, so frame the mirrored thing too.
+- Light linking does not keep a lamp out of the air. `fx.air()` sets the volume factor of all other lamps to 0; create the face lamps before it.
+- Link a beam only to the air box, or it paints stage spotlight circles on the floor. Dark room, few warm lights: an evenly bright red room looks like a theatre.
+- Cost with everything on: 5-6 s a frame at 1080p on the MX250 (LF03 averaged 1.9-2.7 s). Use fog and beams for hero shots, not for every shot.
+- Test one frame with `time` at 1080p, not only stills at 540p, and search the output for "Shadow buffer full". When it is full, beams vanish and shadows change from render to render. Turn off shadows on beams and small lamps first.
+- `render_3d.py` may hold a foggy shot because its small reference still has slightly other colours. Look at the frames, then `accept`.
+- A threat must stop in time: look at the last frames before the cut. The first version of the falling blade crossed the sultan's face.
+
+## Fight scenes and the hook (Reyan, 2026-12-27; LF04 `blender/fight.py` + `shots_hook.py`)
+- Reyan rejected a hook of four posed figures: the arm looked wrong, nobody fought, and the scene never came back in the film. **The hook is an action scene, and its first shot returns where the story reaches it** (LF04: s00a again in s38). If it did not really happen, the narrator says so ("That was the plan").
+- `fight.py` is the toolkit: `Keys` (eased poses), `Clock` (2-frame stop on every blow), `Feet` (planted steps), `Cloth` (cape and coats), `clash()` (moves one blade until both really touch, prints the gap), `sparks_at`, `handheld`. Check the gap of every clash in the log.
+- An arm that points at the camera looks cut off. Move the hand target or the elbow direction (`eR`, `eL`) until upper arm, elbow, forearm and hand all show.
+- Start coats with the legs straight down inside the cloth, then walk them into the first pose. Otherwise a bare leg stays outside for the whole shot.
+- Put the first blow before the first word: hit at frame 15, voice from frame 20. Mix that hit outside the voice ducking (`LATE` in build_mix.py).
+- On the MX250 render hook shots **one at a time**: two together took 45 s a frame instead of 9.
+- **Check a fight before rendering it** (LF04 `blender/fight_check.py`, seconds, no render; `fight_draw.py` draws stick figures): wrist angle over 108 degrees, blade over the fighter's own face or the other man's face on screen, blade turning over 50 degrees a frame, contact gap at every clash. Fix these to near zero first; it costs seconds instead of a 45-minute render.
+- **Wrist and grip**: limit the angle between forearm and blade (`wrist`), and limit how fast the grip may roll (`Fighter._edge`), or the sword spins in the hand and the arm looks wrung.
+- **One blow = wind-up, hips first, contact, 2-frame stop, follow-through.** Show it from the side with full figures. After a thrust the blade is pulled straight back and stays low; swinging it up crosses both faces. In a deep lunge lower the sword hand with the body, or it ends above the head.
+- **Hits need a result**: a man who is knocked back must be on the ground about 20 frames later, inside the frame.
+- **Eevee drops lights in single frames** (LF04: 12 of 92): make a sheet of every frame, move the bad PNGs away, render only those again. Sparks within 1 m of the camera's path become big bars: remove them.
+
 ## Speed on the MX250
 - At most 1-2 shadow-casting torches in a shot (8 torches: 14 s a frame at 540p; 1 torch: 1.8 s). The rest are glow only.
 - LF03 rendered 11,726 frames at 1080p, 12 samples, in about 8.5 h. Plan the render for one night.
@@ -72,3 +107,4 @@ Faults left in LF03. Treat each as a gate for the next one:
 7. **Use the audience data.** Before writing, read the retention graphs of LF02 and LF03 in YouTube Studio: where people leave, which scenes hold them. Write the drops into the new `PLAN.md`.
 
 Score the finished film against LF03 on hook, story, 3D, motion, sound and thumbnail, with timestamps. If any one is weaker, fix it before showing Reyan.
+- **Flickering wall patches = two faces in the same plane** (LF04 gate, found by Reyan after the full render): arch stones level with the wall blink as the camera moves. Set one 1.5 cm in front of the other (`steady_gate` in `shots_court.py`) and compare neighbouring frames of every wall shot before the full render.

@@ -1,0 +1,2033 @@
+{
+ "how": "Measured on the background without the voice, at its level in the film. Music pulses are not counted as repetition; ambience and event sounds are, measured before the ducking under the voice.",
+ "limits": "thin > 5% of a row, repeat > 0.45, more than 12% of energy above 2 kHz",
+ "detector_test": {
+  "whistle at -53 dBFS, share of time found (%)": 48,
+  "a creak every 1.7 s, repeat score": 0.97,
+  "a clatter 6 times a second, repeat score": 0.87,
+  "same row clean": [
+   0,
+   0
+  ]
+ },
+ "rows": [
+  {
+   "row": "s00",
+   "start_s": 0.0,
+   "bed_dbfs": -28.3,
+   "loudest_100ms_dbfs": -13.5,
+   "ambience_dbfs": -29.1,
+   "bands_pct_120_500_2k_5k_up": [
+    27,
+    47,
+    19,
+    6,
+    1
+   ],
+   "thin_pct": 0.0,
+   "thin_hz": 0,
+   "repeat": 0.27,
+   "repeat_lag_s": 2.61,
+   "flags": []
+  },
+  {
+   "row": "s01",
+   "start_s": 9.2,
+   "bed_dbfs": -31.3,
+   "loudest_100ms_dbfs": -21.4,
+   "ambience_dbfs": -38.6,
+   "bands_pct_120_500_2k_5k_up": [
+    63,
+    27,
+    10,
+    0,
+    0
+   ],
+   "thin_pct": 0.0,
+   "thin_hz": 0,
+   "repeat": 0.13,
+   "repeat_lag_s": 2.45,
+   "flags": []
+  },
+  {
+   "row": "s02",
+   "start_s": 20.5,
+   "bed_dbfs": -25.4,
+   "loudest_100ms_dbfs": -17.5,
+   "ambience_dbfs": -31.5,
+   "bands_pct_120_500_2k_5k_up": [
+    69,
+    13,
+    18,
+    0,
+    0
+   ],
+   "thin_pct": 0.0,
+   "thin_hz": 0,
+   "repeat": 0.15,
+   "repeat_lag_s": 2.09,
+   "flags": []
+  },
+  {
+   "row": "s03",
+   "start_s": 27.3,
+   "bed_dbfs": -30.2,
+   "loudest_100ms_dbfs": -27.4,
+   "ambience_dbfs": -69.3,
+   "bands_pct_120_500_2k_5k_up": [
+    16,
+    54,
+    30,
+    0,
+    0
+   ],
+   "thin_pct": 0.0,
+   "thin_hz": 0,
+   "repeat": 0,
+   "repeat_lag_s": 0,
+   "flags": []
+  },
+  {
+   "row": "s04",
+   "start_s": 30.2,
+   "bed_dbfs": -31.6,
+   "loudest_100ms_dbfs": -23.6,
+   "ambience_dbfs": -42.6,
+   "bands_pct_120_500_2k_5k_up": [
+    24,
+    45,
+    31,
+    0,
+    0
+   ],
+   "thin_pct": 0.0,
+   "thin_hz": 0,
+   "repeat": 0.18,
+   "repeat_lag_s": 0.27,
+   "flags": []
+  },
+  {
+   "row": "s05",
+   "start_s": 42.5,
+   "bed_dbfs": -30.9,
+   "loudest_100ms_dbfs": -24.6,
+   "ambience_dbfs": -42.4,
+   "bands_pct_120_500_2k_5k_up": [
+    4,
+    92,
+    4,
+    0,
+    0
+   ],
+   "thin_pct": 0.0,
+   "thin_hz": 0,
+   "repeat": 0.16,
+   "repeat_lag_s": 1.68,
+   "flags": []
+  },
+  {
+   "row": "s06",
+   "start_s": 48.7,
+   "bed_dbfs": -34.5,
+   "loudest_100ms_dbfs": -25.7,
+   "ambience_dbfs": -48.8,
+   "bands_pct_120_500_2k_5k_up": [
+    22,
+    73,
+    5,
+    0,
+    0
+   ],
+   "thin_pct": 0.0,
+   "thin_hz": 0,
+   "repeat": 0.11,
+   "repeat_lag_s": 5.87,
+   "flags": []
+  },
+  {
+   "row": "s07",
+   "start_s": 65.7,
+   "bed_dbfs": -33.9,
+   "loudest_100ms_dbfs": -26.8,
+   "ambience_dbfs": -42.0,
+   "bands_pct_120_500_2k_5k_up": [
+    19,
+    78,
+    3,
+    0,
+    0
+   ],
+   "thin_pct": 0.0,
+   "thin_hz": 0,
+   "repeat": 0.17,
+   "repeat_lag_s": 2.1,
+   "flags": []
+  },
+  {
+   "row": "s08",
+   "start_s": 79.0,
+   "bed_dbfs": -35.3,
+   "loudest_100ms_dbfs": -30.0,
+   "ambience_dbfs": -49.4,
+   "bands_pct_120_500_2k_5k_up": [
+    16,
+    75,
+    6,
+    1,
+    3
+   ],
+   "thin_pct": 0.0,
+   "thin_hz": 0,
+   "repeat": 0.13,
+   "repeat_lag_s": 2.63,
+   "flags": []
+  },
+  {
+   "row": "s09",
+   "start_s": 89.9,
+   "bed_dbfs": -34.7,
+   "loudest_100ms_dbfs": -27.9,
+   "ambience_dbfs": -53.0,
+   "bands_pct_120_500_2k_5k_up": [
+    15,
+    71,
+    14,
+    0,
+    0
+   ],
+   "thin_pct": 2.0,
+   "thin_hz": 1312,
+   "repeat": 0.12,
+   "repeat_lag_s": 4.5,
+   "flags": []
+  },
+  {
+   "row": "s10",
+   "start_s": 102.7,
+   "bed_dbfs": -34.7,
+   "loudest_100ms_dbfs": -28.5,
+   "ambience_dbfs": -45.9,
+   "bands_pct_120_500_2k_5k_up": [
+    25,
+    46,
+    29,
+    0,
+    0
+   ],
+   "thin_pct": 0.0,
+   "thin_hz": 0,
+   "repeat": 0.55,
+   "repeat_lag_s": 3.6,
+   "flags": [
+    "effects repeat every 3.60 s (high, 0.55)"
+   ]
+  },
+  {
+   "row": "s11",
+   "start_s": 113.8,
+   "bed_dbfs": -34.4,
+   "loudest_100ms_dbfs": -28.1,
+   "ambience_dbfs": -51.5,
+   "bands_pct_120_500_2k_5k_up": [
+    21,
+    33,
+    46,
+    0,
+    0
+   ],
+   "thin_pct": 0.0,
+   "thin_hz": 0,
+   "repeat": 0.16,
+   "repeat_lag_s": 1.72,
+   "flags": []
+  },
+  {
+   "row": "s12",
+   "start_s": 120.8,
+   "bed_dbfs": -33.2,
+   "loudest_100ms_dbfs": -26.9,
+   "ambience_dbfs": -49.0,
+   "bands_pct_120_500_2k_5k_up": [
+    6,
+    89,
+    5,
+    0,
+    0
+   ],
+   "thin_pct": 0.0,
+   "thin_hz": 0,
+   "repeat": 0.14,
+   "repeat_lag_s": 3.64,
+   "flags": []
+  },
+  {
+   "row": "s13",
+   "start_s": 130.9,
+   "bed_dbfs": -34.3,
+   "loudest_100ms_dbfs": -28.0,
+   "ambience_dbfs": -50.5,
+   "bands_pct_120_500_2k_5k_up": [
+    69,
+    26,
+    5,
+    0,
+    0
+   ],
+   "thin_pct": 0.0,
+   "thin_hz": 0,
+   "repeat": 0.13,
+   "repeat_lag_s": 3.15,
+   "flags": []
+  },
+  {
+   "row": "s14",
+   "start_s": 140.1,
+   "bed_dbfs": -34.6,
+   "loudest_100ms_dbfs": -28.1,
+   "ambience_dbfs": -51.4,
+   "bands_pct_120_500_2k_5k_up": [
+    46,
+    44,
+    9,
+    0,
+    0
+   ],
+   "thin_pct": 0.0,
+   "thin_hz": 0,
+   "repeat": 0.13,
+   "repeat_lag_s": 3.29,
+   "flags": []
+  },
+  {
+   "row": "s15",
+   "start_s": 150.0,
+   "bed_dbfs": -34.2,
+   "loudest_100ms_dbfs": -29.2,
+   "ambience_dbfs": -51.4,
+   "bands_pct_120_500_2k_5k_up": [
+    42,
+    53,
+    5,
+    0,
+    0
+   ],
+   "thin_pct": 0.0,
+   "thin_hz": 0,
+   "repeat": 0.09,
+   "repeat_lag_s": 2.56,
+   "flags": []
+  },
+  {
+   "row": "s16",
+   "start_s": 161.4,
+   "bed_dbfs": -34.4,
+   "loudest_100ms_dbfs": -30.3,
+   "ambience_dbfs": -39.6,
+   "bands_pct_120_500_2k_5k_up": [
+    34,
+    45,
+    20,
+    0,
+    0
+   ],
+   "thin_pct": 0.0,
+   "thin_hz": 0,
+   "repeat": 0.18,
+   "repeat_lag_s": 4.41,
+   "flags": []
+  },
+  {
+   "row": "s17",
+   "start_s": 173.7,
+   "bed_dbfs": -34.2,
+   "loudest_100ms_dbfs": -27.6,
+   "ambience_dbfs": -39.0,
+   "bands_pct_120_500_2k_5k_up": [
+    39,
+    45,
+    16,
+    0,
+    0
+   ],
+   "thin_pct": 0.0,
+   "thin_hz": 0,
+   "repeat": 0.08,
+   "repeat_lag_s": 4.45,
+   "flags": []
+  },
+  {
+   "row": "s18",
+   "start_s": 191.1,
+   "bed_dbfs": -33.8,
+   "loudest_100ms_dbfs": -26.9,
+   "ambience_dbfs": -40.3,
+   "bands_pct_120_500_2k_5k_up": [
+    76,
+    20,
+    5,
+    0,
+    0
+   ],
+   "thin_pct": 0.0,
+   "thin_hz": 0,
+   "repeat": 0.12,
+   "repeat_lag_s": 1.94,
+   "flags": []
+  },
+  {
+   "row": "s19",
+   "start_s": 198.7,
+   "bed_dbfs": -31.3,
+   "loudest_100ms_dbfs": -22.4,
+   "ambience_dbfs": -55.0,
+   "bands_pct_120_500_2k_5k_up": [
+    84,
+    12,
+    4,
+    0,
+    0
+   ],
+   "thin_pct": 0.0,
+   "thin_hz": 0,
+   "repeat": 0.19,
+   "repeat_lag_s": 1.59,
+   "flags": []
+  },
+  {
+   "row": "s20",
+   "start_s": 204.5,
+   "bed_dbfs": -31.1,
+   "loudest_100ms_dbfs": -24.1,
+   "ambience_dbfs": -47.5,
+   "bands_pct_120_500_2k_5k_up": [
+    71,
+    23,
+    6,
+    0,
+    0
+   ],
+   "thin_pct": 0.0,
+   "thin_hz": 0,
+   "repeat": 0.25,
+   "repeat_lag_s": 0.91,
+   "flags": []
+  },
+  {
+   "row": "s21",
+   "start_s": 207.0,
+   "bed_dbfs": -34.5,
+   "loudest_100ms_dbfs": -28.3,
+   "ambience_dbfs": -51.8,
+   "bands_pct_120_500_2k_5k_up": [
+    69,
+    25,
+    6,
+    0,
+    0
+   ],
+   "thin_pct": 0.0,
+   "thin_hz": 0,
+   "repeat": 0.26,
+   "repeat_lag_s": 1.59,
+   "flags": []
+  },
+  {
+   "row": "s22",
+   "start_s": 216.8,
+   "bed_dbfs": -34.9,
+   "loudest_100ms_dbfs": -26.8,
+   "ambience_dbfs": -39.4,
+   "bands_pct_120_500_2k_5k_up": [
+    50,
+    37,
+    14,
+    0,
+    0
+   ],
+   "thin_pct": 0.0,
+   "thin_hz": 0,
+   "repeat": 0.14,
+   "repeat_lag_s": 1.44,
+   "flags": []
+  },
+  {
+   "row": "s23",
+   "start_s": 223.4,
+   "bed_dbfs": -28.6,
+   "loudest_100ms_dbfs": -18.4,
+   "ambience_dbfs": -35.2,
+   "bands_pct_120_500_2k_5k_up": [
+    61,
+    36,
+    4,
+    0,
+    0
+   ],
+   "thin_pct": 0.0,
+   "thin_hz": 0,
+   "repeat": 0.14,
+   "repeat_lag_s": 1.54,
+   "flags": []
+  },
+  {
+   "row": "s24",
+   "start_s": 228.9,
+   "bed_dbfs": -35.6,
+   "loudest_100ms_dbfs": -29.5,
+   "ambience_dbfs": -41.6,
+   "bands_pct_120_500_2k_5k_up": [
+    58,
+    36,
+    5,
+    0,
+    0
+   ],
+   "thin_pct": 0.0,
+   "thin_hz": 0,
+   "repeat": 0.1,
+   "repeat_lag_s": 3.09,
+   "flags": []
+  },
+  {
+   "row": "s25",
+   "start_s": 239.4,
+   "bed_dbfs": -34.1,
+   "loudest_100ms_dbfs": -26.4,
+   "ambience_dbfs": -37.7,
+   "bands_pct_120_500_2k_5k_up": [
+    6,
+    72,
+    22,
+    0,
+    0
+   ],
+   "thin_pct": 0.0,
+   "thin_hz": 0,
+   "repeat": 0.1,
+   "repeat_lag_s": 4.0,
+   "flags": []
+  },
+  {
+   "row": "s26",
+   "start_s": 253.6,
+   "bed_dbfs": -34.4,
+   "loudest_100ms_dbfs": -27.1,
+   "ambience_dbfs": -42.7,
+   "bands_pct_120_500_2k_5k_up": [
+    9,
+    36,
+    55,
+    0,
+    0
+   ],
+   "thin_pct": 0.0,
+   "thin_hz": 0,
+   "repeat": 0.15,
+   "repeat_lag_s": 1.06,
+   "flags": []
+  },
+  {
+   "row": "s27",
+   "start_s": 264.1,
+   "bed_dbfs": -33.5,
+   "loudest_100ms_dbfs": -27.3,
+   "ambience_dbfs": -41.5,
+   "bands_pct_120_500_2k_5k_up": [
+    29,
+    60,
+    11,
+    0,
+    0
+   ],
+   "thin_pct": 0.0,
+   "thin_hz": 0,
+   "repeat": 0.13,
+   "repeat_lag_s": 2.08,
+   "flags": []
+  },
+  {
+   "row": "s28",
+   "start_s": 274.4,
+   "bed_dbfs": -36.1,
+   "loudest_100ms_dbfs": -28.3,
+   "ambience_dbfs": -44.7,
+   "bands_pct_120_500_2k_5k_up": [
+    37,
+    55,
+    8,
+    0,
+    0
+   ],
+   "thin_pct": 0.0,
+   "thin_hz": 0,
+   "repeat": 0.15,
+   "repeat_lag_s": 2.45,
+   "flags": []
+  },
+  {
+   "row": "s29",
+   "start_s": 281.2,
+   "bed_dbfs": -35.0,
+   "loudest_100ms_dbfs": -28.1,
+   "ambience_dbfs": -43.0,
+   "bands_pct_120_500_2k_5k_up": [
+    28,
+    56,
+    16,
+    0,
+    0
+   ],
+   "thin_pct": 0.0,
+   "thin_hz": 0,
+   "repeat": 0,
+   "repeat_lag_s": 0,
+   "flags": []
+  },
+  {
+   "row": "s30",
+   "start_s": 289.6,
+   "bed_dbfs": -33.8,
+   "loudest_100ms_dbfs": -28.7,
+   "ambience_dbfs": -42.1,
+   "bands_pct_120_500_2k_5k_up": [
+    22,
+    71,
+    7,
+    0,
+    0
+   ],
+   "thin_pct": 0.0,
+   "thin_hz": 0,
+   "repeat": 0.12,
+   "repeat_lag_s": 3.23,
+   "flags": []
+  },
+  {
+   "row": "s31",
+   "start_s": 299.8,
+   "bed_dbfs": -34.3,
+   "loudest_100ms_dbfs": -31.2,
+   "ambience_dbfs": -41.8,
+   "bands_pct_120_500_2k_5k_up": [
+    53,
+    41,
+    4,
+    1,
+    1
+   ],
+   "thin_pct": 0.0,
+   "thin_hz": 0,
+   "repeat": 0,
+   "repeat_lag_s": 0,
+   "flags": []
+  },
+  {
+   "row": "s32",
+   "start_s": 301.9,
+   "bed_dbfs": -34.6,
+   "loudest_100ms_dbfs": -29.6,
+   "ambience_dbfs": -40.1,
+   "bands_pct_120_500_2k_5k_up": [
+    65,
+    32,
+    2,
+    0,
+    0
+   ],
+   "thin_pct": 0.0,
+   "thin_hz": 0,
+   "repeat": 0.12,
+   "repeat_lag_s": 1.3,
+   "flags": []
+  },
+  {
+   "row": "s33",
+   "start_s": 306.7,
+   "bed_dbfs": -30.1,
+   "loudest_100ms_dbfs": -23.6,
+   "ambience_dbfs": -37.2,
+   "bands_pct_120_500_2k_5k_up": [
+    14,
+    73,
+    13,
+    0,
+    0
+   ],
+   "thin_pct": 0.0,
+   "thin_hz": 0,
+   "repeat": 0.14,
+   "repeat_lag_s": 2.01,
+   "flags": []
+  },
+  {
+   "row": "s34",
+   "start_s": 314.9,
+   "bed_dbfs": -34.3,
+   "loudest_100ms_dbfs": -26.6,
+   "ambience_dbfs": -40.8,
+   "bands_pct_120_500_2k_5k_up": [
+    15,
+    65,
+    18,
+    1,
+    1
+   ],
+   "thin_pct": 0.0,
+   "thin_hz": 0,
+   "repeat": 0,
+   "repeat_lag_s": 0,
+   "flags": []
+  },
+  {
+   "row": "s35",
+   "start_s": 332.1,
+   "bed_dbfs": -34.0,
+   "loudest_100ms_dbfs": -30.0,
+   "ambience_dbfs": -42.9,
+   "bands_pct_120_500_2k_5k_up": [
+    47,
+    41,
+    12,
+    0,
+    0
+   ],
+   "thin_pct": 0.0,
+   "thin_hz": 0,
+   "repeat": 0.07,
+   "repeat_lag_s": 2.96,
+   "flags": []
+  },
+  {
+   "row": "s36",
+   "start_s": 344.3,
+   "bed_dbfs": -33.8,
+   "loudest_100ms_dbfs": -26.8,
+   "ambience_dbfs": -38.6,
+   "bands_pct_120_500_2k_5k_up": [
+    37,
+    48,
+    10,
+    2,
+    1
+   ],
+   "thin_pct": 0.0,
+   "thin_hz": 0,
+   "repeat": 0.18,
+   "repeat_lag_s": 2.01,
+   "flags": []
+  },
+  {
+   "row": "s37",
+   "start_s": 351.1,
+   "bed_dbfs": -32.1,
+   "loudest_100ms_dbfs": -22.9,
+   "ambience_dbfs": -38.1,
+   "bands_pct_120_500_2k_5k_up": [
+    71,
+    20,
+    8,
+    0,
+    0
+   ],
+   "thin_pct": 0.0,
+   "thin_hz": 0,
+   "repeat": 0.14,
+   "repeat_lag_s": 5.23,
+   "flags": []
+  },
+  {
+   "row": "s38",
+   "start_s": 365.7,
+   "bed_dbfs": -27.3,
+   "loudest_100ms_dbfs": -14.7,
+   "ambience_dbfs": -31.2,
+   "bands_pct_120_500_2k_5k_up": [
+    44,
+    27,
+    26,
+    1,
+    1
+   ],
+   "thin_pct": 0.0,
+   "thin_hz": 0,
+   "repeat": 0.3,
+   "repeat_lag_s": 2.87,
+   "flags": []
+  },
+  {
+   "row": "s39",
+   "start_s": 380.0,
+   "bed_dbfs": -32.6,
+   "loudest_100ms_dbfs": -28.7,
+   "ambience_dbfs": -48.3,
+   "bands_pct_120_500_2k_5k_up": [
+    11,
+    65,
+    23,
+    0,
+    0
+   ],
+   "thin_pct": 0.0,
+   "thin_hz": 0,
+   "repeat": 0,
+   "repeat_lag_s": 0,
+   "flags": []
+  },
+  {
+   "row": "s40",
+   "start_s": 383.7,
+   "bed_dbfs": -34.0,
+   "loudest_100ms_dbfs": -27.6,
+   "ambience_dbfs": -40.6,
+   "bands_pct_120_500_2k_5k_up": [
+    55,
+    34,
+    12,
+    0,
+    0
+   ],
+   "thin_pct": 0.0,
+   "thin_hz": 0,
+   "repeat": 0.08,
+   "repeat_lag_s": 1.64,
+   "flags": []
+  },
+  {
+   "row": "s41",
+   "start_s": 391.9,
+   "bed_dbfs": -32.5,
+   "loudest_100ms_dbfs": -24.9,
+   "ambience_dbfs": -36.4,
+   "bands_pct_120_500_2k_5k_up": [
+    52,
+    27,
+    20,
+    0,
+    0
+   ],
+   "thin_pct": 0.0,
+   "thin_hz": 0,
+   "repeat": 0.26,
+   "repeat_lag_s": 1.5,
+   "flags": []
+  },
+  {
+   "row": "s42",
+   "start_s": 401.1,
+   "bed_dbfs": -33.6,
+   "loudest_100ms_dbfs": -26.6,
+   "ambience_dbfs": -37.8,
+   "bands_pct_120_500_2k_5k_up": [
+    47,
+    38,
+    15,
+    0,
+    0
+   ],
+   "thin_pct": 0.0,
+   "thin_hz": 0,
+   "repeat": 0.11,
+   "repeat_lag_s": 1.14,
+   "flags": []
+  },
+  {
+   "row": "s43",
+   "start_s": 412.5,
+   "bed_dbfs": -34.5,
+   "loudest_100ms_dbfs": -28.0,
+   "ambience_dbfs": -43.1,
+   "bands_pct_120_500_2k_5k_up": [
+    36,
+    55,
+    9,
+    1,
+    0
+   ],
+   "thin_pct": 0.0,
+   "thin_hz": 0,
+   "repeat": 0.18,
+   "repeat_lag_s": 1.39,
+   "flags": []
+  },
+  {
+   "row": "s44",
+   "start_s": 416.8,
+   "bed_dbfs": -34.6,
+   "loudest_100ms_dbfs": -29.6,
+   "ambience_dbfs": -39.2,
+   "bands_pct_120_500_2k_5k_up": [
+    17,
+    67,
+    16,
+    0,
+    0
+   ],
+   "thin_pct": 1.8,
+   "thin_hz": 1383,
+   "repeat": 0.09,
+   "repeat_lag_s": 3.36,
+   "flags": []
+  },
+  {
+   "row": "s45",
+   "start_s": 430.9,
+   "bed_dbfs": -34.3,
+   "loudest_100ms_dbfs": -26.1,
+   "ambience_dbfs": -40.4,
+   "bands_pct_120_500_2k_5k_up": [
+    31,
+    48,
+    21,
+    0,
+    0
+   ],
+   "thin_pct": 0.0,
+   "thin_hz": 0,
+   "repeat": 0.23,
+   "repeat_lag_s": 2.92,
+   "flags": []
+  },
+  {
+   "row": "s46",
+   "start_s": 439.6,
+   "bed_dbfs": -34.9,
+   "loudest_100ms_dbfs": -27.3,
+   "ambience_dbfs": -43.0,
+   "bands_pct_120_500_2k_5k_up": [
+    37,
+    50,
+    13,
+    0,
+    0
+   ],
+   "thin_pct": 0.0,
+   "thin_hz": 0,
+   "repeat": 0.1,
+   "repeat_lag_s": 4.17,
+   "flags": []
+  },
+  {
+   "row": "s47",
+   "start_s": 453.2,
+   "bed_dbfs": -32.5,
+   "loudest_100ms_dbfs": -26.6,
+   "ambience_dbfs": -44.7,
+   "bands_pct_120_500_2k_5k_up": [
+    32,
+    31,
+    36,
+    1,
+    0
+   ],
+   "thin_pct": 0.0,
+   "thin_hz": 0,
+   "repeat": 0.16,
+   "repeat_lag_s": 2.16,
+   "flags": []
+  },
+  {
+   "row": "s48",
+   "start_s": 461.2,
+   "bed_dbfs": -34.5,
+   "loudest_100ms_dbfs": -28.7,
+   "ambience_dbfs": -45.5,
+   "bands_pct_120_500_2k_5k_up": [
+    55,
+    20,
+    25,
+    0,
+    0
+   ],
+   "thin_pct": 1.0,
+   "thin_hz": 1242,
+   "repeat": 0.11,
+   "repeat_lag_s": 2.1,
+   "flags": []
+  },
+  {
+   "row": "s49",
+   "start_s": 477.6,
+   "bed_dbfs": -33.9,
+   "loudest_100ms_dbfs": -27.2,
+   "ambience_dbfs": -39.9,
+   "bands_pct_120_500_2k_5k_up": [
+    67,
+    30,
+    3,
+    0,
+    0
+   ],
+   "thin_pct": 0.0,
+   "thin_hz": 0,
+   "repeat": 0.15,
+   "repeat_lag_s": 4.35,
+   "flags": []
+  },
+  {
+   "row": "s50",
+   "start_s": 491.0,
+   "bed_dbfs": -31.6,
+   "loudest_100ms_dbfs": -26.3,
+   "ambience_dbfs": -42.5,
+   "bands_pct_120_500_2k_5k_up": [
+    34,
+    61,
+    5,
+    0,
+    0
+   ],
+   "thin_pct": 0.0,
+   "thin_hz": 0,
+   "repeat": 0.25,
+   "repeat_lag_s": 2.25,
+   "flags": []
+  },
+  {
+   "row": "s51",
+   "start_s": 496.9,
+   "bed_dbfs": -35.1,
+   "loudest_100ms_dbfs": -29.8,
+   "ambience_dbfs": -49.7,
+   "bands_pct_120_500_2k_5k_up": [
+    44,
+    47,
+    9,
+    1,
+    0
+   ],
+   "thin_pct": 1.5,
+   "thin_hz": 1605,
+   "repeat": 0.12,
+   "repeat_lag_s": 1.88,
+   "flags": []
+  },
+  {
+   "row": "s52",
+   "start_s": 508.4,
+   "bed_dbfs": -34.1,
+   "loudest_100ms_dbfs": -27.3,
+   "ambience_dbfs": -46.9,
+   "bands_pct_120_500_2k_5k_up": [
+    41,
+    51,
+    8,
+    0,
+    0
+   ],
+   "thin_pct": 0.0,
+   "thin_hz": 0,
+   "repeat": 0,
+   "repeat_lag_s": 0,
+   "flags": []
+  },
+  {
+   "row": "s53",
+   "start_s": 515.6,
+   "bed_dbfs": -35.6,
+   "loudest_100ms_dbfs": -28.8,
+   "ambience_dbfs": -44.2,
+   "bands_pct_120_500_2k_5k_up": [
+    32,
+    56,
+    12,
+    0,
+    0
+   ],
+   "thin_pct": 0.0,
+   "thin_hz": 0,
+   "repeat": 0.12,
+   "repeat_lag_s": 1.45,
+   "flags": []
+  },
+  {
+   "row": "s54",
+   "start_s": 523.2,
+   "bed_dbfs": -34.4,
+   "loudest_100ms_dbfs": -27.5,
+   "ambience_dbfs": -39.7,
+   "bands_pct_120_500_2k_5k_up": [
+    59,
+    31,
+    10,
+    0,
+    0
+   ],
+   "thin_pct": 0.0,
+   "thin_hz": 0,
+   "repeat": 0.15,
+   "repeat_lag_s": 0.54,
+   "flags": []
+  },
+  {
+   "row": "s55",
+   "start_s": 531.0,
+   "bed_dbfs": -33.9,
+   "loudest_100ms_dbfs": -24.8,
+   "ambience_dbfs": -39.2,
+   "bands_pct_120_500_2k_5k_up": [
+    58,
+    28,
+    14,
+    0,
+    0
+   ],
+   "thin_pct": 0.0,
+   "thin_hz": 0,
+   "repeat": 0.12,
+   "repeat_lag_s": 2.06,
+   "flags": []
+  },
+  {
+   "row": "s56",
+   "start_s": 545.6,
+   "bed_dbfs": -32.9,
+   "loudest_100ms_dbfs": -23.9,
+   "ambience_dbfs": -48.7,
+   "bands_pct_120_500_2k_5k_up": [
+    25,
+    72,
+    3,
+    0,
+    0
+   ],
+   "thin_pct": 1.6,
+   "thin_hz": 1324,
+   "repeat": 0.13,
+   "repeat_lag_s": 2.98,
+   "flags": []
+  },
+  {
+   "row": "s57",
+   "start_s": 556.6,
+   "bed_dbfs": -33.9,
+   "loudest_100ms_dbfs": -27.7,
+   "ambience_dbfs": -42.0,
+   "bands_pct_120_500_2k_5k_up": [
+    23,
+    69,
+    8,
+    0,
+    0
+   ],
+   "thin_pct": 0.0,
+   "thin_hz": 0,
+   "repeat": 0.19,
+   "repeat_lag_s": 1.41,
+   "flags": []
+  },
+  {
+   "row": "s58",
+   "start_s": 560.7,
+   "bed_dbfs": -34.6,
+   "loudest_100ms_dbfs": -25.1,
+   "ambience_dbfs": -42.8,
+   "bands_pct_120_500_2k_5k_up": [
+    14,
+    66,
+    19,
+    0,
+    0
+   ],
+   "thin_pct": 1.1,
+   "thin_hz": 1570,
+   "repeat": 0.11,
+   "repeat_lag_s": 4.18,
+   "flags": []
+  },
+  {
+   "row": "s59",
+   "start_s": 576.0,
+   "bed_dbfs": -32.6,
+   "loudest_100ms_dbfs": -25.9,
+   "ambience_dbfs": -43.2,
+   "bands_pct_120_500_2k_5k_up": [
+    48,
+    43,
+    8,
+    0,
+    0
+   ],
+   "thin_pct": 0.0,
+   "thin_hz": 0,
+   "repeat": 0.18,
+   "repeat_lag_s": 1.48,
+   "flags": []
+  },
+  {
+   "row": "s60",
+   "start_s": 580.8,
+   "bed_dbfs": -35.2,
+   "loudest_100ms_dbfs": -27.7,
+   "ambience_dbfs": -49.4,
+   "bands_pct_120_500_2k_5k_up": [
+    58,
+    36,
+    6,
+    0,
+    0
+   ],
+   "thin_pct": 0.0,
+   "thin_hz": 0,
+   "repeat": 0.13,
+   "repeat_lag_s": 1.22,
+   "flags": []
+  },
+  {
+   "row": "s61",
+   "start_s": 596.6,
+   "bed_dbfs": -33.6,
+   "loudest_100ms_dbfs": -26.7,
+   "ambience_dbfs": -40.3,
+   "bands_pct_120_500_2k_5k_up": [
+    53,
+    36,
+    11,
+    0,
+    0
+   ],
+   "thin_pct": 0.0,
+   "thin_hz": 0,
+   "repeat": 0.14,
+   "repeat_lag_s": 1.49,
+   "flags": []
+  },
+  {
+   "row": "s62",
+   "start_s": 604.4,
+   "bed_dbfs": -34.8,
+   "loudest_100ms_dbfs": -29.7,
+   "ambience_dbfs": -51.5,
+   "bands_pct_120_500_2k_5k_up": [
+    24,
+    46,
+    30,
+    0,
+    0
+   ],
+   "thin_pct": 0.0,
+   "thin_hz": 0,
+   "repeat": 0.12,
+   "repeat_lag_s": 2.39,
+   "flags": []
+  },
+  {
+   "row": "s63",
+   "start_s": 617.8,
+   "bed_dbfs": -34.6,
+   "loudest_100ms_dbfs": -27.3,
+   "ambience_dbfs": -49.6,
+   "bands_pct_120_500_2k_5k_up": [
+    41,
+    52,
+    7,
+    0,
+    0
+   ],
+   "thin_pct": 0.0,
+   "thin_hz": 0,
+   "repeat": 0.12,
+   "repeat_lag_s": 0.82,
+   "flags": []
+  },
+  {
+   "row": "s64",
+   "start_s": 631.7,
+   "bed_dbfs": -34.0,
+   "loudest_100ms_dbfs": -24.3,
+   "ambience_dbfs": -39.8,
+   "bands_pct_120_500_2k_5k_up": [
+    72,
+    24,
+    5,
+    0,
+    0
+   ],
+   "thin_pct": 0.0,
+   "thin_hz": 0,
+   "repeat": 0,
+   "repeat_lag_s": 0,
+   "flags": []
+  },
+  {
+   "row": "s65",
+   "start_s": 636.1,
+   "bed_dbfs": -33.7,
+   "loudest_100ms_dbfs": -24.2,
+   "ambience_dbfs": -39.7,
+   "bands_pct_120_500_2k_5k_up": [
+    41,
+    23,
+    36,
+    0,
+    0
+   ],
+   "thin_pct": 0.0,
+   "thin_hz": 0,
+   "repeat": 0.1,
+   "repeat_lag_s": 2.42,
+   "flags": []
+  },
+  {
+   "row": "s66",
+   "start_s": 645.4,
+   "bed_dbfs": -34.8,
+   "loudest_100ms_dbfs": -28.9,
+   "ambience_dbfs": -51.7,
+   "bands_pct_120_500_2k_5k_up": [
+    3,
+    77,
+    21,
+    0,
+    0
+   ],
+   "thin_pct": 1.0,
+   "thin_hz": 1242,
+   "repeat": 0.11,
+   "repeat_lag_s": 3.77,
+   "flags": []
+  },
+  {
+   "row": "s67",
+   "start_s": 662.4,
+   "bed_dbfs": -28.1,
+   "loudest_100ms_dbfs": -21.7,
+   "ambience_dbfs": -48.7,
+   "bands_pct_120_500_2k_5k_up": [
+    11,
+    87,
+    2,
+    0,
+    0
+   ],
+   "thin_pct": 0.0,
+   "thin_hz": 0,
+   "repeat": 0.1,
+   "repeat_lag_s": 1.38,
+   "flags": []
+  },
+  {
+   "row": "s68",
+   "start_s": 666.5,
+   "bed_dbfs": -32.4,
+   "loudest_100ms_dbfs": -24.3,
+   "ambience_dbfs": -41.9,
+   "bands_pct_120_500_2k_5k_up": [
+    30,
+    66,
+    4,
+    0,
+    0
+   ],
+   "thin_pct": 0.0,
+   "thin_hz": 0,
+   "repeat": 0.11,
+   "repeat_lag_s": 2.8,
+   "flags": []
+  },
+  {
+   "row": "end screen",
+   "start_s": 678.6,
+   "bed_dbfs": -25.6,
+   "loudest_100ms_dbfs": -20.5,
+   "ambience_dbfs": -38.6,
+   "bands_pct_120_500_2k_5k_up": [
+    12,
+    82,
+    6,
+    0,
+    0
+   ],
+   "thin_pct": 0.0,
+   "thin_hz": 0,
+   "repeat": 0.17,
+   "repeat_lag_s": 4.24,
+   "flags": []
+  }
+ ],
+ "ten_loudest": [
+  {
+   "time": "6:19.0",
+   "film_frame": 11370,
+   "row": "s38",
+   "music": [
+    "Hitman",
+    "Mary Celeste"
+   ],
+   "beds": [
+    "herd (s38 the charge)",
+    "fight (s38 the camp in uproar: a mass of voices)"
+   ],
+   "events": [
+    "clash: s38d the duel before the tent: parry",
+    "stab: s38d the thrust lands",
+    "thud: s38d the guard goes down"
+   ],
+   "loudness_lufs_1s": -15.4,
+   "narrator_talking_pct": 0,
+   "effects_minus_music_db": -3.6
+  },
+  {
+   "time": "0:00.0",
+   "film_frame": 0,
+   "row": "s00",
+   "music": [
+    "Black Vortex"
+   ],
+   "beds": [
+    "fight (s00 the burning camp: a mass of voices, no word, no cry)",
+    "fog (s00 low air of the fires)"
+   ],
+   "events": [
+    "drum: s00a first frame: one deep drum",
+    "blade: s00a the janissary's blade comes down",
+    "stab: s00a the thrust lands"
+   ],
+   "loudness_lufs_1s": -16.3,
+   "narrator_talking_pct": 26,
+   "effects_minus_music_db": 13.3
+  },
+  {
+   "time": "11:20.8",
+   "film_frame": 20424,
+   "row": "end screen",
+   "music": [
+    "Bittersweet"
+   ],
+   "beds": [
+    "night (the camp at night again)"
+   ],
+   "events": [],
+   "loudness_lufs_1s": -16.9,
+   "narrator_talking_pct": 0,
+   "effects_minus_music_db": -15.3
+  },
+  {
+   "time": "0:26.1",
+   "film_frame": 783,
+   "row": "s02",
+   "music": [
+    "Stormfront",
+    "Mary Celeste"
+   ],
+   "beds": [
+    "fight (s02 the camp wakes: a mass of voices, no word, no cry)",
+    "herd (s02 the charge)"
+   ],
+   "events": [],
+   "loudness_lufs_1s": -17.5,
+   "narrator_talking_pct": 0,
+   "effects_minus_music_db": -6.2
+  },
+  {
+   "time": "11:05.1",
+   "film_frame": 19953,
+   "row": "s67",
+   "music": [
+    "Bittersweet"
+   ],
+   "beds": [
+    "wind (very soft air under a card, so that a change of music never leaves a hole)"
+   ],
+   "events": [],
+   "loudness_lufs_1s": -19.1,
+   "narrator_talking_pct": 0,
+   "effects_minus_music_db": -22.9
+  },
+  {
+   "time": "0:47.7",
+   "film_frame": 1431,
+   "row": "s05",
+   "music": [
+    "Bittersweet"
+   ],
+   "beds": [
+    "wind (morning at the gate)",
+    "wind (very soft air under a card, so that a change of music never leaves a hole)"
+   ],
+   "events": [
+    "steps: s05 two children walk on stone, to 1459"
+   ],
+   "loudness_lufs_1s": -19.2,
+   "narrator_talking_pct": 0,
+   "effects_minus_music_db": -19.2
+  },
+  {
+   "time": "3:23.8",
+   "film_frame": 6114,
+   "row": "s19",
+   "music": [
+    "Dark Times"
+   ],
+   "beds": [
+    "wind (very soft air under a card, so that a change of music never leaves a hole)"
+   ],
+   "events": [],
+   "loudness_lufs_1s": -19.6,
+   "narrator_talking_pct": 6,
+   "effects_minus_music_db": -24.5
+  },
+  {
+   "time": "5:13.5",
+   "film_frame": 9405,
+   "row": "s33",
+   "music": [
+    "Bittersweet",
+    "Mystery Bazaar"
+   ],
+   "beds": [
+    "wind (hills)"
+   ],
+   "events": [
+    "hooves: s33 Radu's troop at a walk"
+   ],
+   "loudness_lufs_1s": -19.8,
+   "narrator_talking_pct": 0,
+   "effects_minus_music_db": -8.9
+  },
+  {
+   "time": "11:28.2",
+   "film_frame": 20646,
+   "row": "end screen",
+   "music": [
+    "Bittersweet"
+   ],
+   "beds": [
+    "night (the camp at night again)"
+   ],
+   "events": [],
+   "loudness_lufs_1s": -20.2,
+   "narrator_talking_pct": 0,
+   "effects_minus_music_db": -17.1
+  },
+  {
+   "time": "10:44.6",
+   "film_frame": 19338,
+   "row": "s65",
+   "music": [
+    "Immersed",
+    "Plaint"
+   ],
+   "beds": [
+    "wind (very soft air under a card, so that a change of music never leaves a hole)",
+    "snow (snow again, then the winter road)"
+   ],
+   "events": [
+    "hooves: s65c horse without a rider walks in; stands from about 19340",
+    "steps: s65c the man walks up, stops at 19347",
+    "leather: s65c he takes the rein"
+   ],
+   "loudness_lufs_1s": -21.1,
+   "narrator_talking_pct": 0,
+   "effects_minus_music_db": -12.9
+  }
+ ],
+ "ten_most_repetitive_whole_background": [
+  {
+   "time": "10:52.0",
+   "film_frame": 19560,
+   "row": "s66",
+   "music": [
+    "Plaint"
+   ],
+   "beds": [
+    "wind (very soft air under a card, so that a change of music never leaves a hole)"
+   ],
+   "events": [],
+   "score": 0.81,
+   "every_s": 1.81,
+   "effects_alone": 0.12,
+   "music_alone": 0.84
+  },
+  {
+   "time": "6:12.0",
+   "film_frame": 11160,
+   "row": "s38",
+   "music": [
+    "Hitman",
+    "Mary Celeste"
+   ],
+   "beds": [
+    "herd (s38 the charge)",
+    "fight (s38 the camp in uproar: a mass of voices)"
+   ],
+   "events": [
+    "hooves: s38d the torch rider leaves close on the right",
+    "thud: s38d the rearing horse comes down, up at 11323",
+    "clash: s38b blades lock",
+    "clash: s38b last duel: parry",
+    "stab: s38b the thrust lands",
+    "clash: s38d the duel on the right",
+    "clash: s38d the duel before the tent: parry",
+    "stab: s38d the thrust lands",
+    "thud: s38d the guard goes down"
+   ],
+   "score": 0.81,
+   "every_s": 1.6,
+   "effects_alone": 0.24,
+   "music_alone": 0.82
+  },
+  {
+   "time": "10:48.0",
+   "film_frame": 19440,
+   "row": "s66",
+   "music": [
+    "Plaint"
+   ],
+   "beds": [
+    "wind (very soft air under a card, so that a change of music never leaves a hole)"
+   ],
+   "events": [],
+   "score": 0.74,
+   "every_s": 1.83,
+   "effects_alone": 0.11,
+   "music_alone": 0.75
+  },
+  {
+   "time": "5:13.0",
+   "film_frame": 9390,
+   "row": "s34",
+   "music": [
+    "Bittersweet",
+    "Mystery Bazaar"
+   ],
+   "beds": [
+    "wind (hills)",
+    "camp (market in the evening)"
+   ],
+   "events": [
+    "hooves: s33 Radu's troop at a walk"
+   ],
+   "score": 0.72,
+   "every_s": 1.6,
+   "effects_alone": 0.11,
+   "music_alone": 0.71
+  },
+  {
+   "time": "6:08.0",
+   "film_frame": 11040,
+   "row": "s38",
+   "music": [
+    "Hitman"
+   ],
+   "beds": [
+    "herd (s38 the charge)",
+    "fight (s38 the camp in uproar: a mass of voices)"
+   ],
+   "events": [
+    "hooves: s38a again",
+    "clash: s38b first duel: parry",
+    "stab: s38b the thrust lands",
+    "shield: s38b a shield strike is beaten back",
+    "clash: s38b blades lock",
+    "clash: s38b last duel: parry",
+    "stab: s38b the thrust lands"
+   ],
+   "score": 0.69,
+   "every_s": 1.6,
+   "effects_alone": 0.54,
+   "music_alone": 0.71
+  },
+  {
+   "time": "6:04.0",
+   "film_frame": 10920,
+   "row": "s38",
+   "music": [
+    "Stormfront",
+    "Hitman"
+   ],
+   "beds": [
+    "fight (s37c the camp wakes)",
+    "herd (s38 the charge)",
+    "fight (s38 the camp in uproar: a mass of voices)"
+   ],
+   "events": [
+    "hooves: s37 muffled hooves as a rider's shadow crosses the cloth",
+    "hooves: s37 muffled hooves as a rider's shadow crosses the cloth",
+    "hooves: s37 muffled hooves as a rider's shadow crosses the cloth",
+    "hooves: s37 muffled hooves as a rider's shadow crosses the cloth",
+    "hooves: s38a horses burst past the lens on the right",
+    "hooves: s38a again",
+    "clash: s38b first duel: parry",
+    "stab: s38b the thrust lands",
+    "shield: s38b a shield strike is beaten back",
+    "clash: s38b blades lock",
+    "clash: s38b last duel: parry"
+   ],
+   "score": 0.65,
+   "every_s": 0.8,
+   "effects_alone": 0.33,
+   "music_alone": 0.69
+  },
+  {
+   "time": "1:18.0",
+   "film_frame": 2340,
+   "row": "s08",
+   "music": [
+    "Bittersweet",
+    "Mystery Bazaar"
+   ],
+   "beds": [
+    "wind (the gate)",
+    "wind (very soft air under a card, so that a change of music never leaves a hole)"
+   ],
+   "events": [
+    "heave: s07c gate closing, 2230-2355",
+    "gate: s07c gate shut",
+    "cloth: s08b robed figure behind the screen"
+   ],
+   "score": 0.64,
+   "every_s": 1.6,
+   "effects_alone": 0.24,
+   "music_alone": 0.64
+  },
+  {
+   "time": "3:48.0",
+   "film_frame": 6840,
+   "row": "s24",
+   "music": [
+    "Drums of the Deep"
+   ],
+   "beds": [
+    "march (boots on the road: only while they are in the picture)",
+    "fog (the fire outside the picture: low air)",
+    "night (by the fire)",
+    "camp (men round the fires)"
+   ],
+   "events": [],
+   "score": 0.62,
+   "every_s": 3.13,
+   "effects_alone": 0.11,
+   "music_alone": 0.76
+  },
+  {
+   "time": "0:09.0",
+   "film_frame": 270,
+   "row": "s01",
+   "music": [
+    "Black Vortex",
+    "Drums of the Deep"
+   ],
+   "beds": [
+    "fight (s00 the burning camp: a mass of voices, no word, no cry)",
+    "fog (s00 low air of the fires)",
+    "night (s01 forest edge)",
+    "herd (s01b hundreds of horses run out of the wood)",
+    "night (above the camp)",
+    "camp (the sleeping camp, far below)"
+   ],
+   "events": [
+    "clash: s00d the blades bind",
+    "clash: s00d Dracula beats the sultan's blade aside",
+    "drum: s00d time stops: one deep drum, no metal",
+    "air: s01a the first torch lights: a soft low puff",
+    "fires: s01a torches light one after another, 306-336, running together"
+   ],
+   "score": 0.62,
+   "every_s": 3.14,
+   "effects_alone": 0.15,
+   "music_alone": 0.81
+  },
+  {
+   "time": "9:10.0",
+   "film_frame": 16500,
+   "row": "s56",
+   "music": [
+    "Angevin",
+    "Bittersweet"
+   ],
+   "beds": [
+    "wind (very soft air under a card, so that a change of music never leaves a hole)",
+    "march (s56 map: the column goes home)",
+    "wind (the dust settles)"
+   ],
+   "events": [],
+   "score": 0.62,
+   "every_s": 2.59,
+   "effects_alone": 0.13,
+   "music_alone": 0.61
+  }
+ ],
+ "ten_most_repetitive_effects_only": [
+  {
+   "time": "6:08.0",
+   "film_frame": 11040,
+   "row": "s38",
+   "music": [
+    "Hitman"
+   ],
+   "beds": [
+    "herd (s38 the charge)",
+    "fight (s38 the camp in uproar: a mass of voices)"
+   ],
+   "events": [
+    "hooves: s38a again",
+    "clash: s38b first duel: parry",
+    "stab: s38b the thrust lands",
+    "shield: s38b a shield strike is beaten back",
+    "clash: s38b blades lock",
+    "clash: s38b last duel: parry",
+    "stab: s38b the thrust lands"
+   ],
+   "score": 0.54,
+   "every_s": 2.87,
+   "effects_alone": 0.54,
+   "music_alone": 0.71
+  },
+  {
+   "time": "6:36.0",
+   "film_frame": 11880,
+   "row": "s41",
+   "music": [
+    "Stormfront"
+   ],
+   "beds": [
+    "herd (s41a s41b riders sweep past and turn; none in s41c)",
+    "fight (the second try)"
+   ],
+   "events": [
+    "clash: s41b far off",
+    "clash: s41b far off",
+    "clash: s41b far off",
+    "shield: s41c the last man at the line strikes with his shield and is thrown back",
+    "thud: s41c he falls",
+    "wave: s41c the shields come up and lock in a wave down the rank, 11963-12010: one soft rustle of leather and wood going away from us, no single knocks"
+   ],
+   "score": 0.46,
+   "every_s": 1.06,
+   "effects_alone": 0.46,
+   "music_alone": 0.48
+  },
+  {
+   "time": "6:03.0",
+   "film_frame": 10890,
+   "row": "s38",
+   "music": [
+    "Stormfront",
+    "Hitman"
+   ],
+   "beds": [
+    "fight (s37c the camp wakes)",
+    "herd (s38 the charge)",
+    "fight (s38 the camp in uproar: a mass of voices)"
+   ],
+   "events": [
+    "hooves: s37 muffled hooves as a rider's shadow crosses the cloth",
+    "hooves: s37 muffled hooves as a rider's shadow crosses the cloth",
+    "hooves: s37 muffled hooves as a rider's shadow crosses the cloth",
+    "hooves: s37 muffled hooves as a rider's shadow crosses the cloth",
+    "cloth: s37d a hand closes on a shoulder",
+    "hooves: s38a horses burst past the lens on the right",
+    "hooves: s38a again",
+    "clash: s38b first duel: parry",
+    "stab: s38b the thrust lands",
+    "shield: s38b a shield strike is beaten back",
+    "clash: s38b blades lock"
+   ],
+   "score": 0.45,
+   "every_s": 2.0,
+   "effects_alone": 0.45,
+   "music_alone": 0.65
+  },
+  {
+   "time": "3:43.0",
+   "film_frame": 6690,
+   "row": "s23",
+   "music": [
+    "Dark Times",
+    "Drums of the Deep"
+   ],
+   "beds": [
+    "snow (courier in the snow, then the empty pass)",
+    "march (boots on the road: only while they are in the picture)",
+    "fog (the fire outside the picture: low air)",
+    "night (by the fire)",
+    "camp (men round the fires)"
+   ],
+   "events": [
+    "hooves: s22b the same horse from close behind, going away"
+   ],
+   "score": 0.4,
+   "every_s": 2.9,
+   "effects_alone": 0.4,
+   "music_alone": 0.63
+  },
+  {
+   "time": "0:01.0",
+   "film_frame": 30,
+   "row": "s00",
+   "music": [
+    "Black Vortex",
+    "Drums of the Deep"
+   ],
+   "beds": [
+    "fight (s00 the burning camp: a mass of voices, no word, no cry)",
+    "fog (s00 low air of the fires)"
+   ],
+   "events": [
+    "drum: s00a first frame: one deep drum",
+    "stab: s00a the thrust lands",
+    "blade: s00a the blade comes free",
+    "thud: s00a he falls",
+    "blade: s00a the camera whips round past a torch, fastest at 92",
+    "blade: s00b the sultan's parrying cut",
+    "shield: s00b the shield strike meets his blade",
+    "clash: s00b the same blow: iron rim",
+    "thud: s00b the man goes down",
+    "blade: s00c the janissary cuts from above",
+    "clash: s00c Dracula's hard parry",
+    "blade: s00c the lunge",
+    "stab: s00c the thrust lands",
+    "blade: s00c the blade comes free",
+    "thud: s00c he falls",
+    "clash: s00d the blades bind",
+    "clash: s00d Dracula beats the sultan's blade aside",
+    "blade: s00d the thrust, cut off by the freeze at 262",
+    "drum: s00d time stops: one deep drum, no metal"
+   ],
+   "score": 0.36,
+   "every_s": 2.05,
+   "effects_alone": 0.36,
+   "music_alone": 0.53
+  },
+  {
+   "time": "0:05.0",
+   "film_frame": 150,
+   "row": "s00",
+   "music": [
+    "Black Vortex",
+    "Drums of the Deep"
+   ],
+   "beds": [
+    "fight (s00 the burning camp: a mass of voices, no word, no cry)",
+    "fog (s00 low air of the fires)",
+    "night (s01 forest edge)",
+    "herd (s01b hundreds of horses run out of the wood)"
+   ],
+   "events": [
+    "clash: s00b the same blow: iron rim",
+    "thud: s00b the man goes down",
+    "blade: s00c the janissary cuts from above",
+    "clash: s00c Dracula's hard parry",
+    "blade: s00c the lunge",
+    "stab: s00c the thrust lands",
+    "blade: s00c the blade comes free",
+    "thud: s00c he falls",
+    "clash: s00d the blades bind",
+    "clash: s00d Dracula beats the sultan's blade aside",
+    "blade: s00d the thrust, cut off by the freeze at 262",
+    "drum: s00d time stops: one deep drum, no metal",
+    "air: s01a the first torch lights: a soft low puff",
+    "fires: s01a torches light one after another, 306-336, running together"
+   ],
+   "score": 0.34,
+   "every_s": 2.7,
+   "effects_alone": 0.34,
+   "music_alone": 0.43
+  },
+  {
+   "time": "4:08.0",
+   "film_frame": 7440,
+   "row": "s25",
+   "music": [
+    "Plaint",
+    "Tabuk"
+   ],
+   "beds": [
+    "river (boats on the current, no other sound)",
+    "march (the column)"
+   ],
+   "events": [
+    "shield: s25c a wooden shield comes upright, each one further away (the first, at 7399, is outside the picture)",
+    "shield: s25c a wooden shield comes upright, each one further away (the first, at 7399, is outside the picture)",
+    "shield: s25c a wooden shield comes upright, each one further away (the first, at 7399, is outside the picture)",
+    "shield: s25c a wooden shield comes upright, each one further away (the first, at 7399, is outside the picture)",
+    "shield: s25c a wooden shield comes upright, each one further away (the first, at 7399, is outside the picture)",
+    "shield: s25c a wooden shield comes upright, each one further away (the first, at 7399, is outside the picture)",
+    "shield: s25c a wooden shield comes upright, each one further away (the first, at 7399, is outside the picture)",
+    "shield: s25c a wooden shield comes upright, each one further away (the first, at 7399, is outside the picture)",
+    "gun: s25d flash at 7477, 190 m: sound 17 frames later",
+    "gun: s25d flash at 7533, sound 17 frames later"
+   ],
+   "score": 0.34,
+   "every_s": 0.25,
+   "effects_alone": 0.34,
+   "music_alone": 0.22
+  },
+  {
+   "time": "5:46.0",
+   "film_frame": 10380,
+   "row": "s36",
+   "music": [
+    "Dark Times",
+    "Stormfront"
+   ],
+   "beds": [
+    "night (the lamps go out)",
+    "insects (stops when the attack begins)",
+    "camp (last voices)",
+    "fight (s37 voices outside, heard through the cloth)"
+   ],
+   "events": [
+    "hooves: s37 muffled hooves as a rider's shadow crosses the cloth",
+    "hooves: s37 muffled hooves as a rider's shadow crosses the cloth"
+   ],
+   "score": 0.34,
+   "every_s": 2.77,
+   "effects_alone": 0.34,
+   "music_alone": 0.39
+  },
+  {
+   "time": "6:52.0",
+   "film_frame": 12360,
+   "row": "s43",
+   "music": [
+    "Stormfront",
+    "Lost Time",
+    "Mary Celeste"
+   ],
+   "beds": [
+    "fight (the second try)",
+    "wind (smoke)",
+    "wind (treeline: nothing moves)",
+    "night ()"
+   ],
+   "events": [
+    "clash: s43 two janissaries strike at each other in the smoke, their blades lock",
+    "thud: s42c a guard steps into the gap and stands",
+    "thud: s42c a guard steps into the gap and stands",
+    "thud: s42c a guard steps into the gap and stands"
+   ],
+   "score": 0.33,
+   "every_s": 1.35,
+   "effects_alone": 0.33,
+   "music_alone": 0.23
+  },
+  {
+   "time": "6:31.0",
+   "film_frame": 11730,
+   "row": "s41",
+   "music": [
+    "Grim League",
+    "Stormfront"
+   ],
+   "beds": [
+    "camp (the whole camp awake)",
+    "night (above the tents)",
+    "march (men running with torches, seen from above)",
+    "herd (s41a s41b riders sweep past and turn; none in s41c)",
+    "fight (the second try)"
+   ],
+   "events": [
+    "shield: s41b far off: a guard beats a shield back",
+    "clash: s41b far off",
+    "clash: s41b far off",
+    "clash: s41b far off",
+    "wave: s41c the shields come up and lock in a wave down the rank, 11963-12010: one soft rustle of leather and wood going away from us, no single knocks"
+   ],
+   "score": 0.31,
+   "every_s": 1.5,
+   "effects_alone": 0.31,
+   "music_alone": 0.55
+  }
+ ]
+}

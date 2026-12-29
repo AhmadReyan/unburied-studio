@@ -1,0 +1,70 @@
+{
+  "slug": "lf04-dracula-night-attack-1462-claude",
+  "format": "youtube_longform_16x9",
+  "title": "Dracula Went to Kill the Sultan. He Found the Wrong Tent.",
+  "title_alternates": [
+    "Dracula Terrified an Army. His Brother Took His Throne.",
+    "The Night Dracula Rode Into the Sultan's Camp"
+  ],
+  "thumbnail_text": "DRACULA WAS REAL",
+  "producer": "claude",
+  "style": "Blender 3D scenes + Remotion maps, portraits and quote cards (1920x1080, 30 fps)",
+  "status": "published_private",
+  "created": "2026-12-23",
+  "voice": "edge:en-US-BrianMultilingualNeural rate=+2% (narrator) + 4 quote voices: ChristopherNeural (Vlad), RogerNeural (Doukas), ConnorNeural (Konstantin Mihailovi\u0107), OliverNeural (Laonikos)",
+  "tags": [
+    "vlad the impaler",
+    "vlad iii",
+    "dracula history",
+    "real dracula",
+    "night attack at targoviste",
+    "wallachia",
+    "mehmed the conqueror",
+    "mehmed ii",
+    "radu the handsome",
+    "ottoman empire",
+    "ottoman history",
+    "janissaries",
+    "matthias corvinus",
+    "1462",
+    "medieval warfare",
+    "animated history",
+    "history documentary",
+    "unburied"
+  ],
+  "disclosure_line": "Animated in 3D with an AI narrator.",
+  "planned": {
+    "duration_s": 694.153,
+    "frames": 20825,
+    "resolution": "1920x1080",
+    "fps": 30,
+    "chapters": 7,
+    "captions": 175,
+    "music_tracks": 19
+  },
+  "audio_draft": {
+    "file": "audio/master_draft6.wav",
+    "integrated_lufs": -14.1,
+    "true_peak_dbtp": -1.7,
+    "min_speech_over_bed_db": 10.199999809265137,
+    "events_placed": 95,
+    "events_waiting": 0
+  },
+  "audio_final": {
+    "file": "audio/master.wav",
+    "integrated_lufs": -14.1,
+    "true_peak_dbtp": -1.7,
+    "min_speech_over_bed_db": 11.100000381469727,
+    "events_placed": 118,
+    "events_waiting": 0
+  },
+  "youtube": {
+    "video_id": "CFLohQfUBno",
+    "url": "https://www.youtube.com/watch?v=CFLohQfUBno",
+    "studio_url": "https://studio.youtube.com/video/CFLohQfUBno/edit",
+    "privacy": "private",
+    "thumbnail_uploaded": true,
+    "captions_uploaded": true,
+    "posted_at": "2026-12-28T01:17"
+  }
+}
