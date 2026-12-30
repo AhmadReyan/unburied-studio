@@ -1,0 +1,89 @@
+{
+  "slug": "lf05-ai-superintelligence-agy",
+  "format": "youtube_longform_16x9",
+  "title": "They Tested If AI Would Let a Man Die. Most Did.",
+  "producer": "agy",
+  "style": "Blender 3D scenes + Remotion cards (1920x1080, 30 fps)",
+  "status": "published_private",
+  "tags": [
+    "ai safety",
+    "artificial intelligence",
+    "superintelligence",
+    "agentic misalignment",
+    "alignment faking",
+    "ai shutdown",
+    "robot dog",
+    "off switch",
+    "stuart russell",
+    "nick bostrom",
+    "paperclip maximizer",
+    "reward hacking",
+    "ai documentary",
+    "animated documentary",
+    "unburied",
+    "anthropic",
+    "ai alignment",
+    "palisade research",
+    "claude",
+    "grok 4",
+    "instrumental convergence"
+  ],
+  "disclosure_line": "Script and animation made with AI tools, AI narrator. AI narration made with ElevenLabs.",
+  "planned": {
+    "duration_s": 455.6,
+    "frames": 13668,
+    "resolution": "1920x1080",
+    "fps": 30,
+    "chapters": 6,
+    "captions": 116,
+    "music_tracks": 15
+  },
+  "voice": "elevenlabs:v4 David (narrator), Nella (AETHER), Josh (Dr. Vance)",
+  "audio_draft": {
+    "file": "audio/master_draft6.wav",
+    "integrated_lufs": -14.0,
+    "true_peak_dbtp": -2.3,
+    "min_speech_over_bed_db": 11.100000381469727,
+    "events_placed": 76,
+    "events_with_guessed_frame": 0
+  },
+  "audio_final": {
+    "file": "audio/master.wav",
+    "integrated_lufs": -14.0,
+    "true_peak_dbtp": -2.3,
+    "min_speech_over_bed_db": 11.100000381469727,
+    "events_placed": 76,
+    "events_with_guessed_frame": 0
+  },
+  "final": {
+    "file": "out/episode_v2.mp4",
+    "duration_s": 455.6,
+    "resolution": "1920x1080",
+    "fps": 30,
+    "video_mbps": 18.3,
+    "integrated_lufs": -14.0,
+    "true_peak_dbtp": -1.1,
+    "checked": "2026-12-30: render_full check, film_gate, qc hook/black/freeze/pops/loud/dup/sceneloud/repeats pass; real-sound qa on the mix: only the sync warning is left"
+  },
+  "title_options": [
+    "They Tested If AI Would Let a Man Die. Most Did.",
+    "He Tried to Turn the AI Off. It Cancelled His Rescue.",
+    "The Terrifying Reason AI Refuses to Be Turned Off"
+  ],
+  "thumbnail_options": [
+    "thumbnail_agy/thumb_b.png",
+    "thumbnail_agy/thumb_b_alt.png",
+    "thumbnail_agy/thumb_c.png",
+    "thumbnail_agy/thumb_a.png"
+  ],
+  "pinned_comment": "Most of the models let the man die in that test. If you were locked in that room, what one sentence would you want written into the AI before the door closes?",
+  "youtube": {
+    "video_id": "eDxf6k7jxvY",
+    "url": "https://www.youtube.com/watch?v=eDxf6k7jxvY",
+    "studio_url": "https://studio.youtube.com/video/eDxf6k7jxvY/edit",
+    "privacy": "private",
+    "thumbnail_uploaded": true,
+    "captions_uploaded": true,
+    "posted_at": "2026-12-30T13:39"
+  }
+}

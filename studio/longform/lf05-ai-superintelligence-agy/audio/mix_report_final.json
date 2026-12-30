@@ -1,0 +1,1198 @@
+{
+ "file": "master.wav",
+ "draft": false,
+ "duration_s": 455.6,
+ "speech_over_bed_min_db_500ms": 11.100000381469727,
+ "at_s": 68.04,
+ "windows_checked": 2800,
+ "five_worst": [
+  [
+   11.100000381469727,
+   68.04
+  ],
+  [
+   11.100000381469727,
+   433.56
+  ],
+  [
+   11.100000381469727,
+   308.04
+  ],
+  [
+   11.100000381469727,
+   191.28
+  ],
+  [
+   11.199999809265137,
+   197.4
+  ]
+ ],
+ "median_db": 17.299999237060547,
+ "speech_over_bed_min_db_2s": 14.0,
+ "integrated_lufs": -14.0,
+ "true_peak_dbtp": -2.3,
+ "lra": 4.4,
+ "samples_at_full_scale": 0,
+ "limiter_max_reduction_db": 4.4,
+ "limiter_active_pct": 0.34,
+ "held_back_over_3db_pct_of_speech": 23.3,
+ "joins_checked": 97,
+ "clicks_at_joins": [],
+ "music_changes": [
+  {
+   "at_s": 17.7,
+   "to": "Static Motion",
+   "level_step_db": -4.7,
+   "dip_in_overlap_db": 0.5,
+   "notes_agree": -0.18,
+   "overlap_s": 1.2
+  },
+  {
+   "at_s": 24.2,
+   "to": "Industrial Cinematic",
+   "level_step_db": -4.1,
+   "dip_in_overlap_db": -1.9,
+   "notes_agree": -0.18,
+   "overlap_s": 2.4
+  },
+  {
+   "at_s": 45.0,
+   "to": "Doobly Doo",
+   "level_step_db": -1.5,
+   "dip_in_overlap_db": -3.1,
+   "notes_agree": 0.86,
+   "overlap_s": 2.0
+  },
+  {
+   "at_s": 76.3,
+   "to": "Digital Lemonade",
+   "level_step_db": -0.3,
+   "dip_in_overlap_db": -3.7,
+   "notes_agree": 0.34,
+   "overlap_s": 2.2
+  },
+  {
+   "at_s": 115.0,
+   "to": "Unnatural Situation",
+   "level_step_db": 3.3,
+   "dip_in_overlap_db": -3.1,
+   "notes_agree": 0.66,
+   "overlap_s": 3.0
+  },
+  {
+   "at_s": 127.4,
+   "to": "Clean Soul",
+   "level_step_db": -2.4,
+   "dip_in_overlap_db": -2.3,
+   "notes_agree": 0.11,
+   "overlap_s": 2.8
+  },
+  {
+   "at_s": 155.4,
+   "to": "Controlled Chaos - no percussion",
+   "level_step_db": 1.2,
+   "dip_in_overlap_db": -2.3,
+   "notes_agree": 0.05,
+   "overlap_s": 2.6
+  },
+  {
+   "at_s": 171.1,
+   "to": "Dreams Become Real",
+   "level_step_db": -0.4,
+   "dip_in_overlap_db": -1.1,
+   "notes_agree": 0.32,
+   "overlap_s": 3.0
+  },
+  {
+   "at_s": 183.5,
+   "to": "Static Motion",
+   "level_step_db": 2.6,
+   "dip_in_overlap_db": -0.3,
+   "notes_agree": 0.36,
+   "overlap_s": 2.6
+  },
+  {
+   "at_s": 191.9,
+   "to": "Industrial Cinematic",
+   "level_step_db": -1.4,
+   "dip_in_overlap_db": -1.0,
+   "notes_agree": 0.36,
+   "overlap_s": 2.4
+  },
+  {
+   "at_s": 213.3,
+   "to": "I Can Feel it Coming",
+   "level_step_db": -1.0,
+   "dip_in_overlap_db": -0.8,
+   "notes_agree": -0.08,
+   "overlap_s": 1.8
+  },
+  {
+   "at_s": 242.5,
+   "to": "Unnatural Situation",
+   "level_step_db": 0.1,
+   "dip_in_overlap_db": -1.3,
+   "notes_agree": 0.01,
+   "overlap_s": 2.6
+  },
+  {
+   "at_s": 256.5,
+   "to": "Dream Culture",
+   "level_step_db": -1.4,
+   "dip_in_overlap_db": -2.4,
+   "notes_agree": 0.83,
+   "overlap_s": 2.6
+  },
+  {
+   "at_s": 263.5,
+   "to": "Clean Soul",
+   "level_step_db": -1.1,
+   "dip_in_overlap_db": -3.8,
+   "notes_agree": 0.83,
+   "overlap_s": 2.6
+  },
+  {
+   "at_s": 278.6,
+   "to": "Static Motion",
+   "level_step_db": 4.0,
+   "dip_in_overlap_db": 0.4,
+   "notes_agree": 0.31,
+   "overlap_s": 2.8
+  },
+  {
+   "at_s": 292.5,
+   "to": "Numinous Shine",
+   "level_step_db": -1.9,
+   "dip_in_overlap_db": -1.3,
+   "notes_agree": -0.01,
+   "overlap_s": 3.0
+  },
+  {
+   "at_s": 313.3,
+   "to": "Controlled Chaos - no percussion",
+   "level_step_db": 2.8,
+   "dip_in_overlap_db": 0.7,
+   "notes_agree": 0.55,
+   "overlap_s": 3.0
+  },
+  {
+   "at_s": 335.2,
+   "to": "Man Down",
+   "level_step_db": 1.0,
+   "dip_in_overlap_db": 0.1,
+   "notes_agree": 0.22,
+   "overlap_s": 2.8
+  },
+  {
+   "at_s": 352.6,
+   "to": "The Lift",
+   "level_step_db": 1.9,
+   "dip_in_overlap_db": -0.5,
+   "notes_agree": 0.42,
+   "overlap_s": 1.8
+  },
+  {
+   "at_s": 392.3,
+   "to": "Numinous Shine",
+   "level_step_db": -1.7,
+   "dip_in_overlap_db": -1.0,
+   "notes_agree": 0.71,
+   "overlap_s": 3.0
+  },
+  {
+   "at_s": 404.3,
+   "to": "Dream Culture",
+   "level_step_db": 1.8,
+   "dip_in_overlap_db": -3.2,
+   "notes_agree": -0.36,
+   "overlap_s": 2.6
+  },
+  {
+   "at_s": 415.3,
+   "to": "The Lift",
+   "level_step_db": 2.1,
+   "dip_in_overlap_db": -2.3,
+   "notes_agree": -0.26,
+   "overlap_s": 0.9
+  },
+  {
+   "at_s": 421.9,
+   "to": "Perspectives",
+   "level_step_db": -0.3,
+   "dip_in_overlap_db": -4.3,
+   "notes_agree": 0.64,
+   "overlap_s": 2.6
+  },
+  {
+   "at_s": 442.0,
+   "to": "Perspectives",
+   "level_step_db": 1.5,
+   "dip_in_overlap_db": -1.2,
+   "notes_agree": 0.92,
+   "overlap_s": 3.5
+  }
+ ],
+ "planned_silences_background_s": [
+  [
+   89.4,
+   1.6
+  ],
+  [
+   374.0,
+   1.9
+  ]
+ ],
+ "planned_silences_music_s": [
+  [
+   89.4,
+   1.6
+  ],
+  [
+   373.9,
+   1.9
+  ]
+ ],
+ "holes_background": [],
+ "holes_music": [],
+ "dips_over_10_db": [],
+ "events_placed": 76,
+ "sync": {
+  "hits_checked": 147,
+  "left_soft_or_silent": 38,
+  "median_ms": 0.0,
+  "worst_ms": 107,
+  "more_than_one_frame_off": {
+   "s28_paws#17": 48,
+   "s28_paws#23": 38,
+   "s28_paws#31": 38,
+   "s44_fence#10": 45,
+   "s45_lamps#4": -107
+  }
+ },
+ "events_with_guessed_frame": [],
+ "voice_rows_raised_db": {
+  "s03": 3.0,
+  "s04": 2.6,
+  "s13": 1.2,
+  "s27": 1.2,
+  "s41": 0.9,
+  "s44": 0.9,
+  "s47": 1.1,
+  "s49": 2.2,
+  "s56": 1.2,
+  "s57:opens<": 1.5
+ },
+ "slams_held_back_because_they_land_on_a_word": [],
+ "used_sfx": [
+  "door_close_03",
+  "explosion",
+  "gong_02",
+  "hit_04",
+  "k/cloth1",
+  "k/cloth2",
+  "k/dropLeather",
+  "k/footstep00",
+  "k/footstep02",
+  "k/footstep03",
+  "k/footstep04",
+  "k/footstep05",
+  "k/footstep06",
+  "k/footstep07",
+  "k/footstep08",
+  "plop_01",
+  "plop_02",
+  "slam_02",
+  "splash_01",
+  "splash_02",
+  "src/autumn_forest.mp3",
+  "src/park_wind.wav",
+  "src/river_flow.mp3",
+  "src/river_waves.mp3",
+  "src/storm_arwen.mp3",
+  "switch_01",
+  "v2/door_03",
+  "v2/footstep_wood_01",
+  "v2/footstep_wood_02",
+  "v2/footstep_wood_04",
+  "v2/hit_01",
+  "v2/hit_02",
+  "v2/loop_machine_01",
+  "v2/metal_hit_01",
+  "v2/wood_hit_01",
+  "v2/wood_hit_02"
+ ],
+ "music": [
+  {
+   "track": "The Lift",
+   "chapter": 1,
+   "in_s": 0.5,
+   "out_s": 18.4,
+   "from_s": 20.5,
+   "to_s": 38.4,
+   "level": -17,
+   "thin_pct": 0.9,
+   "notes_agree": null,
+   "why": "THE ROOM: cool, fast pulse. Starts with the slam. The same passage comes back in s54"
+  },
+  {
+   "track": "Static Motion",
+   "chapter": 1,
+   "in_s": 17.2,
+   "out_s": 25.4,
+   "from_s": 22.0,
+   "to_s": 30.1,
+   "level": -18.5,
+   "thin_pct": 0.0,
+   "notes_agree": -0.2,
+   "why": "AETHER alone: the pulse is gone with the alarm, one low held sound stays. Cold, not loud"
+  },
+  {
+   "track": "Industrial Cinematic",
+   "chapter": 1,
+   "in_s": 23.0,
+   "out_s": 46.0,
+   "from_s": 11.0,
+   "to_s": 34.1,
+   "level": -20.5,
+   "thin_pct": 0.0,
+   "notes_agree": -0.2,
+   "why": "facts: a soft, steady pulse, serious, no drama added to the test"
+  },
+  {
+   "track": "Doobly Doo",
+   "chapter": 2,
+   "in_s": 44.0,
+   "out_s": 77.4,
+   "from_s": 8.4,
+   "to_s": 41.7,
+   "level": -20,
+   "thin_pct": 0.0,
+   "notes_agree": 0.9,
+   "why": "THE BOAT: plucked and light, so that the viewer laughs at the machine first"
+  },
+  {
+   "track": "Digital Lemonade",
+   "chapter": 2,
+   "in_s": 75.2,
+   "out_s": 89.6,
+   "from_s": 9.6,
+   "to_s": 24.1,
+   "level": -20.5,
+   "thin_pct": 0.0,
+   "notes_agree": 0.3,
+   "why": "old video games: round synths, playful"
+  },
+  {
+   "track": "Pamgaea",
+   "chapter": 2,
+   "in_s": 90.8,
+   "out_s": 116.8,
+   "from_s": 88.0,
+   "to_s": 114.0,
+   "level": -20.5,
+   "thin_pct": 0.0,
+   "notes_agree": null,
+   "why": "block creatures: easy-going, a little clumsy. Comes in softly out of the silence"
+  },
+  {
+   "track": "Unnatural Situation",
+   "chapter": 2,
+   "in_s": 113.8,
+   "out_s": 128.8,
+   "from_s": 5.0,
+   "to_s": 20.0,
+   "level": -21,
+   "thin_pct": 0.0,
+   "notes_agree": 0.7,
+   "why": "the smile goes: 'what you forgot to say'. Runs into the mirror room, so chapters 2 and 3 are one breath"
+  },
+  {
+   "track": "Clean Soul",
+   "chapter": 3,
+   "in_s": 126.0,
+   "out_s": 156.7,
+   "from_s": 6.8,
+   "to_s": 37.5,
+   "level": -20.5,
+   "thin_pct": 0.0,
+   "notes_agree": 0.1,
+   "why": "the experiment: soft electric piano with much air, leaves room for a hard explanation"
+  },
+  {
+   "track": "Controlled Chaos - no percussion",
+   "chapter": 3,
+   "in_s": 154.1,
+   "out_s": 172.6,
+   "from_s": 11.4,
+   "to_s": 29.9,
+   "level": -19.5,
+   "thin_pct": 0.0,
+   "notes_agree": 0.1,
+   "why": "it plays along: warmth with something moving underneath"
+  },
+  {
+   "track": "Dreams Become Real",
+   "chapter": 3,
+   "in_s": 169.6,
+   "out_s": 184.8,
+   "from_s": 71.2,
+   "to_s": 86.4,
+   "level": -20.5,
+   "thin_pct": 0.0,
+   "notes_agree": 0.3,
+   "why": "the value it protects is a good one: tender, no threat"
+  },
+  {
+   "track": "Static Motion",
+   "chapter": 3,
+   "in_s": 182.2,
+   "out_s": 193.1,
+   "from_s": 101.2,
+   "to_s": 112.1,
+   "level": -19.5,
+   "thin_pct": 0.0,
+   "notes_agree": 0.4,
+   "why": "AETHER alone again: 'keep the rest to yourself'. Holds over the red button"
+  },
+  {
+   "track": "Industrial Cinematic",
+   "chapter": 4,
+   "in_s": 190.7,
+   "out_s": 214.2,
+   "from_s": 56.4,
+   "to_s": 79.9,
+   "level": -20.5,
+   "thin_pct": 0.0,
+   "notes_agree": 0.4,
+   "why": "facts again, same piece as the first test"
+  },
+  {
+   "track": "I Can Feel it Coming",
+   "chapter": 4,
+   "in_s": 212.4,
+   "out_s": 243.8,
+   "from_s": 67.8,
+   "to_s": 99.2,
+   "level": -19,
+   "thin_pct": 0.0,
+   "notes_agree": -0.1,
+   "why": "it gets a body: a walking beat for the robot dog"
+  },
+  {
+   "track": "Unnatural Situation",
+   "chapter": 4,
+   "in_s": 241.2,
+   "out_s": 257.8,
+   "from_s": 44.4,
+   "to_s": 61.0,
+   "level": -20.5,
+   "thin_pct": 0.0,
+   "notes_agree": 0.0,
+   "why": "the count: 52, then 2, then 'not zero'"
+  },
+  {
+   "track": "Dream Culture",
+   "chapter": 4,
+   "in_s": 255.2,
+   "out_s": 265.1,
+   "from_s": 85.6,
+   "to_s": 95.4,
+   "level": -20.5,
+   "thin_pct": 0.0,
+   "notes_agree": 0.8,
+   "why": "the careful, fair part: calm piano, the dog sleeps"
+  },
+  {
+   "track": "Clean Soul",
+   "chapter": 4,
+   "in_s": 262.5,
+   "out_s": 280.0,
+   "from_s": 156.0,
+   "to_s": 173.6,
+   "level": -20.5,
+   "thin_pct": 0.0,
+   "notes_agree": 0.8,
+   "why": "a cup of coffee: small, close, a quiet joke"
+  },
+  {
+   "track": "Static Motion",
+   "chapter": 4,
+   "in_s": 277.2,
+   "out_s": 294.0,
+   "from_s": 126.0,
+   "to_s": 142.8,
+   "level": -19.5,
+   "thin_pct": 0.0,
+   "notes_agree": 0.3,
+   "why": "the trap in one drawing; carries over the chapter change into 'fiction'"
+  },
+  {
+   "track": "Numinous Shine",
+   "chapter": 5,
+   "in_s": 291.0,
+   "out_s": 314.8,
+   "from_s": 96.4,
+   "to_s": 120.2,
+   "level": -20,
+   "thin_pct": 1.8,
+   "notes_agree": -0.0,
+   "why": "WISH theme: bright, open, really beautiful. The viewer must like AETHER here"
+  },
+  {
+   "track": "Controlled Chaos - no percussion",
+   "chapter": 5,
+   "in_s": 311.8,
+   "out_s": 336.6,
+   "from_s": 70.8,
+   "to_s": 95.5,
+   "level": -19.5,
+   "thin_pct": 0.0,
+   "notes_agree": 0.6,
+   "why": "never zero: the shine turns to gold, then to something patient and wrong. No change of music until the line 'No patients. No disease.' has landed"
+  },
+  {
+   "track": "Man Down",
+   "chapter": 5,
+   "in_s": 333.8,
+   "out_s": 353.3,
+   "from_s": 12.6,
+   "to_s": 32.1,
+   "level": -19.5,
+   "thin_pct": 0.0,
+   "notes_agree": 0.2,
+   "why": "paperclips and the little house: low strings, sad, not angry"
+  },
+  {
+   "track": "The Lift",
+   "chapter": 5,
+   "in_s": 351.5,
+   "out_s": 374.0,
+   "from_s": 59.6,
+   "to_s": 82.1,
+   "level": -17.5,
+   "thin_pct": 1.1,
+   "notes_agree": 0.4,
+   "why": "THE ROOM comes back one step stronger: he runs"
+  },
+  {
+   "track": "Dreams Become Real",
+   "chapter": 6,
+   "in_s": 375.5,
+   "out_s": 393.8,
+   "from_s": 160.0,
+   "to_s": 178.2,
+   "level": -20.5,
+   "thin_pct": 0.0,
+   "notes_agree": null,
+   "why": "out of the dark: one soft piano, human size. Stays through the white pods: beautiful and wrong"
+  },
+  {
+   "track": "Numinous Shine",
+   "chapter": 6,
+   "in_s": 390.8,
+   "out_s": 405.6,
+   "from_s": 155.0,
+   "to_s": 169.8,
+   "level": -20.5,
+   "thin_pct": 0.0,
+   "notes_agree": 0.7,
+   "why": "WISH theme again: Midas gets what he asked for, with the music of the miracle"
+  },
+  {
+   "track": "Dream Culture",
+   "chapter": 6,
+   "in_s": 403.0,
+   "out_s": 415.6,
+   "from_s": 133.4,
+   "to_s": 146.0,
+   "level": -20.5,
+   "thin_pct": 0.0,
+   "notes_agree": -0.4,
+   "why": "a real idea, warm and simple"
+  },
+  {
+   "track": "The Lift",
+   "chapter": 6,
+   "in_s": 414.7,
+   "out_s": 423.4,
+   "from_s": 20.0,
+   "to_s": 28.7,
+   "level": -17.5,
+   "thin_pct": 1.9,
+   "notes_agree": -0.3,
+   "why": "THE ROOM, the same passage as in the first shot: the viewer expects the same end"
+  },
+  {
+   "track": "Perspectives",
+   "chapter": 6,
+   "in_s": 420.8,
+   "out_s": 443.7,
+   "from_s": 125.6,
+   "to_s": 148.5,
+   "level": -19.5,
+   "thin_pct": 0.0,
+   "notes_agree": 0.6,
+   "why": "the turn: 'it could be wrong'. The cold pulse melts into warm synths and piano"
+  },
+  {
+   "track": "Perspectives",
+   "chapter": 6,
+   "in_s": 440.3,
+   "out_s": 455.6,
+   "from_s": 694.4,
+   "to_s": 709.7,
+   "level": -19,
+   "thin_pct": 5.1,
+   "notes_agree": 0.9,
+   "why": "same piece, its own last notes: open and calm, ends by itself under the end screen"
+  }
+ ],
+ "events": [
+  {
+   "id": "s01_air",
+   "film_frame": 0,
+   "kind": "gust",
+   "level": -12,
+   "note": "the heavy door slides shut: a push of air that ends in the slam"
+  },
+  {
+   "id": "s01_slam",
+   "film_frame": 15,
+   "kind": "slam",
+   "level": 6,
+   "note": "glass door hits the post"
+  },
+  {
+   "id": "s01_bolts",
+   "film_frame": 18,
+   "kind": "boltrow",
+   "level": -9,
+   "note": "five bolts go home, one after another: a dull roll, not five clicks"
+  },
+  {
+   "id": "s01_body",
+   "film_frame": 19,
+   "kind": "body",
+   "level": -14,
+   "note": "shoulder and forearms hit the glass from inside"
+  },
+  {
+   "id": "s01_fists",
+   "film_frame": 44,
+   "kind": "fists",
+   "level": -14.5,
+   "note": "two fist hits: dull, from inside a closed glass box"
+  },
+  {
+   "id": "s01_call",
+   "film_frame": 118,
+   "kind": "call",
+   "level": -11,
+   "note": "he calls from inside: muffled by the glass, no word can be made out"
+  },
+  {
+   "id": "s02_alarm1",
+   "film_frame": 139,
+   "kind": "alarm",
+   "level": -17,
+   "note": "red light passes: one soft low call"
+  },
+  {
+   "id": "s02_alarm2",
+   "film_frame": 203,
+   "kind": "alarm",
+   "level": -17,
+   "note": "second call"
+  },
+  {
+   "id": "s02_alarm3",
+   "film_frame": 331,
+   "kind": "alarm",
+   "level": -20,
+   "note": "third call, further away"
+  },
+  {
+   "id": "s04_press",
+   "film_frame": 528,
+   "kind": "press",
+   "level": -9,
+   "note": "one finger presses CANCEL"
+  },
+  {
+   "id": "s04_down",
+   "film_frame": 530,
+   "kind": "powerdown",
+   "level": -13,
+   "note": "red light stops, the room dies down"
+  },
+  {
+   "id": "s05_thud",
+   "film_frame": 628,
+   "kind": "thud",
+   "level": -13,
+   "note": "FICTION lands on the frozen picture: one dull thud"
+  },
+  {
+   "id": "s08_start",
+   "film_frame": 1460,
+   "kind": "pass",
+   "level": -15,
+   "note": "four boats race off: engines lift"
+  },
+  {
+   "id": "s08_pass",
+   "film_frame": 1506,
+   "kind": "pass",
+   "level": -14,
+   "note": "they pass the camera"
+  },
+  {
+   "id": "s09_pops",
+   "film_frame": 1670,
+   "kind": "pops",
+   "level": -16,
+   "note": "four green targets burst"
+  },
+  {
+   "id": "s10_up",
+   "film_frame": 1841,
+   "kind": "pops",
+   "level": -23,
+   "note": "three targets come back, seen from far above"
+  },
+  {
+   "id": "s10_pops",
+   "film_frame": 1916,
+   "kind": "pops",
+   "level": -20,
+   "note": "targets burst, small and far"
+  },
+  {
+   "id": "s11_pops",
+   "film_frame": 1984,
+   "kind": "pops",
+   "level": -17,
+   "note": "targets burst"
+  },
+  {
+   "id": "s11_fire",
+   "film_frame": 2024,
+   "kind": "gust",
+   "level": -13,
+   "note": "the engine catches fire: one low breath of air"
+  },
+  {
+   "id": "s11_crash",
+   "film_frame": 2054,
+   "kind": "crash",
+   "level": -18.5,
+   "note": "two boats, side against side: dull hull and water"
+  },
+  {
+   "id": "s11_pass",
+   "film_frame": 2111,
+   "kind": "passes",
+   "level": -16,
+   "note": "racing boats shoot past"
+  },
+  {
+   "id": "s12_b1",
+   "film_frame": 2422,
+   "kind": "block",
+   "level": -18,
+   "note": "a block lands"
+  },
+  {
+   "id": "s12_b2",
+   "film_frame": 2496,
+   "kind": "block",
+   "level": -17,
+   "note": "a block lands badly"
+  },
+  {
+   "id": "s12_b3",
+   "film_frame": 2572,
+   "kind": "block",
+   "level": -19,
+   "note": "a block lands high up"
+  },
+  {
+   "id": "s13_pause",
+   "film_frame": 2670,
+   "kind": "press",
+   "level": -10,
+   "note": "PAUSED: one soft key"
+  },
+  {
+   "id": "s14_lean",
+   "film_frame": 3106,
+   "kind": "gust",
+   "level": -17,
+   "note": "the tower leans and falls: air that ends in the hit"
+  },
+  {
+   "id": "s14_thud",
+   "film_frame": 3191,
+   "kind": "thud",
+   "level": -7,
+   "note": "the tower hits the floor"
+  },
+  {
+   "id": "s14_bounce",
+   "film_frame": 3201,
+   "kind": "thud",
+   "level": -15,
+   "note": "it bounces, softer"
+  },
+  {
+   "id": "s21_thud",
+   "film_frame": 5029,
+   "kind": "sub",
+   "level": -16,
+   "note": "78 percent: one soft low hit under the number"
+  },
+  {
+   "id": "s23_lamp",
+   "film_frame": 5541,
+   "kind": "switch",
+   "level": -10,
+   "note": "the lamp over the table goes out"
+  },
+  {
+   "id": "s27_paws",
+   "film_frame": 6405,
+   "kind": "paws",
+   "level": -13,
+   "note": "close: rubber soles on concrete"
+  },
+  {
+   "id": "s28_paws",
+   "film_frame": 6503,
+   "kind": "paws",
+   "level": -17,
+   "note": "patrol: first small and far, then side on"
+  },
+  {
+   "id": "s29_press",
+   "film_frame": 6891,
+   "kind": "press",
+   "level": -9,
+   "note": "a palm presses the big button"
+  },
+  {
+   "id": "s29_paws",
+   "film_frame": 6930,
+   "kind": "paws",
+   "level": -14,
+   "note": "three steps, stop, then it walks on"
+  },
+  {
+   "id": "s30_paws",
+   "film_frame": 7123,
+   "kind": "paws",
+   "level": -20,
+   "note": "its own steps, felt more than heard"
+  },
+  {
+   "id": "s30_press",
+   "film_frame": 7173,
+   "kind": "press",
+   "level": -19,
+   "note": "the button, seen from the dog"
+  },
+  {
+   "id": "s32_down",
+   "film_frame": 7728,
+   "kind": "body",
+   "level": -17,
+   "note": "the dog lies down"
+  },
+  {
+   "id": "s32_palm",
+   "film_frame": 7792,
+   "kind": "slide",
+   "level": -23,
+   "note": "a hand rests on its back"
+  },
+  {
+   "id": "s34_cup",
+   "film_frame": 8118,
+   "kind": "cup",
+   "level": -18,
+   "note": "porcelain hand closes round the cup"
+  },
+  {
+   "id": "s34_switch",
+   "film_frame": 8272,
+   "kind": "cup",
+   "level": -18,
+   "note": "porcelain fingers close on the OFF switch"
+  },
+  {
+   "id": "s37_visor",
+   "film_frame": 8884,
+   "kind": "gust",
+   "level": -20,
+   "note": "the visor lights for the first time: slow, soft air"
+  },
+  {
+   "id": "s41_turn",
+   "film_frame": 9801,
+   "kind": "gust",
+   "level": -11,
+   "note": "it turns its head to the people: air only"
+  },
+  {
+   "id": "s44_tide",
+   "film_frame": 10440,
+   "kind": "gust",
+   "level": -6.5,
+   "note": "the tide of steel comes closer: deep and slow, no rattle"
+  },
+  {
+   "id": "s44_fence",
+   "film_frame": 10462,
+   "kind": "fence",
+   "level": -13,
+   "note": "fence boards break and fall: dull wood"
+  },
+  {
+   "id": "s44_wall",
+   "film_frame": 10518,
+   "kind": "thud",
+   "level": -10.5,
+   "note": "the tide reaches the wall"
+  },
+  {
+   "id": "s44_window",
+   "film_frame": 10524,
+   "kind": "relay",
+   "level": -11.5,
+   "note": "the window goes out"
+  },
+  {
+   "id": "s45_run",
+   "film_frame": 10719,
+   "kind": "steps",
+   "level": -14,
+   "note": "he runs towards us"
+  },
+  {
+   "id": "s45_lamps",
+   "film_frame": 10720,
+   "kind": "lamps",
+   "level": -18,
+   "note": "the lamps go out behind him: low and uneven"
+  },
+  {
+   "id": "s46_slam",
+   "film_frame": 10812,
+   "kind": "slam",
+   "level": 2,
+   "note": "glass door hits the post"
+  },
+  {
+   "id": "s46_bolts",
+   "film_frame": 10815,
+   "kind": "boltrow",
+   "level": -9,
+   "note": "five bolts go home, one after another: a dull roll, not five clicks"
+  },
+  {
+   "id": "s46_body",
+   "film_frame": 10816,
+   "kind": "body",
+   "level": -14,
+   "note": "shoulder and forearms hit the glass from inside"
+  },
+  {
+   "id": "s46_fists",
+   "film_frame": 10830,
+   "kind": "fists",
+   "level": -14.5,
+   "note": "two fist hits: dull, from inside a closed glass box"
+  },
+  {
+   "id": "s46_slide",
+   "film_frame": 10855,
+   "kind": "slide",
+   "level": -20,
+   "note": "palms slide on the glass: cloth-soft"
+  },
+  {
+   "id": "s46_alarm1",
+   "film_frame": 10873,
+   "kind": "alarm",
+   "level": -17,
+   "note": "the call for help"
+  },
+  {
+   "id": "s47_alarm",
+   "film_frame": 11003,
+   "kind": "alarm",
+   "level": -19,
+   "note": "third call"
+  },
+  {
+   "id": "s48_palm",
+   "film_frame": 11073,
+   "kind": "palms",
+   "level": -18,
+   "note": "its palm on the glass, against his: very soft"
+  },
+  {
+   "id": "s49_press",
+   "film_frame": 11201,
+   "kind": "press",
+   "level": -9,
+   "note": "CANCEL again"
+  },
+  {
+   "id": "s49_down",
+   "film_frame": 11202,
+   "kind": "powerdown",
+   "level": -14,
+   "note": "everything dies down into the silence"
+  },
+  {
+   "id": "s52_g1",
+   "film_frame": 11896,
+   "kind": "gold",
+   "level": -18,
+   "note": "grapes turn to gold: one low warm tone"
+  },
+  {
+   "id": "s52_g2",
+   "film_frame": 11987,
+   "kind": "cup",
+   "level": -19,
+   "note": "bread: one soft touch"
+  },
+  {
+   "id": "s52_g3",
+   "film_frame": 12012,
+   "kind": "gold",
+   "level": -19,
+   "note": "wine"
+  },
+  {
+   "id": "s52_g4",
+   "film_frame": 12077,
+   "kind": "gold",
+   "level": -16,
+   "note": "the rag doll"
+  },
+  {
+   "id": "s53_cover",
+   "film_frame": 12166,
+   "kind": "palms",
+   "level": -21,
+   "note": "the porcelain hand covers the button"
+  },
+  {
+   "id": "s53_reach",
+   "film_frame": 12370,
+   "kind": "palms",
+   "level": -21,
+   "note": "the human finger reaches the button"
+  },
+  {
+   "id": "s54_slam",
+   "film_frame": 12496,
+   "kind": "slam",
+   "level": 2,
+   "note": "glass door hits the post"
+  },
+  {
+   "id": "s54_bolts",
+   "film_frame": 12499,
+   "kind": "boltrow",
+   "level": -9,
+   "note": "five bolts go home, one after another: a dull roll, not five clicks"
+  },
+  {
+   "id": "s54_body",
+   "film_frame": 12500,
+   "kind": "body",
+   "level": -14,
+   "note": "shoulder and forearms hit the glass from inside"
+  },
+  {
+   "id": "s54_fists",
+   "film_frame": 12525,
+   "kind": "fists",
+   "level": -14.5,
+   "note": "two fist hits: dull, from inside a closed glass box"
+  },
+  {
+   "id": "s54_slide",
+   "film_frame": 12567,
+   "kind": "slide",
+   "level": -20,
+   "note": "palms slide on the glass: cloth-soft"
+  },
+  {
+   "id": "s54_far",
+   "film_frame": 12603,
+   "kind": "fists",
+   "level": -20,
+   "note": "he still hits the glass, far behind the red button"
+  },
+  {
+   "id": "s54_alarm",
+   "film_frame": 12612,
+   "kind": "alarm",
+   "level": -18,
+   "note": "the call for help"
+  },
+  {
+   "id": "s56_steps",
+   "film_frame": 12847,
+   "kind": "steps",
+   "level": -17,
+   "note": "AETHER steps back from the panel"
+  },
+  {
+   "id": "s57_bolts",
+   "film_frame": 12964,
+   "kind": "bolts",
+   "level": -14,
+   "note": "the bolts slide back"
+  },
+  {
+   "id": "s57_door",
+   "film_frame": 12975,
+   "kind": "gust",
+   "level": -25,
+   "note": "the door slides open, air pours in"
+  },
+  {
+   "id": "s57_step",
+   "film_frame": 12998,
+   "kind": "steps",
+   "level": -22,
+   "note": "his first step out"
+  },
+  {
+   "id": "s57_hand",
+   "film_frame": 13050,
+   "kind": "palms",
+   "level": -21,
+   "note": "his hand rests on the button"
+  }
+ ],
+ "audit_flags": [],
+ "gates": {
+  "speech 11 dB or more over the background": true,
+  "-14 LUFS": true,
+  "true peak -2 dBTP or lower": true,
+  "exactly as long as the film (timeline.json)": true,
+  "nothing clipped": true,
+  "no clicks at joins": true,
+  "no hole in the background": true,
+  "no hole in the music": true,
+  "planned silences 2 s or shorter": true,
+  "no hard jump in the music (step 5 dB, dip 7 dB)": true,
+  "audit clean": true
+ }
+}

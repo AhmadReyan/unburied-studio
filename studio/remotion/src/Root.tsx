@@ -5,6 +5,7 @@ import { VarnaDemoComposition, VarnaDemoProps } from "./VarnaDemo";
 import { VarnaFullDocComposition, VarnaFullDocProps } from "./varna/VarnaFullDoc";
 import { ConstantinopleFull, FILM_FRAMES, calcFull } from "./constantinople/ConstantinopleFull";
 import { DraculaFull, FILM_FRAMES as DRACULA_FRAMES, calcFull as calcDracula } from "./dracula/DraculaFull";
+import { AetherFull, FILM_FRAMES as AETHER_FRAMES, calcFull as calcAether } from "./aether/AetherFull";
 
 const defaultProps: ReelProps = {
   videoSrc: "",
@@ -110,6 +111,16 @@ export const RemotionRoot: React.FC = () => {
         height={1080}
         defaultProps={{ manifest: [] }}
         calculateMetadata={calcDracula}
+      />
+      <Composition
+        id="AetherFull"
+        component={AetherFull}
+        durationInFrames={AETHER_FRAMES}
+        fps={30}
+        width={1920}
+        height={1080}
+        defaultProps={{ manifest: [] }}
+        calculateMetadata={calcAether}
       />
     </>
   );

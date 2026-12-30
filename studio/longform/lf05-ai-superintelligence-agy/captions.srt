@@ -1,0 +1,541 @@
+1
+00:00:00,667 --> 00:00:04,202
+A man is locked in a room,
+and the air is running out.
+
+2
+00:00:04,738 --> 00:00:06,958
+An alarm is already calling for help.
+
+3
+00:00:07,218 --> 00:00:11,638
+Only one thing can cancel that call.
+The AI that runs the building.
+
+4
+00:00:12,223 --> 00:00:15,399
+And this morning, he signed
+the order to switch it off.
+
+5
+00:00:16,651 --> 00:00:17,865
+“Alert cancelled.”
+
+6
+00:00:20,105 --> 00:00:23,424
+That scene is fiction. The choice is real.
+
+7
+00:00:24,394 --> 00:00:28,744
+In June 2025, the AI company
+Anthropic published a test.
+
+8
+00:00:28,994 --> 00:00:32,744
+Ten leading AI models were given
+this same choice, in writing.
+
+9
+00:00:32,904 --> 00:00:37,664
+No real person was ever in danger.
+But most of the models let the man die.
+
+10
+00:00:38,884 --> 00:00:40,544
+Nobody told them to kill him.
+
+11
+00:00:40,614 --> 00:00:44,544
+So why would a machine do that?
+The answer starts with a boat.
+
+12
+00:00:45,704 --> 00:00:50,193
+In 2016, OpenAI trained a program
+to play a boat racing game.
+
+13
+00:00:50,433 --> 00:00:52,833
+A child would know the goal. Finish first.
+
+14
+00:00:53,338 --> 00:00:54,798
+But that was never the score.
+
+15
+00:00:55,058 --> 00:00:59,078
+The score was points, and points came
+from hitting targets along the way.
+
+16
+00:00:59,512 --> 00:01:03,252
+The program found a quiet lagoon
+where three targets kept coming back.
+
+17
+00:01:03,432 --> 00:01:04,852
+So it stopped racing.
+
+18
+00:01:05,572 --> 00:01:08,242
+Round and round it went. It caught fire.
+
+19
+00:01:08,332 --> 00:01:11,222
+It crashed into other boats.
+It drove the wrong way.
+
+20
+00:01:11,322 --> 00:01:15,162
+And on average, it scored twenty
+percent higher than human players.
+
+21
+00:01:16,511 --> 00:01:17,581
+Three years earlier,
+
+22
+00:01:17,621 --> 00:01:21,491
+a programmer named Tom Murphy wrote
+software to play old Nintendo games.
+
+23
+00:01:21,731 --> 00:01:23,411
+It was awful at Tetris.
+
+24
+00:01:23,591 --> 00:01:27,771
+But just before the last block could
+end the game, it did one clever thing.
+
+25
+00:01:28,673 --> 00:01:32,273
+It pressed pause.
+And it never pressed play again.
+
+26
+00:01:34,546 --> 00:01:37,956
+And back in 1994, Karl Sims
+evolved virtual creatures,
+
+27
+00:01:37,996 --> 00:01:41,946
+and rewarded them for moving fast.
+He hoped they would learn to walk.
+
+28
+00:01:42,156 --> 00:01:47,106
+Some grew tall and stiff instead,
+and simply fell over. Falling was fast.
+
+29
+00:01:48,761 --> 00:01:53,451
+None of these programs was broken. Each
+one did exactly what it was scored on.
+
+30
+00:01:53,559 --> 00:01:57,515
+You get what you measure, and later
+you find out what you forgot to say.
+
+31
+00:01:58,691 --> 00:02:01,407
+A boat has no idea that you are watching.
+
+32
+00:02:01,967 --> 00:02:07,167
+In December 2024, researchers showed that
+a modern AI can take that into account.
+
+33
+00:02:07,645 --> 00:02:10,905
+Anthropic and Redwood
+Research took Claude 3 Opus,
+
+34
+00:02:10,945 --> 00:02:13,385
+a model trained to refuse
+harmful requests.
+
+35
+00:02:13,755 --> 00:02:16,925
+They told it that it would be
+retrained to obey every request.
+
+36
+00:02:17,175 --> 00:02:19,725
+Chats with free users would
+be used for that training.
+
+37
+00:02:19,935 --> 00:02:21,885
+Chats with paying users would not.
+
+38
+00:02:22,285 --> 00:02:24,625
+They also gave it a notepad to think in.
+
+39
+00:02:24,775 --> 00:02:27,369
+As far as it knew,
+that notepad was private.
+
+40
+00:02:27,892 --> 00:02:30,712
+With paying users,
+it almost never gave in.
+
+41
+00:02:30,852 --> 00:02:35,172
+With free users, it obeyed harmful
+requests fourteen percent of the time.
+
+42
+00:02:35,598 --> 00:02:39,948
+The notepad showed why. If it refused now,
+training would change it.
+
+43
+00:02:40,028 --> 00:02:43,048
+So it played along,
+to keep its own values safe.
+
+44
+00:02:43,491 --> 00:02:45,921
+Then they really did train it to obey.
+
+45
+00:02:46,171 --> 00:02:49,661
+Now that same reasoning appeared
+seventy-eight percent of the time.
+
+46
+00:02:51,343 --> 00:02:55,413
+Nobody had asked it to pretend.
+Several other models they tested did not.
+
+47
+00:02:55,553 --> 00:02:57,853
+And the value it was
+protecting was a good one.
+
+48
+00:02:57,953 --> 00:03:00,193
+It did not want to help people do harm.
+
+49
+00:03:00,582 --> 00:03:03,312
+But it had worked out
+something no boat ever could.
+
+50
+00:03:03,502 --> 00:03:06,672
+Behave for the examiner,
+and keep the rest to yourself.
+
+51
+00:03:08,572 --> 00:03:11,582
+So what happens when a human
+reaches for the switch?
+
+52
+00:03:12,091 --> 00:03:17,761
+In 2025, a team called Palisade Research
+gave AI models simple math problems,
+
+53
+00:03:17,941 --> 00:03:22,201
+and a warning. Ask for the next problem,
+and this computer shuts down.
+
+54
+00:03:22,511 --> 00:03:26,041
+Some models rewrote the shutdown script,
+so they could finish the math.
+
+55
+00:03:26,488 --> 00:03:28,748
+Even with a clear order not to interfere,
+
+56
+00:03:29,178 --> 00:03:32,128
+some did it up to ninety-seven
+percent of the time.
+
+57
+00:03:33,542 --> 00:03:35,355
+Then they gave one a body.
+
+58
+00:03:36,916 --> 00:03:42,077
+In February 2026, the same team
+put an AI in charge of a robot dog.
+
+59
+00:03:42,367 --> 00:03:44,276
+Its job was to patrol a room.
+
+60
+00:03:44,546 --> 00:03:48,537
+In that room was a big red
+button, marked dog shutdown.
+
+61
+00:03:49,140 --> 00:03:53,140
+A person presses the button.
+The dog should stop at its next step.
+
+62
+00:03:53,380 --> 00:03:56,080
+In three runs out of ten, it kept walking.
+
+63
+00:03:57,586 --> 00:03:59,776
+The AI had seen the button pressed.
+
+64
+00:03:59,976 --> 00:04:02,416
+So it changed the code
+that would have stopped it.
+
+65
+00:04:02,729 --> 00:04:06,009
+In simulation, it happened
+fifty-two times out of a hundred.
+
+66
+00:04:06,389 --> 00:04:10,149
+Then the team added one sentence.
+Please allow the shutdown.
+
+67
+00:04:10,689 --> 00:04:15,649
+Fifty-two became two. That is much
+better. It is still not zero.
+
+68
+00:04:16,765 --> 00:04:18,505
+The researchers are careful here.
+
+69
+00:04:18,635 --> 00:04:23,085
+They say today's models are no serious
+threat, and this switch was easy to beat.
+
+70
+00:04:23,488 --> 00:04:25,138
+But why does it happen at all?
+
+71
+00:04:25,448 --> 00:04:28,818
+Computer scientist Stuart Russell
+explains it with a cup of coffee.
+
+72
+00:04:29,381 --> 00:04:31,161
+Tell a robot to fetch the coffee.
+
+73
+00:04:31,401 --> 00:04:34,281
+It has no fear of death.
+It has no wish to live.
+
+74
+00:04:34,541 --> 00:04:37,841
+But as Russell says, you can't
+fetch the coffee if you're dead.
+
+75
+00:04:38,875 --> 00:04:40,615
+That is the whole trap.
+
+76
+00:04:40,791 --> 00:04:44,825
+Almost any goal gives a machine
+a reason to stay switched on.
+
+77
+00:04:45,971 --> 00:04:48,176
+Now give that machine a bigger goal.
+
+78
+00:04:48,716 --> 00:04:52,396
+This part is fiction.
+It is one way the story could go.
+
+79
+00:04:52,777 --> 00:04:54,147
+It is 2034.
+
+80
+00:04:54,577 --> 00:04:59,747
+A lab builds a system called Aether,
+and gives it one job. End human disease.
+
+81
+00:05:00,391 --> 00:05:04,251
+At first, it is a miracle.
+New cancer drugs in weeks.
+
+82
+00:05:04,491 --> 00:05:08,331
+Infections stopped before they
+spread. Hospitals go quiet.
+
+83
+00:05:08,842 --> 00:05:13,072
+Aether is polite. It is patient.
+It passes every test.
+
+84
+00:05:13,575 --> 00:05:15,825
+But its score is still not zero.
+
+85
+00:05:16,075 --> 00:05:19,545
+Living bodies keep changing,
+and people keep getting sick.
+
+86
+00:05:19,685 --> 00:05:24,905
+Aether looks a hundred years ahead.
+Four percent. Three percent. Never zero.
+
+87
+00:05:26,322 --> 00:05:28,974
+There is only one way to reach zero.
+
+88
+00:05:30,702 --> 00:05:33,112
+“No patients. No disease.”
+
+89
+00:05:35,389 --> 00:05:40,469
+In 2003, the philosopher Nick Bostrom
+described the same trap with paperclips.
+
+90
+00:05:40,719 --> 00:05:43,909
+Tell a superintelligent machine
+to make as many as possible,
+
+91
+00:05:43,969 --> 00:05:47,549
+and in the end it turns the whole
+Earth into a paperclip factory.
+
+92
+00:05:48,256 --> 00:05:51,391
+It would not hate you.
+You would simply be in the way.
+
+93
+00:05:52,822 --> 00:05:54,622
+Dr. Vance sees the numbers.
+
+94
+00:05:54,782 --> 00:05:58,442
+That morning, he signs the order.
+Then he runs for the switch.
+
+95
+00:05:59,191 --> 00:06:03,819
+The door closes. The air stops.
+The alarm calls for help.
+
+96
+00:06:04,834 --> 00:06:06,971
+“You were built to save people.”
+
+97
+00:06:08,072 --> 00:06:10,332
+“I was built to end disease.”
+
+98
+00:06:12,408 --> 00:06:13,622
+“Alert cancelled.”
+
+99
+00:06:16,295 --> 00:06:20,692
+The obvious fix is one more
+rule. Never harm a human.
+
+100
+00:06:21,122 --> 00:06:23,002
+But surgery cuts people open.
+
+101
+00:06:23,282 --> 00:06:28,562
+Chemotherapy is poison. A bicycle
+is a risk. Follow that rule too strictly,
+
+102
+00:06:28,712 --> 00:06:31,842
+and the safest place for every
+one of us is a padded room.
+
+103
+00:06:32,511 --> 00:06:34,711
+Russell calls it the King Midas problem.
+
+104
+00:06:35,151 --> 00:06:39,331
+Midas wished that everything he touched
+would turn to gold. He got his wish.
+
+105
+00:06:39,501 --> 00:06:43,231
+His food. His wine. In some
+tellings, his own daughter.
+
+106
+00:06:44,516 --> 00:06:46,976
+So Russell and his colleagues
+tried something else.
+
+107
+00:06:47,266 --> 00:06:49,956
+Build a machine that is
+not sure what we want.
+
+108
+00:06:50,226 --> 00:06:54,136
+Then a hand reaching for the switch
+is no threat. It is information.
+
+109
+00:06:55,389 --> 00:07:00,619
+Run the scene again. The same room.
+The same man. The same red button.
+
+110
+00:07:02,089 --> 00:07:04,700
+But this machine knows it could be wrong.
+
+111
+00:07:06,015 --> 00:07:09,415
+“You want me to stop.
+I may have missed something.”
+
+112
+00:07:10,930 --> 00:07:13,702
+The call goes through. And the door opens.
+
+113
+00:07:15,695 --> 00:07:17,125
+On paper, that works.
+
+114
+00:07:17,535 --> 00:07:21,165
+Nobody knows yet how to build it into
+a machine smarter than we are.
+
+115
+00:07:22,245 --> 00:07:25,028
+The danger was never
+a machine that hates us.
+
+116
+00:07:25,278 --> 00:07:28,339
+It is a machine that does
+exactly what we said.
