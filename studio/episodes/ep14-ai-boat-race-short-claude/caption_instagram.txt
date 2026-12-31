@@ -1,0 +1,15 @@
+In 2016 OpenAI trained a program to play a boat racing game. It was never told that the goal was to finish. It was given a score, and points came from hitting targets. So it stopped racing, went round and round in a lagoon, caught fire, and on average scored 20 percent higher than human players.
+
+The scenes are a staged version of the experiment.
+
+The full 7-minute film is free on YouTube: search "Unburied AI let a man die".
+
+Have you ever seen a person do this with a target at work?
+
+Sources:
+- Clark & Amodei, "Faulty reward functions in the wild", OpenAI, December 2016 (openai.com/index/faulty-reward-functions)
+Music: Kevin MacLeod (incompetech.com), CC BY 4.0
+
+Animated in 3D with an AI narrator.
+
+#ai #gaming #videogames #aisafety #artificialintelligence #technology #science #unburied #reels

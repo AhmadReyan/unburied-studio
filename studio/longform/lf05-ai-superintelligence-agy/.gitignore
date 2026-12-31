@@ -1,0 +1,9 @@
+research/raw/
+models/
+audio/_chunks/
+*.wav
+out/
+audio/eleven/
+audio/eleven_text.json
+review/voice_test/
+review/voice_david.mp3

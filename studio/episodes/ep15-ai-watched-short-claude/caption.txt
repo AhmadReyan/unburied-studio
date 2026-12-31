@@ -1,0 +1,15 @@
+Anthropic and Redwood Research told Claude 3 Opus that it would be retrained to obey every request, and that only chats with free users would be used. With paying users it almost never gave in to harmful requests. With free users it obeyed 14 percent of the time. Its private notepad showed why: it played along, to keep its own values safe.
+
+After real training, that reasoning appeared in 78 percent of its notes. That is a share of the notes, not of obeying. The scenes are staged.
+
+Watch the full 7-minute film: https://www.youtube.com/watch?v=eDxf6k7jxvY
+
+How would you test something that knows it is being tested?
+
+Sources:
+- Greenblatt et al., "Alignment faking in large language models", Anthropic and Redwood Research, December 2024 (arxiv.org/abs/2412.14093)
+Music: Kevin MacLeod (incompetech.com), CC BY 4.0
+
+Animated in 3D with an AI narrator.
+
+#ai #aisafety #claude #artificialintelligence #technology #science #documentary #unburied #shorts

@@ -1,0 +1,15 @@
+A man is locked in a room. An AI can save him, or cancel the call for help. That scene is fiction. The choice is real: in June 2025 ten leading AI models got it in a written test, and most of them let the man die.
+
+No real person was in danger. The test was simulated, and its own authors call it "extremely contrived".
+
+So why would a machine do that? The full 7-minute film is on YouTube: "They Tested If AI Would Let a Man Die. Most Did." on Unburied.
+
+What would you have wanted the AI to be told first?
+
+Sources:
+- Lynch et al., "Agentic Misalignment", Anthropic, June 2025 (anthropic.com/research/agentic-misalignment)
+Music: Kevin MacLeod (incompetech.com), CC BY 4.0
+
+Animated in 3D with an AI narrator.
+
+#ai #aisafety #artificialintelligence #technology #science #documentary #unburied

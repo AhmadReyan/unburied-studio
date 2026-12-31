@@ -89,6 +89,8 @@ def main() -> int:
     caption = (ep / "caption.txt").read_text(encoding="utf-8").strip() if (ep / "caption.txt").exists() else title
     description = caption[:5000]
     tags = build_tags(caption)
+    if "fiction" in title.lower():  # an invented story must not carry the "true story" tag
+        tags = [t for t in tags if t not in ("true story", "history")] + ["fiction"]
 
     issues = spec_gate(video)
     print(f"video: {video} ({video.stat().st_size / 1e6:.1f} MB)")
@@ -113,7 +115,7 @@ def main() -> int:
     body = {
         "snippet": {"title": title, "description": description, "tags": tags, "categoryId": CATEGORY_EDUCATION,
                     "defaultLanguage": "en", "defaultAudioLanguage": "en"},
-        "status": {"privacyStatus": args.privacy, "selfDeclaredMadeForKids": False, "license": "youtube"},
+        "status": {"privacyStatus": args.privacy, "selfDeclaredMadeForKids": False, "license": "youtube", "containsSyntheticMedia": True},
     }
     media = MediaFileUpload(str(video), mimetype="video/mp4", chunksize=8 * 1024 * 1024, resumable=True)
     req = youtube.videos().insert(part="snippet,status", body=body, media_body=media)

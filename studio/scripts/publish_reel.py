@@ -1,8 +1,8 @@
 """Publish an approved 2.5D studio Reel to @qazikstan using the existing Graph API token.
 
-Uses an ephemeral local HTTP server + Cloudflare Quick Tunnel (`cloudflared`) to serve
-the MP4 and custom cover directly to Meta's servers with exact Content-Type and
-Content-Length headers, then immediately tears the tunnel down after publishing.
+Instagram fetches the MP4 and the cover from a public link. Default (`--via github`): both are
+uploaded to the "reel-files" release of the repo with `gh`, and deleted from it after publishing.
+`--via tunnel`: a local HTTP server + Cloudflare Quick Tunnel (`cloudflared`); its free links often never work.
 
 Strictly reuses the existing IG_ACCESS_TOKEN in .env WITHOUT refreshing it.
 """
@@ -60,8 +60,18 @@ class _ThreadedHTTPServer(socketserver.ThreadingMixIn, http.server.HTTPServer):
     daemon_threads = True
 
 
-def _start_ephemeral_tunnel(serve_dir: Path) -> tuple[str, _ThreadedHTTPServer, subprocess.Popen]:
-    import socket
+def _in_public_dns(host: str) -> bool:
+    for ns in ("kevin.ns.cloudflare.com", "marjory.ns.cloudflare.com"):  # name servers of trycloudflare.com
+        try:
+            out = subprocess.run(["nslookup", "-type=A", "-timeout=3", host + ".", ns], capture_output=True, text=True, timeout=10).stdout
+        except subprocess.TimeoutExpired:
+            continue
+        if re.search(r"Name:\s+" + re.escape(host) + r"\s+Address", out):
+            return True
+    return False
+
+
+def _start_ephemeral_tunnel(serve_dir: Path, wait_s: int = 60) -> tuple[str, _ThreadedHTTPServer, subprocess.Popen]:
     from urllib.parse import urlparse
 
     cf = find_cloudflared()
@@ -112,16 +122,62 @@ def _start_ephemeral_tunnel(serve_dir: Path) -> tuple[str, _ThreadedHTTPServer, 
             pass
     threading.Thread(target=_drain, args=(proc.stdout,), daemon=True).start()
 
-    # Wait for DNS resolution + global propagation to Meta's resolvers
+    # The link must exist in public DNS before Instagram is told about it (2026-12-30: about 3 of 4 trycloudflare names never came
+    # alive, and Instagram only said "ERROR"). Ask the servers that own the name: a public resolver asked too early keeps
+    # answering "does not exist" for a link that works.
     host = urlparse(url).hostname
-    for _ in range(20):
+    until = time.time() + wait_s
+    while time.time() < until:
+        if _in_public_dns(host):
+            print("Tunnel name is in public DNS", flush=True)
+            time.sleep(8.0)
+            return url, httpd, proc
+        time.sleep(3.0)
+    proc.terminate()
+    httpd.shutdown()
+    raise RuntimeError(f"tunnel name {host} never appeared in public DNS; nothing was sent to Instagram, try again later")
+
+
+def _gh(*args: str) -> str:
+    r = subprocess.run(["gh", *args], cwd=ROOT, capture_output=True, text=True, encoding="utf-8", errors="replace", timeout=600)
+    if r.returncode:
+        raise RuntimeError(f"gh {' '.join(args[:3])} failed: {r.stderr.strip()[:300]}")
+    return r.stdout.strip()
+
+
+class _GithubFiles:
+    """The video and cover as files of the "reel-files" release, for as long as Instagram needs them."""
+
+    TAG = "reel-files"
+
+    def __init__(self, video: Path, cover: Path | None) -> None:
+        import tempfile
+        ep = video.parent.parent.name if video.parent.name == "out" else video.stem
+        stem = re.sub(r"[^A-Za-z0-9-]+", "-", ep) + time.strftime("-%Y%m%d%H%M%S")
+        self.names: list[str] = []
+        if self.TAG not in _gh("release", "list", "-L", "100", "--json", "tagName"):
+            _gh("release", "create", self.TAG, "--prerelease", "--title", "Reel files",
+                "--notes", "Finished videos, here only while Instagram fetches them.")
+        base = f"https://github.com/{_gh('repo', 'view', '--json', 'nameWithOwner', '-q', '.nameWithOwner')}/releases/download/{self.TAG}"
         try:
-            socket.getaddrinfo(host, 443)
-            break
-        except OSError:
-            time.sleep(1.0)
-    time.sleep(12.0)
-    return url, httpd, proc
+            with tempfile.TemporaryDirectory() as tmp:
+                for src in filter(None, (video, cover)):
+                    name = stem + src.suffix.lower()
+                    shutil.copy2(src, Path(tmp) / name)
+                    self.names.append(name)
+                    _gh("release", "upload", self.TAG, str(Path(tmp) / name))
+        except BaseException:
+            self.close()
+            raise
+        self.video_url = f"{base}/{self.names[0]}"
+        self.cover_url = f"{base}/{self.names[1]}" if cover else None
+
+    def close(self) -> None:
+        for name in self.names:
+            try:
+                _gh("release", "delete-asset", self.TAG, name, "-y")
+            except (RuntimeError, subprocess.TimeoutExpired) as exc:
+                print(f"left on GitHub, delete by hand: {name} ({exc})", flush=True)
 
 
 def _record(video: Path, caption: str, link: str) -> None:
@@ -143,6 +199,8 @@ def publish_with_existing_token(
     caption: str,
     cover_image: Path | None = None,
     dry_run: bool = False,
+    via: str = "tunnel",
+    check_only: bool = False,
 ) -> str:
     issues = check_spec_gate(video)
     if issues:
@@ -168,10 +226,20 @@ def publish_with_existing_token(
     host = "graph.instagram.com" if os.environ.get("IG_APP_ID") else "graph.facebook.com"
     base = f"https://{host}/v26.0"
     serve_dir = video.parent.resolve()
-    tunnel_url, httpd, proc = _start_ephemeral_tunnel(serve_dir)
-    try:
+    cover_ok = bool(cover_image and cover_image.exists())
+    if via == "github":
+        files = _GithubFiles(video, cover_image if cover_ok else None)
+        video_url, cover_url, close = files.video_url, files.cover_url, files.close
+    else:
+        tunnel_url, httpd, proc = _start_ephemeral_tunnel(serve_dir)
         video_url = f"{tunnel_url}/{video.name}"
-        print(f"Serving video via tunnel: {video_url} ({video.stat().st_size / 1e6:.2f} MB)", flush=True)
+        cover_url = f"{tunnel_url}/{cover_image.name}" if cover_ok and cover_image.parent.resolve() == serve_dir else None
+
+        def close() -> None:
+            proc.terminate()
+            httpd.shutdown()
+    try:
+        print(f"Video link: {video_url} ({video.stat().st_size / 1e6:.2f} MB)", flush=True)
 
         params = {
             "media_type": "REELS",
@@ -180,9 +248,8 @@ def publish_with_existing_token(
             "share_to_feed": "true",
             "access_token": tok,
         }
-        if cover_image and cover_image.exists() and cover_image.parent.resolve() == serve_dir:
-            cover_url = f"{tunnel_url}/{cover_image.name}"
-            print(f"Serving cover via tunnel: {cover_url}", flush=True)
+        if cover_url:
+            print(f"Cover link: {cover_url}", flush=True)
             params["cover_url"] = cover_url
 
         cid = None
@@ -217,6 +284,8 @@ def publish_with_existing_token(
             if ok:
                 break
 
+        if check_only:
+            return "check only: Instagram fetched and accepted the video; not published"
         pub = requests.post(
             f"{base}/{uid}/media_publish",
             data={"creation_id": cid, "access_token": tok},
@@ -233,9 +302,8 @@ def publish_with_existing_token(
         _record(video, caption, str(link))
         return str(link)
     finally:
-        proc.terminate()
-        httpd.shutdown()
-        print("Ephemeral tunnel shut down cleanly.", flush=True)
+        close()
+        print("Public link closed.", flush=True)
 
 
 def main() -> None:
@@ -245,6 +313,8 @@ def main() -> None:
     p.add_argument("--caption", type=str, help="Inline caption text")
     p.add_argument("--cover", type=Path, help="Optional custom 1080x1920 cover JPG")
     p.add_argument("--dry-run", action="store_true", help="Validate specs & preview caption without uploading")
+    p.add_argument("--via", choices=("github", "tunnel"), default="github", help="Where Instagram fetches the video from")
+    p.add_argument("--check-only", action="store_true", help="Let Instagram fetch and check the video, but do not publish it")
     args = p.parse_args()
 
     if args.caption_file:
@@ -254,7 +324,7 @@ def main() -> None:
     else:
         raise SystemExit("Provide --caption or --caption-file")
 
-    result = publish_with_existing_token(args.video, caption, cover_image=args.cover, dry_run=args.dry_run)
+    result = publish_with_existing_token(args.video, caption, cover_image=args.cover, dry_run=args.dry_run, via=args.via, check_only=args.check_only)
     print(f"Result: {result}", flush=True)
 
 

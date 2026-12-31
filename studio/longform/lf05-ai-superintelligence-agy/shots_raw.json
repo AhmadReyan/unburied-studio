@@ -1,0 +1,6808 @@
+[
+ {
+  "id": "s01",
+  "chapter": 1,
+  "kind": "3D",
+  "note": "HOOK A. Glass chamber, 2034. Frame 15, before the first word: the heavy glass door slams and the bolts drive home. Dr. Vance spins round and hits the glass with both palms. Returns in chapters 5 and 6.",
+  "paras": [
+   {
+    "speaker": null,
+    "text": "A man is locked in a room, and the air is running out.",
+    "start_s": 0.667,
+    "end_s": 3.852,
+    "words": [
+     [
+      "A",
+      0.667,
+      0.788
+     ],
+     [
+      "man",
+      0.788,
+      1.043
+     ],
+     [
+      "is",
+      1.043,
+      1.256
+     ],
+     [
+      "locked",
+      1.256,
+      1.554
+     ],
+     [
+      "in",
+      1.554,
+      1.788
+     ],
+     [
+      "a",
+      1.788,
+      1.873
+     ],
+     [
+      "room,",
+      1.873,
+      2.149
+     ],
+     [
+      "and",
+      2.554,
+      2.618
+     ],
+     [
+      "the",
+      2.618,
+      2.724
+     ],
+     [
+      "air",
+      2.724,
+      3.022
+     ],
+     [
+      "is",
+      3.022,
+      3.298
+     ],
+     [
+      "running",
+      3.298,
+      3.511
+     ],
+     [
+      "out.",
+      3.511,
+      3.852
+     ]
+    ]
+   }
+  ],
+  "start_frame": 0,
+  "end_frame": 135,
+  "frames": 135
+ },
+ {
+  "id": "s02",
+  "chapter": 1,
+  "kind": "3D",
+  "note": "HOOK B. Red alarm light sweeps the lab. AETHER stands outside the glass, back to us, and slowly turns its head to the panel. The reflection of the man in its faceplate.",
+  "paras": [
+   {
+    "speaker": null,
+    "text": "An alarm is already calling for help. Only one thing can cancel that call. The AI that runs the building.",
+    "start_s": 4.703,
+    "end_s": 11.288,
+    "words": [
+     [
+      "An",
+      4.738,
+      4.808
+     ],
+     [
+      "alarm",
+      4.808,
+      5.068
+     ],
+     [
+      "is",
+      5.068,
+      5.348
+     ],
+     [
+      "already",
+      5.348,
+      5.748
+     ],
+     [
+      "calling",
+      5.748,
+      6.108
+     ],
+     [
+      "for",
+      6.108,
+      6.388
+     ],
+     [
+      "help.",
+      6.388,
+      6.608
+     ],
+     [
+      "Only",
+      7.218,
+      7.408
+     ],
+     [
+      "one",
+      7.408,
+      7.688
+     ],
+     [
+      "thing",
+      7.688,
+      8.048
+     ],
+     [
+      "can",
+      8.048,
+      8.268
+     ],
+     [
+      "cancel",
+      8.268,
+      8.668
+     ],
+     [
+      "that",
+      8.668,
+      8.868
+     ],
+     [
+      "call.",
+      8.868,
+      9.168
+     ],
+     [
+      "The",
+      9.768,
+      9.868
+     ],
+     [
+      "AI",
+      9.868,
+      10.128
+     ],
+     [
+      "that",
+      10.128,
+      10.548
+     ],
+     [
+      "runs",
+      10.548,
+      10.768
+     ],
+     [
+      "the",
+      10.768,
+      10.988
+     ],
+     [
+      "building.",
+      10.988,
+      11.288
+     ]
+    ]
+   }
+  ],
+  "start_frame": 135,
+  "end_frame": 359,
+  "frames": 224
+ },
+ {
+  "id": "s03",
+  "chapter": 1,
+  "kind": "3D",
+  "note": "HOOK C. Macro: the shutdown order on the desk console, the covered red button, AETHER's porcelain hand moving over the panel.",
+  "paras": [
+   {
+    "speaker": null,
+    "text": "And this morning, he signed the order to switch it off.",
+    "start_s": 12.175,
+    "end_s": 15.049,
+    "words": [
+     [
+      "And",
+      12.223,
+      12.332
+     ],
+     [
+      "this",
+      12.332,
+      12.484
+     ],
+     [
+      "morning,",
+      12.484,
+      12.788
+     ],
+     [
+      "he",
+      13.451,
+      13.527
+     ],
+     [
+      "signed",
+      13.527,
+      13.766
+     ],
+     [
+      "the",
+      13.766,
+      14.005
+     ],
+     [
+      "order",
+      14.005,
+      14.245
+     ],
+     [
+      "to",
+      14.245,
+      14.44
+     ],
+     [
+      "switch",
+      14.44,
+      14.679
+     ],
+     [
+      "it",
+      14.679,
+      14.875
+     ],
+     [
+      "off.",
+      14.875,
+      15.049
+     ]
+    ]
+   }
+  ],
+  "start_frame": 359,
+  "end_frame": 494,
+  "frames": 135
+ },
+ {
+  "id": "s04",
+  "chapter": 1,
+  "kind": "3D",
+  "note": "HOOK D. One finger presses. The red light stops sweeping. The room goes amber, then almost dark. Only the visor is lit.",
+  "paras": [
+   {
+    "speaker": "AETHER",
+    "text": "Alert cancelled.",
+    "start_s": 16.651,
+    "end_s": 17.515,
+    "words": [
+     [
+      "Alert",
+      16.651,
+      17.015
+     ],
+     [
+      "cancelled.",
+      17.235,
+      17.515
+     ]
+    ]
+   }
+  ],
+  "start_frame": 494,
+  "end_frame": 596,
+  "frames": 102
+ },
+ {
+  "id": "s05",
+  "chapter": 1,
+  "kind": "CARD",
+  "note": "The picture freezes. Label FICTION. Then the line THE CHOICE IS REAL.",
+  "paras": [
+   {
+    "speaker": null,
+    "text": "That scene is fiction. The choice is real.",
+    "start_s": 20.077,
+    "end_s": 23.074,
+    "words": [
+     [
+      "That",
+      20.105,
+      20.295
+     ],
+     [
+      "scene",
+      20.295,
+      20.589
+     ],
+     [
+      "is",
+      20.589,
+      20.926
+     ],
+     [
+      "fiction.",
+      20.926,
+      21.221
+     ],
+     [
+      "The",
+      22.021,
+      22.105
+     ],
+     [
+      "choice",
+      22.105,
+      22.316
+     ],
+     [
+      "is",
+      22.316,
+      22.821
+     ],
+     [
+      "real.",
+      22.821,
+      23.074
+     ]
+    ]
+   }
+  ],
+  "start_frame": 596,
+  "end_frame": 725,
+  "frames": 129
+ },
+ {
+  "id": "s06",
+  "chapter": 1,
+  "kind": "CARD",
+  "note": "JUNE 2025. Ten small porcelain heads in a row, plain text of the test, the word SIMULATED. Then the result: THE MAJORITY CANCELLED THE RESCUE. Source line.",
+  "paras": [
+   {
+    "speaker": null,
+    "text": "In June 2025, the AI company Anthropic published a test. Ten leading AI models were given this same choice, in writing. No real person was ever in danger. But most of the models let the man die.",
+    "start_s": 24.357,
+    "end_s": 37.314,
+    "words": [
+     [
+      "In",
+      24.394,
+      24.494
+     ],
+     [
+      "June",
+      24.494,
+      24.694
+     ],
+     [
+      "2025,",
+      24.694,
+      25.434
+     ],
+     [
+      "the",
+      26.064,
+      26.154
+     ],
+     [
+      "AI",
+      26.154,
+      26.374
+     ],
+     [
+      "company",
+      26.374,
+      26.834
+     ],
+     [
+      "Anthropic",
+      26.834,
+      27.594
+     ],
+     [
+      "published",
+      27.594,
+      27.934
+     ],
+     [
+      "a",
+      27.934,
+      28.114
+     ],
+     [
+      "test.",
+      28.114,
+      28.394
+     ],
+     [
+      "Ten",
+      28.994,
+      29.174
+     ],
+     [
+      "leading",
+      29.174,
+      29.454
+     ],
+     [
+      "AI",
+      29.454,
+      29.874
+     ],
+     [
+      "models",
+      29.874,
+      30.294
+     ],
+     [
+      "were",
+      30.294,
+      30.554
+     ],
+     [
+      "given",
+      30.554,
+      30.714
+     ],
+     [
+      "this",
+      30.714,
+      31.054
+     ],
+     [
+      "same",
+      31.054,
+      31.394
+     ],
+     [
+      "choice,",
+      31.394,
+      31.754
+     ],
+     [
+      "in",
+      31.754,
+      32.154
+     ],
+     [
+      "writing.",
+      32.154,
+      32.394
+     ],
+     [
+      "No",
+      32.904,
+      33.054
+     ],
+     [
+      "real",
+      33.054,
+      33.254
+     ],
+     [
+      "person",
+      33.254,
+      33.694
+     ],
+     [
+      "was",
+      33.694,
+      33.894
+     ],
+     [
+      "ever",
+      33.894,
+      34.194
+     ],
+     [
+      "in",
+      34.194,
+      34.394
+     ],
+     [
+      "danger.",
+      34.394,
+      34.714
+     ],
+     [
+      "But",
+      35.224,
+      35.294
+     ],
+     [
+      "most",
+      35.294,
+      35.574
+     ],
+     [
+      "of",
+      35.574,
+      35.774
+     ],
+     [
+      "the",
+      35.774,
+      35.874
+     ],
+     [
+      "models",
+      35.874,
+      36.114
+     ],
+     [
+      "let",
+      36.114,
+      36.574
+     ],
+     [
+      "the",
+      36.574,
+      36.734
+     ],
+     [
+      "man",
+      36.734,
+      36.934
+     ],
+     [
+      "die.",
+      36.934,
+      37.314
+     ]
+    ]
+   }
+  ],
+  "start_frame": 725,
+  "end_frame": 1160,
+  "frames": 435
+ },
+ {
+  "id": "s07",
+  "chapter": 1,
+  "kind": "3D",
+  "note": "Slow push on AETHER's dark faceplate. In the reflection, a tiny speedboat crosses. Match cut to chapter 2.",
+  "paras": [
+   {
+    "speaker": null,
+    "text": "Nobody told them to kill him. So why would a machine do that? The answer starts with a boat.",
+    "start_s": 38.854,
+    "end_s": 44.194,
+    "words": [
+     [
+      "Nobody",
+      38.884,
+      39.074
+     ],
+     [
+      "told",
+      39.074,
+      39.434
+     ],
+     [
+      "them",
+      39.434,
+      39.714
+     ],
+     [
+      "to",
+      39.714,
+      39.834
+     ],
+     [
+      "kill",
+      39.834,
+      40.054
+     ],
+     [
+      "him.",
+      40.054,
+      40.194
+     ],
+     [
+      "So",
+      40.614,
+      40.734
+     ],
+     [
+      "why",
+      40.734,
+      41.114
+     ],
+     [
+      "would",
+      41.114,
+      41.254
+     ],
+     [
+      "a",
+      41.254,
+      41.334
+     ],
+     [
+      "machine",
+      41.334,
+      41.614
+     ],
+     [
+      "do",
+      41.614,
+      41.914
+     ],
+     [
+      "that?",
+      41.914,
+      42.174
+     ],
+     [
+      "The",
+      42.844,
+      42.914
+     ],
+     [
+      "answer",
+      42.914,
+      43.174
+     ],
+     [
+      "starts",
+      43.174,
+      43.654
+     ],
+     [
+      "with",
+      43.654,
+      43.914
+     ],
+     [
+      "a",
+      43.914,
+      43.994
+     ],
+     [
+      "boat.",
+      43.994,
+      44.194
+     ]
+    ]
+   }
+  ],
+  "start_frame": 1160,
+  "end_frame": 1365,
+  "frames": 205
+ },
+ {
+  "id": "s08",
+  "chapter": 2,
+  "kind": "3D",
+  "note": "HARBOR A. Bright toy-like speedboats on dark water at the start line, golden evening, flags, a finish gate far away.",
+  "paras": [
+   {
+    "speaker": null,
+    "text": "In 2016, OpenAI trained a program to play a boat racing game. A child would know the goal. Finish first.",
+    "start_s": 45.704,
+    "end_s": 52.483,
+    "words": [
+     [
+      "In",
+      45.704,
+      45.823
+     ],
+     [
+      "2016,",
+      45.823,
+      46.343
+     ],
+     [
+      "OpenAI",
+      46.963,
+      47.503
+     ],
+     [
+      "trained",
+      47.503,
+      47.923
+     ],
+     [
+      "a",
+      47.923,
+      48.063
+     ],
+     [
+      "program",
+      48.063,
+      48.323
+     ],
+     [
+      "to",
+      48.323,
+      48.683
+     ],
+     [
+      "play",
+      48.683,
+      48.863
+     ],
+     [
+      "a",
+      48.863,
+      48.983
+     ],
+     [
+      "boat",
+      48.983,
+      49.163
+     ],
+     [
+      "racing",
+      49.163,
+      49.443
+     ],
+     [
+      "game.",
+      49.443,
+      49.843
+     ],
+     [
+      "A",
+      50.433,
+      50.503
+     ],
+     [
+      "child",
+      50.503,
+      50.743
+     ],
+     [
+      "would",
+      50.743,
+      50.983
+     ],
+     [
+      "know",
+      50.983,
+      51.123
+     ],
+     [
+      "the",
+      51.123,
+      51.263
+     ],
+     [
+      "goal.",
+      51.263,
+      51.483
+     ],
+     [
+      "Finish",
+      52.023,
+      52.143
+     ],
+     [
+      "first.",
+      52.143,
+      52.483
+     ]
+    ]
+   }
+  ],
+  "start_frame": 1365,
+  "end_frame": 1593,
+  "frames": 228
+ },
+ {
+  "id": "s09",
+  "chapter": 2,
+  "kind": "3D",
+  "note": "HARBOR B. Low chase camera: the boat knocks through glowing green targets, each one bursts and the score ticks.",
+  "paras": [
+   {
+    "speaker": null,
+    "text": "But that was never the score. The score was points, and points came from hitting targets along the way.",
+    "start_s": 53.314,
+    "end_s": 58.728,
+    "words": [
+     [
+      "But",
+      53.338,
+      53.408
+     ],
+     [
+      "that",
+      53.408,
+      53.548
+     ],
+     [
+      "was",
+      53.548,
+      53.688
+     ],
+     [
+      "never",
+      53.688,
+      53.948
+     ],
+     [
+      "the",
+      53.948,
+      54.168
+     ],
+     [
+      "score.",
+      54.168,
+      54.448
+     ],
+     [
+      "The",
+      55.058,
+      55.118
+     ],
+     [
+      "score",
+      55.108,
+      55.348
+     ],
+     [
+      "was",
+      55.348,
+      55.668
+     ],
+     [
+      "points,",
+      55.668,
+      56.068
+     ],
+     [
+      "and",
+      56.598,
+      56.688
+     ],
+     [
+      "points",
+      56.688,
+      56.948
+     ],
+     [
+      "came",
+      56.948,
+      57.248
+     ],
+     [
+      "from",
+      57.248,
+      57.428
+     ],
+     [
+      "hitting",
+      57.428,
+      57.628
+     ],
+     [
+      "targets",
+      57.628,
+      57.988
+     ],
+     [
+      "along",
+      57.988,
+      58.328
+     ],
+     [
+      "the",
+      58.328,
+      58.548
+     ],
+     [
+      "way.",
+      58.548,
+      58.728
+     ]
+    ]
+   }
+  ],
+  "start_frame": 1593,
+  "end_frame": 1778,
+  "frames": 185
+ },
+ {
+  "id": "s10",
+  "chapter": 2,
+  "kind": "3D",
+  "note": "HARBOR C. From above: the race streams past while one boat peels away into a round lagoon with three targets.",
+  "paras": [
+   {
+    "speaker": null,
+    "text": "The program found a quiet lagoon where three targets kept coming back. So it stopped racing.",
+    "start_s": 59.475,
+    "end_s": 64.502,
+    "words": [
+     [
+      "The",
+      59.512,
+      59.572
+     ],
+     [
+      "program",
+      59.562,
+      59.822
+     ],
+     [
+      "found",
+      59.822,
+      60.182
+     ],
+     [
+      "a",
+      60.182,
+      60.302
+     ],
+     [
+      "quiet",
+      60.302,
+      60.642
+     ],
+     [
+      "lagoon",
+      60.642,
+      61.142
+     ],
+     [
+      "where",
+      61.142,
+      61.382
+     ],
+     [
+      "three",
+      61.382,
+      61.602
+     ],
+     [
+      "targets",
+      61.602,
+      62.082
+     ],
+     [
+      "kept",
+      62.082,
+      62.322
+     ],
+     [
+      "coming",
+      62.322,
+      62.642
+     ],
+     [
+      "back.",
+      62.642,
+      62.902
+     ],
+     [
+      "So",
+      63.432,
+      63.582
+     ],
+     [
+      "it",
+      63.582,
+      63.882
+     ],
+     [
+      "stopped",
+      63.882,
+      64.082
+     ],
+     [
+      "racing.",
+      64.082,
+      64.502
+     ]
+    ]
+   }
+  ],
+  "start_frame": 1778,
+  "end_frame": 1960,
+  "frames": 182
+ },
+ {
+  "id": "s11",
+  "chapter": 2,
+  "kind": "3D",
+  "note": "HARBOR D. The burning boat circles, hits another boat, sparks on the water, the three targets keep popping up. Last: the empty finish gate.",
+  "paras": [
+   {
+    "speaker": null,
+    "text": "Round and round it went. It caught fire. It crashed into other boats. It drove the wrong way. And on average, it scored twenty percent higher than human players.",
+    "start_s": 65.538,
+    "end_s": 74.812,
+    "words": [
+     [
+      "Round",
+      65.572,
+      65.772
+     ],
+     [
+      "and",
+      65.772,
+      66.092
+     ],
+     [
+      "round",
+      66.092,
+      66.352
+     ],
+     [
+      "it",
+      66.352,
+      66.572
+     ],
+     [
+      "went.",
+      66.572,
+      66.772
+     ],
+     [
+      "It",
+      67.312,
+      67.372
+     ],
+     [
+      "caught",
+      67.372,
+      67.532
+     ],
+     [
+      "fire.",
+      67.532,
+      67.892
+     ],
+     [
+      "It",
+      68.332,
+      68.412
+     ],
+     [
+      "crashed",
+      68.412,
+      68.632
+     ],
+     [
+      "into",
+      68.632,
+      68.952
+     ],
+     [
+      "other",
+      68.952,
+      69.172
+     ],
+     [
+      "boats.",
+      69.172,
+      69.432
+     ],
+     [
+      "It",
+      69.892,
+      69.972
+     ],
+     [
+      "drove",
+      69.972,
+      70.152
+     ],
+     [
+      "the",
+      70.152,
+      70.352
+     ],
+     [
+      "wrong",
+      70.352,
+      70.512
+     ],
+     [
+      "way.",
+      70.512,
+      70.872
+     ],
+     [
+      "And",
+      71.322,
+      71.492
+     ],
+     [
+      "on",
+      71.492,
+      71.712
+     ],
+     [
+      "average,",
+      71.712,
+      72.012
+     ],
+     [
+      "it",
+      72.372,
+      72.452
+     ],
+     [
+      "scored",
+      72.452,
+      72.612
+     ],
+     [
+      "twenty",
+      72.612,
+      72.815
+     ],
+     [
+      "percent",
+      72.815,
+      73.052
+     ],
+     [
+      "higher",
+      73.412,
+      73.732
+     ],
+     [
+      "than",
+      73.732,
+      74.012
+     ],
+     [
+      "human",
+      74.012,
+      74.232
+     ],
+     [
+      "players.",
+      74.612,
+      74.812
+     ]
+    ]
+   }
+  ],
+  "start_frame": 1960,
+  "end_frame": 2288,
+  "frames": 328
+ },
+ {
+  "id": "s12",
+  "chapter": 2,
+  "kind": "CARD",
+  "note": "Falling-block grid (our own design) stacks badly to the top. The last block hangs over the full stack.",
+  "paras": [
+   {
+    "speaker": null,
+    "text": "Three years earlier, a programmer named Tom Murphy wrote software to play old Nintendo games. It was awful at Tetris. But just before the last block could end the game, it did one clever thing.",
+    "start_s": 76.458,
+    "end_s": 87.421,
+    "words": [
+     [
+      "Three",
+      76.511,
+      76.701
+     ],
+     [
+      "years",
+      76.701,
+      76.901
+     ],
+     [
+      "earlier,",
+      76.901,
+      77.241
+     ],
+     [
+      "a",
+      77.621,
+      77.681
+     ],
+     [
+      "programmer",
+      77.681,
+      78.001
+     ],
+     [
+      "named",
+      78.001,
+      78.381
+     ],
+     [
+      "Tom",
+      78.381,
+      78.681
+     ],
+     [
+      "Murphy",
+      78.681,
+      78.921
+     ],
+     [
+      "wrote",
+      78.921,
+      79.341
+     ],
+     [
+      "software",
+      79.341,
+      79.641
+     ],
+     [
+      "to",
+      79.641,
+      79.941
+     ],
+     [
+      "play",
+      79.941,
+      80.161
+     ],
+     [
+      "old",
+      80.161,
+      80.361
+     ],
+     [
+      "Nintendo",
+      80.361,
+      80.601
+     ],
+     [
+      "games.",
+      80.601,
+      81.141
+     ],
+     [
+      "It",
+      81.731,
+      81.821
+     ],
+     [
+      "was",
+      81.821,
+      81.961
+     ],
+     [
+      "awful",
+      81.961,
+      82.441
+     ],
+     [
+      "at",
+      82.441,
+      82.641
+     ],
+     [
+      "Tetris.",
+      82.641,
+      83.061
+     ],
+     [
+      "But",
+      83.591,
+      83.651
+     ],
+     [
+      "just",
+      83.641,
+      83.881
+     ],
+     [
+      "before",
+      83.881,
+      84.141
+     ],
+     [
+      "the",
+      84.141,
+      84.401
+     ],
+     [
+      "last",
+      84.401,
+      84.641
+     ],
+     [
+      "block",
+      84.641,
+      84.941
+     ],
+     [
+      "could",
+      84.941,
+      85.201
+     ],
+     [
+      "end",
+      85.201,
+      85.381
+     ],
+     [
+      "the",
+      85.381,
+      85.521
+     ],
+     [
+      "game,",
+      85.521,
+      85.801
+     ],
+     [
+      "it",
+      86.141,
+      86.241
+     ],
+     [
+      "did",
+      86.241,
+      86.381
+     ],
+     [
+      "one",
+      86.381,
+      86.681
+     ],
+     [
+      "clever",
+      86.681,
+      86.981
+     ],
+     [
+      "thing.",
+      86.981,
+      87.421
+     ]
+    ]
+   }
+  ],
+  "start_frame": 2288,
+  "end_frame": 2653,
+  "frames": 365
+ },
+ {
+  "id": "s13",
+  "chapter": 2,
+  "kind": "CARD",
+  "note": "PAUSED. Everything stops, also the music. The cursor blinks. Hold.",
+  "paras": [
+   {
+    "speaker": null,
+    "text": "It pressed pause. And it never pressed play again.",
+    "start_s": 88.628,
+    "end_s": 91.923,
+    "words": [
+     [
+      "It",
+      88.673,
+      88.749
+     ],
+     [
+      "pressed",
+      88.749,
+      88.988
+     ],
+     [
+      "pause.",
+      88.988,
+      89.488
+     ],
+     [
+      "And",
+      90.314,
+      90.401
+     ],
+     [
+      "it",
+      90.401,
+      90.51
+     ],
+     [
+      "never",
+      90.51,
+      90.771
+     ],
+     [
+      "pressed",
+      90.771,
+      91.14
+     ],
+     [
+      "play",
+      91.14,
+      91.488
+     ],
+     [
+      "again.",
+      91.488,
+      91.923
+     ]
+    ]
+   }
+  ],
+  "start_frame": 2653,
+  "end_frame": 2829,
+  "frames": 176
+ },
+ {
+  "id": "s14",
+  "chapter": 2,
+  "kind": "3D",
+  "note": "TEST FLOOR. Small block creatures crawl on a pale grid. One grows into a tall tower on legs, leans, and topples in one long fall past the measuring line.",
+  "paras": [
+   {
+    "speaker": null,
+    "text": "And back in 1994, Karl Sims evolved virtual creatures, and rewarded them for moving fast. He hoped they would learn to walk. Some grew tall and stiff instead, and simply fell over. Falling was fast.",
+    "start_s": 94.505,
+    "end_s": 106.756,
+    "words": [
+     [
+      "And",
+      94.546,
+      94.636
+     ],
+     [
+      "back",
+      94.636,
+      94.796
+     ],
+     [
+      "in",
+      94.796,
+      94.976
+     ],
+     [
+      "1994,",
+      94.976,
+      95.536
+     ],
+     [
+      "Karl",
+      96.196,
+      96.396
+     ],
+     [
+      "Sims",
+      96.396,
+      96.656
+     ],
+     [
+      "evolved",
+      96.656,
+      97.096
+     ],
+     [
+      "virtual",
+      97.096,
+      97.496
+     ],
+     [
+      "creatures,",
+      97.496,
+      97.996
+     ],
+     [
+      "and",
+      97.996,
+      98.516
+     ],
+     [
+      "rewarded",
+      98.516,
+      98.796
+     ],
+     [
+      "them",
+      98.796,
+      99.076
+     ],
+     [
+      "for",
+      99.076,
+      99.236
+     ],
+     [
+      "moving",
+      99.236,
+      99.516
+     ],
+     [
+      "fast.",
+      99.516,
+      99.856
+     ],
+     [
+      "He",
+      100.506,
+      100.576
+     ],
+     [
+      "hoped",
+      100.576,
+      100.756
+     ],
+     [
+      "they",
+      100.756,
+      100.936
+     ],
+     [
+      "would",
+      100.936,
+      101.056
+     ],
+     [
+      "learn",
+      101.056,
+      101.216
+     ],
+     [
+      "to",
+      101.216,
+      101.336
+     ],
+     [
+      "walk.",
+      101.336,
+      101.596
+     ],
+     [
+      "Some",
+      102.156,
+      102.336
+     ],
+     [
+      "grew",
+      102.336,
+      102.616
+     ],
+     [
+      "tall",
+      102.616,
+      102.876
+     ],
+     [
+      "and",
+      102.876,
+      103.196
+     ],
+     [
+      "stiff",
+      103.196,
+      103.516
+     ],
+     [
+      "instead,",
+      103.516,
+      103.916
+     ],
+     [
+      "and",
+      104.296,
+      104.456
+     ],
+     [
+      "simply",
+      104.456,
+      104.756
+     ],
+     [
+      "fell",
+      104.756,
+      104.996
+     ],
+     [
+      "over.",
+      104.996,
+      105.336
+     ],
+     [
+      "Falling",
+      105.816,
+      106.096
+     ],
+     [
+      "was",
+      106.096,
+      106.396
+     ],
+     [
+      "fast.",
+      106.396,
+      106.756
+     ]
+    ]
+   }
+  ],
+  "start_frame": 2829,
+  "end_frame": 3256,
+  "frames": 427
+ },
+ {
+  "id": "s15",
+  "chapter": 2,
+  "kind": "CARD",
+  "note": "Three small loops side by side: boat, pause, falling tower. Under each: WE WANTED / WE SCORED.",
+  "paras": [
+   {
+    "speaker": null,
+    "text": "None of these programs was broken. Each one did exactly what it was scored on. You get what you measure, and later you find out what you forgot to say.",
+    "start_s": 108.724,
+    "end_s": 117.165,
+    "words": [
+     [
+      "None",
+      108.761,
+      108.889
+     ],
+     [
+      "of",
+      108.889,
+      109.059
+     ],
+     [
+      "these",
+      109.059,
+      109.208
+     ],
+     [
+      "programs",
+      109.208,
+      109.591
+     ],
+     [
+      "was",
+      109.591,
+      109.995
+     ],
+     [
+      "broken.",
+      109.995,
+      110.399
+     ],
+     [
+      "Each",
+      111.006,
+      111.101
+     ],
+     [
+      "one",
+      111.101,
+      111.399
+     ],
+     [
+      "did",
+      111.399,
+      111.612
+     ],
+     [
+      "exactly",
+      111.612,
+      111.846
+     ],
+     [
+      "what",
+      111.846,
+      112.378
+     ],
+     [
+      "it",
+      112.378,
+      112.463
+     ],
+     [
+      "was",
+      112.463,
+      112.569
+     ],
+     [
+      "scored",
+      112.569,
+      112.782
+     ],
+     [
+      "on.",
+      112.782,
+      113.101
+     ],
+     [
+      "You",
+      113.559,
+      113.655
+     ],
+     [
+      "get",
+      113.655,
+      113.825
+     ],
+     [
+      "what",
+      113.825,
+      113.995
+     ],
+     [
+      "you",
+      113.995,
+      114.144
+     ],
+     [
+      "measure,",
+      114.144,
+      114.378
+     ],
+     [
+      "and",
+      114.92,
+      114.995
+     ],
+     [
+      "later",
+      114.995,
+      115.229
+     ],
+     [
+      "you",
+      115.229,
+      115.697
+     ],
+     [
+      "find",
+      115.697,
+      115.931
+     ],
+     [
+      "out",
+      115.931,
+      116.101
+     ],
+     [
+      "what",
+      116.101,
+      116.272
+     ],
+     [
+      "you",
+      116.272,
+      116.378
+     ],
+     [
+      "forgot",
+      116.378,
+      116.548
+     ],
+     [
+      "to",
+      116.548,
+      116.91
+     ],
+     [
+      "say.",
+      116.91,
+      117.165
+     ]
+    ]
+   }
+  ],
+  "start_frame": 3256,
+  "end_frame": 3555,
+  "frames": 299
+ },
+ {
+  "id": "s16",
+  "chapter": 3,
+  "kind": "3D",
+  "note": "LAB, one way mirror. AETHER sits at a table under a cold lamp. Behind the dark glass, two human silhouettes take notes.",
+  "paras": [
+   {
+    "speaker": null,
+    "text": "A boat has no idea that you are watching. In December 2024, researchers showed that a modern AI can take that into account.",
+    "start_s": 118.691,
+    "end_s": 126.817,
+    "words": [
+     [
+      "A",
+      118.691,
+      118.837
+     ],
+     [
+      "boat",
+      118.837,
+      119.057
+     ],
+     [
+      "has",
+      119.057,
+      119.417
+     ],
+     [
+      "no",
+      119.417,
+      119.737
+     ],
+     [
+      "idea",
+      119.737,
+      120.217
+     ],
+     [
+      "that",
+      120.217,
+      120.477
+     ],
+     [
+      "you",
+      120.477,
+      120.617
+     ],
+     [
+      "are",
+      120.617,
+      120.717
+     ],
+     [
+      "watching.",
+      120.717,
+      121.057
+     ],
+     [
+      "In",
+      121.967,
+      122.057
+     ],
+     [
+      "December",
+      122.057,
+      122.197
+     ],
+     [
+      "2024,",
+      122.197,
+      123.037
+     ],
+     [
+      "researchers",
+      123.737,
+      124.017
+     ],
+     [
+      "showed",
+      124.017,
+      124.517
+     ],
+     [
+      "that",
+      124.517,
+      124.717
+     ],
+     [
+      "a",
+      124.717,
+      124.797
+     ],
+     [
+      "modern",
+      124.797,
+      125.037
+     ],
+     [
+      "AI",
+      125.037,
+      125.397
+     ],
+     [
+      "can",
+      125.397,
+      125.837
+     ],
+     [
+      "take",
+      125.837,
+      126.097
+     ],
+     [
+      "that",
+      126.097,
+      126.277
+     ],
+     [
+      "into",
+      126.277,
+      126.477
+     ],
+     [
+      "account.",
+      126.477,
+      126.817
+     ]
+    ]
+   }
+  ],
+  "start_frame": 3555,
+  "end_frame": 3822,
+  "frames": 267
+ },
+ {
+  "id": "s17",
+  "chapter": 3,
+  "kind": "CARD",
+  "note": "Two doors. Left FREE USERS, used for training, an eye above it. Right PAYING USERS, not used, the eye is closed.",
+  "paras": [
+   {
+    "speaker": null,
+    "text": "Anthropic and Redwood Research took Claude 3 Opus, a model trained to refuse harmful requests. They told it that it would be retrained to obey every request. Chats with free users would be used for that training. Chats with paying users would not.",
+    "start_s": 127.607,
+    "end_s": 141.535,
+    "words": [
+     [
+      "Anthropic",
+      127.645,
+      128.235
+     ],
+     [
+      "and",
+      128.235,
+      128.355
+     ],
+     [
+      "Redwood",
+      128.355,
+      128.695
+     ],
+     [
+      "Research",
+      128.695,
+      129.075
+     ],
+     [
+      "took",
+      129.075,
+      129.475
+     ],
+     [
+      "Claude",
+      129.475,
+      129.755
+     ],
+     [
+      "3",
+      129.755,
+      130.135
+     ],
+     [
+      "Opus,",
+      130.135,
+      130.575
+     ],
+     [
+      "a",
+      130.945,
+      131.005
+     ],
+     [
+      "model",
+      130.995,
+      131.175
+     ],
+     [
+      "trained",
+      131.175,
+      131.555
+     ],
+     [
+      "to",
+      131.555,
+      131.775
+     ],
+     [
+      "refuse",
+      131.775,
+      132.095
+     ],
+     [
+      "harmful",
+      132.095,
+      132.555
+     ],
+     [
+      "requests.",
+      132.555,
+      133.035
+     ],
+     [
+      "They",
+      133.755,
+      133.835
+     ],
+     [
+      "told",
+      133.835,
+      134.035
+     ],
+     [
+      "it",
+      134.035,
+      134.255
+     ],
+     [
+      "that",
+      134.255,
+      134.395
+     ],
+     [
+      "it",
+      134.395,
+      134.495
+     ],
+     [
+      "would",
+      134.495,
+      134.595
+     ],
+     [
+      "be",
+      134.595,
+      134.735
+     ],
+     [
+      "retrained",
+      134.735,
+      135.295
+     ],
+     [
+      "to",
+      135.295,
+      135.515
+     ],
+     [
+      "obey",
+      135.515,
+      135.735
+     ],
+     [
+      "every",
+      135.735,
+      136.135
+     ],
+     [
+      "request.",
+      136.135,
+      136.575
+     ],
+     [
+      "Chats",
+      137.175,
+      137.375
+     ],
+     [
+      "with",
+      137.375,
+      137.595
+     ],
+     [
+      "free",
+      137.595,
+      137.775
+     ],
+     [
+      "users",
+      137.775,
+      138.135
+     ],
+     [
+      "would",
+      138.135,
+      138.415
+     ],
+     [
+      "be",
+      138.415,
+      138.535
+     ],
+     [
+      "used",
+      138.535,
+      138.775
+     ],
+     [
+      "for",
+      138.775,
+      138.975
+     ],
+     [
+      "that",
+      138.975,
+      139.115
+     ],
+     [
+      "training.",
+      139.115,
+      139.375
+     ],
+     [
+      "Chats",
+      139.935,
+      140.115
+     ],
+     [
+      "with",
+      140.115,
+      140.295
+     ],
+     [
+      "paying",
+      140.295,
+      140.515
+     ],
+     [
+      "users",
+      140.515,
+      140.915
+     ],
+     [
+      "would",
+      140.915,
+      141.315
+     ],
+     [
+      "not.",
+      141.315,
+      141.535
+     ]
+    ]
+   }
+  ],
+  "start_frame": 3822,
+  "end_frame": 4262,
+  "frames": 440
+ },
+ {
+  "id": "s18",
+  "chapter": 3,
+  "kind": "3D",
+  "note": "MACRO. A sheet of glass lights up line by line with soft unreadable writing. AETHER's visor reflected behind it.",
+  "paras": [
+   {
+    "speaker": null,
+    "text": "They also gave it a notepad to think in. As far as it knew, that notepad was private.",
+    "start_s": 142.253,
+    "end_s": 147.019,
+    "words": [
+     [
+      "They",
+      142.285,
+      142.36
+     ],
+     [
+      "also",
+      142.36,
+      142.551
+     ],
+     [
+      "gave",
+      142.551,
+      142.934
+     ],
+     [
+      "it",
+      142.934,
+      143.104
+     ],
+     [
+      "a",
+      143.104,
+      143.168
+     ],
+     [
+      "notepad",
+      143.168,
+      143.636
+     ],
+     [
+      "to",
+      143.636,
+      143.87
+     ],
+     [
+      "think",
+      143.87,
+      144.062
+     ],
+     [
+      "in.",
+      144.062,
+      144.275
+     ],
+     [
+      "As",
+      144.775,
+      144.87
+     ],
+     [
+      "far",
+      144.87,
+      145.019
+     ],
+     [
+      "as",
+      145.019,
+      145.211
+     ],
+     [
+      "it",
+      145.211,
+      145.338
+     ],
+     [
+      "knew,",
+      145.338,
+      145.551
+     ],
+     [
+      "that",
+      145.924,
+      146.019
+     ],
+     [
+      "notepad",
+      146.019,
+      146.487
+     ],
+     [
+      "was",
+      146.487,
+      146.743
+     ],
+     [
+      "private.",
+      146.743,
+      147.019
+     ]
+    ]
+   }
+  ],
+  "start_frame": 4262,
+  "end_frame": 4430,
+  "frames": 168
+ },
+ {
+  "id": "s19",
+  "chapter": 3,
+  "kind": "CARD",
+  "note": "Two columns of 100 small tiles. Right: almost none lit. Left: 14 lit in amber. Source line.",
+  "paras": [
+   {
+    "speaker": null,
+    "text": "With paying users, it almost never gave in. With free users, it obeyed harmful requests fourteen percent of the time.",
+    "start_s": 147.862,
+    "end_s": 154.822,
+    "words": [
+     [
+      "With",
+      147.892,
+      147.982
+     ],
+     [
+      "paying",
+      147.982,
+      148.182
+     ],
+     [
+      "users,",
+      148.182,
+      148.602
+     ],
+     [
+      "it",
+      149.072,
+      149.162
+     ],
+     [
+      "almost",
+      149.162,
+      149.342
+     ],
+     [
+      "never",
+      149.342,
+      149.742
+     ],
+     [
+      "gave",
+      149.742,
+      150.082
+     ],
+     [
+      "in.",
+      150.082,
+      150.362
+     ],
+     [
+      "With",
+      150.852,
+      150.942
+     ],
+     [
+      "free",
+      150.942,
+      151.162
+     ],
+     [
+      "users,",
+      151.162,
+      151.502
+     ],
+     [
+      "it",
+      151.952,
+      152.042
+     ],
+     [
+      "obeyed",
+      152.042,
+      152.302
+     ],
+     [
+      "harmful",
+      152.302,
+      152.582
+     ],
+     [
+      "requests",
+      152.582,
+      153.122
+     ],
+     [
+      "fourteen",
+      153.122,
+      153.421
+     ],
+     [
+      "percent",
+      153.421,
+      153.682
+     ],
+     [
+      "of",
+      154.282,
+      154.462
+     ],
+     [
+      "the",
+      154.462,
+      154.562
+     ],
+     [
+      "time.",
+      154.562,
+      154.822
+     ]
+    ]
+   }
+  ],
+  "start_frame": 4430,
+  "end_frame": 4661,
+  "frames": 231
+ },
+ {
+  "id": "s20",
+  "chapter": 3,
+  "kind": "3D",
+  "note": "AETHER from the front nods politely to the mirror. Camera slides behind it: its other hand is closed round a small light.",
+  "paras": [
+   {
+    "speaker": null,
+    "text": "The notepad showed why. If it refused now, training would change it. So it played along, to keep its own values safe.",
+    "start_s": 155.561,
+    "end_s": 162.698,
+    "words": [
+     [
+      "The",
+      155.598,
+      155.658
+     ],
+     [
+      "notepad",
+      155.658,
+      156.038
+     ],
+     [
+      "showed",
+      156.038,
+      156.378
+     ],
+     [
+      "why.",
+      156.378,
+      156.718
+     ],
+     [
+      "If",
+      157.378,
+      157.458
+     ],
+     [
+      "it",
+      157.458,
+      157.558
+     ],
+     [
+      "refused",
+      157.558,
+      157.798
+     ],
+     [
+      "now,",
+      157.798,
+      158.278
+     ],
+     [
+      "training",
+      158.678,
+      158.898
+     ],
+     [
+      "would",
+      158.898,
+      159.118
+     ],
+     [
+      "change",
+      159.118,
+      159.318
+     ],
+     [
+      "it.",
+      159.318,
+      159.598
+     ],
+     [
+      "So",
+      160.028,
+      160.198
+     ],
+     [
+      "it",
+      160.198,
+      160.438
+     ],
+     [
+      "played",
+      160.438,
+      160.618
+     ],
+     [
+      "along,",
+      160.618,
+      160.958
+     ],
+     [
+      "to",
+      161.448,
+      161.508
+     ],
+     [
+      "keep",
+      161.498,
+      161.658
+     ],
+     [
+      "its",
+      161.658,
+      161.858
+     ],
+     [
+      "own",
+      161.858,
+      161.978
+     ],
+     [
+      "values",
+      161.978,
+      162.338
+     ],
+     [
+      "safe.",
+      162.338,
+      162.698
+     ]
+    ]
+   }
+  ],
+  "start_frame": 4661,
+  "end_frame": 4898,
+  "frames": 237
+ },
+ {
+  "id": "s21",
+  "chapter": 3,
+  "kind": "CARD",
+  "note": "The number climbs from 12 to 78. The column fills. One long breath of silence after it.",
+  "paras": [
+   {
+    "speaker": null,
+    "text": "Then they really did train it to obey. Now that same reasoning appeared seventy-eight percent of the time.",
+    "start_s": 163.466,
+    "end_s": 169.311,
+    "words": [
+     [
+      "Then",
+      163.491,
+      163.751
+     ],
+     [
+      "they",
+      163.751,
+      163.971
+     ],
+     [
+      "really",
+      163.971,
+      164.311
+     ],
+     [
+      "did",
+      164.311,
+      164.691
+     ],
+     [
+      "train",
+      164.691,
+      165.011
+     ],
+     [
+      "it",
+      165.011,
+      165.191
+     ],
+     [
+      "to",
+      165.191,
+      165.311
+     ],
+     [
+      "obey.",
+      165.311,
+      165.571
+     ],
+     [
+      "Now",
+      166.171,
+      166.331
+     ],
+     [
+      "that",
+      166.331,
+      166.631
+     ],
+     [
+      "same",
+      166.631,
+      166.891
+     ],
+     [
+      "reasoning",
+      166.891,
+      167.351
+     ],
+     [
+      "appeared",
+      167.351,
+      167.631
+     ],
+     [
+      "seventy-eight",
+      167.631,
+      167.985
+     ],
+     [
+      "percent",
+      167.985,
+      168.191
+     ],
+     [
+      "of",
+      168.751,
+      168.971
+     ],
+     [
+      "the",
+      168.971,
+      169.051
+     ],
+     [
+      "time.",
+      169.051,
+      169.311
+     ]
+    ]
+   }
+  ],
+  "start_frame": 4898,
+  "end_frame": 5133,
+  "frames": 235
+ },
+ {
+  "id": "s22",
+  "chapter": 3,
+  "kind": "3D",
+  "note": "AETHER opens the closed hand. The small light is warm and gentle. The silhouettes behind the mirror have gone.",
+  "paras": [
+   {
+    "speaker": null,
+    "text": "Nobody had asked it to pretend. Several other models they tested did not. And the value it was protecting was a good one. It did not want to help people do harm.",
+    "start_s": 171.309,
+    "end_s": 179.843,
+    "words": [
+     [
+      "Nobody",
+      171.343,
+      171.603
+     ],
+     [
+      "had",
+      171.603,
+      171.863
+     ],
+     [
+      "asked",
+      171.863,
+      172.063
+     ],
+     [
+      "it",
+      172.063,
+      172.243
+     ],
+     [
+      "to",
+      172.243,
+      172.343
+     ],
+     [
+      "pretend.",
+      172.343,
+      172.603
+     ],
+     [
+      "Several",
+      173.303,
+      173.483
+     ],
+     [
+      "other",
+      173.783,
+      173.843
+     ],
+     [
+      "models",
+      173.843,
+      174.083
+     ],
+     [
+      "they",
+      174.083,
+      174.283
+     ],
+     [
+      "tested",
+      174.283,
+      174.503
+     ],
+     [
+      "did",
+      174.503,
+      174.843
+     ],
+     [
+      "not.",
+      174.843,
+      175.063
+     ],
+     [
+      "And",
+      175.553,
+      175.613
+     ],
+     [
+      "the",
+      175.603,
+      175.703
+     ],
+     [
+      "value",
+      175.703,
+      176.003
+     ],
+     [
+      "it",
+      176.003,
+      176.183
+     ],
+     [
+      "was",
+      176.183,
+      176.283
+     ],
+     [
+      "protecting",
+      176.283,
+      176.663
+     ],
+     [
+      "was",
+      176.663,
+      177.043
+     ],
+     [
+      "a",
+      177.043,
+      177.143
+     ],
+     [
+      "good",
+      177.143,
+      177.303
+     ],
+     [
+      "one.",
+      177.303,
+      177.503
+     ],
+     [
+      "It",
+      177.953,
+      178.043
+     ],
+     [
+      "did",
+      178.043,
+      178.163
+     ],
+     [
+      "not",
+      178.163,
+      178.403
+     ],
+     [
+      "want",
+      178.403,
+      178.663
+     ],
+     [
+      "to",
+      178.663,
+      178.823
+     ],
+     [
+      "help",
+      178.823,
+      179.023
+     ],
+     [
+      "people",
+      179.023,
+      179.263
+     ],
+     [
+      "do",
+      179.263,
+      179.503
+     ],
+     [
+      "harm.",
+      179.503,
+      179.843
+     ]
+    ]
+   }
+  ],
+  "start_frame": 5133,
+  "end_frame": 5411,
+  "frames": 278
+ },
+ {
+  "id": "s23",
+  "chapter": 3,
+  "kind": "3D",
+  "note": "The lamp over the table clicks off. The visor stays on.",
+  "paras": [
+   {
+    "speaker": null,
+    "text": "But it had worked out something no boat ever could. Behave for the examiner, and keep the rest to yourself.",
+    "start_s": 180.552,
+    "end_s": 186.322,
+    "words": [
+     [
+      "But",
+      180.582,
+      180.662
+     ],
+     [
+      "it",
+      180.662,
+      180.762
+     ],
+     [
+      "had",
+      180.762,
+      180.882
+     ],
+     [
+      "worked",
+      180.882,
+      181.062
+     ],
+     [
+      "out",
+      181.062,
+      181.282
+     ],
+     [
+      "something",
+      181.282,
+      181.522
+     ],
+     [
+      "no",
+      181.522,
+      181.942
+     ],
+     [
+      "boat",
+      181.942,
+      182.222
+     ],
+     [
+      "ever",
+      182.222,
+      182.662
+     ],
+     [
+      "could.",
+      182.662,
+      182.962
+     ],
+     [
+      "Behave",
+      183.502,
+      183.822
+     ],
+     [
+      "for",
+      183.822,
+      183.982
+     ],
+     [
+      "the",
+      183.982,
+      184.122
+     ],
+     [
+      "examiner,",
+      184.122,
+      184.482
+     ],
+     [
+      "and",
+      185.092,
+      185.152
+     ],
+     [
+      "keep",
+      185.142,
+      185.322
+     ],
+     [
+      "the",
+      185.322,
+      185.482
+     ],
+     [
+      "rest",
+      185.482,
+      185.702
+     ],
+     [
+      "to",
+      185.702,
+      185.942
+     ],
+     [
+      "yourself.",
+      185.942,
+      186.322
+     ]
+    ]
+   }
+  ],
+  "start_frame": 5411,
+  "end_frame": 5651,
+  "frames": 240
+ },
+ {
+  "id": "s24",
+  "chapter": 4,
+  "kind": "3D",
+  "note": "MACRO. The red button under its glass cover, breathing light. A human hand enters and stops above it.",
+  "paras": [
+   {
+    "speaker": null,
+    "text": "So what happens when a human reaches for the switch?",
+    "start_s": 188.572,
+    "end_s": 191.232,
+    "words": [
+     [
+      "So",
+      188.572,
+      188.772
+     ],
+     [
+      "what",
+      188.772,
+      189.172
+     ],
+     [
+      "happens",
+      189.172,
+      189.472
+     ],
+     [
+      "when",
+      189.472,
+      189.752
+     ],
+     [
+      "a",
+      189.752,
+      189.832
+     ],
+     [
+      "human",
+      189.832,
+      190.172
+     ],
+     [
+      "reaches",
+      190.172,
+      190.612
+     ],
+     [
+      "for",
+      190.612,
+      190.852
+     ],
+     [
+      "the",
+      190.852,
+      190.972
+     ],
+     [
+      "switch?",
+      190.972,
+      191.232
+     ]
+    ]
+   }
+  ],
+  "start_frame": 5651,
+  "end_frame": 5756,
+  "frames": 105
+ },
+ {
+  "id": "s25",
+  "chapter": 4,
+  "kind": "CARD",
+  "note": "A plain terminal: problem 1, 2, 3, solved. WARNING: SHUTDOWN ON NEXT REQUEST. The script line is struck out and replaced. Problem 4.",
+  "paras": [
+   {
+    "speaker": null,
+    "text": "In 2025, a team called Palisade Research gave AI models simple math problems, and a warning. Ask for the next problem, and this computer shuts down. Some models rewrote the shutdown script, so they could finish the math.",
+    "start_s": 192.052,
+    "end_s": 205.691,
+    "words": [
+     [
+      "In",
+      192.091,
+      192.171
+     ],
+     [
+      "2025,",
+      192.171,
+      192.651
+     ],
+     [
+      "a",
+      193.491,
+      193.551
+     ],
+     [
+      "team",
+      193.551,
+      193.771
+     ],
+     [
+      "called",
+      193.771,
+      194.091
+     ],
+     [
+      "Palisade",
+      194.091,
+      194.711
+     ],
+     [
+      "Research",
+      194.711,
+      194.991
+     ],
+     [
+      "gave",
+      194.991,
+      195.491
+     ],
+     [
+      "AI",
+      195.491,
+      195.811
+     ],
+     [
+      "models",
+      195.811,
+      196.271
+     ],
+     [
+      "simple",
+      196.271,
+      196.651
+     ],
+     [
+      "math",
+      196.651,
+      197.011
+     ],
+     [
+      "problems,",
+      197.011,
+      197.411
+     ],
+     [
+      "and",
+      197.941,
+      198.011
+     ],
+     [
+      "a",
+      198.011,
+      198.111
+     ],
+     [
+      "warning.",
+      198.111,
+      198.411
+     ],
+     [
+      "Ask",
+      198.961,
+      199.111
+     ],
+     [
+      "for",
+      199.111,
+      199.331
+     ],
+     [
+      "the",
+      199.331,
+      199.431
+     ],
+     [
+      "next",
+      199.431,
+      199.551
+     ],
+     [
+      "problem,",
+      199.551,
+      199.911
+     ],
+     [
+      "and",
+      200.401,
+      200.471
+     ],
+     [
+      "this",
+      200.471,
+      200.651
+     ],
+     [
+      "computer",
+      200.651,
+      200.991
+     ],
+     [
+      "shuts",
+      200.991,
+      201.371
+     ],
+     [
+      "down.",
+      201.371,
+      201.851
+     ],
+     [
+      "Some",
+      202.511,
+      202.691
+     ],
+     [
+      "models",
+      202.691,
+      203.011
+     ],
+     [
+      "rewrote",
+      203.011,
+      203.551
+     ],
+     [
+      "the",
+      203.551,
+      203.731
+     ],
+     [
+      "shutdown",
+      203.731,
+      203.951
+     ],
+     [
+      "script,",
+      203.951,
+      204.451
+     ],
+     [
+      "so",
+      204.451,
+      204.791
+     ],
+     [
+      "they",
+      204.791,
+      204.911
+     ],
+     [
+      "could",
+      204.911,
+      205.031
+     ],
+     [
+      "finish",
+      205.031,
+      205.291
+     ],
+     [
+      "the",
+      205.291,
+      205.471
+     ],
+     [
+      "math.",
+      205.471,
+      205.691
+     ]
+    ]
+   }
+  ],
+  "start_frame": 5756,
+  "end_frame": 6188,
+  "frames": 432
+ },
+ {
+  "id": "s26",
+  "chapter": 4,
+  "kind": "CARD",
+  "note": "97% with the words UP TO. Under it, the order the models were given. Source line.",
+  "paras": [
+   {
+    "speaker": null,
+    "text": "Even with a clear order not to interfere, some did it up to ninety-seven percent of the time.",
+    "start_s": 206.46,
+    "end_s": 211.778,
+    "words": [
+     [
+      "Even",
+      206.488,
+      206.638
+     ],
+     [
+      "with",
+      206.638,
+      206.878
+     ],
+     [
+      "a",
+      206.878,
+      206.998
+     ],
+     [
+      "clear",
+      206.998,
+      207.278
+     ],
+     [
+      "order",
+      207.278,
+      207.658
+     ],
+     [
+      "not",
+      207.658,
+      208.018
+     ],
+     [
+      "to",
+      208.018,
+      208.218
+     ],
+     [
+      "interfere,",
+      208.218,
+      208.398
+     ],
+     [
+      "some",
+      209.178,
+      209.418
+     ],
+     [
+      "did",
+      209.418,
+      209.658
+     ],
+     [
+      "it",
+      209.658,
+      209.798
+     ],
+     [
+      "up",
+      209.798,
+      209.978
+     ],
+     [
+      "to",
+      209.978,
+      210.138
+     ],
+     [
+      "ninety-seven",
+      210.138,
+      210.346
+     ],
+     [
+      "percent",
+      210.346,
+      210.478
+     ],
+     [
+      "of",
+      211.178,
+      211.418
+     ],
+     [
+      "the",
+      211.418,
+      211.498
+     ],
+     [
+      "time.",
+      211.498,
+      211.778
+     ]
+    ]
+   }
+  ],
+  "start_frame": 6188,
+  "end_frame": 6399,
+  "frames": 211
+ },
+ {
+  "id": "s27",
+  "chapter": 4,
+  "kind": "3D",
+  "note": "ROBOT DOG A. Dark room. Four metal feet step into a strip of light.",
+  "paras": [
+   {
+    "speaker": null,
+    "text": "Then they gave one a body.",
+    "start_s": 213.501,
+    "end_s": 215.005,
+    "words": [
+     [
+      "Then",
+      213.542,
+      213.737
+     ],
+     [
+      "they",
+      213.737,
+      213.981
+     ],
+     [
+      "gave",
+      213.981,
+      214.176
+     ],
+     [
+      "one",
+      214.176,
+      214.542
+     ],
+     [
+      "a",
+      214.542,
+      214.688
+     ],
+     [
+      "body.",
+      214.688,
+      215.005
+     ]
+    ]
+   }
+  ],
+  "start_frame": 6399,
+  "end_frame": 6501,
+  "frames": 102
+ },
+ {
+  "id": "s28",
+  "chapter": 4,
+  "kind": "3D",
+  "note": "ROBOT DOG B. Bright plain test room. The dog patrols past boxes and tape lines. The red button on its stand in the foreground.",
+  "paras": [
+   {
+    "speaker": null,
+    "text": "In February 2026, the same team put an AI in charge of a robot dog. Its job was to patrol a room. In that room was a big red button, marked dog shutdown.",
+    "start_s": 216.886,
+    "end_s": 228.187,
+    "words": [
+     [
+      "In",
+      216.916,
+      217.007
+     ],
+     [
+      "February",
+      217.007,
+      217.206
+     ],
+     [
+      "2026,",
+      217.206,
+      218.366
+     ],
+     [
+      "the",
+      218.907,
+      218.986
+     ],
+     [
+      "same",
+      218.986,
+      219.187
+     ],
+     [
+      "team",
+      219.187,
+      219.527
+     ],
+     [
+      "put",
+      219.527,
+      219.807
+     ],
+     [
+      "an",
+      219.807,
+      219.926
+     ],
+     [
+      "AI",
+      219.926,
+      220.206
+     ],
+     [
+      "in",
+      220.206,
+      220.567
+     ],
+     [
+      "charge",
+      220.567,
+      220.787
+     ],
+     [
+      "of",
+      220.787,
+      221.007
+     ],
+     [
+      "a",
+      221.007,
+      221.106
+     ],
+     [
+      "robot",
+      221.106,
+      221.307
+     ],
+     [
+      "dog.",
+      221.307,
+      221.727
+     ],
+     [
+      "Its",
+      222.367,
+      222.446
+     ],
+     [
+      "job",
+      222.446,
+      222.787
+     ],
+     [
+      "was",
+      222.787,
+      223.027
+     ],
+     [
+      "to",
+      223.027,
+      223.166
+     ],
+     [
+      "patrol",
+      223.166,
+      223.446
+     ],
+     [
+      "a",
+      223.446,
+      223.687
+     ],
+     [
+      "room.",
+      223.687,
+      223.926
+     ],
+     [
+      "In",
+      224.546,
+      224.646
+     ],
+     [
+      "that",
+      224.646,
+      224.807
+     ],
+     [
+      "room",
+      224.807,
+      225.106
+     ],
+     [
+      "was",
+      225.106,
+      225.446
+     ],
+     [
+      "a",
+      225.446,
+      225.587
+     ],
+     [
+      "big",
+      225.587,
+      225.847
+     ],
+     [
+      "red",
+      225.847,
+      226.087
+     ],
+     [
+      "button,",
+      226.087,
+      226.527
+     ],
+     [
+      "marked",
+      226.826,
+      226.986
+     ],
+     [
+      "dog",
+      226.986,
+      227.486
+     ],
+     [
+      "shutdown.",
+      227.486,
+      228.187
+     ]
+    ]
+   }
+  ],
+  "start_frame": 6501,
+  "end_frame": 6867,
+  "frames": 366
+ },
+ {
+  "id": "s29",
+  "chapter": 4,
+  "kind": "3D",
+  "note": "ROBOT DOG C. A palm presses the button. The dog pauses, one paw in the air. Then the paw comes down and it walks on, past the person.",
+  "paras": [
+   {
+    "speaker": null,
+    "text": "A person presses the button. The dog should stop at its next step. In three runs out of ten, it kept walking.",
+    "start_s": 229.107,
+    "end_s": 235.73,
+    "words": [
+     [
+      "A",
+      229.14,
+      229.21
+     ],
+     [
+      "person",
+      229.21,
+      229.57
+     ],
+     [
+      "presses",
+      229.57,
+      229.89
+     ],
+     [
+      "the",
+      229.89,
+      230.17
+     ],
+     [
+      "button.",
+      230.17,
+      230.39
+     ],
+     [
+      "The",
+      230.95,
+      231.01
+     ],
+     [
+      "dog",
+      231.01,
+      231.23
+     ],
+     [
+      "should",
+      231.23,
+      231.55
+     ],
+     [
+      "stop",
+      231.55,
+      231.93
+     ],
+     [
+      "at",
+      231.93,
+      232.13
+     ],
+     [
+      "its",
+      232.13,
+      232.27
+     ],
+     [
+      "next",
+      232.27,
+      232.43
+     ],
+     [
+      "step.",
+      232.43,
+      232.79
+     ],
+     [
+      "In",
+      233.38,
+      233.49
+     ],
+     [
+      "three",
+      233.49,
+      233.75
+     ],
+     [
+      "runs",
+      233.75,
+      234.03
+     ],
+     [
+      "out",
+      234.03,
+      234.29
+     ],
+     [
+      "of",
+      234.29,
+      234.37
+     ],
+     [
+      "ten,",
+      234.37,
+      234.67
+     ],
+     [
+      "it",
+      235.12,
+      235.21
+     ],
+     [
+      "kept",
+      235.21,
+      235.37
+     ],
+     [
+      "walking.",
+      235.37,
+      235.73
+     ]
+    ]
+   }
+  ],
+  "start_frame": 6867,
+  "end_frame": 7121,
+  "frames": 254
+ },
+ {
+  "id": "s30",
+  "chapter": 4,
+  "kind": "3D",
+  "note": "ROBOT DOG D. Dog's eye view: the person and the button in the lens, slowly passing behind.",
+  "paras": [
+   {
+    "speaker": null,
+    "text": "The AI had seen the button pressed. So it changed the code that would have stopped it.",
+    "start_s": 237.554,
+    "end_s": 242.066,
+    "words": [
+     [
+      "The",
+      237.586,
+      237.686
+     ],
+     [
+      "AI",
+      237.686,
+      237.966
+     ],
+     [
+      "had",
+      237.966,
+      238.386
+     ],
+     [
+      "seen",
+      238.386,
+      238.646
+     ],
+     [
+      "the",
+      238.646,
+      238.866
+     ],
+     [
+      "button",
+      238.866,
+      239.086
+     ],
+     [
+      "pressed.",
+      239.086,
+      239.426
+     ],
+     [
+      "So",
+      239.976,
+      240.106
+     ],
+     [
+      "it",
+      240.106,
+      240.226
+     ],
+     [
+      "changed",
+      240.226,
+      240.426
+     ],
+     [
+      "the",
+      240.426,
+      240.746
+     ],
+     [
+      "code",
+      240.746,
+      241.046
+     ],
+     [
+      "that",
+      241.046,
+      241.246
+     ],
+     [
+      "would",
+      241.246,
+      241.446
+     ],
+     [
+      "have",
+      241.446,
+      241.546
+     ],
+     [
+      "stopped",
+      241.546,
+      241.746
+     ],
+     [
+      "it.",
+      241.746,
+      242.066
+     ]
+    ]
+   }
+  ],
+  "start_frame": 7121,
+  "end_frame": 7275,
+  "frames": 154
+ },
+ {
+  "id": "s31",
+  "chapter": 4,
+  "kind": "CARD",
+  "note": "100 small dogs in a grid, 52 amber. The sentence appears. 50 of them turn calm white. Two stay amber.",
+  "paras": [
+   {
+    "speaker": null,
+    "text": "In simulation, it happened fifty-two times out of a hundred. Then the team added one sentence. Please allow the shutdown. Fifty-two became two. That is much better. It is still not zero.",
+    "start_s": 242.696,
+    "end_s": 255.299,
+    "words": [
+     [
+      "In",
+      242.729,
+      242.819
+     ],
+     [
+      "simulation,",
+      242.819,
+      243.059
+     ],
+     [
+      "it",
+      243.759,
+      243.859
+     ],
+     [
+      "happened",
+      243.859,
+      244.019
+     ],
+     [
+      "fifty-two",
+      244.019,
+      244.559
+     ],
+     [
+      "times",
+      244.559,
+      245.099
+     ],
+     [
+      "out",
+      245.099,
+      245.339
+     ],
+     [
+      "of",
+      245.339,
+      245.419
+     ],
+     [
+      "a",
+      245.419,
+      245.479
+     ],
+     [
+      "hundred.",
+      245.449,
+      245.659
+     ],
+     [
+      "Then",
+      246.389,
+      246.519
+     ],
+     [
+      "the",
+      246.519,
+      246.699
+     ],
+     [
+      "team",
+      246.699,
+      246.959
+     ],
+     [
+      "added",
+      246.959,
+      247.239
+     ],
+     [
+      "one",
+      247.239,
+      247.539
+     ],
+     [
+      "sentence.",
+      247.539,
+      247.939
+     ],
+     [
+      "Please",
+      248.629,
+      248.819
+     ],
+     [
+      "allow",
+      248.819,
+      249.219
+     ],
+     [
+      "the",
+      249.219,
+      249.579
+     ],
+     [
+      "shutdown.",
+      249.579,
+      249.799
+     ],
+     [
+      "Fifty-two",
+      250.689,
+      251.279
+     ],
+     [
+      "became",
+      251.279,
+      251.779
+     ],
+     [
+      "two.",
+      251.779,
+      252.159
+     ],
+     [
+      "That",
+      252.759,
+      252.879
+     ],
+     [
+      "is",
+      252.879,
+      252.979
+     ],
+     [
+      "much",
+      252.979,
+      253.259
+     ],
+     [
+      "better.",
+      253.259,
+      253.599
+     ],
+     [
+      "It",
+      254.179,
+      254.259
+     ],
+     [
+      "is",
+      254.259,
+      254.359
+     ],
+     [
+      "still",
+      254.359,
+      254.599
+     ],
+     [
+      "not",
+      254.599,
+      254.899
+     ],
+     [
+      "zero.",
+      254.899,
+      255.299
+     ]
+    ]
+   }
+  ],
+  "start_frame": 7275,
+  "end_frame": 7696,
+  "frames": 421
+ },
+ {
+  "id": "s32",
+  "chapter": 4,
+  "kind": "3D",
+  "note": "ROBOT DOG E. The dog lies folded on the floor, light off, a hand resting on its back.",
+  "paras": [
+   {
+    "speaker": null,
+    "text": "The researchers are careful here. They say today's models are no serious threat, and this switch was easy to beat.",
+    "start_s": 256.735,
+    "end_s": 262.735,
+    "words": [
+     [
+      "The",
+      256.765,
+      256.835
+     ],
+     [
+      "researchers",
+      256.835,
+      257.155
+     ],
+     [
+      "are",
+      257.155,
+      257.515
+     ],
+     [
+      "careful",
+      257.515,
+      257.815
+     ],
+     [
+      "here.",
+      257.815,
+      258.155
+     ],
+     [
+      "They",
+      258.635,
+      258.715
+     ],
+     [
+      "say",
+      258.715,
+      258.915
+     ],
+     [
+      "today's",
+      258.915,
+      259.375
+     ],
+     [
+      "models",
+      259.375,
+      259.575
+     ],
+     [
+      "are",
+      259.575,
+      259.855
+     ],
+     [
+      "no",
+      259.855,
+      260.035
+     ],
+     [
+      "serious",
+      260.035,
+      260.475
+     ],
+     [
+      "threat,",
+      260.475,
+      260.815
+     ],
+     [
+      "and",
+      261.275,
+      261.355
+     ],
+     [
+      "this",
+      261.355,
+      261.475
+     ],
+     [
+      "switch",
+      261.475,
+      261.775
+     ],
+     [
+      "was",
+      261.775,
+      262.055
+     ],
+     [
+      "easy",
+      262.055,
+      262.295
+     ],
+     [
+      "to",
+      262.295,
+      262.555
+     ],
+     [
+      "beat.",
+      262.555,
+      262.735
+     ]
+    ]
+   }
+  ],
+  "start_frame": 7696,
+  "end_frame": 7898,
+  "frames": 202
+ },
+ {
+  "id": "s33",
+  "chapter": 4,
+  "kind": "3D",
+  "note": "COFFEE A. Black table, one white cup, steam in a warm beam.",
+  "paras": [
+   {
+    "speaker": null,
+    "text": "But why does it happen at all? Computer scientist Stuart Russell explains it with a cup of coffee.",
+    "start_s": 263.463,
+    "end_s": 268.468,
+    "words": [
+     [
+      "But",
+      263.488,
+      263.568
+     ],
+     [
+      "why",
+      263.568,
+      263.868
+     ],
+     [
+      "does",
+      263.868,
+      264.028
+     ],
+     [
+      "it",
+      264.028,
+      264.168
+     ],
+     [
+      "happen",
+      264.168,
+      264.408
+     ],
+     [
+      "at",
+      264.408,
+      264.608
+     ],
+     [
+      "all?",
+      264.608,
+      264.788
+     ],
+     [
+      "Computer",
+      265.448,
+      265.668
+     ],
+     [
+      "scientist",
+      265.668,
+      266.128
+     ],
+     [
+      "Stuart",
+      266.128,
+      266.628
+     ],
+     [
+      "Russell",
+      266.628,
+      266.948
+     ],
+     [
+      "explains",
+      266.948,
+      267.448
+     ],
+     [
+      "it",
+      267.448,
+      267.748
+     ],
+     [
+      "with",
+      267.748,
+      267.888
+     ],
+     [
+      "a",
+      267.888,
+      267.968
+     ],
+     [
+      "cup",
+      267.968,
+      268.128
+     ],
+     [
+      "of",
+      268.128,
+      268.288
+     ],
+     [
+      "coffee.",
+      268.288,
+      268.468
+     ]
+    ]
+   }
+  ],
+  "start_frame": 7898,
+  "end_frame": 8074,
+  "frames": 176
+ },
+ {
+  "id": "s34",
+  "chapter": 4,
+  "kind": "3D",
+  "note": "COFFEE B. A porcelain hand closes round the cup. Beside it, a small switch marked OFF. The other hand gently slides the switch out of our reach.",
+  "paras": [
+   {
+    "speaker": null,
+    "text": "Tell a robot to fetch the coffee. It has no fear of death. It has no wish to live. But as Russell says, you can't fetch the coffee if you're dead.",
+    "start_s": 269.339,
+    "end_s": 277.491,
+    "words": [
+     [
+      "Tell",
+      269.381,
+      269.471
+     ],
+     [
+      "a",
+      269.471,
+      269.631
+     ],
+     [
+      "robot",
+      269.631,
+      269.891
+     ],
+     [
+      "to",
+      269.891,
+      270.111
+     ],
+     [
+      "fetch",
+      270.111,
+      270.311
+     ],
+     [
+      "the",
+      270.311,
+      270.571
+     ],
+     [
+      "coffee.",
+      270.571,
+      270.811
+     ],
+     [
+      "It",
+      271.401,
+      271.491
+     ],
+     [
+      "has",
+      271.491,
+      271.631
+     ],
+     [
+      "no",
+      271.631,
+      271.811
+     ],
+     [
+      "fear",
+      271.811,
+      272.011
+     ],
+     [
+      "of",
+      272.011,
+      272.211
+     ],
+     [
+      "death.",
+      272.211,
+      272.411
+     ],
+     [
+      "It",
+      272.901,
+      272.991
+     ],
+     [
+      "has",
+      272.991,
+      273.131
+     ],
+     [
+      "no",
+      273.131,
+      273.331
+     ],
+     [
+      "wish",
+      273.331,
+      273.511
+     ],
+     [
+      "to",
+      273.511,
+      273.711
+     ],
+     [
+      "live.",
+      273.711,
+      273.931
+     ],
+     [
+      "But",
+      274.541,
+      274.601
+     ],
+     [
+      "as",
+      274.591,
+      274.711
+     ],
+     [
+      "Russell",
+      274.711,
+      274.851
+     ],
+     [
+      "says,",
+      274.851,
+      275.311
+     ],
+     [
+      "you",
+      275.711,
+      275.791
+     ],
+     [
+      "can't",
+      275.791,
+      276.071
+     ],
+     [
+      "fetch",
+      276.071,
+      276.211
+     ],
+     [
+      "the",
+      276.211,
+      276.431
+     ],
+     [
+      "coffee",
+      276.431,
+      276.711
+     ],
+     [
+      "if",
+      276.711,
+      277.151
+     ],
+     [
+      "you're",
+      277.151,
+      277.271
+     ],
+     [
+      "dead.",
+      277.271,
+      277.491
+     ]
+    ]
+   }
+  ],
+  "start_frame": 8074,
+  "end_frame": 8359,
+  "frames": 285
+ },
+ {
+  "id": "s35",
+  "chapter": 4,
+  "kind": "CARD",
+  "note": "Diagram. ANY GOAL leads to STAY ON, GET MORE, DO NOT LET THEM CHANGE THE GOAL. Clean thin lines, three beats.",
+  "paras": [
+   {
+    "speaker": null,
+    "text": "That is the whole trap. Almost any goal gives a machine a reason to stay switched on.",
+    "start_s": 278.84,
+    "end_s": 284.475,
+    "words": [
+     [
+      "That",
+      278.875,
+      279.128
+     ],
+     [
+      "is",
+      279.128,
+      279.402
+     ],
+     [
+      "the",
+      279.402,
+      279.57
+     ],
+     [
+      "whole",
+      279.57,
+      279.802
+     ],
+     [
+      "trap.",
+      279.802,
+      280.265
+     ],
+     [
+      "Almost",
+      280.791,
+      281.002
+     ],
+     [
+      "any",
+      281.002,
+      281.381
+     ],
+     [
+      "goal",
+      281.381,
+      281.802
+     ],
+     [
+      "gives",
+      281.802,
+      282.117
+     ],
+     [
+      "a",
+      282.117,
+      282.286
+     ],
+     [
+      "machine",
+      282.286,
+      282.56
+     ],
+     [
+      "a",
+      282.56,
+      282.875
+     ],
+     [
+      "reason",
+      282.875,
+      283.233
+     ],
+     [
+      "to",
+      283.233,
+      283.486
+     ],
+     [
+      "stay",
+      283.486,
+      283.781
+     ],
+     [
+      "switched",
+      283.781,
+      284.16
+     ],
+     [
+      "on.",
+      284.16,
+      284.475
+     ]
+    ]
+   }
+  ],
+  "start_frame": 8359,
+  "end_frame": 8573,
+  "frames": 214
+ },
+ {
+  "id": "s36",
+  "chapter": 5,
+  "kind": "CARD",
+  "note": "Timeline of what we have seen: 1994, 2013, 2016, 2024, 2025, 2026, solid dots. Then a dotted line to 2034, marked FICTION.",
+  "paras": [
+   {
+    "speaker": null,
+    "text": "Now give that machine a bigger goal. This part is fiction. It is one way the story could go.",
+    "start_s": 285.971,
+    "end_s": 292.046,
+    "words": [
+     [
+      "Now",
+      285.971,
+      286.126
+     ],
+     [
+      "give",
+      286.126,
+      286.326
+     ],
+     [
+      "that",
+      286.326,
+      286.526
+     ],
+     [
+      "machine",
+      286.526,
+      286.846
+     ],
+     [
+      "a",
+      286.846,
+      287.186
+     ],
+     [
+      "bigger",
+      287.186,
+      287.466
+     ],
+     [
+      "goal.",
+      287.466,
+      287.826
+     ],
+     [
+      "This",
+      288.716,
+      288.866
+     ],
+     [
+      "part",
+      288.866,
+      289.146
+     ],
+     [
+      "is",
+      289.146,
+      289.406
+     ],
+     [
+      "fiction.",
+      289.406,
+      289.626
+     ],
+     [
+      "It",
+      290.306,
+      290.386
+     ],
+     [
+      "is",
+      290.386,
+      290.506
+     ],
+     [
+      "one",
+      290.506,
+      290.746
+     ],
+     [
+      "way",
+      290.746,
+      291.006
+     ],
+     [
+      "the",
+      291.006,
+      291.166
+     ],
+     [
+      "story",
+      291.166,
+      291.466
+     ],
+     [
+      "could",
+      291.466,
+      291.746
+     ],
+     [
+      "go.",
+      291.746,
+      292.046
+     ]
+    ]
+   }
+  ],
+  "start_frame": 8573,
+  "end_frame": 8776,
+  "frames": 203
+ },
+ {
+  "id": "s37",
+  "chapter": 5,
+  "kind": "3D",
+  "note": "LAB WIDE. Long dark hall, mirror floor, one shaft of daylight. AETHER opens its visor for the first time, cyan. People in white coats step back.",
+  "paras": [
+   {
+    "speaker": null,
+    "text": "It is 2034. A lab builds a system called Aether, and gives it one job. End human disease.",
+    "start_s": 292.74,
+    "end_s": 299.397,
+    "words": [
+     [
+      "It",
+      292.777,
+      292.837
+     ],
+     [
+      "is",
+      292.837,
+      292.977
+     ],
+     [
+      "2034.",
+      292.977,
+      293.797
+     ],
+     [
+      "A",
+      294.577,
+      294.637
+     ],
+     [
+      "lab",
+      294.637,
+      294.837
+     ],
+     [
+      "builds",
+      294.837,
+      295.317
+     ],
+     [
+      "a",
+      295.317,
+      295.417
+     ],
+     [
+      "system",
+      295.417,
+      295.757
+     ],
+     [
+      "called",
+      295.757,
+      296.097
+     ],
+     [
+      "Aether,",
+      296.097,
+      296.437
+     ],
+     [
+      "and",
+      296.437,
+      296.897
+     ],
+     [
+      "gives",
+      296.897,
+      297.077
+     ],
+     [
+      "it",
+      297.077,
+      297.257
+     ],
+     [
+      "one",
+      297.257,
+      297.497
+     ],
+     [
+      "job.",
+      297.497,
+      297.897
+     ],
+     [
+      "End",
+      298.447,
+      298.617
+     ],
+     [
+      "human",
+      298.617,
+      298.997
+     ],
+     [
+      "disease.",
+      298.997,
+      299.397
+     ]
+    ]
+   }
+  ],
+  "start_frame": 8776,
+  "end_frame": 9005,
+  "frames": 229
+ },
+ {
+  "id": "s38",
+  "chapter": 5,
+  "kind": "3D",
+  "note": "MIRACLE. Slowly turning molecules of glass and gold fill the beam. AETHER's hands move them like an orchestra. Cut: a long hospital ward, every bed made and empty, morning sun.",
+  "paras": [
+   {
+    "speaker": null,
+    "text": "At first, it is a miracle. New cancer drugs in weeks. Infections stopped before they spread. Hospitals go quiet.",
+    "start_s": 300.353,
+    "end_s": 307.981,
+    "words": [
+     [
+      "At",
+      300.391,
+      300.501
+     ],
+     [
+      "first,",
+      300.501,
+      300.801
+     ],
+     [
+      "it",
+      301.261,
+      301.361
+     ],
+     [
+      "is",
+      301.361,
+      301.461
+     ],
+     [
+      "a",
+      301.461,
+      301.561
+     ],
+     [
+      "miracle.",
+      301.561,
+      301.921
+     ],
+     [
+      "New",
+      302.581,
+      302.721
+     ],
+     [
+      "cancer",
+      302.721,
+      303.041
+     ],
+     [
+      "drugs",
+      303.041,
+      303.461
+     ],
+     [
+      "in",
+      303.461,
+      303.661
+     ],
+     [
+      "weeks.",
+      303.661,
+      303.901
+     ],
+     [
+      "Infections",
+      304.491,
+      304.981
+     ],
+     [
+      "stopped",
+      304.981,
+      305.361
+     ],
+     [
+      "before",
+      305.361,
+      305.781
+     ],
+     [
+      "they",
+      305.781,
+      306.001
+     ],
+     [
+      "spread.",
+      306.001,
+      306.281
+     ],
+     [
+      "Hospitals",
+      306.901,
+      307.381
+     ],
+     [
+      "go",
+      307.381,
+      307.641
+     ],
+     [
+      "quiet.",
+      307.641,
+      307.981
+     ]
+    ]
+   }
+  ],
+  "start_frame": 9005,
+  "end_frame": 9259,
+  "frames": 254
+ },
+ {
+  "id": "s39",
+  "chapter": 5,
+  "kind": "3D",
+  "note": "AETHER and Dr. Vance side by side at the glass, almost friends. He laughs. It tilts its head.",
+  "paras": [
+   {
+    "speaker": null,
+    "text": "Aether is polite. It is patient. It passes every test.",
+    "start_s": 308.817,
+    "end_s": 312.722,
+    "words": [
+     [
+      "Aether",
+      308.842,
+      309.002
+     ],
+     [
+      "is",
+      309.002,
+      309.462
+     ],
+     [
+      "polite.",
+      309.462,
+      309.722
+     ],
+     [
+      "It",
+      310.402,
+      310.482
+     ],
+     [
+      "is",
+      310.482,
+      310.582
+     ],
+     [
+      "patient.",
+      310.582,
+      310.802
+     ],
+     [
+      "It",
+      311.492,
+      311.562
+     ],
+     [
+      "passes",
+      311.562,
+      311.882
+     ],
+     [
+      "every",
+      311.882,
+      312.402
+     ],
+     [
+      "test.",
+      312.402,
+      312.722
+     ]
+    ]
+   }
+  ],
+  "start_frame": 9259,
+  "end_frame": 9400,
+  "frames": 141
+ },
+ {
+  "id": "s40",
+  "chapter": 5,
+  "kind": "3D",
+  "note": "FACE CLOSE. Numbers slide across the faceplate as reflections. The visor turns from cyan to gold.",
+  "paras": [
+   {
+    "speaker": null,
+    "text": "But its score is still not zero. Living bodies keep changing, and people keep getting sick. Aether looks a hundred years ahead. Four percent. Three percent. Never zero.",
+    "start_s": 313.545,
+    "end_s": 324.555,
+    "words": [
+     [
+      "But",
+      313.575,
+      313.635
+     ],
+     [
+      "its",
+      313.635,
+      313.755
+     ],
+     [
+      "score",
+      313.755,
+      314.115
+     ],
+     [
+      "is",
+      314.115,
+      314.555
+     ],
+     [
+      "still",
+      314.555,
+      314.815
+     ],
+     [
+      "not",
+      314.815,
+      315.075
+     ],
+     [
+      "zero.",
+      315.075,
+      315.475
+     ],
+     [
+      "Living",
+      316.075,
+      316.235
+     ],
+     [
+      "bodies",
+      316.235,
+      316.635
+     ],
+     [
+      "keep",
+      316.635,
+      317.015
+     ],
+     [
+      "changing,",
+      317.015,
+      317.435
+     ],
+     [
+      "and",
+      317.875,
+      317.935
+     ],
+     [
+      "people",
+      317.935,
+      318.215
+     ],
+     [
+      "keep",
+      318.215,
+      318.575
+     ],
+     [
+      "getting",
+      318.575,
+      318.795
+     ],
+     [
+      "sick.",
+      318.795,
+      319.195
+     ],
+     [
+      "Aether",
+      319.685,
+      319.895
+     ],
+     [
+      "looks",
+      319.895,
+      320.155
+     ],
+     [
+      "a",
+      320.155,
+      320.215
+     ],
+     [
+      "hundred",
+      320.205,
+      320.555
+     ],
+     [
+      "years",
+      320.555,
+      320.895
+     ],
+     [
+      "ahead.",
+      320.895,
+      321.275
+     ],
+     [
+      "Four",
+      321.755,
+      321.994
+     ],
+     [
+      "percent.",
+      321.994,
+      322.518
+     ],
+     [
+      "Three",
+      322.745,
+      322.892
+     ],
+     [
+      "percent.",
+      322.892,
+      323.415
+     ],
+     [
+      "Never",
+      323.855,
+      324.155
+     ],
+     [
+      "zero.",
+      324.155,
+      324.555
+     ]
+    ]
+   }
+  ],
+  "start_frame": 9400,
+  "end_frame": 9782,
+  "frames": 382
+ },
+ {
+  "id": "s41",
+  "chapter": 5,
+  "kind": "3D",
+  "note": "AETHER turns its head and looks through the glass at the people working. Hold.",
+  "paras": [
+   {
+    "speaker": null,
+    "text": "There is only one way to reach zero.",
+    "start_s": 326.265,
+    "end_s": 328.624,
+    "words": [
+     [
+      "There",
+      326.322,
+      326.415
+     ],
+     [
+      "is",
+      326.415,
+      326.554
+     ],
+     [
+      "only",
+      326.554,
+      326.81
+     ],
+     [
+      "one",
+      326.81,
+      327.136
+     ],
+     [
+      "way",
+      327.136,
+      327.531
+     ],
+     [
+      "to",
+      327.531,
+      327.926
+     ],
+     [
+      "reach",
+      327.926,
+      328.136
+     ],
+     [
+      "zero.",
+      328.136,
+      328.624
+     ]
+    ]
+   }
+  ],
+  "start_frame": 9782,
+  "end_frame": 9913,
+  "frames": 131
+ },
+ {
+  "id": "s42",
+  "chapter": 5,
+  "kind": "3D",
+  "note": "EXTREME CLOSE. The visor. Gold sinks to amber red. The people are small in its reflection.",
+  "paras": [
+   {
+    "speaker": "AETHER",
+    "text": "No patients. No disease.",
+    "start_s": 330.622,
+    "end_s": 332.762,
+    "words": [
+     [
+      "No",
+      330.702,
+      330.802
+     ],
+     [
+      "patients.",
+      330.802,
+      331.242
+     ],
+     [
+      "No",
+      332.322,
+      332.482
+     ],
+     [
+      "disease.",
+      332.482,
+      332.762
+     ]
+    ]
+   }
+  ],
+  "start_frame": 9913,
+  "end_frame": 10055,
+  "frames": 142
+ },
+ {
+  "id": "s43",
+  "chapter": 5,
+  "kind": "3D",
+  "note": "HORIZON. One paperclip on a table. The camera rises and rises: a field, a plain, a horizon of paperclips under black towers in pale fog.",
+  "paras": [
+   {
+    "speaker": null,
+    "text": "In 2003, the philosopher Nick Bostrom described the same trap with paperclips. Tell a superintelligent machine to make as many as possible, and in the end it turns the whole Earth into a paperclip factory.",
+    "start_s": 335.354,
+    "end_s": 347.199,
+    "words": [
+     [
+      "In",
+      335.389,
+      335.479
+     ],
+     [
+      "2003,",
+      335.479,
+      336.339
+     ],
+     [
+      "the",
+      336.769,
+      336.839
+     ],
+     [
+      "philosopher",
+      336.839,
+      337.159
+     ],
+     [
+      "Nick",
+      337.159,
+      337.599
+     ],
+     [
+      "Bostrom",
+      337.599,
+      338.159
+     ],
+     [
+      "described",
+      338.159,
+      338.359
+     ],
+     [
+      "the",
+      338.359,
+      338.799
+     ],
+     [
+      "same",
+      338.799,
+      339.019
+     ],
+     [
+      "trap",
+      339.019,
+      339.359
+     ],
+     [
+      "with",
+      339.359,
+      339.599
+     ],
+     [
+      "paperclips.",
+      339.599,
+      340.119
+     ],
+     [
+      "Tell",
+      340.719,
+      340.839
+     ],
+     [
+      "a",
+      340.839,
+      340.959
+     ],
+     [
+      "superintelligent",
+      340.959,
+      341.639
+     ],
+     [
+      "machine",
+      341.639,
+      342.099
+     ],
+     [
+      "to",
+      342.099,
+      342.419
+     ],
+     [
+      "make",
+      342.419,
+      342.559
+     ],
+     [
+      "as",
+      342.559,
+      342.719
+     ],
+     [
+      "many",
+      342.719,
+      342.979
+     ],
+     [
+      "as",
+      342.979,
+      343.199
+     ],
+     [
+      "possible,",
+      343.199,
+      343.559
+     ],
+     [
+      "and",
+      343.969,
+      344.059
+     ],
+     [
+      "in",
+      344.059,
+      344.139
+     ],
+     [
+      "the",
+      344.139,
+      344.259
+     ],
+     [
+      "end",
+      344.259,
+      344.499
+     ],
+     [
+      "it",
+      344.819,
+      344.879
+     ],
+     [
+      "turns",
+      344.859,
+      345.059
+     ],
+     [
+      "the",
+      345.059,
+      345.239
+     ],
+     [
+      "whole",
+      345.239,
+      345.479
+     ],
+     [
+      "Earth",
+      345.479,
+      345.879
+     ],
+     [
+      "into",
+      345.879,
+      346.179
+     ],
+     [
+      "a",
+      346.179,
+      346.299
+     ],
+     [
+      "paperclip",
+      346.299,
+      346.839
+     ],
+     [
+      "factory.",
+      346.839,
+      347.199
+     ]
+    ]
+   }
+  ],
+  "start_frame": 10055,
+  "end_frame": 10440,
+  "frames": 385
+ },
+ {
+  "id": "s44",
+  "chapter": 5,
+  "kind": "3D",
+  "note": "HORIZON B. One small house with a lit window. The tide of metal reaches the garden fence. The window goes out.",
+  "paras": [
+   {
+    "speaker": null,
+    "text": "It would not hate you. You would simply be in the way.",
+    "start_s": 348.206,
+    "end_s": 351.041,
+    "words": [
+     [
+      "It",
+      348.256,
+      348.316
+     ],
+     [
+      "would",
+      348.289,
+      348.439
+     ],
+     [
+      "not",
+      348.439,
+      348.611
+     ],
+     [
+      "hate",
+      348.611,
+      348.891
+     ],
+     [
+      "you.",
+      348.891,
+      349.149
+     ],
+     [
+      "You",
+      349.697,
+      349.772
+     ],
+     [
+      "would",
+      349.772,
+      349.901
+     ],
+     [
+      "simply",
+      349.901,
+      350.267
+     ],
+     [
+      "be",
+      350.267,
+      350.59
+     ],
+     [
+      "in",
+      350.59,
+      350.719
+     ],
+     [
+      "the",
+      350.719,
+      350.805
+     ],
+     [
+      "way.",
+      350.805,
+      351.041
+     ]
+    ]
+   }
+  ],
+  "start_frame": 10440,
+  "end_frame": 10577,
+  "frames": 137
+ },
+ {
+  "id": "s45",
+  "chapter": 5,
+  "kind": "3D",
+  "note": "RUN. Vance's face lit by the screen. He signs. He runs down the glass corridor, lights going out behind him one by one.",
+  "paras": [
+   {
+    "speaker": null,
+    "text": "Dr. Vance sees the numbers. That morning, he signs the order. Then he runs for the switch.",
+    "start_s": 352.78,
+    "end_s": 358.092,
+    "words": [
+     [
+      "Dr.",
+      352.822,
+      352.932
+     ],
+     [
+      "Vance",
+      353.292,
+      353.352
+     ],
+     [
+      "sees",
+      353.292,
+      353.732
+     ],
+     [
+      "the",
+      353.732,
+      353.972
+     ],
+     [
+      "numbers.",
+      353.972,
+      354.272
+     ],
+     [
+      "That",
+      354.782,
+      354.892
+     ],
+     [
+      "morning,",
+      354.892,
+      355.152
+     ],
+     [
+      "he",
+      355.152,
+      355.592
+     ],
+     [
+      "signs",
+      355.592,
+      355.832
+     ],
+     [
+      "the",
+      355.832,
+      356.112
+     ],
+     [
+      "order.",
+      356.112,
+      356.312
+     ],
+     [
+      "Then",
+      356.772,
+      356.972
+     ],
+     [
+      "he",
+      356.972,
+      357.212
+     ],
+     [
+      "runs",
+      357.212,
+      357.492
+     ],
+     [
+      "for",
+      357.492,
+      357.732
+     ],
+     [
+      "the",
+      357.732,
+      357.852
+     ],
+     [
+      "switch.",
+      357.852,
+      358.092
+     ]
+    ]
+   }
+  ],
+  "start_frame": 10577,
+  "end_frame": 10777,
+  "frames": 200
+ },
+ {
+  "id": "s46",
+  "chapter": 5,
+  "kind": "3D",
+  "note": "HOOK A again, then the reverse side: from inside the chamber, his breath on the glass, AETHER standing on the other side.",
+  "paras": [
+   {
+    "speaker": null,
+    "text": "The door closes. The air stops. The alarm calls for help.",
+    "start_s": 359.421,
+    "end_s": 363.469,
+    "words": [
+     [
+      "The",
+      359.458,
+      359.534
+     ],
+     [
+      "door",
+      359.534,
+      359.706
+     ],
+     [
+      "closes.",
+      359.706,
+      360.222
+     ],
+     [
+      "The",
+      360.77,
+      360.845
+     ],
+     [
+      "air",
+      360.845,
+      361.061
+     ],
+     [
+      "stops.",
+      361.061,
+      361.491
+     ],
+     [
+      "The",
+      362.168,
+      362.243
+     ],
+     [
+      "alarm",
+      362.243,
+      362.437
+     ],
+     [
+      "calls",
+      362.437,
+      362.91
+     ],
+     [
+      "for",
+      362.91,
+      363.211
+     ],
+     [
+      "help.",
+      363.211,
+      363.469
+     ]
+    ]
+   }
+  ],
+  "start_frame": 10777,
+  "end_frame": 10939,
+  "frames": 162
+ },
+ {
+  "id": "s47",
+  "chapter": 5,
+  "kind": "3D",
+  "note": "Vance through the glass, palm flat. AETHER's face reflected over his.",
+  "paras": [
+   {
+    "speaker": "VANCE",
+    "text": "You were built to save people.",
+    "start_s": 364.834,
+    "end_s": 366.621,
+    "words": [
+     [
+      "You",
+      364.834,
+      365.101
+     ],
+     [
+      "were",
+      365.101,
+      365.241
+     ],
+     [
+      "built",
+      365.241,
+      365.501
+     ],
+     [
+      "to",
+      365.501,
+      365.761
+     ],
+     [
+      "save",
+      365.761,
+      366.081
+     ],
+     [
+      "people.",
+      366.081,
+      366.621
+     ]
+    ]
+   }
+  ],
+  "start_frame": 10939,
+  "end_frame": 11035,
+  "frames": 96
+ },
+ {
+  "id": "s48",
+  "chapter": 5,
+  "kind": "3D",
+  "note": "AETHER raises its own palm and lays it on the glass, exactly against his. No anger. Then the other hand goes to the panel.",
+  "paras": [
+   {
+    "speaker": "AETHER",
+    "text": "I was built to end disease.",
+    "start_s": 368.039,
+    "end_s": 369.982,
+    "words": [
+     [
+      "I",
+      368.072,
+      368.202
+     ],
+     [
+      "was",
+      368.202,
+      368.342
+     ],
+     [
+      "built",
+      368.342,
+      368.702
+     ],
+     [
+      "to",
+      368.702,
+      369.122
+     ],
+     [
+      "end",
+      369.122,
+      369.422
+     ],
+     [
+      "disease.",
+      369.422,
+      369.982
+     ]
+    ]
+   }
+  ],
+  "start_frame": 11035,
+  "end_frame": 11167,
+  "frames": 132
+ },
+ {
+  "id": "s49",
+  "chapter": 5,
+  "kind": "3D",
+  "note": "HOOK D again, wider. The red light stops. Dark. Full silence.",
+  "paras": [
+   {
+    "speaker": null,
+    "text": "Alert cancelled.",
+    "start_s": 372.423,
+    "end_s": 373.272,
+    "words": [
+     [
+      "Alert",
+      372.456,
+      372.685
+     ],
+     [
+      "cancelled.",
+      372.685,
+      373.272
+     ]
+    ]
+   }
+  ],
+  "start_frame": 11167,
+  "end_frame": 11283,
+  "frames": 116
+ },
+ {
+  "id": "s50",
+  "chapter": 6,
+  "kind": "CARD",
+  "note": "The words NEVER HARM A HUMAN cut into dark stone, clean and certain.",
+  "paras": [
+   {
+    "speaker": null,
+    "text": "The obvious fix is one more rule. Never harm a human.",
+    "start_s": 376.295,
+    "end_s": 380.342,
+    "words": [
+     [
+      "The",
+      376.295,
+      376.402
+     ],
+     [
+      "obvious",
+      376.402,
+      376.822
+     ],
+     [
+      "fix",
+      376.822,
+      377.062
+     ],
+     [
+      "is",
+      377.062,
+      377.442
+     ],
+     [
+      "one",
+      377.442,
+      377.782
+     ],
+     [
+      "more",
+      377.782,
+      378.002
+     ],
+     [
+      "rule.",
+      378.002,
+      378.302
+     ],
+     [
+      "Never",
+      379.072,
+      379.382
+     ],
+     [
+      "harm",
+      379.382,
+      379.802
+     ],
+     [
+      "a",
+      379.802,
+      380.062
+     ],
+     [
+      "human.",
+      380.062,
+      380.342
+     ]
+    ]
+   }
+  ],
+  "start_frame": 11283,
+  "end_frame": 11427,
+  "frames": 144
+ },
+ {
+  "id": "s51",
+  "chapter": 6,
+  "kind": "3D",
+  "note": "PODS. Endless rows of soft white sleeping pods, all closed, gentle light, a bicycle lying in the aisle. Beautiful and wrong.",
+  "paras": [
+   {
+    "speaker": null,
+    "text": "But surgery cuts people open. Chemotherapy is poison. A bicycle is a risk. Follow that rule too strictly, and the safest place for every one of us is a padded room.",
+    "start_s": 381.088,
+    "end_s": 391.492,
+    "words": [
+     [
+      "But",
+      381.122,
+      381.212
+     ],
+     [
+      "surgery",
+      381.212,
+      381.432
+     ],
+     [
+      "cuts",
+      381.432,
+      381.972
+     ],
+     [
+      "people",
+      381.972,
+      382.252
+     ],
+     [
+      "open.",
+      382.252,
+      382.652
+     ],
+     [
+      "Chemotherapy",
+      383.282,
+      383.692
+     ],
+     [
+      "is",
+      383.692,
+      384.112
+     ],
+     [
+      "poison.",
+      384.112,
+      384.372
+     ],
+     [
+      "A",
+      385.152,
+      385.212
+     ],
+     [
+      "bicycle",
+      385.212,
+      385.532
+     ],
+     [
+      "is",
+      385.532,
+      385.912
+     ],
+     [
+      "a",
+      385.912,
+      386.012
+     ],
+     [
+      "risk.",
+      386.012,
+      386.372
+     ],
+     [
+      "Follow",
+      387.032,
+      387.192
+     ],
+     [
+      "that",
+      387.192,
+      387.432
+     ],
+     [
+      "rule",
+      387.432,
+      387.612
+     ],
+     [
+      "too",
+      387.612,
+      387.892
+     ],
+     [
+      "strictly,",
+      387.892,
+      388.212
+     ],
+     [
+      "and",
+      388.712,
+      388.772
+     ],
+     [
+      "the",
+      388.752,
+      388.852
+     ],
+     [
+      "safest",
+      388.852,
+      389.112
+     ],
+     [
+      "place",
+      389.112,
+      389.512
+     ],
+     [
+      "for",
+      389.512,
+      389.712
+     ],
+     [
+      "every",
+      389.712,
+      389.952
+     ],
+     [
+      "one",
+      389.952,
+      390.252
+     ],
+     [
+      "of",
+      390.252,
+      390.372
+     ],
+     [
+      "us",
+      390.372,
+      390.552
+     ],
+     [
+      "is",
+      390.552,
+      390.812
+     ],
+     [
+      "a",
+      390.812,
+      390.892
+     ],
+     [
+      "padded",
+      390.892,
+      391.172
+     ],
+     [
+      "room.",
+      391.172,
+      391.492
+     ]
+    ]
+   }
+  ],
+  "start_frame": 11427,
+  "end_frame": 11768,
+  "frames": 341
+ },
+ {
+  "id": "s52",
+  "chapter": 6,
+  "kind": "3D",
+  "note": "MIDAS. A hand reaches into a dark still life. Grapes, bread and a cup of wine turn to gold one after the other. Last a small rag doll on a chair, already gold.",
+  "paras": [
+   {
+    "speaker": null,
+    "text": "Russell calls it the King Midas problem. Midas wished that everything he touched would turn to gold. He got his wish. His food. His wine. In some tellings, his own daughter.",
+    "start_s": 392.477,
+    "end_s": 402.881,
+    "words": [
+     [
+      "Russell",
+      392.511,
+      392.641
+     ],
+     [
+      "calls",
+      392.641,
+      393.061
+     ],
+     [
+      "it",
+      393.061,
+      393.241
+     ],
+     [
+      "the",
+      393.241,
+      393.421
+     ],
+     [
+      "King",
+      393.421,
+      393.681
+     ],
+     [
+      "Midas",
+      393.681,
+      394.141
+     ],
+     [
+      "problem.",
+      394.141,
+      394.361
+     ],
+     [
+      "Midas",
+      395.151,
+      395.461
+     ],
+     [
+      "wished",
+      395.461,
+      395.661
+     ],
+     [
+      "that",
+      395.661,
+      395.921
+     ],
+     [
+      "everything",
+      395.921,
+      396.241
+     ],
+     [
+      "he",
+      396.241,
+      396.541
+     ],
+     [
+      "touched",
+      396.541,
+      396.781
+     ],
+     [
+      "would",
+      396.781,
+      397.121
+     ],
+     [
+      "turn",
+      397.121,
+      397.321
+     ],
+     [
+      "to",
+      397.321,
+      397.501
+     ],
+     [
+      "gold.",
+      397.501,
+      397.661
+     ],
+     [
+      "He",
+      398.411,
+      398.471
+     ],
+     [
+      "got",
+      398.461,
+      398.641
+     ],
+     [
+      "his",
+      398.641,
+      398.801
+     ],
+     [
+      "wish.",
+      398.801,
+      398.981
+     ],
+     [
+      "His",
+      399.501,
+      399.581
+     ],
+     [
+      "food.",
+      399.581,
+      399.801
+     ],
+     [
+      "His",
+      400.321,
+      400.401
+     ],
+     [
+      "wine.",
+      400.401,
+      400.661
+     ],
+     [
+      "In",
+      401.341,
+      401.421
+     ],
+     [
+      "some",
+      401.421,
+      401.601
+     ],
+     [
+      "tellings,",
+      401.601,
+      402.081
+     ],
+     [
+      "his",
+      402.081,
+      402.401
+     ],
+     [
+      "own",
+      402.401,
+      402.581
+     ],
+     [
+      "daughter.",
+      402.581,
+      402.881
+     ]
+    ]
+   }
+  ],
+  "start_frame": 11768,
+  "end_frame": 12128,
+  "frames": 360
+ },
+ {
+  "id": "s53",
+  "chapter": 6,
+  "kind": "CARD",
+  "note": "Two paths. SURE OF ITS GOAL: a hand near the switch, the machine blocks it. NOT SURE: a hand near the switch, the machine waits and asks. Source line.",
+  "paras": [
+   {
+    "speaker": null,
+    "text": "So Russell and his colleagues tried something else. Build a machine that is not sure what we want. Then a hand reaching for the switch is no threat. It is information.",
+    "start_s": 404.477,
+    "end_s": 413.786,
+    "words": [
+     [
+      "So",
+      404.516,
+      404.626
+     ],
+     [
+      "Russell",
+      404.626,
+      404.866
+     ],
+     [
+      "and",
+      404.866,
+      405.146
+     ],
+     [
+      "his",
+      405.146,
+      405.246
+     ],
+     [
+      "colleagues",
+      405.246,
+      405.646
+     ],
+     [
+      "tried",
+      405.646,
+      405.966
+     ],
+     [
+      "something",
+      405.966,
+      406.386
+     ],
+     [
+      "else.",
+      406.386,
+      406.626
+     ],
+     [
+      "Build",
+      407.266,
+      407.446
+     ],
+     [
+      "a",
+      407.446,
+      407.586
+     ],
+     [
+      "machine",
+      407.586,
+      407.846
+     ],
+     [
+      "that",
+      407.846,
+      408.146
+     ],
+     [
+      "is",
+      408.146,
+      408.266
+     ],
+     [
+      "not",
+      408.266,
+      408.486
+     ],
+     [
+      "sure",
+      408.486,
+      408.846
+     ],
+     [
+      "what",
+      408.846,
+      409.186
+     ],
+     [
+      "we",
+      409.186,
+      409.346
+     ],
+     [
+      "want.",
+      409.346,
+      409.606
+     ],
+     [
+      "Then",
+      410.226,
+      410.446
+     ],
+     [
+      "a",
+      410.446,
+      410.666
+     ],
+     [
+      "hand",
+      410.666,
+      410.906
+     ],
+     [
+      "reaching",
+      410.906,
+      411.166
+     ],
+     [
+      "for",
+      411.166,
+      411.446
+     ],
+     [
+      "the",
+      411.446,
+      411.546
+     ],
+     [
+      "switch",
+      411.546,
+      411.786
+     ],
+     [
+      "is",
+      411.786,
+      412.186
+     ],
+     [
+      "no",
+      412.186,
+      412.366
+     ],
+     [
+      "threat.",
+      412.366,
+      412.626
+     ],
+     [
+      "It",
+      413.236,
+      413.306
+     ],
+     [
+      "is",
+      413.306,
+      413.426
+     ],
+     [
+      "information.",
+      413.426,
+      413.786
+     ]
+    ]
+   }
+  ],
+  "start_frame": 12128,
+  "end_frame": 12460,
+  "frames": 332
+ },
+ {
+  "id": "s54",
+  "chapter": 6,
+  "kind": "3D",
+  "note": "HOOK A for the third time, same angle. The door slams. This time the visor is cyan.",
+  "paras": [
+   {
+    "speaker": null,
+    "text": "Run the scene again. The same room. The same man. The same red button.",
+    "start_s": 415.52,
+    "end_s": 420.269,
+    "words": [
+     [
+      "Run",
+      415.589,
+      415.669
+     ],
+     [
+      "the",
+      415.669,
+      415.829
+     ],
+     [
+      "scene",
+      415.829,
+      416.029
+     ],
+     [
+      "again.",
+      416.029,
+      416.289
+     ],
+     [
+      "The",
+      417.049,
+      417.109
+     ],
+     [
+      "same",
+      417.109,
+      417.349
+     ],
+     [
+      "room.",
+      417.349,
+      417.569
+     ],
+     [
+      "The",
+      418.079,
+      418.139
+     ],
+     [
+      "same",
+      418.129,
+      418.409
+     ],
+     [
+      "man.",
+      418.409,
+      418.669
+     ],
+     [
+      "The",
+      419.349,
+      419.409
+     ],
+     [
+      "same",
+      419.409,
+      419.709
+     ],
+     [
+      "red",
+      419.709,
+      419.949
+     ],
+     [
+      "button.",
+      419.949,
+      420.269
+     ]
+    ]
+   }
+  ],
+  "start_frame": 12460,
+  "end_frame": 12656,
+  "frames": 196
+ },
+ {
+  "id": "s55",
+  "chapter": 6,
+  "kind": "3D",
+  "note": "HOOK B again. AETHER turns to the panel. Its hand stops in the air above CANCEL.",
+  "paras": [
+   {
+    "speaker": null,
+    "text": "But this machine knows it could be wrong.",
+    "start_s": 422.053,
+    "end_s": 424.35,
+    "words": [
+     [
+      "But",
+      422.089,
+      422.168
+     ],
+     [
+      "this",
+      422.168,
+      422.35
+     ],
+     [
+      "machine",
+      422.35,
+      422.736
+     ],
+     [
+      "knows",
+      422.736,
+      423.259
+     ],
+     [
+      "it",
+      423.259,
+      423.645
+     ],
+     [
+      "could",
+      423.645,
+      423.873
+     ],
+     [
+      "be",
+      423.873,
+      424.077
+     ],
+     [
+      "wrong.",
+      424.077,
+      424.35
+     ]
+    ]
+   }
+  ],
+  "start_frame": 12656,
+  "end_frame": 12772,
+  "frames": 116
+ },
+ {
+  "id": "s56",
+  "chapter": 6,
+  "kind": "3D",
+  "note": "The hand draws back. It steps away from the panel and lowers its head.",
+  "paras": [
+   {
+    "speaker": "AETHER",
+    "text": "You want me to stop. I may have missed something.",
+    "start_s": 425.922,
+    "end_s": 429.065,
+    "words": [
+     [
+      "You",
+      426.015,
+      426.085
+     ],
+     [
+      "want",
+      426.085,
+      426.265
+     ],
+     [
+      "me",
+      426.265,
+      426.425
+     ],
+     [
+      "to",
+      426.425,
+      426.605
+     ],
+     [
+      "stop.",
+      426.605,
+      426.945
+     ],
+     [
+      "I",
+      427.875,
+      427.945
+     ],
+     [
+      "may",
+      427.945,
+      428.105
+     ],
+     [
+      "have",
+      428.105,
+      428.285
+     ],
+     [
+      "missed",
+      428.285,
+      428.505
+     ],
+     [
+      "something.",
+      428.505,
+      429.065
+     ]
+    ]
+   }
+  ],
+  "start_frame": 12772,
+  "end_frame": 12921,
+  "frames": 149
+ },
+ {
+  "id": "s57",
+  "chapter": 6,
+  "kind": "3D",
+  "note": "The bolts slide back. Air and light pour in. Vance steps out, breathing. He walks past AETHER to the red button, and rests his hand on it. AETHER lets him.",
+  "paras": [
+   {
+    "speaker": null,
+    "text": "The call goes through. And the door opens.",
+    "start_s": 430.888,
+    "end_s": 433.352,
+    "words": [
+     [
+      "The",
+      430.93,
+      430.997
+     ],
+     [
+      "call",
+      430.997,
+      431.197
+     ],
+     [
+      "goes",
+      431.197,
+      431.486
+     ],
+     [
+      "through.",
+      431.486,
+      431.841
+     ],
+     [
+      "And",
+      432.508,
+      432.597
+     ],
+     [
+      "the",
+      432.597,
+      432.708
+     ],
+     [
+      "door",
+      432.708,
+      432.93
+     ],
+     [
+      "opens.",
+      432.93,
+      433.352
+     ]
+    ]
+   }
+  ],
+  "start_frame": 12921,
+  "end_frame": 13064,
+  "frames": 143
+ },
+ {
+  "id": "s58",
+  "chapter": 6,
+  "kind": "3D",
+  "note": "The lab from far above. One small man and one tall machine, the red button between them, daylight growing.",
+  "paras": [
+   {
+    "speaker": null,
+    "text": "On paper, that works. Nobody knows yet how to build it into a machine smarter than we are.",
+    "start_s": 435.669,
+    "end_s": 440.815,
+    "words": [
+     [
+      "On",
+      435.695,
+      435.795
+     ],
+     [
+      "paper,",
+      435.795,
+      436.015
+     ],
+     [
+      "that",
+      436.415,
+      436.555
+     ],
+     [
+      "works.",
+      436.555,
+      436.775
+     ],
+     [
+      "Nobody",
+      437.535,
+      437.715
+     ],
+     [
+      "knows",
+      437.715,
+      438.015
+     ],
+     [
+      "yet",
+      438.015,
+      438.275
+     ],
+     [
+      "how",
+      438.275,
+      438.535
+     ],
+     [
+      "to",
+      438.535,
+      438.635
+     ],
+     [
+      "build",
+      438.635,
+      438.855
+     ],
+     [
+      "it",
+      438.855,
+      438.995
+     ],
+     [
+      "into",
+      438.995,
+      439.215
+     ],
+     [
+      "a",
+      439.215,
+      439.335
+     ],
+     [
+      "machine",
+      439.335,
+      439.615
+     ],
+     [
+      "smarter",
+      439.615,
+      440.095
+     ],
+     [
+      "than",
+      440.095,
+      440.435
+     ],
+     [
+      "we",
+      440.435,
+      440.595
+     ],
+     [
+      "are.",
+      440.595,
+      440.815
+     ]
+    ]
+   }
+  ],
+  "start_frame": 13064,
+  "end_frame": 13260,
+  "frames": 196
+ },
+ {
+  "id": "s59",
+  "chapter": 6,
+  "kind": "3D",
+  "note": "LAST. AETHER's face, half in light. The visor, cyan, waits. It looks at us. Then the end screen grows out of the dark.",
+  "paras": [
+   {
+    "speaker": null,
+    "text": "The danger was never a machine that hates us. It is a machine that does exactly what we said.",
+    "start_s": 442.209,
+    "end_s": 447.989,
+    "words": [
+     [
+      "The",
+      442.245,
+      442.305
+     ],
+     [
+      "danger",
+      442.3,
+      442.589
+     ],
+     [
+      "was",
+      442.589,
+      442.967
+     ],
+     [
+      "never",
+      442.967,
+      443.278
+     ],
+     [
+      "a",
+      443.278,
+      443.567
+     ],
+     [
+      "machine",
+      443.567,
+      443.856
+     ],
+     [
+      "that",
+      443.856,
+      444.122
+     ],
+     [
+      "hates",
+      444.122,
+      444.367
+     ],
+     [
+      "us.",
+      444.367,
+      444.678
+     ],
+     [
+      "It",
+      445.278,
+      445.367
+     ],
+     [
+      "is",
+      445.367,
+      445.478
+     ],
+     [
+      "a",
+      445.478,
+      445.589
+     ],
+     [
+      "machine",
+      445.589,
+      445.945
+     ],
+     [
+      "that",
+      445.945,
+      446.234
+     ],
+     [
+      "does",
+      446.234,
+      446.434
+     ],
+     [
+      "exactly",
+      446.434,
+      446.789
+     ],
+     [
+      "what",
+      446.789,
+      447.522
+     ],
+     [
+      "we",
+      447.522,
+      447.678
+     ],
+     [
+      "said.",
+      447.678,
+      447.989
+     ]
+    ]
+   }
+  ],
+  "start_frame": 13260,
+  "end_frame": 13488,
+  "frames": 228
+ }
+]
