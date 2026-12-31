@@ -1,0 +1,368 @@
+{
+ "attribution_required": true,
+ "note": "Every ambience and event is a recording. The only generated sound is a very low air tone (about -70 dBFS) so that pauses are not digital silence.",
+ "music": [
+  {
+   "track": "Black Vortex",
+   "author": "Kevin MacLeod (incompetech.com)",
+   "licence": "CC BY 4.0",
+   "source_url": "https://incompetech.com/music/royalty-free/mp3-royaltyfree/Black%20Vortex.mp3"
+  },
+  {
+   "track": "Drums of the Deep",
+   "author": "Kevin MacLeod (incompetech.com)",
+   "licence": "CC BY 4.0",
+   "source_url": "https://incompetech.com/music/royalty-free/mp3-royaltyfree/Drums%20of%20the%20Deep.mp3"
+  },
+  {
+   "track": "Stormfront",
+   "author": "Kevin MacLeod (incompetech.com)",
+   "licence": "CC BY 4.0",
+   "source_url": "https://incompetech.com/music/royalty-free/mp3-royaltyfree/Stormfront.mp3"
+  },
+  {
+   "track": "Mary Celeste",
+   "author": "Kevin MacLeod (incompetech.com)",
+   "licence": "CC BY 4.0",
+   "source_url": "https://incompetech.com/music/royalty-free/mp3-royaltyfree/Mary%20Celeste.mp3"
+  },
+  {
+   "track": "Angevin",
+   "author": "Kevin MacLeod (incompetech.com)",
+   "licence": "CC BY 4.0",
+   "source_url": "https://incompetech.com/music/royalty-free/mp3-royaltyfree/Angevin.mp3"
+  },
+  {
+   "track": "Bittersweet",
+   "author": "Kevin MacLeod (incompetech.com)",
+   "licence": "CC BY 4.0",
+   "source_url": "https://incompetech.com/music/royalty-free/mp3-royaltyfree/Bittersweet.mp3"
+  },
+  {
+   "track": "Dark Times",
+   "author": "Kevin MacLeod (incompetech.com)",
+   "licence": "CC BY 4.0",
+   "source_url": "https://incompetech.com/music/royalty-free/mp3-royaltyfree/Dark%20Times.mp3"
+  },
+  {
+   "track": "Mystery Bazaar",
+   "author": "Kevin MacLeod (incompetech.com)",
+   "licence": "CC BY 4.0",
+   "source_url": "https://incompetech.com/music/royalty-free/mp3-royaltyfree/Mystery%20Bazaar.mp3"
+  },
+  {
+   "track": "Lost Time",
+   "author": "Kevin MacLeod (incompetech.com)",
+   "licence": "CC BY 4.0",
+   "source_url": "https://incompetech.com/music/royalty-free/mp3-royaltyfree/Lost%20Time.mp3"
+  },
+  {
+   "track": "The Pyre",
+   "author": "Kevin MacLeod (incompetech.com)",
+   "licence": "CC BY 4.0",
+   "source_url": "https://incompetech.com/music/royalty-free/mp3-royaltyfree/The%20Pyre.mp3"
+  },
+  {
+   "track": "Oppressive Gloom",
+   "author": "Kevin MacLeod (incompetech.com)",
+   "licence": "CC BY 4.0",
+   "source_url": "https://incompetech.com/music/royalty-free/mp3-royaltyfree/Oppressive%20Gloom.mp3"
+  },
+  {
+   "track": "Grim League",
+   "author": "Kevin MacLeod (incompetech.com)",
+   "licence": "CC BY 4.0",
+   "source_url": "https://incompetech.com/music/royalty-free/mp3-royaltyfree/Grim%20League.mp3"
+  },
+  {
+   "track": "Plaint",
+   "author": "Kevin MacLeod (incompetech.com)",
+   "licence": "CC BY 4.0",
+   "source_url": "https://incompetech.com/music/royalty-free/mp3-royaltyfree/Plaint.mp3"
+  },
+  {
+   "track": "Tabuk",
+   "author": "Kevin MacLeod (incompetech.com)",
+   "licence": "CC BY 4.0",
+   "source_url": "https://incompetech.com/music/royalty-free/mp3-royaltyfree/Tabuk.mp3"
+  },
+  {
+   "track": "Heavy Heart",
+   "author": "Kevin MacLeod (incompetech.com)",
+   "licence": "CC BY 4.0",
+   "source_url": "https://incompetech.com/music/royalty-free/mp3-royaltyfree/Heavy%20Heart.mp3"
+  },
+  {
+   "track": "The Escalation",
+   "author": "Kevin MacLeod (incompetech.com)",
+   "licence": "CC BY 4.0",
+   "source_url": "https://incompetech.com/music/royalty-free/mp3-royaltyfree/The%20Escalation.mp3"
+  },
+  {
+   "track": "Hitman",
+   "author": "Kevin MacLeod (incompetech.com)",
+   "licence": "CC BY 4.0",
+   "source_url": "https://incompetech.com/music/royalty-free/mp3-royaltyfree/Hitman.mp3"
+  },
+  {
+   "track": "Heart of Nowhere",
+   "author": "Kevin MacLeod (incompetech.com)",
+   "licence": "CC BY 4.0",
+   "source_url": "https://incompetech.com/music/royalty-free/mp3-royaltyfree/Heart%20of%20Nowhere.mp3"
+  },
+  {
+   "track": "Immersed",
+   "author": "Kevin MacLeod (incompetech.com)",
+   "licence": "CC BY 4.0",
+   "source_url": "https://incompetech.com/music/royalty-free/mp3-royaltyfree/Immersed.mp3"
+  }
+ ],
+ "files": [
+  {
+   "file": "studio/assets/sfx/kenney_rpg/bookPlace1.ogg",
+   "source_url": "https://opengameart.org/sites/default/files/RPGsounds_Kenney.zip",
+   "author": "Kenney",
+   "licence": "CC0 1.0"
+  },
+  {
+   "file": "studio/assets/sfx/kenney_rpg/cloth1.ogg",
+   "source_url": "https://opengameart.org/sites/default/files/RPGsounds_Kenney.zip",
+   "author": "Kenney",
+   "licence": "CC0 1.0"
+  },
+  {
+   "file": "studio/assets/sfx/kenney_rpg/cloth2.ogg",
+   "source_url": "https://opengameart.org/sites/default/files/RPGsounds_Kenney.zip",
+   "author": "Kenney",
+   "licence": "CC0 1.0"
+  },
+  {
+   "file": "studio/assets/sfx/kenney_rpg/cloth3.ogg",
+   "source_url": "https://opengameart.org/sites/default/files/RPGsounds_Kenney.zip",
+   "author": "Kenney",
+   "licence": "CC0 1.0"
+  },
+  {
+   "file": "studio/assets/sfx/kenney_rpg/dropLeather.ogg",
+   "source_url": "https://opengameart.org/sites/default/files/RPGsounds_Kenney.zip",
+   "author": "Kenney",
+   "licence": "CC0 1.0"
+  },
+  {
+   "file": "studio/assets/sfx/kenney_rpg/footstep00.ogg",
+   "source_url": "https://opengameart.org/sites/default/files/RPGsounds_Kenney.zip",
+   "author": "Kenney",
+   "licence": "CC0 1.0"
+  },
+  {
+   "file": "studio/assets/sfx/kenney_rpg/footstep01.ogg",
+   "source_url": "https://opengameart.org/sites/default/files/RPGsounds_Kenney.zip",
+   "author": "Kenney",
+   "licence": "CC0 1.0"
+  },
+  {
+   "file": "studio/assets/sfx/kenney_rpg/footstep02.ogg",
+   "source_url": "https://opengameart.org/sites/default/files/RPGsounds_Kenney.zip",
+   "author": "Kenney",
+   "licence": "CC0 1.0"
+  },
+  {
+   "file": "studio/assets/sfx/kenney_rpg/footstep03.ogg",
+   "source_url": "https://opengameart.org/sites/default/files/RPGsounds_Kenney.zip",
+   "author": "Kenney",
+   "licence": "CC0 1.0"
+  },
+  {
+   "file": "studio/assets/sfx/kenney_rpg/footstep04.ogg",
+   "source_url": "https://opengameart.org/sites/default/files/RPGsounds_Kenney.zip",
+   "author": "Kenney",
+   "licence": "CC0 1.0"
+  },
+  {
+   "file": "studio/assets/sfx/kenney_rpg/footstep05.ogg",
+   "source_url": "https://opengameart.org/sites/default/files/RPGsounds_Kenney.zip",
+   "author": "Kenney",
+   "licence": "CC0 1.0"
+  },
+  {
+   "file": "studio/assets/sfx/kenney_rpg/footstep06.ogg",
+   "source_url": "https://opengameart.org/sites/default/files/RPGsounds_Kenney.zip",
+   "author": "Kenney",
+   "licence": "CC0 1.0"
+  },
+  {
+   "file": "studio/assets/sfx/kenney_rpg/footstep07.ogg",
+   "source_url": "https://opengameart.org/sites/default/files/RPGsounds_Kenney.zip",
+   "author": "Kenney",
+   "licence": "CC0 1.0"
+  },
+  {
+   "file": "studio/assets/sfx/kenney_rpg/footstep08.ogg",
+   "source_url": "https://opengameart.org/sites/default/files/RPGsounds_Kenney.zip",
+   "author": "Kenney",
+   "licence": "CC0 1.0"
+  },
+  {
+   "file": "studio/assets/sfx/kenney_rpg/footstep09.ogg",
+   "source_url": "https://opengameart.org/sites/default/files/RPGsounds_Kenney.zip",
+   "author": "Kenney",
+   "licence": "CC0 1.0"
+  },
+  {
+   "file": "studio/assets/sfx/kenney_rpg/handleSmallLeather.ogg",
+   "source_url": "https://opengameart.org/sites/default/files/RPGsounds_Kenney.zip",
+   "author": "Kenney",
+   "licence": "CC0 1.0"
+  },
+  {
+   "file": "studio/assets/sfx/cc0_sfx_100/slam_02.ogg",
+   "source_url": "https://opengameart.org/sites/default/files/100-CC0-SFX_0.zip",
+   "author": "rubberduck",
+   "licence": "CC0 1.0"
+  },
+  {
+   "file": "studio/assets/sfx/cc0_sfx_100/slam_04.ogg",
+   "source_url": "https://opengameart.org/sites/default/files/100-CC0-SFX_0.zip",
+   "author": "rubberduck",
+   "licence": "CC0 1.0"
+  },
+  {
+   "file": "audio/sfx_src/autumn_forest.mp3",
+   "source_url": "https://opengameart.org/content/cc0-nature-rain-water-ambiences-11-long-field-recordings-%C2%B7-52-min",
+   "author": "AustralWaves, curated by yorgen",
+   "licence": "CC0 1.0"
+  },
+  {
+   "file": "audio/sfx_src/bangs/bang_03.ogg",
+   "source_url": "https://opengameart.org/content/25-cc0-bang-firework-sfx",
+   "author": "rubberduck",
+   "licence": "CC0 1.0"
+  },
+  {
+   "file": "audio/sfx_src/bangs/cannon_02.ogg",
+   "source_url": "https://opengameart.org/content/25-cc0-bang-firework-sfx",
+   "author": "rubberduck",
+   "licence": "CC0 1.0"
+  },
+  {
+   "file": "audio/sfx_src/cannon_fire.ogg",
+   "source_url": "https://opengameart.org/content/battle-at-sea",
+   "author": "Thimras",
+   "licence": "CC0 1.0"
+  },
+  {
+   "file": "audio/sfx_src/crowd_chatter.mp3",
+   "source_url": "https://opengameart.org/content/free-crowd-cheering-sounds",
+   "author": "Gregor Quendel",
+   "licence": "CC BY 4.0"
+  },
+  {
+   "file": "audio/sfx_src/crowd_shouting.ogg",
+   "source_url": "https://opengameart.org/content/crowd-shoutingspeaking-ambience",
+   "author": "StarNinjas",
+   "licence": "CC0 1.0"
+  },
+  {
+   "file": "audio/sfx_src/gallop_01.ogg",
+   "source_url": "https://opengameart.org/content/horse-gallop-loop",
+   "author": "Alan McKinney (alanmcki)",
+   "licence": "CC BY 3.0"
+  },
+  {
+   "file": "audio/sfx_src/gallop_02.ogg",
+   "source_url": "https://opengameart.org/content/horse-gallop-loop",
+   "author": "Alan McKinney (alanmcki)",
+   "licence": "CC BY 3.0"
+  },
+  {
+   "file": "audio/sfx_src/night_forest.mp3",
+   "source_url": "https://opengameart.org/content/cc0-nature-rain-water-ambiences-11-long-field-recordings-%C2%B7-52-min",
+   "author": "AustralWaves, curated by yorgen",
+   "licence": "CC0 1.0"
+  },
+  {
+   "file": "audio/sfx_src/night_river_insects.mp3",
+   "source_url": "https://opengameart.org/content/cc0-nature-rain-water-ambiences-11-long-field-recordings-%C2%B7-52-min",
+   "author": "AustralWaves, curated by yorgen",
+   "licence": "CC0 1.0"
+  },
+  {
+   "file": "audio/sfx_src/park_wind.wav",
+   "source_url": "https://opengameart.org/content/park-ambiences",
+   "author": "Thimras",
+   "licence": "CC0 1.0"
+  },
+  {
+   "file": "audio/sfx_src/river_flow.mp3",
+   "source_url": "https://opengameart.org/content/cc0-nature-rain-water-ambiences-11-long-field-recordings-%C2%B7-52-min",
+   "author": "AustralWaves, curated by yorgen",
+   "licence": "CC0 1.0"
+  },
+  {
+   "file": "audio/sfx_src/river_waves.mp3",
+   "source_url": "https://opengameart.org/content/sea-and-river-wave-sounds",
+   "author": "RandomMind",
+   "licence": "CC0 1.0"
+  },
+  {
+   "file": "audio/sfx_src/storm_arwen.mp3",
+   "source_url": "https://opengameart.org/content/storm-arwen-2022",
+   "author": "Tsorthan Grove",
+   "licence": "CC0 1.0"
+  },
+  {
+   "file": "studio/assets/sfx/cc0_sfx_100_v2/sfx100v2_air_02.ogg",
+   "source_url": "https://opengameart.org/sites/default/files/sfx_100_v2.zip",
+   "author": "rubberduck",
+   "licence": "CC0 1.0"
+  },
+  {
+   "file": "studio/assets/sfx/cc0_sfx_100_v2/sfx100v2_metal_04.ogg",
+   "source_url": "https://opengameart.org/sites/default/files/sfx_100_v2.zip",
+   "author": "rubberduck",
+   "licence": "CC0 1.0"
+  },
+  {
+   "file": "studio/assets/sfx/cc0_sfx_100_v2/sfx100v2_metal_hit_01.ogg",
+   "source_url": "https://opengameart.org/sites/default/files/sfx_100_v2.zip",
+   "author": "rubberduck",
+   "licence": "CC0 1.0"
+  },
+  {
+   "file": "studio/assets/sfx/cc0_sfx_100_v2/sfx100v2_stones_01.ogg",
+   "source_url": "https://opengameart.org/sites/default/files/sfx_100_v2.zip",
+   "author": "rubberduck",
+   "licence": "CC0 1.0"
+  },
+  {
+   "file": "studio/assets/sfx/cc0_sfx_100_v2/sfx100v2_stones_02.ogg",
+   "source_url": "https://opengameart.org/sites/default/files/sfx_100_v2.zip",
+   "author": "rubberduck",
+   "licence": "CC0 1.0"
+  },
+  {
+   "file": "studio/assets/sfx/cc0_sfx_100_v2/sfx100v2_stones_03.ogg",
+   "source_url": "https://opengameart.org/sites/default/files/sfx_100_v2.zip",
+   "author": "rubberduck",
+   "licence": "CC0 1.0"
+  },
+  {
+   "file": "studio/assets/sfx/cc0_sfx_100_v2/sfx100v2_wood_hit_01.ogg",
+   "source_url": "https://opengameart.org/sites/default/files/sfx_100_v2.zip",
+   "author": "rubberduck",
+   "licence": "CC0 1.0"
+  },
+  {
+   "file": "studio/assets/sfx/cc0_sfx_100_v2/sfx100v2_wood_hit_02.ogg",
+   "source_url": "https://opengameart.org/sites/default/files/sfx_100_v2.zip",
+   "author": "rubberduck",
+   "licence": "CC0 1.0"
+  },
+  {
+   "file": "studio/assets/sfx/cc0_sfx_100_v2/sfx100v2_wood_hit_03.ogg",
+   "source_url": "https://opengameart.org/sites/default/files/sfx_100_v2.zip",
+   "author": "rubberduck",
+   "licence": "CC0 1.0"
+  }
+ ]
+}

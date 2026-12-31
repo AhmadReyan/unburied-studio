@@ -1,0 +1,522 @@
+[
+[
+0,
+"Black Vortex",
+84.8,
+-17,
+0.02,
+0,
+0,
+"s00 the plan"
+],
+[
+196,
+"Drums of the Deep",
+37.67,
+-18,
+0.62,
+0.6,
+0,
+"s01 what really happened: the drum beat falls on the cut"
+],
+[
+616,
+"Stormfront",
+78.2,
+-17,
+0.8,
+0.7,
+0,
+"s02 the riders come in"
+],
+[
+819,
+"Mary Celeste",
+22.5,
+-20,
+1.0,
+0.6,
+0,
+"s03 EMPTY theme"
+],
+[
+1046,
+"Angevin",
+170.6,
+-20,
+2.4,
+0.5,
+0,
+"s04 THRONE theme"
+],
+[
+1268,
+"Bittersweet",
+2,
+-19.5,
+2,
+0.5,
+4,
+"BROTHERS theme: two boys and a father"
+],
+[
+1838,
+"Dark Times",
+100,
+-19.5,
+2.4,
+0.55,
+6,
+"darkens as 'dragon' turns to 'devil'"
+],
+[
+1975,
+"Bittersweet",
+19,
+-19.5,
+2.4,
+0.55,
+4,
+"the theme comes back as the sons are handed over"
+],
+[
+2378,
+"Mystery Bazaar",
+5,
+-20.5,
+2.6,
+0.5,
+5,
+"the palace: what nobody knows"
+],
+[
+2700,
+"Lost Time",
+14,
+-19.5,
+2.6,
+0.5,
+6,
+"LOSS theme: father and brother killed"
+],
+[
+3082,
+"Angevin",
+104,
+-20,
+2.4,
+0.5,
+9,
+"THRONE theme: won, lost, won again"
+],
+[
+3626,
+"Bittersweet",
+100,
+-19.5,
+2.6,
+0.5,
+5,
+"Radu stayed behind"
+],
+[
+3932,
+"The Pyre",
+4,
+-19.5,
+2.4,
+0.5,
+5,
+"ch 3: the demand and the answer"
+],
+[
+4502,
+"Lost Time",
+34,
+-20,
+2.6,
+0.5,
+6,
+"Hunyadi's son: the loss theme again"
+],
+[
+4846,
+"Oppressive Gloom",
+20,
+-18.5,
+2.6,
+0.5,
+18,
+"the frozen river and Giurgiu"
+],
+[
+5734,
+"Grim League",
+40,
+-18.5,
+1.8,
+0.6,
+3,
+"the far bank burns"
+],
+[
+5960,
+"Dark Times",
+130,
+-18,
+3,
+0.5,
+9,
+"the letter, the count, the courier: low strings, very quiet, no break"
+],
+[
+6752,
+"Drums of the Deep",
+50,
+-19,
+2.6,
+0.55,
+5,
+"the sultan comes"
+],
+[
+7186,
+"Plaint",
+62,
+-20.5,
+3,
+0.55,
+8,
+"boats without a sound: a thin quiet layer over the river"
+],
+[
+7612,
+"Tabuk",
+81,
+-18.5,
+2.4,
+0.6,
+4,
+"ch 4: the whole army comes over"
+],
+[
+7926,
+"Heavy Heart",
+40,
+-19.5,
+2.6,
+0.5,
+6,
+"VILLAGERS theme: loading the cart"
+],
+[
+8236,
+"Oppressive Gloom",
+50,
+-20,
+2.6,
+0.5,
+5,
+"nothing to eat, nothing to drink"
+],
+[
+8690,
+"Heavy Heart",
+72,
+-19.5,
+2.6,
+0.5,
+6,
+"the burnt village"
+],
+[
+8992,
+"The Escalation",
+28,
+-20,
+2.6,
+0.5,
+5,
+"the nights: a low pulse of fear"
+],
+[
+9203,
+"Bittersweet",
+60,
+-19,
+2.6,
+0.5,
+6,
+"Radu has come home"
+],
+[
+9448,
+"Mystery Bazaar",
+14,
+-20.5,
+2.6,
+0.5,
+6,
+"ch 5: spies and stories"
+],
+[
+9964,
+"The Pyre",
+66,
+-19,
+2.6,
+0.5,
+5,
+"Vlad studies the tents"
+],
+[
+10330,
+"Dark Times",
+60,
+-20,
+3,
+0.5,
+6,
+"the lamps go out: low held notes, no pulse"
+],
+[
+10538,
+"Stormfront",
+30,
+-17.5,
+1.5,
+0.75,
+3,
+"torches, horns, panic"
+],
+[
+10970,
+"Hitman",
+52,
+-15.5,
+1.5,
+0.8,
+2.5,
+"the attack at its fullest"
+],
+[
+11397,
+"Mary Celeste",
+22.96,
+-20,
+1.6,
+0.6,
+0.1,
+"EMPTY theme: the climax falls away into one low held piece; the wrong tent, the empty seat"
+],
+[
+11585,
+"Grim League",
+3,
+-19.5,
+3,
+0.5,
+4,
+"the camp wakes: slow drums"
+],
+[
+11760,
+"Stormfront",
+102,
+-17.5,
+1.8,
+0.6,
+4,
+"the second try, and the line that does not break"
+],
+[
+12374,
+"Lost Time",
+94,
+-20,
+2.6,
+0.5,
+5,
+"killing one another"
+],
+[
+12590,
+"Mary Celeste",
+55.5,
+-20.5,
+3,
+0.5,
+0.4,
+"EMPTY theme again: the treeline where nothing moves"
+],
+[
+12935,
+"Oppressive Gloom",
+102,
+-20,
+3,
+0.5,
+6,
+"grey dawn, three witnesses"
+],
+[
+13596,
+"Tabuk",
+90,
+-19.5,
+2.6,
+0.5,
+5,
+"the sultan is alive"
+],
+[
+13840,
+"Heart of Nowhere",
+70,
+-20,
+2.6,
+0.5,
+12,
+"ch 6: the prisoner who would not tell"
+],
+[
+14330,
+"Grim League",
+72,
+-20,
+2.6,
+0.5,
+5,
+"the march"
+],
+[
+14715,
+"Lost Time",
+60,
+-20.5,
+4,
+0.5,
+16,
+"LOSS theme, one held piece from the faces in the fog to the sultan at the field: no drums, no change of music"
+],
+[
+15702,
+"Drums of the Deep",
+90,
+-20,
+3.5,
+0.5,
+24,
+"the army turns for home"
+],
+[
+16370,
+"Angevin",
+150,
+-20,
+2.6,
+0.5,
+6,
+"it looked as if Vlad had won"
+],
+[
+16702,
+"Bittersweet",
+60,
+-19.5,
+2.6,
+0.5,
+6,
+"ch 7: he had left Radu"
+],
+[
+16836,
+"Heavy Heart",
+4,
+-20,
+2.6,
+0.5,
+6,
+"families bought back; the offer and the threat"
+],
+[
+17424,
+"The Pyre",
+100,
+-19.5,
+2.6,
+0.5,
+6,
+"district by district"
+],
+[
+17900,
+"Lost Time",
+184,
+-19.5,
+2.6,
+0.5,
+5,
+"one more rider turns away"
+],
+[
+18134,
+"Angevin",
+40,
+-20,
+2.6,
+0.5,
+6,
+"the two crowns"
+],
+[
+18536,
+"Lost Time",
+40,
+-20,
+2.6,
+0.5,
+6,
+"Hunyadi's son"
+],
+[
+18950,
+"Dark Times",
+160,
+-18.5,
+3,
+0.5,
+6,
+"a forgery; Vlad's light goes down"
+],
+[
+19094,
+"Immersed",
+14,
+-20.5,
+2.6,
+0.5,
+12,
+"prison, snow, an empty saddle"
+],
+[
+19366,
+"Plaint",
+70,
+-20.5,
+2.6,
+0.5,
+14,
+"four centuries later"
+],
+[
+19874,
+"Bittersweet",
+"END",
+-19,
+3.5,
+0.6,
+0,
+"the brother: lonely ending, on the track's own last notes"
+]
+]

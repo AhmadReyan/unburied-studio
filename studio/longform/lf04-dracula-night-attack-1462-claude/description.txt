@@ -1,0 +1,57 @@
+In June 1462, Dracula rode into a camp of tens of thousands of men, to kill one of them.
+
+His target was Sultan Mehmed II, who had taken Constantinople. This Dracula was no vampire: he was Vlad III, prince of Wallachia, once a hostage at the Ottoman court with his younger brother Radu. This is the story of the night attack, of the wrong tents, of the people on both sides who paid for it, and of the brother who took the throne.
+
+CHAPTERS
+0:00 One Tent
+0:48 Two Brothers
+2:10 The Letter
+3:48 The Empty Country
+5:14 The Night
+7:41 What the Army Saw
+9:16 The Other Brother
+
+WHERE THE SOURCES DISAGREE
+All dates are Julian. These points are disputed or rest on one writer, and the film says so where it matters:
+- The date of the attack: 17 June 1462 is the most likely night, worked out from the witnesses and the moon
+- The size of both armies: writers of the time gave the sultan 150,000 to 300,000 men
+- Who set the trap at Giurgiu, and how Hamza died
+- The wrong tents: one Greek historian, who was not there
+- The losses that night: three witnesses, three answers
+- The field of stakes: "twenty thousand" was hearsay when it was written down
+- The letter in which Vlad offers to help the sultan: most historians think it was forged
+
+SHOWN OR SIMPLIFIED
+The 3D models of tents, towns, clothes and faces are reconstructions. The crowds are staging, not a count. The colours of the sultan's camp follow a description of an earlier sultan's tents; the colour of the ministers' tents is our guess. Vlad's face follows the one eyewitness description. No portrait of Radu is known, so his face is never shown.
+
+SOURCES
+- Vlad's letter to King Matthias, 11 February 1462 (Latin), in I. Bogdan, 1896: https://archive.org/details/bogdan-ioan-vlad-tepes-si-naratiunile-germane-si-rusesti-asupra-lui
+- Laonikos Chalkokondyles, book 9, English extracts by A. Kaldellis: https://www.medievalists.net/2015/01/impalings-vlad-impaler/
+- Doukas, trans. H. J. Magoulias: https://archive.org/details/doukas_decline_fall_byzantium_to_ottoman_turks
+- Konstantin Mihailović (Old Polish), ed. J. Łoś, 1912: https://archive.org/details/pamietnikijancza00mihauoft
+- Kritoboulos, trans. C. T. Riggs: http://macedonia.kroraina.com/en/kmc/kmc_4.htm
+- Tursun Beg and Enveri, in Cronici turcești I, 1966 (Romanian)
+- Bishop Nicholas of Modruš, in C. Manea-Grgin, 2005: https://hrcak.srce.hr/file/19561
+- Venetian reports from Buda, 1462: https://archive.org/details/magyardiplomacz01mattgoog
+- Ș. Andreescu, Vlad Țepeș (Dracula): https://archive.org/details/andreescu-stefan-vlad-tepes-dracula.-intre-legenda-si-adevar-istoric-scan-istor
+- Bram Stoker, Dracula, 1897: https://www.gutenberg.org/ebooks/345
+The words of Vlad and of Konstantin Mihailović are our own translations.
+
+MUSIC
+"Black Vortex", "Drums of the Deep", "Stormfront", "Mary Celeste", "Angevin", "Bittersweet", "Dark Times", "Mystery Bazaar", "Lost Time", "The Pyre", "Oppressive Gloom", "Grim League", "Plaint", "Tabuk", "Heavy Heart", "The Escalation", "Hitman", "Heart of Nowhere", "Immersed" by Kevin MacLeod (incompetech.com). Licensed under Creative Commons: By Attribution 4.0. https://creativecommons.org/licenses/by/4.0/ (edited and mixed)
+
+SOUND
+Crowd ambience: Gregor Quendel, CC BY 4.0. Horses: Alan McKinney, CC BY 3.0. https://creativecommons.org/licenses/by/3.0/ All edited. Other recordings are CC0, via OpenGameArt.
+
+PICTURES
+- Matthias Corvinus, from a Corvina codex. Attributed to Ambrogio de Predis, 1486-1490. Public domain, via Wikimedia Commons
+- Statue of John Hunyadi, Heroes' Square, Budapest. Photo: Karelj, 2009. Public domain, via Wikimedia Commons
+The dragon seal is our own drawing from a written description, not a copy. The book pages are typeset by us (W. Wilkinson, 1820, p. 19; Stoker, ch. 3).
+
+MAPS
+- Rivers: © OpenStreetMap contributors, ODbL, https://www.openstreetmap.org/copyright
+- Water: Global Surface Water, source: EC JRC/Google (Pekel et al., Nature, 2016)
+- Elevation: Terrain Tiles (Mapzen, AWS Open Data): SRTM and GMTED2010 courtesy of the U.S. Geological Survey; ETOPO1, NOAA; EU-DEM, produced using Copernicus data and information funded by the European Union
+District shapes and their order are illustration only.
+
+Animated in 3D with an AI narrator.
