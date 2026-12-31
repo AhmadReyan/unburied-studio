@@ -1,0 +1,28 @@
+{
+  "slug": "ep14-ai-boat-race-short-claude",
+  "title": "This AI Crashed, Burned and Still Scored Higher Than Humans",
+  "source_longform": "lf05-ai-superintelligence-agy",
+  "full_film": "https://www.youtube.com/watch?v=eDxf6k7jxvY",
+  "producer": "claude",
+  "status": "published",
+  "created": "2026-12-30",
+  "voice": "elevenlabs:v4 David (narrator), from LF05",
+  "disclosure_line": "Animated in 3D with an AI narrator.",
+  "final": {
+    "file": "out/episode.mp4",
+    "resolution": "1080x1920",
+    "fps": 30,
+    "duration_s": 33.73,
+    "integrated_lufs": -14.0
+  },
+  "youtube": {
+    "video_id": "V1WIvtV8N5I",
+    "url": "https://www.youtube.com/shorts/V1WIvtV8N5I",
+    "privacy": "public",
+    "posted_at": "2026-12-30T18:20"
+  },
+  "instagram": {
+    "url": "https://www.instagram.com/reel/DhmNhlbB6Ah/",
+    "posted_at": "2026-12-30T22:00"
+  }
+}

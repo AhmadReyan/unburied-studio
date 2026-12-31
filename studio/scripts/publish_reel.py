@@ -60,8 +60,18 @@ class _ThreadedHTTPServer(socketserver.ThreadingMixIn, http.server.HTTPServer):
     daemon_threads = True
 
 
-def _start_ephemeral_tunnel(serve_dir: Path) -> tuple[str, _ThreadedHTTPServer, subprocess.Popen]:
-    import socket
+def _in_public_dns(host: str) -> bool:
+    for ns in ("kevin.ns.cloudflare.com", "marjory.ns.cloudflare.com"):  # name servers of trycloudflare.com
+        try:
+            out = subprocess.run(["nslookup", "-type=A", "-timeout=3", host + ".", ns], capture_output=True, text=True, timeout=10).stdout
+        except subprocess.TimeoutExpired:
+            continue
+        if re.search(r"Name:\s+" + re.escape(host) + r"\s+Address", out):
+            return True
+    return False
+
+
+def _start_ephemeral_tunnel(serve_dir: Path, wait_s: int = 60) -> tuple[str, _ThreadedHTTPServer, subprocess.Popen]:
     from urllib.parse import urlparse
 
     cf = find_cloudflared()
@@ -112,16 +122,20 @@ def _start_ephemeral_tunnel(serve_dir: Path) -> tuple[str, _ThreadedHTTPServer, 
             pass
     threading.Thread(target=_drain, args=(proc.stdout,), daemon=True).start()
 
-    # Wait for DNS resolution + global propagation to Meta's resolvers
+    # The link must exist in public DNS before Instagram is told about it (2026-12-30: about 3 of 4 trycloudflare names never came
+    # alive, and Instagram only said "ERROR"). Ask the servers that own the name: a public resolver asked too early keeps
+    # answering "does not exist" for a link that works.
     host = urlparse(url).hostname
-    for _ in range(20):
-        try:
-            socket.getaddrinfo(host, 443)
-            break
-        except OSError:
-            time.sleep(1.0)
-    time.sleep(12.0)
-    return url, httpd, proc
+    until = time.time() + wait_s
+    while time.time() < until:
+        if _in_public_dns(host):
+            print("Tunnel name is in public DNS", flush=True)
+            time.sleep(8.0)
+            return url, httpd, proc
+        time.sleep(3.0)
+    proc.terminate()
+    httpd.shutdown()
+    raise RuntimeError(f"tunnel name {host} never appeared in public DNS; nothing was sent to Instagram, try again later")
 
 
 def _record(video: Path, caption: str, link: str) -> None:

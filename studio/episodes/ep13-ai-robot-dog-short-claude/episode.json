@@ -1,0 +1,28 @@
+{
+  "slug": "ep13-ai-robot-dog-short-claude",
+  "title": "The Robot Dog That Ignored Its Off Button",
+  "source_longform": "lf05-ai-superintelligence-agy",
+  "full_film": "https://www.youtube.com/watch?v=eDxf6k7jxvY",
+  "producer": "claude",
+  "status": "published",
+  "created": "2026-12-30",
+  "voice": "elevenlabs:v4 David (narrator), from LF05",
+  "disclosure_line": "Animated in 3D with an AI narrator.",
+  "final": {
+    "file": "out/episode.mp4",
+    "resolution": "1080x1920",
+    "fps": 30,
+    "duration_s": 42.0,
+    "integrated_lufs": -14.0
+  },
+  "youtube": {
+    "video_id": "4tavxlp5uY4",
+    "url": "https://www.youtube.com/shorts/4tavxlp5uY4",
+    "privacy": "public",
+    "posted_at": "2026-12-30T17:12"
+  },
+  "instagram": {
+    "url": "https://www.instagram.com/reel/Dhl-mg8vAJ8/",
+    "posted_at": "2026-12-30T19:50"
+  }
+}

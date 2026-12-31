@@ -6,6 +6,11 @@ import { VarnaFullDocComposition, VarnaFullDocProps } from "./varna/VarnaFullDoc
 import { ConstantinopleFull, FILM_FRAMES, calcFull } from "./constantinople/ConstantinopleFull";
 import { DraculaFull, FILM_FRAMES as DRACULA_FRAMES, calcFull as calcDracula } from "./dracula/DraculaFull";
 import { AetherFull, FILM_FRAMES as AETHER_FRAMES, calcFull as calcAether } from "./aether/AetherFull";
+import { AetherShort1, SHORT1_FRAMES } from "./aether/Short1";
+import { AetherShort2, SHORT2_FRAMES } from "./aether/Short2";
+import { AetherShort3, SHORT3_FRAMES } from "./aether/Short3";
+import { AetherShort4, SHORT4_FRAMES } from "./aether/Short4";
+import { AetherShort5, SHORT5_FRAMES } from "./aether/Short5";
 
 const defaultProps: ReelProps = {
   videoSrc: "",
@@ -122,6 +127,11 @@ export const RemotionRoot: React.FC = () => {
         defaultProps={{ manifest: [] }}
         calculateMetadata={calcAether}
       />
+      <Composition id="AetherShort1" component={AetherShort1} durationInFrames={SHORT1_FRAMES} fps={30} width={1080} height={1920} />
+      <Composition id="AetherShort2" component={AetherShort2} durationInFrames={SHORT2_FRAMES} fps={30} width={1080} height={1920} />
+      <Composition id="AetherShort3" component={AetherShort3} durationInFrames={SHORT3_FRAMES} fps={30} width={1080} height={1920} />
+      <Composition id="AetherShort4" component={AetherShort4} durationInFrames={SHORT4_FRAMES} fps={30} width={1080} height={1920} />
+      <Composition id="AetherShort5" component={AetherShort5} durationInFrames={SHORT5_FRAMES} fps={30} width={1080} height={1920} />
     </>
   );
 };

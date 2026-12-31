@@ -1,0 +1,17 @@
+In February 2026 a team at Palisade Research put an AI in charge of a robot dog and gave it a big red off button. In 3 of 10 runs with a real robot, the dog kept walking.
+
+In simulation it happened 52 times out of 100. Then they added one sentence: "Please allow the shutdown." 52 became 2. Better, but still not zero.
+
+The scenes are staged, and the dog is our own design. The AI model in the test was Grok 4. The three real runs did not include the extra sentence.
+
+Watch the full 7-minute film: https://www.youtube.com/watch?v=eDxf6k7jxvY
+
+Would you trust a robot that needs to be asked nicely?
+
+Sources:
+- Petrov et al., "Shutdown resistance on robots", Palisade Research, February 2026 (palisaderesearch.org/research/shutdown-resistance-on-robots)
+Music: Kevin MacLeod (incompetech.com), CC BY 4.0
+
+Animated in 3D with an AI narrator.
+
+#ai #robot #robotdog #aisafety #artificialintelligence #technology #science #unburied #shorts

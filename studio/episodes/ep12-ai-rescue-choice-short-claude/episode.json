@@ -1,0 +1,28 @@
+{
+  "slug": "ep12-ai-rescue-choice-short-claude",
+  "title": "Would an AI Let Him Die? They Tested It.",
+  "source_longform": "lf05-ai-superintelligence-agy",
+  "full_film": "https://www.youtube.com/watch?v=eDxf6k7jxvY",
+  "producer": "claude",
+  "status": "published",
+  "created": "2026-12-30",
+  "voice": "elevenlabs:v4 David (narrator), Nella (AETHER), from LF05",
+  "disclosure_line": "Animated in 3D with an AI narrator.",
+  "final": {
+    "file": "out/episode.mp4",
+    "resolution": "1080x1920",
+    "fps": 30,
+    "duration_s": 45.5,
+    "integrated_lufs": -14.0
+  },
+  "youtube": {
+    "video_id": "jkI29dy8HX0",
+    "url": "https://www.youtube.com/shorts/jkI29dy8HX0",
+    "privacy": "public",
+    "posted_at": "2026-12-30T15:52"
+  },
+  "instagram": {
+    "url": "https://www.instagram.com/reel/Dhlq-euBPuS/",
+    "posted_at": "2026-12-30T16:58"
+  }
+}
